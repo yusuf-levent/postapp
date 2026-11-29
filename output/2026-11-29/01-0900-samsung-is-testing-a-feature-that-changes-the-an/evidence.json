@@ -1,0 +1,241 @@
+{
+  "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+  "canonical_url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+  "source_names": [
+    "The Verge"
+  ],
+  "checked_at": "2026-11-29T09:03:27+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Android Authority, One UI 9.5 beta sürümünde Recompose adı verilen bir özelliğe atıfta bulunan kod buldu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "quote": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you’ve taken it."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "quote": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose"
+        }
+      ]
+    },
+    {
+      "claim": "Recompose kodu, Samsung'un Photo Editor uygulamasının bir parçasıdır ve mevcut Taşıma aracını temel alır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "quote": "The code is part of Samsung’s Photo Editor app and builds on the existing Move tool."
+        }
+      ]
+    },
+    {
+      "claim": "Samsung, daha önce çekilmiş fotoğrafların açısını değiştiren bir özelliği test ediyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "quote": "Samsung is testing a feature that changes the angle of photos you’ve already taken"
+        }
+      ]
+    },
+    {
+      "claim": "One UI için yeni bir AI Recompose özelliği, fotoğrafları 3D olarak yeniden çerçevelemeye izin verebilir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "quote": "A new AI Recompose feature for One UI could let you reframe photos in 3D."
+        }
+      ]
+    },
+    {
+      "claim": "Özellik, derinlik haritası kullanarak fotoğrafları 3D işleme dönüştürmek için ayrı bir Spatial Core uygulaması kullanıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "quote": "Android Authority says that the feature works by using a separate Spatial Core app to turn the photo into a 3D rendering using a depth map."
+        }
+      ]
+    },
+    {
+      "claim": "Photo Editor, görüntüyü buluta göndermeden önce kullanıcıların perspektifi 3D olarak değiştirmesine olanak tanıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "quote": "Users can then change the perspective in 3D before Photo Editor sends the image to the cloud"
+        }
+      ]
+    },
+    {
+      "claim": "Bulutta, görüntünün eksik kısımlarını doldurmak için üretken yapay zeka kullanılacak.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "quote": "where generative AI would be used to fill in the missing parts of the image."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Android Authority, One UI 9.5 beta sürümünde Recompose adı verilen bir özelliğe atıfta bulunan kod buldu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "quote": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you’ve taken it."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "quote": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose"
+        }
+      ]
+    },
+    {
+      "claim": "Recompose kodu, Samsung'un Photo Editor uygulamasının bir parçasıdır ve mevcut Taşıma aracını temel alır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "quote": "The code is part of Samsung’s Photo Editor app and builds on the existing Move tool."
+        }
+      ]
+    },
+    {
+      "claim": "Samsung, daha önce çekilmiş fotoğrafların açısını değiştiren bir özelliği test ediyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "quote": "Samsung is testing a feature that changes the angle of photos you’ve already taken"
+        }
+      ]
+    },
+    {
+      "claim": "One UI için yeni bir AI Recompose özelliği, fotoğrafları 3D olarak yeniden çerçevelemeye izin verebilir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "quote": "A new AI Recompose feature for One UI could let you reframe photos in 3D."
+        }
+      ]
+    },
+    {
+      "claim": "Özellik, derinlik haritası kullanarak fotoğrafları 3D işleme dönüştürmek için ayrı bir Spatial Core uygulaması kullanıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "quote": "Android Authority says that the feature works by using a separate Spatial Core app to turn the photo into a 3D rendering using a depth map."
+        }
+      ]
+    },
+    {
+      "claim": "Photo Editor, görüntüyü buluta göndermeden önce kullanıcıların perspektifi 3D olarak değiştirmesine olanak tanıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "quote": "Users can then change the perspective in 3D before Photo Editor sends the image to the cloud"
+        }
+      ]
+    },
+    {
+      "claim": "Bulutta, görüntünün eksik kısımlarını doldurmak için üretken yapay zeka kullanılacak.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "quote": "where generative AI would be used to fill in the missing parts of the image."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Android Authority, One UI 9.5 beta sürümünde Recompose adı verilen bir özelliğe atıfta bulunan kod buldu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "quote": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you’ve taken it."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "quote": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose"
+        }
+      ]
+    },
+    {
+      "claim": "Recompose kodu, Samsung'un Photo Editor uygulamasının bir parçasıdır ve mevcut Taşıma aracını temel alır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "quote": "The code is part of Samsung’s Photo Editor app and builds on the existing Move tool."
+        }
+      ]
+    },
+    {
+      "claim": "Samsung, daha önce çekilmiş fotoğrafların açısını değiştiren bir özelliği test ediyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "quote": "Samsung is testing a feature that changes the angle of photos you’ve already taken"
+        }
+      ]
+    },
+    {
+      "claim": "One UI için yeni bir AI Recompose özelliği, fotoğrafları 3D olarak yeniden çerçevelemeye izin verebilir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "quote": "A new AI Recompose feature for One UI could let you reframe photos in 3D."
+        }
+      ]
+    },
+    {
+      "claim": "Özellik, derinlik haritası kullanarak fotoğrafları 3D işleme dönüştürmek için ayrı bir Spatial Core uygulaması kullanıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "quote": "Android Authority says that the feature works by using a separate Spatial Core app to turn the photo into a 3D rendering using a depth map."
+        }
+      ]
+    },
+    {
+      "claim": "Photo Editor, görüntüyü buluta göndermeden önce kullanıcıların perspektifi 3D olarak değiştirmesine olanak tanıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "quote": "Users can then change the perspective in 3D before Photo Editor sends the image to the cloud"
+        }
+      ]
+    },
+    {
+      "claim": "Bulutta, görüntünün eksik kısımlarını doldurmak için üretken yapay zeka kullanılacak.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "quote": "where generative AI would be used to fill in the missing parts of the image."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera": 1121
+  }
+}

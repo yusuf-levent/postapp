@@ -1,0 +1,36 @@
+{
+  "pipeline_version": 2,
+  "slot": "09:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 91.0,
+  "candidates_tried": 2,
+  "gemini_calls": 25,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 25
+  },
+  "canonical_url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+  "entities": [
+    "Samsung",
+    "One UI 9.5",
+    "Photo Editor",
+    "Android Authority",
+    "Photo Assistant",
+    "Spatial Core"
+  ],
+  "event_type": "product_feature_testing",
+  "topic": "software",
+  "primary_entity": "Samsung",
+  "event_key": "samsung_one_ui_recompose_photo_angle",
+  "editorial": {
+    "index": 10,
+    "publishable": true,
+    "importance": 6,
+    "education_value": 5,
+    "topic": "software",
+    "primary_entity": "Samsung",
+    "event_key": "samsung_one_ui_recompose_photo_angle",
+    "reason": "Samsung'un üzerinde çalıştığı Recompose özelliği, yapay zeka destekli fotoğraf açısı değiştirme imkanı sunuyor."
+  },
+  "generated_at": "2026-11-29T09:04:26+03:00"
+}
