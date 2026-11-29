@@ -1,0 +1,70 @@
+{
+  "cover": {
+    "category_label": "UZAY VE SAVUNMA",
+    "title": "İran Askeri Operasyonlarda Starlink Kullandı",
+    "highlight_words": [
+      "Starlink",
+      "Kullandı"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "The Washington Post haberine göre İran, ABD üslerine yönelik saldırılarda Starlink sisteminden yararlandı.",
+    "source_tags": [
+      "THE VERGE",
+      "TECHCRUNCH"
+    ]
+  },
+  "context": {
+    "heading": "Olayın Arka Planı",
+    "cards": [
+      {
+        "card_title": "Alternatif İletişim",
+        "card_body": "ABD'nin geleneksel iletişim sistemlerini hedef almasının ardından İran, Starlink'i alternatif iletişim modu olarak kullandı."
+      },
+      {
+        "card_title": "Askeri Üsler",
+        "card_body": "Orta Doğu'daki Amerikan askeri üslerine düzenlenen saldırılarda Starlink uydularından yararlanıldığı rapor edildi."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "1 MART",
+    "stat_caption": "Kuveyt'teki tesise düzenlenen dron saldırısı",
+    "stat_quote": "Those restrictions followed the March 1st Iranian drone strike on a US military facility in Kuwait that killed six service members."
+  },
+  "details": {
+    "heading": "SpaceX'in Aldığı Önlemler",
+    "cards": [
+      {
+        "card_title": "Kimlik Doğrulama",
+        "card_body": "SpaceX, sistemin kötüye kullanımını engellemek amacıyla sıkı kimlik doğrulama gereklilikleri getirdi."
+      },
+      {
+        "card_title": "Programın Askıya Alınması",
+        "card_body": "Yetkili bayilerin terminal dağıtmasına olanak tanıyan Dolaylı Yeniden Satış Programı durduruldu."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Tarafların Açıklamaları",
+    "cards": [
+      {
+        "card_title": "SpaceX'in Yalanlaması",
+        "card_body": "SpaceX, The Washington Post'un haberinin tamamen yanlış olduğunu belirterek iddiaları reddetti."
+      },
+      {
+        "card_title": "Pentagon'un Açıklaması",
+        "card_body": "Pentagon Baş Sözcüsü Sean Parnell, bakanlıkta bu konuya dair Merkez Komutanlığı raporu kaydı bulunmadığını belirtti."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Uydu tabanlı internet sistemlerinin askeri operasyonlarda kullanımı nasıl denetlenmeli?",
+    "reminder_line": "Güncel teknoloji ve uzay haberleri için takipte kalın."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}

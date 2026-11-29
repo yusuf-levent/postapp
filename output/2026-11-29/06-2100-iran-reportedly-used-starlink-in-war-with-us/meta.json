@@ -1,0 +1,37 @@
+{
+  "pipeline_version": 2,
+  "slot": "21:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 143.0,
+  "candidates_tried": 1,
+  "gemini_calls": 29,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 27
+  },
+  "canonical_url": "https://www.theverge.com/science/1045688/iran-starlink-war",
+  "entities": [
+    "SpaceX",
+    "Iran",
+    "Starlink",
+    "US",
+    "The Washington Post",
+    "Elon Musk",
+    "Starshield"
+  ],
+  "event_type": "military_conflict_allegation",
+  "topic": "security",
+  "primary_entity": "SpaceX",
+  "event_key": "spacex_starlink_iran_military_usage_security",
+  "editorial": {
+    "index": 0,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 4,
+    "topic": "security",
+    "primary_entity": "SpaceX",
+    "event_key": "spacex_starlink_iran_military_usage_security",
+    "reason": "İran'ın askeri operasyonlarda Starlink kullanması ve SpaceX'in güvenlik önlemleri alması kritik bir gelişme."
+  },
+  "generated_at": "2026-11-29T21:15:38+03:00"
+}
