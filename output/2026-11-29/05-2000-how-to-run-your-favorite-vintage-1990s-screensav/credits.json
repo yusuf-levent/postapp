@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://media.wired.com/photos/6b058254945816fbdeabbe98/191:100/w_1280,c_limit/GettyImages-2217312540.jpg",
+      "local_path": "/home/runner/work/postapp/postapp/output/2026-11-29/05-2000-how-to-run-your-favorite-vintage-1990s-screensav/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://www.wired.com/story/how-to-run-vintage-1990s-screensavers-on-your-mac/",
+      "width": 1280,
+      "height": 670,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pexels",
+      "url": "https://videos.pexels.com/video-files/6251102/6251102-hd_1920_1080_25fps.mp4",
+      "license": "Pexels License",
+      "author": "Pete Wales",
+      "credit_url": "https://www.pexels.com/video/computer-on-ground-showing-moving-colors-6251102/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Presenterator",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Presenterator.mp3"
+    }
+  ]
+}

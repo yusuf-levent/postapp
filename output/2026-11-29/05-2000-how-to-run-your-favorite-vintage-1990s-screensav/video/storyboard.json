@@ -1,0 +1,44 @@
+{
+  "duration": 15.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "After Dark Ekran Koruyucuları Afterglow ile Geri Dönüyor",
+      "body": "Eski ekran koruyucularını modern bilgisayarlarda nasıl çalıştırabileceğinizi öğrenin."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "After Dark Seti",
+      "body": "Flying Toasters ekran koruyucusu, Mac ve Windows bilgisayarlar için After Dark setinin bir parçasıydı."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Tamamen Ücretsiz",
+      "body": "Afterglow, geliştirici Jeff Halter tarafından oluşturulan tamamen ücretsiz bir emülasyon yazılımıdır."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Yerleşik Araç Desteği",
+      "body": "Afterglow uygulaması, Internet Archive üzerinden eski ekran koruyucuları indirmek için yerleşik bir araca sahiptir."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    7.333333333333334,
+    11.166666666666668,
+    15.0
+  ],
+  "probe": {
+    "duration": 15.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 739901
+  },
+  "music": true,
+  "orig_audio": false
+}
