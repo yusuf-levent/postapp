@@ -1,0 +1,124 @@
+{
+  "cover": {
+    "category_label": "Yapay Zeka ve Kimya",
+    "title": "Molecule.one ve Google Ekibi Kimya Deneylerini Otomatikleştirdi",
+    "highlight_words": [
+      "Molecule.one",
+      "Google",
+      "Otomatikleştirdi"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "Yapay zeka modelleri laboratuvar süreçlerini nasıl hızlandırdı?",
+    "source_tags": [
+      "TechCrunch"
+    ]
+  },
+  "problem": {
+    "heading": "Kimya Araştırmalarında Süreç Yönetimi",
+    "cards": [
+      {
+        "card_title": "Kurucu Ekip Geçmişi",
+        "card_body": "Piotr Byrski ve Paweł Włodarczyk-Pruszyński tıp okulunda tanıştıktan sonra Stan Kamil Jastrzębski ile birlikte 2018 yılında çalışmalara başladıklarını belirtti."
+      },
+      {
+        "card_title": "Önceki Çalışmalar",
+        "card_body": "Molecule.one daha önce Haziran ayında insan desteğiyle yapay zeka destekli bir keşif duyurmuştu."
+      }
+    ],
+    "code_block": ""
+  },
+  "steps": [
+    {
+      "heading": "1. Proje Başlangıcı ve Fikir Üretimi",
+      "cards": [
+        {
+          "card_title": "2 Ekim Başlangıcı",
+          "card_body": "Projeye 2 Ekim'de başlandı ve şirketler Gemini 4 Argon'u Molecule.one'ın Maria platformuyla eşleştirerek yeni fikirler üretmelerini istedi."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "2. Deney Tasarımı ve Laboratuvar Süreci",
+      "cards": [
+        {
+          "card_title": "12 Ekim Tasarım Aşaması",
+          "card_body": "Maria, istenen etkiyi üretebilecek laboratuvar deneylerinin nasıl yürütüleceğini bulmak için 30 dakika harcadı."
+        },
+        {
+          "card_title": "14 Ekim Robotik Laboratuvar",
+          "card_body": "Molecule.one'ın robotik laboratuvarı 14 Ekim'de deneyleri gerçekleştirdi ve altı gün sonra Maria'nın yapay zeka modeli sonuçları analiz etti."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "3. Final Sonuçları ve Değerlendirme",
+      "cards": [
+        {
+          "card_title": "1 Kasım Finali",
+          "card_body": "Projenin başlamasından bir sonraki ay olan 1 Kasım itibarıyla final sonuçları, reaksiyonun geniş bir başlangıç bileşiği yelpazesiyle çalıştığını gösterdi."
+        },
+        {
+          "card_title": "Önceki Benzer Çalışmalar",
+          "card_body": "2023 yılında Kaliforniya Üniversitesi Berkeley ve Google DeepMind araştırmacıları, yapay zeka sistemine istedikleri 57 malzemeyi vererek otonom laboratuvarda bunlardan 36'sını üretmeyi başarmıştı."
+        }
+      ],
+      "code_block": ""
+    }
+  ],
+  "cta": {
+    "question": "Yapay zekanın laboratuvar süreçlerini otomatikleştirmesi hakkında ne düşünüyorsunuz?",
+    "reminder_line": "Tekno Pusula ile güncel teknoloji gelişmelerini takip edin."
+  },
+  "context": {
+    "heading": "Kimya Araştırmalarında Süreç Yönetimi",
+    "cards": [
+      {
+        "card_title": "Kurucu Ekip Geçmişi",
+        "card_body": "Piotr Byrski ve Paweł Włodarczyk-Pruszyński tıp okulunda tanıştıktan sonra Stan Kamil Jastrzębski ile birlikte 2018 yılında çalışmalara başladıklarını belirtti."
+      },
+      {
+        "card_title": "Önceki Çalışmalar",
+        "card_body": "Molecule.one daha önce Haziran ayında insan desteğiyle yapay zeka destekli bir keşif duyurmuştu."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "💡",
+    "stat_caption": "1. Proje Başlangıcı ve Fikir Üretimi",
+    "stat_quote": ""
+  },
+  "details": {
+    "heading": "2. Deney Tasarımı ve Laboratuvar Süreci",
+    "cards": [
+      {
+        "card_title": "12 Ekim Tasarım Aşaması",
+        "card_body": "Maria, istenen etkiyi üretebilecek laboratuvar deneylerinin nasıl yürütüleceğini bulmak için 30 dakika harcadı."
+      },
+      {
+        "card_title": "14 Ekim Robotik Laboratuvar",
+        "card_body": "Molecule.one'ın robotik laboratuvarı 14 Ekim'de deneyleri gerçekleştirdi ve altı gün sonra Maria'nın yapay zeka modeli sonuçları analiz etti."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "3. Final Sonuçları ve Değerlendirme",
+    "cards": [
+      {
+        "card_title": "1 Kasım Finali",
+        "card_body": "Projenin başlamasından bir sonraki ay olan 1 Kasım itibarıyla final sonuçları, reaksiyonun geniş bir başlangıç bileşiği yelpazesiyle çalıştığını gösterdi."
+      },
+      {
+        "card_title": "Önceki Benzer Çalışmalar",
+        "card_body": "2023 yılında Kaliforniya Üniversitesi Berkeley ve Google DeepMind araştırmacıları, yapay zeka sistemine istedikleri 57 malzemeyi vererek otonom laboratuvarda bunlardan 36'sını üretmeyi başarmıştı."
+      }
+    ]
+  },
+  "tag_label_2": "NEDEN ÖNEMLİ?",
+  "tag_label_3": "İPUCU",
+  "tag_label_4": "ADIM ADIM",
+  "tag_label_5": "PRATİK",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Google</title><path d=\"M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z\"/></svg>"
+}

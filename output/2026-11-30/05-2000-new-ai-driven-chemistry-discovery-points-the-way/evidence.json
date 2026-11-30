@@ -1,0 +1,295 @@
+{
+  "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+  "canonical_url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+  "source_names": [
+    "TechCrunch"
+  ],
+  "checked_at": "2026-11-30T20:03:10+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Molecule.one ve Google ortaklığında geliştirilen yapay zeka ekibi, bir ay içinde kimya alanında umut vadeden bir alanı belirleyip deneyler tasarladı, otomatik laboratuvar ekipmanlarıyla gerçekleştirdi ve sonuçları analiz etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "In one month, an AI team paired with an autonomous lab — jointly developed by Molecule.one and Google — helped identify a promising area of chemistry to explore, outlined experiments, conducted them using automated lab equipment, and analyzed the results."
+        }
+      ]
+    },
+    {
+      "claim": "Piotr Byrski ve Paweł Włodarczyk-Pruszyński, tıp okulunda tanıştıktan sonra Stan Kamil Jastrzębski ile birlikte 2018 yılında çalışmalara başladıklarını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "Molecule.one’s origins go back even further to when Byrski met co-founder Paweł Włodarczyk-Pruszyński in medical school (both have medical degrees). They wanted to apply new advances in machine learning to chemistry, but lacked experience in the field. Someone in Byrski’s network soon connected them with Stan Kamil Jastrzębski, and the trio got to work in 2018."
+        }
+      ]
+    },
+    {
+      "claim": "Molecule.one daha önce Haziran ayında insan desteğiyle yapay zeka destekli bir keşif duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "This isn’t the first time Molecule.one has announced an AI-driven discovery with an assist from humans — that happened in June — nor is it the first time AI has helped guide scientific experiments."
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "This isn’t the first time Molecule.one has announced an AI-driven discovery with an assist from humans — that happened in June"
+        }
+      ]
+    },
+    {
+      "claim": "2023 yılında Kaliforniya Üniversitesi Berkeley ve Google DeepMind araştırmacıları, yapay zeka sistemine istedikleri 57 malzemeyi vererek otonom laboratuvarda bunlardan 36'sını üretmeyi başardı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "In 2023, researchers at the University of California, Berkeley, and Google DeepMind gave an AI system a set of 57 materials they wanted made and let it loose on an autonomous laboratory, which succeeded in making 36 of them."
+        }
+      ]
+    },
+    {
+      "claim": "2 Ekim'de başlayan projede şirketler, Gemini 4 Argon'u Molecule.one'ın Maria platformuyla eşleştirerek yeni fikirler üretmelerini istedi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "Starting on October 2, the companies paired Gemini 4 Argon with Molecule.one’s Maria platform and asked the pair to come up with some new ideas, similar to how a professor would advise a graduate student."
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "Starting on October 2, the companies paired Gemini 4 Argon with Molecule.one’s Maria platform and asked the pair to come up with some new ideas"
+        }
+      ]
+    },
+    {
+      "claim": "12 Ekim'de Maria, istenen etkiyi üretebilecek laboratuvar deneylerinin nasıl yürütüleceğini bulmak için 30 dakika harcadı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "On October 12, Maria spent 30 minutes figuring out how to conduct 384 experiments to see which would be able to produce the desired effect."
+        }
+      ]
+    },
+    {
+      "claim": "Molecule.one'ın robotik laboratuvarı 14 Ekim'de deneyleri gerçekleştirdi ve altı gün sonra Maria'nın yapay zeka modeli sonuçları analiz etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "Two days later, Molecule.one’s robotic lab performed the experiments, and six days after that, Maria’s AI model analyzed the results."
+        }
+      ]
+    },
+    {
+      "claim": "Projenin başlamasından bir sonraki ay olan 1 Kasım itibarıyla final sonuçları, reaksiyonun geniş bir başlangıç bileşiği yelpazesiyle çalıştığını gösterdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "By November 1, a month after the project began, the final results had shown that the reaction worked with a broad range of initial compounds, making it commercially relevant."
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "By November 1, a month after the project began, the final results had shown that the reaction worked with a broad range of initial compounds"
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Molecule.one ve Google ortaklığında geliştirilen yapay zeka ekibi, bir ay içinde kimya alanında umut vadeden bir alanı belirleyip deneyler tasarladı, otomatik laboratuvar ekipmanlarıyla gerçekleştirdi ve sonuçları analiz etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "In one month, an AI team paired with an autonomous lab — jointly developed by Molecule.one and Google — helped identify a promising area of chemistry to explore, outlined experiments, conducted them using automated lab equipment, and analyzed the results."
+        }
+      ]
+    },
+    {
+      "claim": "Piotr Byrski ve Paweł Włodarczyk-Pruszyński, tıp okulunda tanıştıktan sonra Stan Kamil Jastrzębski ile birlikte 2018 yılında çalışmalara başladıklarını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "Molecule.one’s origins go back even further to when Byrski met co-founder Paweł Włodarczyk-Pruszyński in medical school (both have medical degrees). They wanted to apply new advances in machine learning to chemistry, but lacked experience in the field. Someone in Byrski’s network soon connected them with Stan Kamil Jastrzębski, and the trio got to work in 2018."
+        }
+      ]
+    },
+    {
+      "claim": "Molecule.one daha önce Haziran ayında insan desteğiyle yapay zeka destekli bir keşif duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "This isn’t the first time Molecule.one has announced an AI-driven discovery with an assist from humans — that happened in June — nor is it the first time AI has helped guide scientific experiments."
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "This isn’t the first time Molecule.one has announced an AI-driven discovery with an assist from humans — that happened in June"
+        }
+      ]
+    },
+    {
+      "claim": "2023 yılında Kaliforniya Üniversitesi Berkeley ve Google DeepMind araştırmacıları, yapay zeka sistemine istedikleri 57 malzemeyi vererek otonom laboratuvarda bunlardan 36'sını üretmeyi başardı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "In 2023, researchers at the University of California, Berkeley, and Google DeepMind gave an AI system a set of 57 materials they wanted made and let it loose on an autonomous laboratory, which succeeded in making 36 of them."
+        }
+      ]
+    },
+    {
+      "claim": "2 Ekim'de başlayan projede şirketler, Gemini 4 Argon'u Molecule.one'ın Maria platformuyla eşleştirerek yeni fikirler üretmelerini istedi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "Starting on October 2, the companies paired Gemini 4 Argon with Molecule.one’s Maria platform and asked the pair to come up with some new ideas, similar to how a professor would advise a graduate student."
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "Starting on October 2, the companies paired Gemini 4 Argon with Molecule.one’s Maria platform and asked the pair to come up with some new ideas"
+        }
+      ]
+    },
+    {
+      "claim": "12 Ekim'de Maria, istenen etkiyi üretebilecek laboratuvar deneylerinin nasıl yürütüleceğini bulmak için 30 dakika harcadı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "On October 12, Maria spent 30 minutes figuring out how to conduct 384 experiments to see which would be able to produce the desired effect."
+        }
+      ]
+    },
+    {
+      "claim": "Molecule.one'ın robotik laboratuvarı 14 Ekim'de deneyleri gerçekleştirdi ve altı gün sonra Maria'nın yapay zeka modeli sonuçları analiz etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "Two days later, Molecule.one’s robotic lab performed the experiments, and six days after that, Maria’s AI model analyzed the results."
+        }
+      ]
+    },
+    {
+      "claim": "Projenin başlamasından bir sonraki ay olan 1 Kasım itibarıyla final sonuçları, reaksiyonun geniş bir başlangıç bileşiği yelpazesiyle çalıştığını gösterdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "By November 1, a month after the project began, the final results had shown that the reaction worked with a broad range of initial compounds, making it commercially relevant."
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "By November 1, a month after the project began, the final results had shown that the reaction worked with a broad range of initial compounds"
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Molecule.one ve Google ortaklığında geliştirilen yapay zeka ekibi, bir ay içinde kimya alanında umut vadeden bir alanı belirleyip deneyler tasarladı, otomatik laboratuvar ekipmanlarıyla gerçekleştirdi ve sonuçları analiz etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "In one month, an AI team paired with an autonomous lab — jointly developed by Molecule.one and Google — helped identify a promising area of chemistry to explore, outlined experiments, conducted them using automated lab equipment, and analyzed the results."
+        }
+      ]
+    },
+    {
+      "claim": "Piotr Byrski ve Paweł Włodarczyk-Pruszyński, tıp okulunda tanıştıktan sonra Stan Kamil Jastrzębski ile birlikte 2018 yılında çalışmalara başladıklarını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "Molecule.one’s origins go back even further to when Byrski met co-founder Paweł Włodarczyk-Pruszyński in medical school (both have medical degrees). They wanted to apply new advances in machine learning to chemistry, but lacked experience in the field. Someone in Byrski’s network soon connected them with Stan Kamil Jastrzębski, and the trio got to work in 2018."
+        }
+      ]
+    },
+    {
+      "claim": "Molecule.one daha önce Haziran ayında insan desteğiyle yapay zeka destekli bir keşif duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "This isn’t the first time Molecule.one has announced an AI-driven discovery with an assist from humans — that happened in June — nor is it the first time AI has helped guide scientific experiments."
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "This isn’t the first time Molecule.one has announced an AI-driven discovery with an assist from humans — that happened in June"
+        }
+      ]
+    },
+    {
+      "claim": "2023 yılında Kaliforniya Üniversitesi Berkeley ve Google DeepMind araştırmacıları, yapay zeka sistemine istedikleri 57 malzemeyi vererek otonom laboratuvarda bunlardan 36'sını üretmeyi başardı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "In 2023, researchers at the University of California, Berkeley, and Google DeepMind gave an AI system a set of 57 materials they wanted made and let it loose on an autonomous laboratory, which succeeded in making 36 of them."
+        }
+      ]
+    },
+    {
+      "claim": "2 Ekim'de başlayan projede şirketler, Gemini 4 Argon'u Molecule.one'ın Maria platformuyla eşleştirerek yeni fikirler üretmelerini istedi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "Starting on October 2, the companies paired Gemini 4 Argon with Molecule.one’s Maria platform and asked the pair to come up with some new ideas, similar to how a professor would advise a graduate student."
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "Starting on October 2, the companies paired Gemini 4 Argon with Molecule.one’s Maria platform and asked the pair to come up with some new ideas"
+        }
+      ]
+    },
+    {
+      "claim": "12 Ekim'de Maria, istenen etkiyi üretebilecek laboratuvar deneylerinin nasıl yürütüleceğini bulmak için 30 dakika harcadı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "On October 12, Maria spent 30 minutes figuring out how to conduct 384 experiments to see which would be able to produce the desired effect."
+        }
+      ]
+    },
+    {
+      "claim": "Molecule.one'ın robotik laboratuvarı 14 Ekim'de deneyleri gerçekleştirdi ve altı gün sonra Maria'nın yapay zeka modeli sonuçları analiz etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "Two days later, Molecule.one’s robotic lab performed the experiments, and six days after that, Maria’s AI model analyzed the results."
+        }
+      ]
+    },
+    {
+      "claim": "Projenin başlamasından bir sonraki ay olan 1 Kasım itibarıyla final sonuçları, reaksiyonun geniş bir başlangıç bileşiği yelpazesiyle çalıştığını gösterdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "By November 1, a month after the project began, the final results had shown that the reaction worked with a broad range of initial compounds, making it commercially relevant."
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "quote": "By November 1, a month after the project began, the final results had shown that the reaction worked with a broad range of initial compounds"
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/": 7386
+  }
+}

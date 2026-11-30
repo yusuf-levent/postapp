@@ -1,0 +1,44 @@
+{
+  "duration": 16.2,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Molecule.one ve Google Ekibi Kimya Deneylerini Otomatikleştirdi",
+      "body": "Yapay zeka modelleri laboratuvar süreçlerini nasıl hızlandırdı?"
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Kurucu Ekip Geçmişi",
+      "body": "Piotr Byrski ve Paweł Włodarczyk-Pruszyński tıp okulunda tanıştıktan sonra Stan Kamil Jastrzębski ile birlikte 2018 yılında çalışmalara başladıklarını belirtti."
+    },
+    {
+      "label": "DETAY",
+      "heading": "12 Ekim Tasarım Aşaması",
+      "body": "Maria, istenen etkiyi üretebilecek laboratuvar deneylerinin nasıl yürütüleceğini bulmak için 30 dakika harcadı."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "1 Kasım Finali",
+      "body": "Projenin başlamasından bir sonraki ay olan 1 Kasım itibarıyla final sonuçları, reaksiyonun geniş bir başlangıç bileşiği yelpazesiyle çalıştığını gösterdi."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    7.733333333333333,
+    11.966666666666667,
+    16.2
+  ],
+  "probe": {
+    "duration": 16.2,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1465932
+  },
+  "music": true,
+  "orig_audio": false
+}
