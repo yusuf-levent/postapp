@@ -1,0 +1,37 @@
+{
+  "pipeline_version": 2,
+  "slot": "12:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 98.9,
+  "candidates_tried": 4,
+  "gemini_calls": 26,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 16,
+    "gemini-3.1-flash-lite": 8
+  },
+  "canonical_url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+  "entities": [
+    "Nvidia",
+    "NVIDIA",
+    "Jensen Huang",
+    "US Congress",
+    "Alice Huang",
+    "Megaspeed"
+  ],
+  "event_type": "congressional_hearing",
+  "topic": "ai",
+  "primary_entity": "Nvidia",
+  "event_key": "nvidia_jensen_huang_congress_testimony",
+  "editorial": {
+    "index": 0,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 4,
+    "topic": "ai",
+    "primary_entity": "Nvidia",
+    "event_key": "nvidia_jensen_huang_congress_testimony",
+    "reason": "Nvidia CEO Jensen Huang'in ABD Kongresi'nde ifade vermesi sektör düzenlemeleri açısından önemli."
+  },
+  "generated_at": "2026-11-30T12:04:26+03:00"
+}
