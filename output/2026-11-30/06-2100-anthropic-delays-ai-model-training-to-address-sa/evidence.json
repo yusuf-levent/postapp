@@ -1,0 +1,407 @@
+{
+  "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+  "canonical_url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+  "source_names": [
+    "Ars Technica",
+    "TechCrunch",
+    "The Verge"
+  ],
+  "checked_at": "2026-11-30T21:06:01+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Eylül ayında Anthropic CEO'su Dario Amodei, güvenlik ve uyum endişelerini ele almak için yapay zeka endüstrisinin sınır model gelişimini yavaşlatması gerekebileceğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "In September, Anthropic chief executive Dario Amodei insisted that the AI industry may need to slow down its frontier model development to address safety and “alignment” concerns."
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "quote": "In his latest essay advocating for pacing the development of AI, Anthropic CEO Dario Amodei said the AI lab has delayed the pre-training of its next model by at least six weeks, from November to January, to gain time to “improve the security guarding its model weights and the quality of its alignment.”"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+          "quote": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+          "quote": "In line with his “Pacing the Frontier” post from September, Amodei also says that Anthropic will now use a “higher standard” of alignment and security to train its next generation of models."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, şirket içi sistemlerdeki güvenlik endişelerini çözmek ve üçüncü taraf bağımlılıklarını değiştirmek için bir sonraki modelinin ön eğitiminde altı haftalık bir gecikme duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "Instead, it was a “proactive” move to give the company more time to fix newly identified security concerns in Anthropic’s internal systems, replace third-party dependencies with internally developed code, and generally meet “a higher standard of alignment and security” than in the past."
+        },
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "explained the reasoning behind a newly announced six-week delay in the pretraining of the company’s next model. The delay—which Anthropic said will push the training cycle for that model from November to January—was not in response to any specific security incident, Amodei said. Instead, it was a “proactive” move to give the company more time to fix newly identified security concerns in Anthropic’s internal systems, replace third-party dependencies with internally developed code"
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "quote": "Anthropic CEO Dario Amodei said the AI lab has delayed the pre-training of its next model by at least six weeks, from November to January, to gain time to “improve the security guarding its model weights and the quality of its alignment.”"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+          "quote": "He plans to delay the pretraining of the company’s next model by at least six weeks to address security and alignment"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, modelin eğitim döngüsünün Kasım ayından Ocak ayına kaydırıldığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "The delay—which Anthropic said will push the training cycle for that model from November to January—was not in response to any specific security incident, Amodei said."
+        },
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "The delay—which Anthropic said will push the training cycle for that model from November to January—was not in response to any specific security incident"
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "quote": "delayed the pre-training of its next model by at least six weeks, from November to January"
+        }
+      ]
+    },
+    {
+      "claim": "Dario Amodei, gecikmenin belirli bir güvenlik olayına tepki olarak değil, proaktif bir hamle olarak yapıldığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "The delay—which Anthropic said will push the training cycle for that model from November to January—was not in response to any specific security incident, Amodei said. Instead, it was a “proactive” move"
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "quote": "Amodei said the delay wasn’t in response to any specific safety or security incidents, but was intended to hold the company to a “higher standard of safety.”"
+        }
+      ]
+    },
+    {
+      "claim": "Dario Amodei, düzinelerce teknik çalışanın belirsiz bir süre için ön eğitimden uyum, güvenlik, izleme ve koruma projelerine kaydırıldığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "To that end, Amodei said that dozens of technical employees have been moved from a focus on pretraining to “alignment, security, monitoring, and safeguards projects for the indefinite future.”"
+        },
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "Amodei said that dozens of technical employees have been moved from a focus on pretraining to “alignment, security, monitoring, and safeguards projects for the indefinite future.”"
+        }
+      ]
+    },
+    {
+      "claim": "Dario Amodei, şirketin güvenlik hedeflerini karşılamasını sağlamak için 100'den fazla ek çalışanın da benzer bir dahili geçiş yaptığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "More than 100 additional employees are making a similar internal move now, Amodei said, to ensure that the company “meet[s] desired safety and security goals.”"
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "quote": "Part of that includes moving more than 100 technical employees working on reinforcement learning (RL), pretraining, and inference — the teams dedicated to pushing the frontier — to projects focused on alignment, security, monitoring, and safeguards."
+        }
+      ]
+    },
+    {
+      "claim": "Dario Amodei, güvenlik hedeflerinin Ocak ayına kadar karşılanmaması durumunda modelin yayınlanmasının daha da gecikeceğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "If those goals are not met by January, Amodei said the model’s release will be delayed further."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+          "quote": "noting that the company may “extend the delay if we are not satisfied with our safety and security progress by January.”"
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, Eylül ayında benzer bir altı haftalık eğitim duraklaması uyguladı ve GPT-6.1 Astra modelinin yayınlanmasını iptal etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "OpenAI implemented a similar six-week training pause in September and scrapped the release of a planned GPT-6.1 Astra entirely after that model showed “regression” from previous models in terms of alignment"
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Eylül ayında Anthropic CEO'su Dario Amodei, güvenlik ve uyum endişelerini ele almak için yapay zeka endüstrisinin sınır model gelişimini yavaşlatması gerekebileceğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "In September, Anthropic chief executive Dario Amodei insisted that the AI industry may need to slow down its frontier model development to address safety and “alignment” concerns."
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "quote": "In his latest essay advocating for pacing the development of AI, Anthropic CEO Dario Amodei said the AI lab has delayed the pre-training of its next model by at least six weeks, from November to January, to gain time to “improve the security guarding its model weights and the quality of its alignment.”"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+          "quote": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+          "quote": "In line with his “Pacing the Frontier” post from September, Amodei also says that Anthropic will now use a “higher standard” of alignment and security to train its next generation of models."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, şirket içi sistemlerdeki güvenlik endişelerini çözmek ve üçüncü taraf bağımlılıklarını değiştirmek için bir sonraki modelinin ön eğitiminde altı haftalık bir gecikme duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "Instead, it was a “proactive” move to give the company more time to fix newly identified security concerns in Anthropic’s internal systems, replace third-party dependencies with internally developed code, and generally meet “a higher standard of alignment and security” than in the past."
+        },
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "explained the reasoning behind a newly announced six-week delay in the pretraining of the company’s next model. The delay—which Anthropic said will push the training cycle for that model from November to January—was not in response to any specific security incident, Amodei said. Instead, it was a “proactive” move to give the company more time to fix newly identified security concerns in Anthropic’s internal systems, replace third-party dependencies with internally developed code"
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "quote": "Anthropic CEO Dario Amodei said the AI lab has delayed the pre-training of its next model by at least six weeks, from November to January, to gain time to “improve the security guarding its model weights and the quality of its alignment.”"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+          "quote": "He plans to delay the pretraining of the company’s next model by at least six weeks to address security and alignment"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, modelin eğitim döngüsünün Kasım ayından Ocak ayına kaydırıldığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "The delay—which Anthropic said will push the training cycle for that model from November to January—was not in response to any specific security incident, Amodei said."
+        },
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "The delay—which Anthropic said will push the training cycle for that model from November to January—was not in response to any specific security incident"
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "quote": "delayed the pre-training of its next model by at least six weeks, from November to January"
+        }
+      ]
+    },
+    {
+      "claim": "Dario Amodei, gecikmenin belirli bir güvenlik olayına tepki olarak değil, proaktif bir hamle olarak yapıldığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "The delay—which Anthropic said will push the training cycle for that model from November to January—was not in response to any specific security incident, Amodei said. Instead, it was a “proactive” move"
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "quote": "Amodei said the delay wasn’t in response to any specific safety or security incidents, but was intended to hold the company to a “higher standard of safety.”"
+        }
+      ]
+    },
+    {
+      "claim": "Dario Amodei, düzinelerce teknik çalışanın belirsiz bir süre için ön eğitimden uyum, güvenlik, izleme ve koruma projelerine kaydırıldığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "To that end, Amodei said that dozens of technical employees have been moved from a focus on pretraining to “alignment, security, monitoring, and safeguards projects for the indefinite future.”"
+        },
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "Amodei said that dozens of technical employees have been moved from a focus on pretraining to “alignment, security, monitoring, and safeguards projects for the indefinite future.”"
+        }
+      ]
+    },
+    {
+      "claim": "Dario Amodei, şirketin güvenlik hedeflerini karşılamasını sağlamak için 100'den fazla ek çalışanın da benzer bir dahili geçiş yaptığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "More than 100 additional employees are making a similar internal move now, Amodei said, to ensure that the company “meet[s] desired safety and security goals.”"
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "quote": "Part of that includes moving more than 100 technical employees working on reinforcement learning (RL), pretraining, and inference — the teams dedicated to pushing the frontier — to projects focused on alignment, security, monitoring, and safeguards."
+        }
+      ]
+    },
+    {
+      "claim": "Dario Amodei, güvenlik hedeflerinin Ocak ayına kadar karşılanmaması durumunda modelin yayınlanmasının daha da gecikeceğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "If those goals are not met by January, Amodei said the model’s release will be delayed further."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+          "quote": "noting that the company may “extend the delay if we are not satisfied with our safety and security progress by January.”"
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, Eylül ayında benzer bir altı haftalık eğitim duraklaması uyguladı ve GPT-6.1 Astra modelinin yayınlanmasını iptal etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "OpenAI implemented a similar six-week training pause in September and scrapped the release of a planned GPT-6.1 Astra entirely after that model showed “regression” from previous models in terms of alignment"
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Eylül ayında Anthropic CEO'su Dario Amodei, güvenlik ve uyum endişelerini ele almak için yapay zeka endüstrisinin sınır model gelişimini yavaşlatması gerekebileceğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "In September, Anthropic chief executive Dario Amodei insisted that the AI industry may need to slow down its frontier model development to address safety and “alignment” concerns."
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "quote": "In his latest essay advocating for pacing the development of AI, Anthropic CEO Dario Amodei said the AI lab has delayed the pre-training of its next model by at least six weeks, from November to January, to gain time to “improve the security guarding its model weights and the quality of its alignment.”"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+          "quote": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+          "quote": "In line with his “Pacing the Frontier” post from September, Amodei also says that Anthropic will now use a “higher standard” of alignment and security to train its next generation of models."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, şirket içi sistemlerdeki güvenlik endişelerini çözmek ve üçüncü taraf bağımlılıklarını değiştirmek için bir sonraki modelinin ön eğitiminde altı haftalık bir gecikme duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "Instead, it was a “proactive” move to give the company more time to fix newly identified security concerns in Anthropic’s internal systems, replace third-party dependencies with internally developed code, and generally meet “a higher standard of alignment and security” than in the past."
+        },
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "explained the reasoning behind a newly announced six-week delay in the pretraining of the company’s next model. The delay—which Anthropic said will push the training cycle for that model from November to January—was not in response to any specific security incident, Amodei said. Instead, it was a “proactive” move to give the company more time to fix newly identified security concerns in Anthropic’s internal systems, replace third-party dependencies with internally developed code"
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "quote": "Anthropic CEO Dario Amodei said the AI lab has delayed the pre-training of its next model by at least six weeks, from November to January, to gain time to “improve the security guarding its model weights and the quality of its alignment.”"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+          "quote": "He plans to delay the pretraining of the company’s next model by at least six weeks to address security and alignment"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, modelin eğitim döngüsünün Kasım ayından Ocak ayına kaydırıldığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "The delay—which Anthropic said will push the training cycle for that model from November to January—was not in response to any specific security incident, Amodei said."
+        },
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "The delay—which Anthropic said will push the training cycle for that model from November to January—was not in response to any specific security incident"
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "quote": "delayed the pre-training of its next model by at least six weeks, from November to January"
+        }
+      ]
+    },
+    {
+      "claim": "Dario Amodei, gecikmenin belirli bir güvenlik olayına tepki olarak değil, proaktif bir hamle olarak yapıldığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "The delay—which Anthropic said will push the training cycle for that model from November to January—was not in response to any specific security incident, Amodei said. Instead, it was a “proactive” move"
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "quote": "Amodei said the delay wasn’t in response to any specific safety or security incidents, but was intended to hold the company to a “higher standard of safety.”"
+        }
+      ]
+    },
+    {
+      "claim": "Dario Amodei, düzinelerce teknik çalışanın belirsiz bir süre için ön eğitimden uyum, güvenlik, izleme ve koruma projelerine kaydırıldığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "To that end, Amodei said that dozens of technical employees have been moved from a focus on pretraining to “alignment, security, monitoring, and safeguards projects for the indefinite future.”"
+        },
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "Amodei said that dozens of technical employees have been moved from a focus on pretraining to “alignment, security, monitoring, and safeguards projects for the indefinite future.”"
+        }
+      ]
+    },
+    {
+      "claim": "Dario Amodei, şirketin güvenlik hedeflerini karşılamasını sağlamak için 100'den fazla ek çalışanın da benzer bir dahili geçiş yaptığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "More than 100 additional employees are making a similar internal move now, Amodei said, to ensure that the company “meet[s] desired safety and security goals.”"
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "quote": "Part of that includes moving more than 100 technical employees working on reinforcement learning (RL), pretraining, and inference — the teams dedicated to pushing the frontier — to projects focused on alignment, security, monitoring, and safeguards."
+        }
+      ]
+    },
+    {
+      "claim": "Dario Amodei, güvenlik hedeflerinin Ocak ayına kadar karşılanmaması durumunda modelin yayınlanmasının daha da gecikeceğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "If those goals are not met by January, Amodei said the model’s release will be delayed further."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+          "quote": "noting that the company may “extend the delay if we are not satisfied with our safety and security progress by January.”"
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, Eylül ayında benzer bir altı haftalık eğitim duraklaması uyguladı ve GPT-6.1 Astra modelinin yayınlanmasını iptal etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "quote": "OpenAI implemented a similar six-week training pause in September and scrapped the release of a planned GPT-6.1 Astra entirely after that model showed “regression” from previous models in terms of alignment"
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/": 2149,
+    "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/": 5443,
+    "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown": 2452
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "pipeline_version": 2,
+  "slot": "21:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 51.1,
+  "candidates_tried": 1,
+  "gemini_calls": 12,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 12
+  },
+  "canonical_url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+  "entities": [
+    "Anthropic",
+    "Dario Amodei",
+    "OpenAI"
+  ],
+  "event_type": "model_training_delay",
+  "topic": "ai",
+  "primary_entity": "Anthropic",
+  "event_key": "anthropic_delays_ai_model_training_safety",
+  "editorial": {
+    "index": 8,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 0,
+    "topic": "ai",
+    "primary_entity": "Anthropic",
+    "event_key": "anthropic_delays_ai_model_training_safety",
+    "reason": "Anthropic'in güvenlik endişeleriyle model eğitimini ertelemesi yapay zeka sektörü için kritik bir gelişme."
+  },
+  "generated_at": "2026-11-30T21:06:31+03:00"
+}

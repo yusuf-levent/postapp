@@ -1,0 +1,74 @@
+{
+  "cover": {
+    "category_label": "YAPAY ZEKA GÜVENLİĞİ",
+    "title": "Anthropic Yeni Model Eğitimini Erteledi",
+    "highlight_words": [
+      "Eğitimini",
+      "Erteledi"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "Şirket, güvenlik ve uyum standartlarını artırmak için yeni modelinin ön eğitimini altı hafta öteledi.",
+    "source_tags": [
+      "ARS TECHNICA",
+      "THE VERGE"
+    ]
+  },
+  "context": {
+    "heading": "Gecikmenin Arka Planı",
+    "cards": [
+      {
+        "card_title": "Ocak Ayına Kaydırıldı",
+        "card_body": "Anthropic, bir sonraki modelinin eğitim döngüsünün Kasım ayından Ocak ayına kaydırıldığını duyurdu."
+      },
+      {
+        "card_title": "Proaktif Bir Hamle",
+        "card_body": "CEO Dario Amodei, gecikmenin belirli bir güvenlik olayına değil, proaktif bir yaklaşıma dayandığını belirtti."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "6 HAFTA",
+    "stat_caption": "Modelin ön eğitim süreçlerinde yapılan gecikme süresi",
+    "stat_quote": "Anthropic CEO Dario Amodei delayed the pre-training of its next model by at least six weeks, from November to January."
+  },
+  "details": {
+    "heading": "Şirket İçi Değişiklikler",
+    "cards": [
+      {
+        "card_title": "Teknik Personel Kaydırma",
+        "card_body": "Düzinelerce teknik çalışan ön eğitimden uyum, güvenlik ve izleme projelerine kaydırıldı."
+      },
+      {
+        "card_title": "Ek Çalışan Desteği",
+        "card_body": "Güvenlik hedeflerini karşılamak için 100'den fazla ek çalışan da benzer bir dahili geçiş yaptı."
+      },
+      {
+        "card_title": "Ocak Ayı Hedefi",
+        "card_body": "Hedefler Ocak ayına kadar karşılanmazsa modelin yayınlanmasının daha da gecikeceği ifade edildi."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Sektörel Yansımalar",
+    "cards": [
+      {
+        "card_title": "Sınır Model Gelişimi",
+        "card_body": "Endüstrinin güvenlik ve uyum endişeleriyle sınır model gelişimini yavaşlatması gerekebileceği vurgulandı."
+      },
+      {
+        "card_title": "Benzer Sektör Adımları",
+        "card_body": "OpenAI da Eylül ayında benzer bir altı haftalık eğitim duraklaması uygulamıştı."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Yapay zeka geliştirme süreçlerinde hız yerine güvenlik odaklı bu tür ertelemeler sektörü nasıl etkiler?",
+    "reminder_line": "Doğrulanmış teknoloji haberleri için bizi takip etmeye devam edin."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Anthropic</title><path d=\"M17.3041 3.541h-3.6718l6.696 16.918H24Zm-10.6082 0L0 20.459h3.7442l1.3693-3.5527h7.0052l1.3693 3.5528h3.7442L10.5363 3.5409Zm-.3712 10.2232 2.2914-5.9456 2.2914 5.9456Z\"/></svg>"
+}
