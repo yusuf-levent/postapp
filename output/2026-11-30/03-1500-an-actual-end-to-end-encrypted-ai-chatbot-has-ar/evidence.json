@@ -1,0 +1,271 @@
+{
+  "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+  "canonical_url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+  "source_names": [
+    "Wired"
+  ],
+  "checked_at": "2026-11-30T15:03:09+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Belfort Labs, Bel-0 adını verdiği tam homomorfik şifreleme kullanan yapay zeka sohbet botunun araştırma önizlemesini yayınladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "Today, Belfort Labs, a company spun off from the Computer Security and Industrial Cryptography group at KU Leuven University in Belgium, has launched a “research preview” of a tool it's calling Bel-0, pronounced “Bell zero.” The startup describes its LLM as the first built to use so-called fully homomorphic encryption"
+        }
+      ]
+    },
+    {
+      "claim": "Tam homomorfik şifreleme ilk kez 2009 yılında IBM'de kanıtlanmıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "fully homomorphic encryption, a type of cryptography, first proven to be possible at IBM in 2009"
+        }
+      ]
+    },
+    {
+      "claim": "Belfort'un Bel-0 prototipi, normal bir yapay zekaya göre çalıştırma maliyeti olarak 600 kattan daha pahalıdır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "Bel-0, due to the computational overhead added by fully homomorphic encryption, costs Belfort more than 600 times as much to run as a typical LLM."
+        }
+      ]
+    },
+    {
+      "claim": "Bel-0 prototipi şifrelenmemiş eşdeğerine göre yaklaşık 70 kat daha yavaş çalışmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "It also performs about 70 times slower than the unencrypted equivalent"
+        }
+      ]
+    },
+    {
+      "claim": "Bel-0 modeli günümüzde yaklaşık 8 milyar parametre kullanmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "and Bel-0 currently uses about 8 billion compared to the hundreds of billions or even trillion parameters some frontier models implement today."
+        }
+      ]
+    },
+    {
+      "claim": "Belfort'un kurucu ortağı ve CEO'su Laurens De Poorter'dır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "“What we can prove today is we have the most confidential LLM in the cloud in the world,” says Laurens De Poorter, Belfort's cofounder and CEO."
+        },
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "says Laurens De Poorter, Belfort's cofounder and CEO."
+        }
+      ]
+    },
+    {
+      "claim": "Johns Hopkins Üniversitesi bilgisayar bilimi profesörü Matthew Green'dir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "says Johns Hopkins computer science professor and cryptographer Matthew Green."
+        }
+      ]
+    },
+    {
+      "claim": "Belfort, gelecekte özel çipler geliştirerek 2029 yılına kadar bulut tabanlı modelini yerel barındırılan yapay zeka modellerinden daha verimli hale getirmeyi amaçladığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "Eventually it plans to develop its own custom chips designed to work better than Nvidia's GPUs on those specific forms of computation. With those planned engineering improvements, Belfort aims to have a cloud-based model that outperforms locally hosted AI models in efficiency by 2029"
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Belfort Labs, Bel-0 adını verdiği tam homomorfik şifreleme kullanan yapay zeka sohbet botunun araştırma önizlemesini yayınladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "Today, Belfort Labs, a company spun off from the Computer Security and Industrial Cryptography group at KU Leuven University in Belgium, has launched a “research preview” of a tool it's calling Bel-0, pronounced “Bell zero.” The startup describes its LLM as the first built to use so-called fully homomorphic encryption"
+        }
+      ]
+    },
+    {
+      "claim": "Tam homomorfik şifreleme ilk kez 2009 yılında IBM'de kanıtlanmıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "fully homomorphic encryption, a type of cryptography, first proven to be possible at IBM in 2009"
+        }
+      ]
+    },
+    {
+      "claim": "Belfort'un Bel-0 prototipi, normal bir yapay zekaya göre çalıştırma maliyeti olarak 600 kattan daha pahalıdır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "Bel-0, due to the computational overhead added by fully homomorphic encryption, costs Belfort more than 600 times as much to run as a typical LLM."
+        }
+      ]
+    },
+    {
+      "claim": "Bel-0 prototipi şifrelenmemiş eşdeğerine göre yaklaşık 70 kat daha yavaş çalışmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "It also performs about 70 times slower than the unencrypted equivalent"
+        }
+      ]
+    },
+    {
+      "claim": "Bel-0 modeli günümüzde yaklaşık 8 milyar parametre kullanmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "and Bel-0 currently uses about 8 billion compared to the hundreds of billions or even trillion parameters some frontier models implement today."
+        }
+      ]
+    },
+    {
+      "claim": "Belfort'un kurucu ortağı ve CEO'su Laurens De Poorter'dır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "“What we can prove today is we have the most confidential LLM in the cloud in the world,” says Laurens De Poorter, Belfort's cofounder and CEO."
+        },
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "says Laurens De Poorter, Belfort's cofounder and CEO."
+        }
+      ]
+    },
+    {
+      "claim": "Johns Hopkins Üniversitesi bilgisayar bilimi profesörü Matthew Green'dir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "says Johns Hopkins computer science professor and cryptographer Matthew Green."
+        }
+      ]
+    },
+    {
+      "claim": "Belfort, gelecekte özel çipler geliştirerek 2029 yılına kadar bulut tabanlı modelini yerel barındırılan yapay zeka modellerinden daha verimli hale getirmeyi amaçladığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "Eventually it plans to develop its own custom chips designed to work better than Nvidia's GPUs on those specific forms of computation. With those planned engineering improvements, Belfort aims to have a cloud-based model that outperforms locally hosted AI models in efficiency by 2029"
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Belfort Labs, Bel-0 adını verdiği tam homomorfik şifreleme kullanan yapay zeka sohbet botunun araştırma önizlemesini yayınladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "Today, Belfort Labs, a company spun off from the Computer Security and Industrial Cryptography group at KU Leuven University in Belgium, has launched a “research preview” of a tool it's calling Bel-0, pronounced “Bell zero.” The startup describes its LLM as the first built to use so-called fully homomorphic encryption"
+        }
+      ]
+    },
+    {
+      "claim": "Tam homomorfik şifreleme ilk kez 2009 yılında IBM'de kanıtlanmıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "fully homomorphic encryption, a type of cryptography, first proven to be possible at IBM in 2009"
+        }
+      ]
+    },
+    {
+      "claim": "Belfort'un Bel-0 prototipi, normal bir yapay zekaya göre çalıştırma maliyeti olarak 600 kattan daha pahalıdır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "Bel-0, due to the computational overhead added by fully homomorphic encryption, costs Belfort more than 600 times as much to run as a typical LLM."
+        }
+      ]
+    },
+    {
+      "claim": "Bel-0 prototipi şifrelenmemiş eşdeğerine göre yaklaşık 70 kat daha yavaş çalışmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "It also performs about 70 times slower than the unencrypted equivalent"
+        }
+      ]
+    },
+    {
+      "claim": "Bel-0 modeli günümüzde yaklaşık 8 milyar parametre kullanmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "and Bel-0 currently uses about 8 billion compared to the hundreds of billions or even trillion parameters some frontier models implement today."
+        }
+      ]
+    },
+    {
+      "claim": "Belfort'un kurucu ortağı ve CEO'su Laurens De Poorter'dır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "“What we can prove today is we have the most confidential LLM in the cloud in the world,” says Laurens De Poorter, Belfort's cofounder and CEO."
+        },
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "says Laurens De Poorter, Belfort's cofounder and CEO."
+        }
+      ]
+    },
+    {
+      "claim": "Johns Hopkins Üniversitesi bilgisayar bilimi profesörü Matthew Green'dir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "says Johns Hopkins computer science professor and cryptographer Matthew Green."
+        }
+      ]
+    },
+    {
+      "claim": "Belfort, gelecekte özel çipler geliştirerek 2029 yılına kadar bulut tabanlı modelini yerel barındırılan yapay zeka modellerinden daha verimli hale getirmeyi amaçladığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "quote": "Eventually it plans to develop its own custom chips designed to work better than Nvidia's GPUs on those specific forms of computation. With those planned engineering improvements, Belfort aims to have a cloud-based model that outperforms locally hosted AI models in efficiency by 2029"
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/": 8141
+  }
+}

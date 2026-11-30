@@ -1,0 +1,36 @@
+{
+  "pipeline_version": 2,
+  "slot": "15:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 56.0,
+  "candidates_tried": 1,
+  "gemini_calls": 13,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 13
+  },
+  "canonical_url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+  "entities": [
+    "Bel-0",
+    "Belfort Labs",
+    "KU Leuven University",
+    "Claude",
+    "ChatGPT",
+    "Gemini"
+  ],
+  "event_type": "product_launch",
+  "topic": "security",
+  "primary_entity": "Bel-0",
+  "event_key": "bel_0_fully_homomorphic_encryption_llm",
+  "editorial": {
+    "index": 11,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 8,
+    "topic": "security",
+    "primary_entity": "Bel-0",
+    "event_key": "bel_0_fully_homomorphic_encryption_llm",
+    "reason": "Tam homomorfik şifreleme sunan ilk büyük dil modeli, gizlilik odaklı mimari için önemli bir teknik adım."
+  },
+  "generated_at": "2026-11-30T15:03:42+03:00"
+}

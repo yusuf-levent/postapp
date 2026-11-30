@@ -1,0 +1,69 @@
+{
+  "cover": {
+    "category_label": "YAPAY ZEKA VE GÜVENLİK",
+    "title": "Belfort Labs, Bel-0 şifreli yapay zeka modelini yayınladı",
+    "highlight_words": [
+      "Bel-0",
+      "şifreli"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "Tam homomorfik şifreleme kullanan ilk yapay zeka sohbet botu önizlemede.",
+    "source_tags": [
+      "WIRED"
+    ]
+  },
+  "context": {
+    "heading": "Bel-0 Nedir?",
+    "cards": [
+      {
+        "card_title": "Araştırma Önizlemesi",
+        "card_body": "KU Leuven Üniversitesinden doğan Belfort Labs, Bel-0 adını verdiği tam homomorfik şifreleme kullanan yapay zekasını tanıttı."
+      },
+      {
+        "card_title": "Şifreleme Altyapısı",
+        "card_body": "Tam homomorfik şifreleme yöntemi ilk kez 2009 yılında IBM'de kanıtlanmış bir kriptografi türüdür."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "600 KAT",
+    "stat_caption": "Normal bir yapay zekaya göre çalıştırma maliyeti farkı",
+    "stat_quote": "Bel-0, şifreleme yükü nedeniyle normal bir LLM'e göre 600 kattan daha pahalıya mal oluyor."
+  },
+  "details": {
+    "heading": "Teknik Detaylar ve Sınırlar",
+    "cards": [
+      {
+        "card_title": "Çalışma Hızı",
+        "card_body": "Bel-0 prototipi, şifrelenmemiş eşdeğerine göre yaklaşık 70 kat daha yavaş çalışmaktadır."
+      },
+      {
+        "card_title": "Parametre Boyutu",
+        "card_body": "Model günümüzde yaklaşık 8 milyar parametre kullanarak araştırmaya sunulmuştur."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Gelecek Hedefleri",
+    "cards": [
+      {
+        "card_title": "Kurucu Açıklaması",
+        "card_body": "CEO Laurens De Poorter, dünyanın en gizli bulut yapay zekasına sahip olduklarını belirtiyor."
+      },
+      {
+        "card_title": "2029 Hedefi",
+        "card_body": "Belfort, özel çipler geliştirerek 2029'a kadar bulut modelini yerel modellerden daha verimli kılmayı amaçlıyor."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Sizce yüksek maliyet ve yavaşlık sorunları aşılmadan şifreli yapay zeka yaygınlaşabilir mi?",
+    "reminder_line": "Teknoloji dünyasındaki doğrulanmış gelişmeleri takip etmek için bizi izleyin."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}
