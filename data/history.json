@@ -11697,12 +11697,12 @@
     "status_per_platform": [
       {
         "platform": "instagram",
-        "state": "submitted",
+        "state": "published",
         "external_id": "6b0d9034b4dc369814f6d790",
-        "permalink": "",
+        "permalink": "https://www.instagram.com/p/DgXr6Pglryh/",
         "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
+        "last_error": "",
+        "remote_status": "sent",
         "retry_at": 0
       },
       {
