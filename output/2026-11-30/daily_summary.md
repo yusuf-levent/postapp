@@ -5,4 +5,4 @@
 - ✅ `15:00` [news] Belfort Labs, Bel-0 şifreli yapay zeka modelini yayınladı — 6/6 platform
 - ✅ `18:00` [weetis] Bir mobil oyun, haftada bir kez 3 TL ödüllü reklam… — 6/6 platform
 - ⚠️ `20:00` [edu] Molecule.one ve Google Ekibi Kimya Deneylerini Otomatikleştirdi — 5/6 platform
-- ⚠️ `21:00` [news] Anthropic Yeni Model Eğitimini Erteledi — 3/6 platform
+- ⚠️ `21:00` [news] Anthropic Yeni Model Eğitimini Erteledi — 4/6 platform
