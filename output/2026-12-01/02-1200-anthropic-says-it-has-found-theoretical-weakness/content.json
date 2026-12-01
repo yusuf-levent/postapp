@@ -1,0 +1,74 @@
+{
+  "cover": {
+    "category_label": "YAPAY ZEKA GÜVENLİĞİ",
+    "title": "Anthropic, şifreleme teknolojisinde potansiyel açıklar buldu",
+    "highlight_words": [
+      "şifreleme",
+      "açıklar"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "Claude'un yeni modeli, kritik şifreleme standartlarını inceledi.",
+    "source_tags": [
+      "BBC NEWS",
+      "WIRED"
+    ]
+  },
+  "context": {
+    "heading": "Araştırmanın Arka Planı",
+    "cards": [
+      {
+        "card_title": "Claude'un Yeni Yeteneği",
+        "card_body": "Claude'un geliştiricisi Anthropic, henüz yayınlanmamış bir modelinin dünyanın en gelişmiş şifreleme teknolojilerinden bazılarında potansiyel kusurlar tespit ettiğini açıkladı."
+      },
+      {
+        "card_title": "Şeffaflık Adımı",
+        "card_body": "Şirket, bu çalışmanın modellerini değerlendirme ve kriptografik güvenliği saldırılara karşı daha dirençli hale getirme hedefiyle yapıldığını belirtti."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "ML-KEM & ML-DSA",
+    "stat_caption": "İncelenen şifreleme yöntemleri",
+    "stat_quote": "ABD hükümeti tarafından desteklenen bu yöntemler, kuantum bilgisayarlara karşı bile kırılmaz kabul edilen altın standart olarak görülüyordu."
+  },
+  "details": {
+    "heading": "Teknik Detaylar",
+    "cards": [
+      {
+        "card_title": "Hedefteki Sistemler",
+        "card_body": "Claude'un kusur bulduğu ML-KEM ve ML-DSA sistemleri, veri şifreleme ve dijital kimlik doğrulama süreçlerinde kullanılan kafes tabanlı kriptografi yöntemleridir."
+      },
+      {
+        "card_title": "Hükümetle Paylaşım",
+        "card_body": "Anthropic, elde ettiği bulguları güvenlik önlemlerinin güçlendirilmesi amacıyla ABD hükümeti ile paylaştığını resmi olarak duyurdu."
+      },
+      {
+        "card_title": "Mevcut Durum",
+        "card_body": "Şirket, yapay zeka modelinin mevcut şifreleme standartlarını tamamen kırdığına dair bir bulgu olmadığını vurguladı."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Sektörel Etkiler",
+    "cards": [
+      {
+        "card_title": "Güvenlik Riskleri",
+        "card_body": "Kanada hükümeti, son haftalarda dijital ağlarında yapay zeka destekli araçlar kullandığından şüphelenilen bilgisayar korsanlarının yetkisiz etkinliklerini tespit etti."
+      },
+      {
+        "card_title": "Dönüm Noktası",
+        "card_body": "Yetkililer, yapay zekanın artık önemli zararlara yol açabileceği bir dönüm noktasına ulaşıldığını ifade ediyor."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Yapay zekanın şifreleme standartlarını test etmesi, dijital güvenliğimizi nasıl değiştirecek?",
+    "reminder_line": "Teknoloji dünyasındaki gelişmeleri takip etmek için Tekno Pusula'yı izlemeye devam edin."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Anthropic</title><path d=\"M17.3041 3.541h-3.6718l6.696 16.918H24Zm-10.6082 0L0 20.459h3.7442l1.3693-3.5527h7.0052l1.3693 3.5528h3.7442L10.5363 3.5409Zm-.3712 10.2232 2.2914-5.9456 2.2914 5.9456Z\"/></svg>"
+}

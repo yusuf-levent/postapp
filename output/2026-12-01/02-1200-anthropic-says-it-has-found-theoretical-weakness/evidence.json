@@ -1,0 +1,299 @@
+{
+  "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+  "canonical_url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+  "source_names": [
+    "BBC News – Technology",
+    "Wired",
+    "The Verge"
+  ],
+  "checked_at": "2026-12-01T12:03:24+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Anthropic, en son modellerinden birinin dünyanın en gelişmiş şifreleme teknolojilerinden bazılarında potansiyel kusurlar bulduğunu açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic says that one of its latest models has found potential flaws in some of the world's most sophisticated encryption technology."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+          "quote": "Anthropic says its AI hasn’t broken current encryption standards"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, Claude sohbet robotunun arkasındaki şirkettir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic, the company behind the chatbot Claude, said in a statement on X that it undertook the exercise \"as part of our ongoing work on evaluating our models and on making cryptographic security harder to attack.\""
+        }
+      ]
+    },
+    {
+      "claim": "Claude'un en son modelinin kusurlar bulduğu şifreleme türleri ML-KEM ve ML-DSA olarak adlandırılmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "quote": "The forms of encryption the latest model of Claude has found flaws in are known as ML-KEM and ML-DSA."
+        },
+        {
+          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+          "quote": "If Anthropic’s research indeed targets lattice-based cryptography systems, Albrecht says, it might present a threat to post-quantum cryptography systems such as Module-Lattice-Based Key-Encapsulation Mechanism (ML-KEM), a lattice-based system for encrypting data, or Module-Lattice-Based Digital Signature Algorithm (ML-DSA), a lattice-based system for cryptographic signatures designed to prove authenticity or identity."
+        },
+        {
+          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+          "quote": "If Anthropic’s research indeed targets lattice-based cryptography systems, Albrecht says, it might present a threat to post-quantum cryptography systems such as Module-Lattice-Based Key-Encapsulation Mechanism (ML-KEM), a lattice-based system for encrypting data, or Module-Lattice-Based Digital Signature Algorithm (ML-DSA)"
+        }
+      ]
+    },
+    {
+      "claim": "ML-KEM ve ML-DSA şifreleme yöntemleri ABD hükümeti tarafından desteklenmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "quote": "Promoted by the US government, they are considered the gold standard in encryption and have been regarded as being unbreakable, even by quantum computers."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, elde edilen sonuçları ABD hükümeti ile paylaştığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic shared the results with the US government, and said that the exercise was performed by an unreleased Claude model."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, bu çalışmanın henüz yayınlanmamış bir Claude modeli tarafından gerçekleştirildiğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic shared the results with the US government, and said that the exercise was performed by an unreleased Claude model."
+        }
+      ]
+    },
+    {
+      "claim": "Birleşik Krallık Başbakanı Andy Burnham, yapay zekanın önemli zararlara yol açabileceği bir dönüm noktasına ulaştığını ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "quote": "The discovery comes as UK Prime Minister Andy Burnham announced on Monday that AI was now reaching a \"tipping point\", where it could cause \"significant harm\"."
+        }
+      ]
+    },
+    {
+      "claim": "Kanada hükümeti, son haftalarda dijital ağlarında yapay zeka destekli araçlar kullandığından şüphelenilen bilgisayar korsanları tarafından yetkisiz etkinlik tespit edildiğini duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "quote": "Meanwhile Canada said on Monday that it had detected unauthorised activity on its digital networks in recent weeks, by hackers suspected of using AI-enabled tools."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Anthropic, en son modellerinden birinin dünyanın en gelişmiş şifreleme teknolojilerinden bazılarında potansiyel kusurlar bulduğunu açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic says that one of its latest models has found potential flaws in some of the world's most sophisticated encryption technology."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+          "quote": "Anthropic says its AI hasn’t broken current encryption standards"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, Claude sohbet robotunun arkasındaki şirkettir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic, the company behind the chatbot Claude, said in a statement on X that it undertook the exercise \"as part of our ongoing work on evaluating our models and on making cryptographic security harder to attack.\""
+        }
+      ]
+    },
+    {
+      "claim": "Claude'un en son modelinin kusurlar bulduğu şifreleme türleri ML-KEM ve ML-DSA olarak adlandırılmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "quote": "The forms of encryption the latest model of Claude has found flaws in are known as ML-KEM and ML-DSA."
+        },
+        {
+          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+          "quote": "If Anthropic’s research indeed targets lattice-based cryptography systems, Albrecht says, it might present a threat to post-quantum cryptography systems such as Module-Lattice-Based Key-Encapsulation Mechanism (ML-KEM), a lattice-based system for encrypting data, or Module-Lattice-Based Digital Signature Algorithm (ML-DSA), a lattice-based system for cryptographic signatures designed to prove authenticity or identity."
+        },
+        {
+          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+          "quote": "If Anthropic’s research indeed targets lattice-based cryptography systems, Albrecht says, it might present a threat to post-quantum cryptography systems such as Module-Lattice-Based Key-Encapsulation Mechanism (ML-KEM), a lattice-based system for encrypting data, or Module-Lattice-Based Digital Signature Algorithm (ML-DSA)"
+        }
+      ]
+    },
+    {
+      "claim": "ML-KEM ve ML-DSA şifreleme yöntemleri ABD hükümeti tarafından desteklenmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "quote": "Promoted by the US government, they are considered the gold standard in encryption and have been regarded as being unbreakable, even by quantum computers."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, elde edilen sonuçları ABD hükümeti ile paylaştığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic shared the results with the US government, and said that the exercise was performed by an unreleased Claude model."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, bu çalışmanın henüz yayınlanmamış bir Claude modeli tarafından gerçekleştirildiğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic shared the results with the US government, and said that the exercise was performed by an unreleased Claude model."
+        }
+      ]
+    },
+    {
+      "claim": "Birleşik Krallık Başbakanı Andy Burnham, yapay zekanın önemli zararlara yol açabileceği bir dönüm noktasına ulaştığını ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "quote": "The discovery comes as UK Prime Minister Andy Burnham announced on Monday that AI was now reaching a \"tipping point\", where it could cause \"significant harm\"."
+        }
+      ]
+    },
+    {
+      "claim": "Kanada hükümeti, son haftalarda dijital ağlarında yapay zeka destekli araçlar kullandığından şüphelenilen bilgisayar korsanları tarafından yetkisiz etkinlik tespit edildiğini duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "quote": "Meanwhile Canada said on Monday that it had detected unauthorised activity on its digital networks in recent weeks, by hackers suspected of using AI-enabled tools."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Anthropic, en son modellerinden birinin dünyanın en gelişmiş şifreleme teknolojilerinden bazılarında potansiyel kusurlar bulduğunu açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic says that one of its latest models has found potential flaws in some of the world's most sophisticated encryption technology."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+          "quote": "Anthropic says its AI hasn’t broken current encryption standards"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, Claude sohbet robotunun arkasındaki şirkettir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic, the company behind the chatbot Claude, said in a statement on X that it undertook the exercise \"as part of our ongoing work on evaluating our models and on making cryptographic security harder to attack.\""
+        }
+      ]
+    },
+    {
+      "claim": "Claude'un en son modelinin kusurlar bulduğu şifreleme türleri ML-KEM ve ML-DSA olarak adlandırılmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "quote": "The forms of encryption the latest model of Claude has found flaws in are known as ML-KEM and ML-DSA."
+        },
+        {
+          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+          "quote": "If Anthropic’s research indeed targets lattice-based cryptography systems, Albrecht says, it might present a threat to post-quantum cryptography systems such as Module-Lattice-Based Key-Encapsulation Mechanism (ML-KEM), a lattice-based system for encrypting data, or Module-Lattice-Based Digital Signature Algorithm (ML-DSA), a lattice-based system for cryptographic signatures designed to prove authenticity or identity."
+        },
+        {
+          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+          "quote": "If Anthropic’s research indeed targets lattice-based cryptography systems, Albrecht says, it might present a threat to post-quantum cryptography systems such as Module-Lattice-Based Key-Encapsulation Mechanism (ML-KEM), a lattice-based system for encrypting data, or Module-Lattice-Based Digital Signature Algorithm (ML-DSA)"
+        }
+      ]
+    },
+    {
+      "claim": "ML-KEM ve ML-DSA şifreleme yöntemleri ABD hükümeti tarafından desteklenmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "quote": "Promoted by the US government, they are considered the gold standard in encryption and have been regarded as being unbreakable, even by quantum computers."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, elde edilen sonuçları ABD hükümeti ile paylaştığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic shared the results with the US government, and said that the exercise was performed by an unreleased Claude model."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, bu çalışmanın henüz yayınlanmamış bir Claude modeli tarafından gerçekleştirildiğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic shared the results with the US government, and said that the exercise was performed by an unreleased Claude model."
+        }
+      ]
+    },
+    {
+      "claim": "Birleşik Krallık Başbakanı Andy Burnham, yapay zekanın önemli zararlara yol açabileceği bir dönüm noktasına ulaştığını ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "quote": "The discovery comes as UK Prime Minister Andy Burnham announced on Monday that AI was now reaching a \"tipping point\", where it could cause \"significant harm\"."
+        }
+      ]
+    },
+    {
+      "claim": "Kanada hükümeti, son haftalarda dijital ağlarında yapay zeka destekli araçlar kullandığından şüphelenilen bilgisayar korsanları tarafından yetkisiz etkinlik tespit edildiğini duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "quote": "Meanwhile Canada said on Monday that it had detected unauthorised activity on its digital networks in recent weeks, by hackers suspected of using AI-enabled tools."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss": 4253,
+    "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/": 8505,
+    "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world": 5752
+  }
+}

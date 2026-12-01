@@ -12021,5 +12021,96 @@
     "topic": "ai",
     "primary_entity": "Google",
     "event_key": "google_search_history_ai_training_opt_out"
+  },
+  {
+    "id": "2026-12-01-1200",
+    "date": "2026-12-01",
+    "slot": "12:00",
+    "type": "news",
+    "title_tr": "Anthropic, şifreleme teknolojisinde potansiyel açıklar buldu",
+    "original_title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss"
+    ],
+    "canonical_url": "https://bbc.co.uk/news/articles/c6y80vl349zko?at_medium=rss&at_campaign=rss",
+    "entities": [
+      "Anthropic",
+      "Claude",
+      "Andy Burnham",
+      "Chris Peikert",
+      "University of Michigan",
+      "BBC Radio 4",
+      "ML-KEM",
+      "ML-DSA"
+    ],
+    "event_type": "research_result",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-01T12:05:05+03:00",
+    "verified_claims_count": 8,
+    "topic": "security",
+    "primary_entity": "Anthropic",
+    "event_key": "anthropic_encryption_theoretical_weakness_research"
   }
 ]

@@ -1,0 +1,39 @@
+{
+  "pipeline_version": 2,
+  "slot": "12:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 128.3,
+  "candidates_tried": 1,
+  "gemini_calls": 21,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 7,
+    "gemini-3.5-flash-lite": 12
+  },
+  "canonical_url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+  "entities": [
+    "Anthropic",
+    "Claude",
+    "Andy Burnham",
+    "Chris Peikert",
+    "University of Michigan",
+    "BBC Radio 4",
+    "ML-KEM",
+    "ML-DSA"
+  ],
+  "event_type": "research_result",
+  "topic": "security",
+  "primary_entity": "Anthropic",
+  "event_key": "anthropic_encryption_theoretical_weakness_research",
+  "editorial": {
+    "index": 16,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 9,
+    "topic": "security",
+    "primary_entity": "Anthropic",
+    "event_key": "anthropic_encryption_theoretical_weakness_research",
+    "reason": "Anthropic'in şifreleme teknolojilerindeki teorik zayıflıkları keşfetmesi, post-kuantum kriptografi ve gelecekteki güvenlik standartları için kritik bir akademik gelişme."
+  },
+  "generated_at": "2026-12-01T12:05:05+03:00"
+}
