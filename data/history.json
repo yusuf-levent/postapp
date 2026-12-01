@@ -12445,12 +12445,12 @@
       },
       {
         "platform": "linkedin",
-        "state": "submitted",
+        "state": "failed",
         "external_id": "6b0f0f3689c8f313a528f8f0",
         "permalink": "",
         "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
+        "last_error": "This post is hitting some limits with LinkedIn at the moment. Check back later and try it again.",
+        "remote_status": "error",
         "retry_at": 0
       },
       {
