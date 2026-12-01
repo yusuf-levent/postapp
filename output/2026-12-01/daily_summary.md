@@ -4,4 +4,4 @@
 - ✅ `12:00` [news] Anthropic, şifreleme teknolojisinde potansiyel açıklar buldu — 6/6 platform
 - ✅ `15:00` [news] NVIDIA ve SpaceX yörüngede veri merkezi kuruyor — 6/6 platform
 - ✅ `18:00` [weetis] Akıllı saatiniz her gün 5 dakikalık egzersiz hatırlatması… — 6/6 platform
-- ⚠️ `20:00` [edu] Scott Aaronson, Anthropic ve OpenAI Kriptanaliz Bulgularına Sahip — 3/6 platform
+- ⚠️ `20:00` [edu] Scott Aaronson, Anthropic ve OpenAI Kriptanaliz Bulgularına Sahip — 5/6 platform
