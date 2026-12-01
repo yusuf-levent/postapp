@@ -1,0 +1,39 @@
+{
+  "pipeline_version": 2,
+  "slot": "15:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 333.8,
+  "candidates_tried": 2,
+  "gemini_calls": 38,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 12,
+    "gemini-3.1-flash-lite": 24
+  },
+  "canonical_url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+  "entities": [
+    "NVIDIA",
+    "SpaceX",
+    "Vera Rubin NVL72",
+    "Kyber Galaxy",
+    "Ian Buck",
+    "Elon Musk",
+    "Starship",
+    "Starmind"
+  ],
+  "event_type": "product_launch",
+  "topic": "space",
+  "primary_entity": "NVIDIA",
+  "event_key": "nvidia_space_computing_spacex_vera_rubin",
+  "editorial": {
+    "index": 1,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 6,
+    "topic": "space",
+    "primary_entity": "NVIDIA",
+    "event_key": "nvidia_space_computing_spacex_vera_rubin",
+    "reason": "NVIDIA ve SpaceX, yörüngedeki veri merkezleri için yeni bir uzay bilişim platformu duyurdu."
+  },
+  "generated_at": "2026-12-01T15:08:19+03:00"
+}

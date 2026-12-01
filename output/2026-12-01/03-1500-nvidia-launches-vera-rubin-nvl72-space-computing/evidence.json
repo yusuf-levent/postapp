@@ -1,0 +1,297 @@
+{
+  "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+  "canonical_url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+  "source_names": [
+    "NVIDIA Newsroom",
+    "Engadget"
+  ],
+  "checked_at": "2026-12-01T15:03:12+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "NVIDIA, yörüngedeki veri merkezleri için NVIDIA Kyber Galaxy AI altyapısını içeren NVIDIA Space Computing platformunu duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "NVIDIA today announced NVIDIA Space Computing, a full-stack accelerated computing platform featuring NVIDIA Kyber Galaxy AI infrastructure for orbital data centers."
+        }
+      ]
+    },
+    {
+      "claim": "NVIDIA, Kyber Galaxy platformunu SpaceX ile ortaklaşa tasarladığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "Designed in partnership with SpaceX, Kyber Galaxy will bring Vera Rubin accelerated computing into orbit"
+        },
+        {
+          "url": "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/",
+          "quote": "\"By co-designing Kyber Galaxy with NVIDIA, we're bringing together the world's most advanced spacecraft engineering and accelerated computing to lay the foundation for space-based compute at massive scale,\" said SpaceX CEO Elon Musk in a statement."
+        }
+      ]
+    },
+    {
+      "claim": "Kyber Galaxy sistemi, NVIDIA NVLink teknolojisi ile birbirine bağlanan 72 adet NVIDIA Rubin GPU ve 36 adet NVIDIA Vera CPU'dan oluşmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "Kyber Galaxy, powered by Vera Rubin NVL72 systems, connects 72 NVIDIA Rubin GPUs and 36 NVIDIA Vera CPUs as one accelerated system with NVIDIA NVLink™ interconnect technology."
+        }
+      ]
+    },
+    {
+      "claim": "Kyber Galaxy sistemi, yeryüzündeki benzeriyle aynı işlem yoğunluğunu üçte bir boyutunda sunacak şekilde tasarlanmıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "It delivers the same compute density of its terrestrial counterpart in one-third the size, simplifying spacecraft integration."
+        },
+        {
+          "url": "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/",
+          "quote": "The company's Kyber Galaxy system puts 72 Rubin GPUs and 32 Vera CPUs into a compact box that's been \"redesigned for space\" and is one third the size of the company's current Earth-bound Kyber rack."
+        }
+      ]
+    },
+    {
+      "claim": "Kyber Galaxy tabanlı yörünge veri merkezlerinin, %100 güneş enerjisiyle çalışan ve alçak Dünya yörüngesine konuşlandırılan SpaceX uydularına entegre edilmesi planlanmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "Orbital data centers powered by Kyber Galaxy systems are to be integrated with SpaceX satellites that are 100% solar powered and deployed to low Earth orbit."
+        }
+      ]
+    },
+    {
+      "claim": "NVIDIA, uzay tabanlı uygulamalar için NVIDIA GeoNeMo araç seti ile NVIDIA cuGeo ve NVIDIA cuRF kütüphanelerini kullanıma sunduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "The NVIDIA GeoNeMo toolkit, and NVIDIA cuGeo and NVIDIA cuRF libraries, support geospatial AI and satellite data processing"
+        }
+      ]
+    },
+    {
+      "claim": "SpaceX CEO'su Elon Musk, Starship roketinin tam yeniden kullanılabilirliğinin, SpaceX'in Starmind uydularını yörüngeye taşımasını mümkün kılacağını ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "“Unlocking full rocket reuse with Starship will make it possible to deliver SpaceX’s Starmind satellites with super-compute to orbit at a scale that was once unimaginable,” said Elon Musk, founder and CEO of SpaceX."
+        }
+      ]
+    },
+    {
+      "claim": "NVIDIA, Kyber Galaxy sisteminin radyasyon toleransı, tekil olay hatası kurtarma ve düşük gaz çıkışlı malzemeler içeren kablosuz bir tasarıma sahip olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "Kyber Galaxy combines radiation tolerance, single-event upset recovery and low outgas materials in a compact, cableless design."
+        },
+        {
+          "url": "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/",
+          "quote": "The units are solar-powered and radiatively cooled, and combine \"radiation tolerance, single-event upset recovery and low outgas materials in a compact, cableless design.\""
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "NVIDIA, yörüngedeki veri merkezleri için NVIDIA Kyber Galaxy AI altyapısını içeren NVIDIA Space Computing platformunu duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "NVIDIA today announced NVIDIA Space Computing, a full-stack accelerated computing platform featuring NVIDIA Kyber Galaxy AI infrastructure for orbital data centers."
+        }
+      ]
+    },
+    {
+      "claim": "NVIDIA, Kyber Galaxy platformunu SpaceX ile ortaklaşa tasarladığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "Designed in partnership with SpaceX, Kyber Galaxy will bring Vera Rubin accelerated computing into orbit"
+        },
+        {
+          "url": "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/",
+          "quote": "\"By co-designing Kyber Galaxy with NVIDIA, we're bringing together the world's most advanced spacecraft engineering and accelerated computing to lay the foundation for space-based compute at massive scale,\" said SpaceX CEO Elon Musk in a statement."
+        }
+      ]
+    },
+    {
+      "claim": "Kyber Galaxy sistemi, NVIDIA NVLink teknolojisi ile birbirine bağlanan 72 adet NVIDIA Rubin GPU ve 36 adet NVIDIA Vera CPU'dan oluşmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "Kyber Galaxy, powered by Vera Rubin NVL72 systems, connects 72 NVIDIA Rubin GPUs and 36 NVIDIA Vera CPUs as one accelerated system with NVIDIA NVLink™ interconnect technology."
+        }
+      ]
+    },
+    {
+      "claim": "Kyber Galaxy sistemi, yeryüzündeki benzeriyle aynı işlem yoğunluğunu üçte bir boyutunda sunacak şekilde tasarlanmıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "It delivers the same compute density of its terrestrial counterpart in one-third the size, simplifying spacecraft integration."
+        },
+        {
+          "url": "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/",
+          "quote": "The company's Kyber Galaxy system puts 72 Rubin GPUs and 32 Vera CPUs into a compact box that's been \"redesigned for space\" and is one third the size of the company's current Earth-bound Kyber rack."
+        }
+      ]
+    },
+    {
+      "claim": "Kyber Galaxy tabanlı yörünge veri merkezlerinin, %100 güneş enerjisiyle çalışan ve alçak Dünya yörüngesine konuşlandırılan SpaceX uydularına entegre edilmesi planlanmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "Orbital data centers powered by Kyber Galaxy systems are to be integrated with SpaceX satellites that are 100% solar powered and deployed to low Earth orbit."
+        }
+      ]
+    },
+    {
+      "claim": "NVIDIA, uzay tabanlı uygulamalar için NVIDIA GeoNeMo araç seti ile NVIDIA cuGeo ve NVIDIA cuRF kütüphanelerini kullanıma sunduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "The NVIDIA GeoNeMo toolkit, and NVIDIA cuGeo and NVIDIA cuRF libraries, support geospatial AI and satellite data processing"
+        }
+      ]
+    },
+    {
+      "claim": "SpaceX CEO'su Elon Musk, Starship roketinin tam yeniden kullanılabilirliğinin, SpaceX'in Starmind uydularını yörüngeye taşımasını mümkün kılacağını ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "“Unlocking full rocket reuse with Starship will make it possible to deliver SpaceX’s Starmind satellites with super-compute to orbit at a scale that was once unimaginable,” said Elon Musk, founder and CEO of SpaceX."
+        }
+      ]
+    },
+    {
+      "claim": "NVIDIA, Kyber Galaxy sisteminin radyasyon toleransı, tekil olay hatası kurtarma ve düşük gaz çıkışlı malzemeler içeren kablosuz bir tasarıma sahip olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "Kyber Galaxy combines radiation tolerance, single-event upset recovery and low outgas materials in a compact, cableless design."
+        },
+        {
+          "url": "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/",
+          "quote": "The units are solar-powered and radiatively cooled, and combine \"radiation tolerance, single-event upset recovery and low outgas materials in a compact, cableless design.\""
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "NVIDIA, yörüngedeki veri merkezleri için NVIDIA Kyber Galaxy AI altyapısını içeren NVIDIA Space Computing platformunu duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "NVIDIA today announced NVIDIA Space Computing, a full-stack accelerated computing platform featuring NVIDIA Kyber Galaxy AI infrastructure for orbital data centers."
+        }
+      ]
+    },
+    {
+      "claim": "NVIDIA, Kyber Galaxy platformunu SpaceX ile ortaklaşa tasarladığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "Designed in partnership with SpaceX, Kyber Galaxy will bring Vera Rubin accelerated computing into orbit"
+        },
+        {
+          "url": "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/",
+          "quote": "\"By co-designing Kyber Galaxy with NVIDIA, we're bringing together the world's most advanced spacecraft engineering and accelerated computing to lay the foundation for space-based compute at massive scale,\" said SpaceX CEO Elon Musk in a statement."
+        }
+      ]
+    },
+    {
+      "claim": "Kyber Galaxy sistemi, NVIDIA NVLink teknolojisi ile birbirine bağlanan 72 adet NVIDIA Rubin GPU ve 36 adet NVIDIA Vera CPU'dan oluşmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "Kyber Galaxy, powered by Vera Rubin NVL72 systems, connects 72 NVIDIA Rubin GPUs and 36 NVIDIA Vera CPUs as one accelerated system with NVIDIA NVLink™ interconnect technology."
+        }
+      ]
+    },
+    {
+      "claim": "Kyber Galaxy sistemi, yeryüzündeki benzeriyle aynı işlem yoğunluğunu üçte bir boyutunda sunacak şekilde tasarlanmıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "It delivers the same compute density of its terrestrial counterpart in one-third the size, simplifying spacecraft integration."
+        },
+        {
+          "url": "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/",
+          "quote": "The company's Kyber Galaxy system puts 72 Rubin GPUs and 32 Vera CPUs into a compact box that's been \"redesigned for space\" and is one third the size of the company's current Earth-bound Kyber rack."
+        }
+      ]
+    },
+    {
+      "claim": "Kyber Galaxy tabanlı yörünge veri merkezlerinin, %100 güneş enerjisiyle çalışan ve alçak Dünya yörüngesine konuşlandırılan SpaceX uydularına entegre edilmesi planlanmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "Orbital data centers powered by Kyber Galaxy systems are to be integrated with SpaceX satellites that are 100% solar powered and deployed to low Earth orbit."
+        }
+      ]
+    },
+    {
+      "claim": "NVIDIA, uzay tabanlı uygulamalar için NVIDIA GeoNeMo araç seti ile NVIDIA cuGeo ve NVIDIA cuRF kütüphanelerini kullanıma sunduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "The NVIDIA GeoNeMo toolkit, and NVIDIA cuGeo and NVIDIA cuRF libraries, support geospatial AI and satellite data processing"
+        }
+      ]
+    },
+    {
+      "claim": "SpaceX CEO'su Elon Musk, Starship roketinin tam yeniden kullanılabilirliğinin, SpaceX'in Starmind uydularını yörüngeye taşımasını mümkün kılacağını ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "“Unlocking full rocket reuse with Starship will make it possible to deliver SpaceX’s Starmind satellites with super-compute to orbit at a scale that was once unimaginable,” said Elon Musk, founder and CEO of SpaceX."
+        }
+      ]
+    },
+    {
+      "claim": "NVIDIA, Kyber Galaxy sisteminin radyasyon toleransı, tekil olay hatası kurtarma ve düşük gaz çıkışlı malzemeler içeren kablosuz bir tasarıma sahip olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "quote": "Kyber Galaxy combines radiation tolerance, single-event upset recovery and low outgas materials in a compact, cableless design."
+        },
+        {
+          "url": "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/",
+          "quote": "The units are solar-powered and radiatively cooled, and combine \"radiation tolerance, single-event upset recovery and low outgas materials in a compact, cableless design.\""
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex": 3986,
+    "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/": 2627
+  }
+}

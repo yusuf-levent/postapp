@@ -12112,5 +12112,96 @@
     "topic": "security",
     "primary_entity": "Anthropic",
     "event_key": "anthropic_encryption_theoretical_weakness_research"
+  },
+  {
+    "id": "2026-12-01-1500",
+    "date": "2026-12-01",
+    "slot": "15:00",
+    "type": "news",
+    "title_tr": "NVIDIA ve SpaceX yörüngede veri merkezi kuruyor",
+    "original_title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+    "source_urls": [
+      "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+    ],
+    "canonical_url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+    "entities": [
+      "NVIDIA",
+      "SpaceX",
+      "Vera Rubin NVL72",
+      "Kyber Galaxy",
+      "Ian Buck",
+      "Elon Musk",
+      "Starship",
+      "Starmind"
+    ],
+    "event_type": "product_launch",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-01T15:08:19+03:00",
+    "verified_claims_count": 8,
+    "topic": "space",
+    "primary_entity": "NVIDIA",
+    "event_key": "nvidia_space_computing_spacex_vera_rubin"
   }
 ]
