@@ -5,3 +5,4 @@
 - ✅ `15:00` [news] NVIDIA ve SpaceX yörüngede veri merkezi kuruyor — 6/6 platform
 - ✅ `18:00` [weetis] Akıllı saatiniz her gün 5 dakikalık egzersiz hatırlatması… — 6/6 platform
 - ✅ `20:00` [edu] Scott Aaronson, Anthropic ve OpenAI Kriptanaliz Bulgularına Sahip — 6/6 platform
+- ⚠️ `21:00` [news] Amazon, Ergo modelini duyurdu — 3/6 platform
