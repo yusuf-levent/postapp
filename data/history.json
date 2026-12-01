@@ -12221,12 +12221,12 @@
     "status_per_platform": [
       {
         "platform": "instagram",
-        "state": "submitted",
+        "state": "published",
         "external_id": "6b0ee1b7f3c1cbe2b7424047",
-        "permalink": "",
+        "permalink": "https://www.instagram.com/p/DgaQrGbFINg/",
         "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
+        "last_error": "",
+        "remote_status": "sent",
         "retry_at": 0
       },
       {
