@@ -1,0 +1,127 @@
+{
+  "cover": {
+    "category_label": "Yapay Zeka ve Kriptografi",
+    "title": "Scott Aaronson, Anthropic ve OpenAI Kriptanaliz Bulgularına Sahip",
+    "highlight_words": [
+      "Scott Aaronson",
+      "Kriptanaliz"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "Yapay zeka laboratuvarlarının şifreleme ve güvenlik alanındaki son gelişmeleri inceleniyor.",
+    "source_tags": [
+      "MIT Technology Review"
+    ]
+  },
+  "problem": {
+    "heading": "RSA Şifrelemesinin Çarpanlara Ayırma Zorluğu",
+    "cards": [
+      {
+        "card_title": "Standart RSA Anahtarları",
+        "card_body": "Standart RSA anahtarlarında kullanılan 617 haneli sayıları çarpanlarına ayırmak, mevcut teknoloji ve en iyi algoritmalarla evrenin yaşından daha uzun sürmektedir."
+      },
+      {
+        "card_title": "Söylentiler ve İddialar",
+        "card_body": "Bilgisayar bilimcisi Scott Aaronson, Anthropic ve OpenAI'ın kriptanalizle ilgili önemli bulgulara sahip olduğundan neredeyse emin olduğunu iddia etti."
+      }
+    ],
+    "code_block": ""
+  },
+  "steps": [
+    {
+      "heading": "Claude ile Hesaplama Kapasitesi Koordinasyonu",
+      "cards": [
+        {
+          "card_title": "270 Haneli Sayı",
+          "card_body": "Eylül ayında Anthropic mühendisi Steve Weis, Claude yapay zekasını kullanarak 270 haneli bir sayıyı çarpanlarına ayırdı."
+        },
+        {
+          "card_title": "Yöntem",
+          "card_body": "Bu işlem yeni bir algoritma keşfedilerek değil, yapay zekanın hesaplama kapasitesini koordine etmeye yardımcı olmasıyla gerçekleştirildi."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "Yapay Zeka Ajanları ve Riemann Hipotezi",
+      "cards": [
+        {
+          "card_title": "RSA Zayıflıkları",
+          "card_body": "Google DeepMind araştırmacıları, insan gözetimi altında çalışan yapay zeka ajanlarının 1.024-bit RSA sistemlerinde iki zayıflık bulduğunu raporladı."
+        },
+        {
+          "card_title": "Riemann Hipotezi Çözümü",
+          "card_body": "Anthropic çalışanı matematikçi Levent Alpöge, Claude yapay zekası ile ortaklaşa Riemann hipotezini çözdüğünü açıkladı."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "Yeni Gruplar ve Planlanan Yayınlar",
+      "cards": [
+        {
+          "card_title": "Cryptography Incident Review Group",
+          "card_body": "Steve Weis, kriptanalitik gelişmeleri incelemek ve yönlendirmek amacıyla kurulan 21 kriptograftan oluşan bu yeni grubun web sitesini paylaştı."
+        },
+        {
+          "card_title": "Paris'ten Açıklama",
+          "card_body": "Paris'teki kriptograf Nadim Kobeissi, Anthropic'in RSA ile ilgili olmayan önemli bir kriptanalitik sonuç yayınlamayı planladığını iddia etti."
+        }
+      ],
+      "code_block": ""
+    }
+  ],
+  "cta": {
+    "question": "Yapay zeka laboratuvarlarının şifreleme alanındaki bu gelişmeleri hakkında ne düşünüyorsunuz?",
+    "reminder_line": "Anthropic ve OpenAI henüz söylentiler hakkında resmi bir yorum yapmadı."
+  },
+  "context": {
+    "heading": "RSA Şifrelemesinin Çarpanlara Ayırma Zorluğu",
+    "cards": [
+      {
+        "card_title": "Standart RSA Anahtarları",
+        "card_body": "Standart RSA anahtarlarında kullanılan 617 haneli sayıları çarpanlarına ayırmak, mevcut teknoloji ve en iyi algoritmalarla evrenin yaşından daha uzun sürmektedir."
+      },
+      {
+        "card_title": "Söylentiler ve İddialar",
+        "card_body": "Bilgisayar bilimcisi Scott Aaronson, Anthropic ve OpenAI'ın kriptanalizle ilgili önemli bulgulara sahip olduğundan neredeyse emin olduğunu iddia etti."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "💡",
+    "stat_caption": "Claude ile Hesaplama Kapasitesi Koordinasyonu",
+    "stat_quote": ""
+  },
+  "details": {
+    "heading": "Yapay Zeka Ajanları ve Riemann Hipotezi",
+    "cards": [
+      {
+        "card_title": "RSA Zayıflıkları",
+        "card_body": "Google DeepMind araştırmacıları, insan gözetimi altında çalışan yapay zeka ajanlarının 1.024-bit RSA sistemlerinde iki zayıflık bulduğunu raporladı."
+      },
+      {
+        "card_title": "Riemann Hipotezi Çözümü",
+        "card_body": "Anthropic çalışanı matematikçi Levent Alpöge, Claude yapay zekası ile ortaklaşa Riemann hipotezini çözdüğünü açıkladı."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Yeni Gruplar ve Planlanan Yayınlar",
+    "cards": [
+      {
+        "card_title": "Cryptography Incident Review Group",
+        "card_body": "Steve Weis, kriptanalitik gelişmeleri incelemek ve yönlendirmek amacıyla kurulan 21 kriptograftan oluşan bu yeni grubun web sitesini paylaştı."
+      },
+      {
+        "card_title": "Paris'ten Açıklama",
+        "card_body": "Paris'teki kriptograf Nadim Kobeissi, Anthropic'in RSA ile ilgili olmayan önemli bir kriptanalitik sonuç yayınlamayı planladığını iddia etti."
+      }
+    ]
+  },
+  "tag_label_2": "NEDEN ÖNEMLİ?",
+  "tag_label_3": "İPUCU",
+  "tag_label_4": "ADIM ADIM",
+  "tag_label_5": "PRATİK",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}
