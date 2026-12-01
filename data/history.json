@@ -11957,12 +11957,12 @@
     "status_per_platform": [
       {
         "platform": "instagram",
-        "state": "submitted",
+        "state": "published",
         "external_id": "6b0e6381cf30ce2bf0465440",
-        "permalink": "",
+        "permalink": "https://www.instagram.com/p/DgZS38GkbTc/",
         "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
+        "last_error": "",
+        "remote_status": "sent",
         "retry_at": 0
       },
       {
