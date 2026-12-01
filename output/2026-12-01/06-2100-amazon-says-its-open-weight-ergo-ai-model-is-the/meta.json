@@ -1,0 +1,43 @@
+{
+  "pipeline_version": 2,
+  "slot": "21:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 123.7,
+  "candidates_tried": 1,
+  "gemini_calls": 16,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 15
+  },
+  "canonical_url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+  "entities": [
+    "Amazon",
+    "Ergo",
+    "OpenAI",
+    "Anthropic",
+    "Moonshot AI",
+    "Kimi",
+    "Peter DeSantis",
+    "WIRED",
+    "Re:Invent",
+    "GPT",
+    "Claude",
+    "DeepSeek",
+    "Alibaba"
+  ],
+  "event_type": "product_launch",
+  "topic": "ai",
+  "primary_entity": "Amazon",
+  "event_key": "amazon_ergo_open_weight_model_launch",
+  "editorial": {
+    "index": 4,
+    "publishable": true,
+    "importance": 9,
+    "education_value": 7,
+    "topic": "ai",
+    "primary_entity": "Amazon",
+    "event_key": "amazon_ergo_open_weight_model_launch",
+    "reason": "Amazon'un kurumsal veri güvenliğini önceleyen ilk açık ağırlıklı (open-weight) modelini duyurması, yapay zeka pazarında önemli bir stratejik hamle."
+  },
+  "generated_at": "2026-12-01T21:15:27+03:00"
+}
