@@ -1,0 +1,34 @@
+{
+  "pipeline_version": 2,
+  "slot": "09:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 113.7,
+  "candidates_tried": 1,
+  "gemini_calls": 21,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 20
+  },
+  "canonical_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+  "entities": [
+    "Google",
+    "Google Search",
+    "Google Maps",
+    "Google Shopping"
+  ],
+  "event_type": "product_update",
+  "topic": "ai",
+  "primary_entity": "Google",
+  "event_key": "google_search_history_ai_training_opt_out",
+  "editorial": {
+    "index": 15,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 6,
+    "topic": "ai",
+    "primary_entity": "Google",
+    "event_key": "google_search_history_ai_training_opt_out",
+    "reason": "Kullanıcıların arama geçmişlerinin yapay zeka eğitiminde kullanılmasını engelleme seçeneği sunulması, veri gizliliği ve AI denetimi açısından önemli bir adım."
+  },
+  "generated_at": "2026-12-01T09:04:42+03:00"
+}

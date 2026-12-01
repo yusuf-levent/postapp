@@ -1,0 +1,68 @@
+{
+  "cover": {
+    "category_label": "YAPAY ZEKA VE GİZLİLİK",
+    "title": "Google, Arama Geçmişi için yeni kontrol seçeneği sunuyor",
+    "highlight_words": [
+      "yeni kontrol"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "Kullanıcılar, verilerinin yapay zeka eğitiminde kullanılmasını engelleyebilecek.",
+    "source_tags": [
+      "GOOGLE BLOG"
+    ]
+  },
+  "context": {
+    "heading": "Neler Değişiyor?",
+    "cards": [
+      {
+        "card_title": "Yeni Model Eğitimi Kontrolü",
+        "card_body": "Google, Arama Hizmetleri Geçmişi için kullanıcıların verileri üzerindeki kontrolünü artıran yeni bir ayarı kullanıma sunuyor."
+      },
+      {
+        "card_title": "Kapsamlı Yönetim",
+        "card_body": "Bu özellik sayesinde kullanıcılar, gelecekteki etkinliklerinin üretken yapay zeka modellerini eğitmek için kullanılmasını devre dışı bırakabilecek."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "KÜRESEL",
+    "stat_caption": "Yeni ayar, önümüzdeki aylarda dünya genelindeki tüm kullanıcılara kademeli olarak açılacak.",
+    "stat_quote": "With this update, you can keep your Search Services History on and opt out of having your future activity used to train generative AI models."
+  },
+  "details": {
+    "heading": "Hangi Hizmetler Dahil?",
+    "cards": [
+      {
+        "card_title": "Kapsanan Platformlar",
+        "card_body": "Yeni gizlilik ayarı Google Arama, Google Haritalar ve Google Alışveriş hizmetlerini kapsıyor."
+      },
+      {
+        "card_title": "Nasıl Yönetilir?",
+        "card_body": "Kullanıcılar, tercih ettikleri ayarları 'Arama Hizmetleri Geçmişi' sayfası üzerinden kolayca gözden geçirip yönetebilecek."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Kullanıcıya Etkisi",
+    "cards": [
+      {
+        "card_title": "Veri Üzerinde Hakimiyet",
+        "card_body": "Kullanıcılar, arama geçmişlerini açık tutarken aynı zamanda verilerinin yapay zeka eğitim süreçlerine dahil edilmemesini seçebilecek."
+      },
+      {
+        "card_title": "Şeffaf Deneyim",
+        "card_body": "Bu güncelleme, kişisel verilerin yapay zeka modellerinin geliştirilmesinde kullanımı konusunda kullanıcılara daha fazla seçenek sunuyor."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Verilerinizin yapay zeka modellerini eğitmek için kullanılmasına izin veriyor musunuz?",
+    "reminder_line": "Ayarlarınızı kontrol etmek için Arama Hizmetleri Geçmişi sayfasını ziyaret edebilirsiniz."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Google</title><path d=\"M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z\"/></svg>"
+}

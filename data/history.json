@@ -11934,5 +11934,92 @@
     "topic": "ai",
     "primary_entity": "Anthropic",
     "event_key": "anthropic_delays_ai_model_training_safety"
+  },
+  {
+    "id": "2026-12-01-0900",
+    "date": "2026-12-01",
+    "slot": "09:00",
+    "type": "news",
+    "title_tr": "Google, Arama Geçmişi için yeni kontrol seçeneği sunuyor",
+    "original_title": "We're rolling out a new model training control for Search Services History.",
+    "source_urls": [
+      "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+    ],
+    "canonical_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+    "entities": [
+      "Google",
+      "Google Search",
+      "Google Maps",
+      "Google Shopping"
+    ],
+    "event_type": "product_update",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-01T09:04:42+03:00",
+    "verified_claims_count": 5,
+    "topic": "ai",
+    "primary_entity": "Google",
+    "event_key": "google_search_history_ai_training_opt_out"
   }
 ]

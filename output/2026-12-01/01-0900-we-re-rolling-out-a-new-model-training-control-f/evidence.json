@@ -1,0 +1,169 @@
+{
+  "title": "We're rolling out a new model training control for Search Services History.",
+  "canonical_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+  "source_names": [
+    "Google Blog"
+  ],
+  "checked_at": "2026-12-01T09:03:11+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Google, Arama Hizmetleri Geçmişi için yeni bir model eğitimi kontrolü özelliğini kullanıma sunuyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "quote": "We're rolling out a new model training control for Search Services History."
+        }
+      ]
+    },
+    {
+      "claim": "Yeni ayar, kullanıcıların gelecekteki Arama hizmetleri etkinliklerinin üretken yapay zeka modellerini eğitmek için kullanılmasını devre dışı bırakmalarına olanak tanıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "quote": "With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models."
+        }
+      ]
+    },
+    {
+      "claim": "Arama hizmetleri kapsamına Google Arama, Haritalar ve Alışveriş dahil ediliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "quote": "With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models."
+        }
+      ]
+    },
+    {
+      "claim": "Google, yeni ayarın önümüzdeki aylarda küresel olarak kullanıma sunulacağını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "quote": "This new setting will be rolling out globally over the coming months."
+        }
+      ]
+    },
+    {
+      "claim": "Kullanıcılar ayarlarını Arama Hizmetleri Geçmişi sayfası üzerinden yönetebiliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "quote": "To review and manage your settings, visit your Search Services History page."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Google, Arama Hizmetleri Geçmişi için yeni bir model eğitimi kontrolü özelliğini kullanıma sunuyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "quote": "We're rolling out a new model training control for Search Services History."
+        }
+      ]
+    },
+    {
+      "claim": "Yeni ayar, kullanıcıların gelecekteki Arama hizmetleri etkinliklerinin üretken yapay zeka modellerini eğitmek için kullanılmasını devre dışı bırakmalarına olanak tanıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "quote": "With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models."
+        }
+      ]
+    },
+    {
+      "claim": "Arama hizmetleri kapsamına Google Arama, Haritalar ve Alışveriş dahil ediliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "quote": "With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models."
+        }
+      ]
+    },
+    {
+      "claim": "Google, yeni ayarın önümüzdeki aylarda küresel olarak kullanıma sunulacağını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "quote": "This new setting will be rolling out globally over the coming months."
+        }
+      ]
+    },
+    {
+      "claim": "Kullanıcılar ayarlarını Arama Hizmetleri Geçmişi sayfası üzerinden yönetebiliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "quote": "To review and manage your settings, visit your Search Services History page."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Google, Arama Hizmetleri Geçmişi için yeni bir model eğitimi kontrolü özelliğini kullanıma sunuyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "quote": "We're rolling out a new model training control for Search Services History."
+        }
+      ]
+    },
+    {
+      "claim": "Yeni ayar, kullanıcıların gelecekteki Arama hizmetleri etkinliklerinin üretken yapay zeka modellerini eğitmek için kullanılmasını devre dışı bırakmalarına olanak tanıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "quote": "With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models."
+        }
+      ]
+    },
+    {
+      "claim": "Arama hizmetleri kapsamına Google Arama, Haritalar ve Alışveriş dahil ediliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "quote": "With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models."
+        }
+      ]
+    },
+    {
+      "claim": "Google, yeni ayarın önümüzdeki aylarda küresel olarak kullanıma sunulacağını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "quote": "This new setting will be rolling out globally over the coming months."
+        }
+      ]
+    },
+    {
+      "claim": "Kullanıcılar ayarlarını Arama Hizmetleri Geçmişi sayfası üzerinden yönetebiliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "quote": "To review and manage your settings, visit your Search Services History page."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://blog.google/products-and-platforms/products/search/search-services-history-controls/": 514
+  }
+}
