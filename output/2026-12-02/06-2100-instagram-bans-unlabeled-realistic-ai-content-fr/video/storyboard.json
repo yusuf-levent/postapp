@@ -1,0 +1,44 @@
+{
+  "duration": 16.895,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Meta'dan Etiketlenmemiş Yapay Zeka İçeriklerine Kural",
+      "body": "Instagram ve Facebook akışlarında etiketlenmeyen gerçekçi yapay zeka içerikleri engelleniyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Önerilerde Görünmeyecek",
+      "body": "Etiketlenmemiş gerçekçi yapay zeka içerikleri, Instagram ve Facebook önerilerinde görünmeye uygun olmayacak."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Yayın Öncesi Bildirim",
+      "body": "Instagram ve Edits uygulamalarında, içerik yayınlanmadan önce yapay zeka sinyallerinin tespit edilip edilmediği gösterilecek."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Erişim Sınırlamaları",
+      "body": "Kurallara uymayan ve etiketlenmeyen gerçekçi yapay zeka içerikleri yeni kitlelere önerilmeyecek."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    7.965,
+    12.43,
+    16.895
+  ],
+  "probe": {
+    "duration": 16.895,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1972097
+  },
+  "music": true,
+  "orig_audio": false
+}

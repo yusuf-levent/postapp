@@ -1,0 +1,371 @@
+{
+  "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+  "canonical_url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+  "source_names": [
+    "The Verge",
+    "TechCrunch",
+    "Engadget"
+  ],
+  "checked_at": "2026-12-02T21:03:25+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Meta, Instagram ve Facebook kullanıcılarının etiketlenmemiş yapay zeka sahtekarlıklarını görmesini engellemek için yeni kurallar getiriyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven’t been clearly labeled."
+        }
+      ]
+    },
+    {
+      "claim": "Meta, yapay zeka etiketleme gereksinimlerini fotogerçekçi görselleri de içerecek şekilde genişletiyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "Meta says its expanding AI labeling requirements to include photorealistic images"
+        },
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making “unlabeled realistic AI content” ineligible to appear in recommendations."
+        }
+      ]
+    },
+    {
+      "claim": "Etiketlenmemiş gerçekçi yapay zeka içerikleri önerilerde görünmeye uygun olmayacak.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "making “unlabeled realistic AI content” ineligible to appear in recommendations."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+          "quote": "Instagram says that it’s going to restrict the reach of realistic AI-generated content that isn’t properly labeled, making it ineligible for recommendations to new audiences."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "alongside making “unlabeled realistic AI content” ineligible to appear in recommendations."
+        }
+      ]
+    },
+    {
+      "claim": "Oluşturucuların yapay zeka araçları kullanarak ürettiği fotogerçekçi video veya gerçekçi sesleri açıklaması mevcut gereksinimler arasında yer alıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "The new image labeling rule joins existing requirements for Instagram creators to disclose any photorealistic video or realistic-sounding audio generated using AI tools."
+        }
+      ]
+    },
+    {
+      "claim": "Meta, duyuruda gerçekçi yapay zeka içeriklerine odaklandıklarını çünkü en büyük karışıklık riskinin burada olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "“We’re focusing on realistic AI content because this is where there’s the greatest risk of confusion."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "“We’re focusing on realistic AI content because this is where there’s the greatest risk of confusion.”"
+        }
+      ]
+    },
+    {
+      "claim": "Meta, yapay zeka kullanımını tespit etmek için C2PA ve IPTC gibi endüstri standardı sinyaller kullandığını söylüyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "Meta says it uses “industry-standard signals, such as C2PA and IPTC” to detect AI usage"
+        }
+      ]
+    },
+    {
+      "claim": "Instagram ve Edits uygulamalarında, bir gönderi veya reel yayınlanmadan önce yapay zeka sinyallerinin tespit edilip edilmediğini gösteren bir bildirim görüntülenecek.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "an notice that flags if AI signals have been detected will now be displayed in the Instagram and Edits apps before a post or reel is published."
+        }
+      ]
+    },
+    {
+      "claim": "Facebook'ta 'AI creator' etiketi yerine 'AI-generated Page' etiketi getiriliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "the “AI creator” label is being replaced with “AI-generated Page,”"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+          "quote": "Over on Facebook, Meta is replacing the “AI creator” label with “AI-generated Page”"
+        },
+        {
+          "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
+          "quote": "On Facebook, the company is changing the “AI creator” designation to “AI-generated Page,”"
+        },
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "Similar changes are also coming to Facebook: the “AI creator” label is being replaced with “AI-generated Page,” and unlabeled Pages featuring an AI-generated person may see limits to their reach."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+          "quote": "Over on Facebook, Meta is replacing the “AI creator” label with “AI-generated Page” for Pages that post content featuring AI-generated people."
+        },
+        {
+          "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
+          "quote": "On Facebook, the company is changing the “AI creator” designation to “AI-generated Page,” a label that's meant to identify AI-generated personas."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Meta, Instagram ve Facebook kullanıcılarının etiketlenmemiş yapay zeka sahtekarlıklarını görmesini engellemek için yeni kurallar getiriyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven’t been clearly labeled."
+        }
+      ]
+    },
+    {
+      "claim": "Meta, yapay zeka etiketleme gereksinimlerini fotogerçekçi görselleri de içerecek şekilde genişletiyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "Meta says its expanding AI labeling requirements to include photorealistic images"
+        },
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making “unlabeled realistic AI content” ineligible to appear in recommendations."
+        }
+      ]
+    },
+    {
+      "claim": "Etiketlenmemiş gerçekçi yapay zeka içerikleri önerilerde görünmeye uygun olmayacak.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "making “unlabeled realistic AI content” ineligible to appear in recommendations."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+          "quote": "Instagram says that it’s going to restrict the reach of realistic AI-generated content that isn’t properly labeled, making it ineligible for recommendations to new audiences."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "alongside making “unlabeled realistic AI content” ineligible to appear in recommendations."
+        }
+      ]
+    },
+    {
+      "claim": "Oluşturucuların yapay zeka araçları kullanarak ürettiği fotogerçekçi video veya gerçekçi sesleri açıklaması mevcut gereksinimler arasında yer alıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "The new image labeling rule joins existing requirements for Instagram creators to disclose any photorealistic video or realistic-sounding audio generated using AI tools."
+        }
+      ]
+    },
+    {
+      "claim": "Meta, duyuruda gerçekçi yapay zeka içeriklerine odaklandıklarını çünkü en büyük karışıklık riskinin burada olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "“We’re focusing on realistic AI content because this is where there’s the greatest risk of confusion."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "“We’re focusing on realistic AI content because this is where there’s the greatest risk of confusion.”"
+        }
+      ]
+    },
+    {
+      "claim": "Meta, yapay zeka kullanımını tespit etmek için C2PA ve IPTC gibi endüstri standardı sinyaller kullandığını söylüyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "Meta says it uses “industry-standard signals, such as C2PA and IPTC” to detect AI usage"
+        }
+      ]
+    },
+    {
+      "claim": "Instagram ve Edits uygulamalarında, bir gönderi veya reel yayınlanmadan önce yapay zeka sinyallerinin tespit edilip edilmediğini gösteren bir bildirim görüntülenecek.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "an notice that flags if AI signals have been detected will now be displayed in the Instagram and Edits apps before a post or reel is published."
+        }
+      ]
+    },
+    {
+      "claim": "Facebook'ta 'AI creator' etiketi yerine 'AI-generated Page' etiketi getiriliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "the “AI creator” label is being replaced with “AI-generated Page,”"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+          "quote": "Over on Facebook, Meta is replacing the “AI creator” label with “AI-generated Page”"
+        },
+        {
+          "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
+          "quote": "On Facebook, the company is changing the “AI creator” designation to “AI-generated Page,”"
+        },
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "Similar changes are also coming to Facebook: the “AI creator” label is being replaced with “AI-generated Page,” and unlabeled Pages featuring an AI-generated person may see limits to their reach."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+          "quote": "Over on Facebook, Meta is replacing the “AI creator” label with “AI-generated Page” for Pages that post content featuring AI-generated people."
+        },
+        {
+          "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
+          "quote": "On Facebook, the company is changing the “AI creator” designation to “AI-generated Page,” a label that's meant to identify AI-generated personas."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Meta, Instagram ve Facebook kullanıcılarının etiketlenmemiş yapay zeka sahtekarlıklarını görmesini engellemek için yeni kurallar getiriyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven’t been clearly labeled."
+        }
+      ]
+    },
+    {
+      "claim": "Meta, yapay zeka etiketleme gereksinimlerini fotogerçekçi görselleri de içerecek şekilde genişletiyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "Meta says its expanding AI labeling requirements to include photorealistic images"
+        },
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making “unlabeled realistic AI content” ineligible to appear in recommendations."
+        }
+      ]
+    },
+    {
+      "claim": "Etiketlenmemiş gerçekçi yapay zeka içerikleri önerilerde görünmeye uygun olmayacak.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "making “unlabeled realistic AI content” ineligible to appear in recommendations."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+          "quote": "Instagram says that it’s going to restrict the reach of realistic AI-generated content that isn’t properly labeled, making it ineligible for recommendations to new audiences."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "alongside making “unlabeled realistic AI content” ineligible to appear in recommendations."
+        }
+      ]
+    },
+    {
+      "claim": "Oluşturucuların yapay zeka araçları kullanarak ürettiği fotogerçekçi video veya gerçekçi sesleri açıklaması mevcut gereksinimler arasında yer alıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "The new image labeling rule joins existing requirements for Instagram creators to disclose any photorealistic video or realistic-sounding audio generated using AI tools."
+        }
+      ]
+    },
+    {
+      "claim": "Meta, duyuruda gerçekçi yapay zeka içeriklerine odaklandıklarını çünkü en büyük karışıklık riskinin burada olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "“We’re focusing on realistic AI content because this is where there’s the greatest risk of confusion."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "“We’re focusing on realistic AI content because this is where there’s the greatest risk of confusion.”"
+        }
+      ]
+    },
+    {
+      "claim": "Meta, yapay zeka kullanımını tespit etmek için C2PA ve IPTC gibi endüstri standardı sinyaller kullandığını söylüyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "Meta says it uses “industry-standard signals, such as C2PA and IPTC” to detect AI usage"
+        }
+      ]
+    },
+    {
+      "claim": "Instagram ve Edits uygulamalarında, bir gönderi veya reel yayınlanmadan önce yapay zeka sinyallerinin tespit edilip edilmediğini gösteren bir bildirim görüntülenecek.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "an notice that flags if AI signals have been detected will now be displayed in the Instagram and Edits apps before a post or reel is published."
+        }
+      ]
+    },
+    {
+      "claim": "Facebook'ta 'AI creator' etiketi yerine 'AI-generated Page' etiketi getiriliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "the “AI creator” label is being replaced with “AI-generated Page,”"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+          "quote": "Over on Facebook, Meta is replacing the “AI creator” label with “AI-generated Page”"
+        },
+        {
+          "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
+          "quote": "On Facebook, the company is changing the “AI creator” designation to “AI-generated Page,”"
+        },
+        {
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "quote": "Similar changes are also coming to Facebook: the “AI creator” label is being replaced with “AI-generated Page,” and unlabeled Pages featuring an AI-generated person may see limits to their reach."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+          "quote": "Over on Facebook, Meta is replacing the “AI creator” label with “AI-generated Page” for Pages that post content featuring AI-generated people."
+        },
+        {
+          "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
+          "quote": "On Facebook, the company is changing the “AI creator” designation to “AI-generated Page,” a label that's meant to identify AI-generated personas."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked": 3154,
+    "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/": 2368,
+    "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/": 2895
+  }
+}
