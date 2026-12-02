@@ -12732,5 +12732,95 @@
     "topic": "",
     "primary_entity": "",
     "event_key": "12141e36-9f17-40c7-b9f2-1ada961e5a25"
+  },
+  {
+    "id": "2026-12-02-2000",
+    "date": "2026-12-02",
+    "slot": "20:00",
+    "type": "edu",
+    "title_tr": "OpenAI, Dots Ajanlarını ChatGPT Plus Planına Dahil Ediyor",
+    "original_title": "OpenAI just dropped the cost of Dots by $80 a month",
+    "source_urls": [
+      "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+    ],
+    "canonical_url": "https://theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+    "entities": [
+      "OpenAI",
+      "Dots",
+      "ChatGPT",
+      "Allison Johnson",
+      "Meta",
+      "Muse",
+      "Samir Ahmed"
+    ],
+    "event_type": "product_update",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-02T20:06:00+03:00",
+    "verified_claims_count": 7,
+    "topic": "ai",
+    "primary_entity": "OpenAI",
+    "event_key": "openai_dots_ai_agents_plus_tier_price_drop"
   }
 ]

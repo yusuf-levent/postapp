@@ -1,0 +1,37 @@
+{
+  "pipeline_version": 2,
+  "slot": "20:00",
+  "type": "edu",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 182.1,
+  "candidates_tried": 3,
+  "gemini_calls": 18,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 18
+  },
+  "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+  "entities": [
+    "OpenAI",
+    "Dots",
+    "ChatGPT",
+    "Allison Johnson",
+    "Meta",
+    "Muse",
+    "Samir Ahmed"
+  ],
+  "event_type": "product_update",
+  "topic": "ai",
+  "primary_entity": "OpenAI",
+  "event_key": "openai_dots_ai_agents_plus_tier_price_drop",
+  "editorial": {
+    "index": 0,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 6,
+    "topic": "ai",
+    "primary_entity": "OpenAI",
+    "event_key": "openai_dots_ai_agents_plus_tier_price_drop",
+    "reason": "OpenAI'in Dots AI ajanlarını daha ucuz Plus katmanına taşıması erişilebilirliği artırıyor."
+  },
+  "generated_at": "2026-12-02T20:06:00+03:00"
+}

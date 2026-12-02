@@ -1,0 +1,307 @@
+{
+  "title": "OpenAI just dropped the cost of Dots by $80 a month",
+  "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+  "source_names": [
+    "The Verge",
+    "Engadget",
+    "TechCrunch",
+    "OpenAI News"
+  ],
+  "checked_at": "2026-12-02T20:03:53+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "OpenAI, Dots yapay zeka ajanlarının bugün itibarıyla aylık 20 dolar tutarındaki ChatGPT Plus paketinde sunulacağını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "quote": "OpenAI’s Dots AI agents will be available on ChatGPT’s $20-per-month Plus tier beginning today, the company announced."
+        },
+        {
+          "url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
+          "quote": "The company has begun rolling out the tool to all ChatGPT users with an active Plus subscription, who can create their first Dot at no extra cost."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "quote": "OpenAI said on Wednesday that subscribers to ChatGPT Plus will be able to use its Dots agent"
+        },
+        {
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "quote": "We’re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, Dots'u ilk olarak eylül ayında aylık 100 dolardan başlayan ChatGPT Pro ile Business Premium ve Enterprise kullanıcıları için piyasaya sürdü.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "quote": "OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users."
+        }
+      ]
+    },
+    {
+      "claim": "Dots, Avrupa Ekonomik Alanı, İngiltere ve İsviçre'ye de geliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "quote": "Dots are also coming to the European Economic Area, the UK, and Switzerland"
+        },
+        {
+          "url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
+          "quote": "It's also making the agents available for the first time on eligible plans in the European Economic Area, Switzerland and the UK."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "quote": "Users in the European Economic Area (EEA), the UK, and Switzerland will also be able to use Dots, the company said."
+        },
+        {
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "quote": "We’re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI teknik ekibinden Samir Ahmed, Dots'un ChatGPT'nin ücretsiz kullanıcılarına ne zaman sunulacağı konusunda paylaşacak bir takvimi olmadığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "quote": "Samir Ahmed, a member of OpenAI’s technical staff, didn’t have a timeline to share about when Dots might be available for ChatGPT’s free users."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, Dots'un ne yaptığını takip etmeye yardımcı olacak bir aktivite takipçisi ve e-posta gönderebilmeniz için Dots'a özel e-posta adresleri gibi yeni ürün değişiklikleri duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "quote": "OpenAI also announced some product changes coming to Dots, including an activity tracker to help you follow what your Dot is doing and email addresses for Dots so you can send them emails."
+        }
+      ]
+    },
+    {
+      "claim": "Güncellenen ChatGPT mobil uygulamasında Ana Sayfa, Dots ve diğer özellikleri sabitleyebileceğiniz Keşfet sekmesinin bulunduğu bir sekme çubuğu yer alıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "quote": "The updated design for the ChatGPT mobile app has a tab bar with spots for a Home tab, a Dots tab, and an Explore tab where you can find other ChatGPT features, like Images or Health, that you can pin to the bar."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI sözcüsü Shaokyi Amdo, kasım ayında test edilmeye başlanan mobil uygulama yeniden tasarımının ücretsiz kullanıcılara ne zaman geleceğine dair somut bir takvime sahip olmadığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "quote": "The redesign, which OpenAI started testing in November, is coming first to Pro, Plus, and Business users; OpenAI doesn’t have a concrete timeline for when it will come to free users, spokesperson Shaokyi Amdo said."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "OpenAI, Dots yapay zeka ajanlarının bugün itibarıyla aylık 20 dolar tutarındaki ChatGPT Plus paketinde sunulacağını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "quote": "OpenAI’s Dots AI agents will be available on ChatGPT’s $20-per-month Plus tier beginning today, the company announced."
+        },
+        {
+          "url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
+          "quote": "The company has begun rolling out the tool to all ChatGPT users with an active Plus subscription, who can create their first Dot at no extra cost."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "quote": "OpenAI said on Wednesday that subscribers to ChatGPT Plus will be able to use its Dots agent"
+        },
+        {
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "quote": "We’re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, Dots'u ilk olarak eylül ayında aylık 100 dolardan başlayan ChatGPT Pro ile Business Premium ve Enterprise kullanıcıları için piyasaya sürdü.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "quote": "OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users."
+        }
+      ]
+    },
+    {
+      "claim": "Dots, Avrupa Ekonomik Alanı, İngiltere ve İsviçre'ye de geliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "quote": "Dots are also coming to the European Economic Area, the UK, and Switzerland"
+        },
+        {
+          "url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
+          "quote": "It's also making the agents available for the first time on eligible plans in the European Economic Area, Switzerland and the UK."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "quote": "Users in the European Economic Area (EEA), the UK, and Switzerland will also be able to use Dots, the company said."
+        },
+        {
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "quote": "We’re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI teknik ekibinden Samir Ahmed, Dots'un ChatGPT'nin ücretsiz kullanıcılarına ne zaman sunulacağı konusunda paylaşacak bir takvimi olmadığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "quote": "Samir Ahmed, a member of OpenAI’s technical staff, didn’t have a timeline to share about when Dots might be available for ChatGPT’s free users."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, Dots'un ne yaptığını takip etmeye yardımcı olacak bir aktivite takipçisi ve e-posta gönderebilmeniz için Dots'a özel e-posta adresleri gibi yeni ürün değişiklikleri duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "quote": "OpenAI also announced some product changes coming to Dots, including an activity tracker to help you follow what your Dot is doing and email addresses for Dots so you can send them emails."
+        }
+      ]
+    },
+    {
+      "claim": "Güncellenen ChatGPT mobil uygulamasında Ana Sayfa, Dots ve diğer özellikleri sabitleyebileceğiniz Keşfet sekmesinin bulunduğu bir sekme çubuğu yer alıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "quote": "The updated design for the ChatGPT mobile app has a tab bar with spots for a Home tab, a Dots tab, and an Explore tab where you can find other ChatGPT features, like Images or Health, that you can pin to the bar."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI sözcüsü Shaokyi Amdo, kasım ayında test edilmeye başlanan mobil uygulama yeniden tasarımının ücretsiz kullanıcılara ne zaman geleceğine dair somut bir takvime sahip olmadığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "quote": "The redesign, which OpenAI started testing in November, is coming first to Pro, Plus, and Business users; OpenAI doesn’t have a concrete timeline for when it will come to free users, spokesperson Shaokyi Amdo said."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "OpenAI, Dots yapay zeka ajanlarının bugün itibarıyla aylık 20 dolar tutarındaki ChatGPT Plus paketinde sunulacağını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "quote": "OpenAI’s Dots AI agents will be available on ChatGPT’s $20-per-month Plus tier beginning today, the company announced."
+        },
+        {
+          "url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
+          "quote": "The company has begun rolling out the tool to all ChatGPT users with an active Plus subscription, who can create their first Dot at no extra cost."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "quote": "OpenAI said on Wednesday that subscribers to ChatGPT Plus will be able to use its Dots agent"
+        },
+        {
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "quote": "We’re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, Dots'u ilk olarak eylül ayında aylık 100 dolardan başlayan ChatGPT Pro ile Business Premium ve Enterprise kullanıcıları için piyasaya sürdü.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "quote": "OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users."
+        }
+      ]
+    },
+    {
+      "claim": "Dots, Avrupa Ekonomik Alanı, İngiltere ve İsviçre'ye de geliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "quote": "Dots are also coming to the European Economic Area, the UK, and Switzerland"
+        },
+        {
+          "url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
+          "quote": "It's also making the agents available for the first time on eligible plans in the European Economic Area, Switzerland and the UK."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "quote": "Users in the European Economic Area (EEA), the UK, and Switzerland will also be able to use Dots, the company said."
+        },
+        {
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "quote": "We’re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI teknik ekibinden Samir Ahmed, Dots'un ChatGPT'nin ücretsiz kullanıcılarına ne zaman sunulacağı konusunda paylaşacak bir takvimi olmadığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "quote": "Samir Ahmed, a member of OpenAI’s technical staff, didn’t have a timeline to share about when Dots might be available for ChatGPT’s free users."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, Dots'un ne yaptığını takip etmeye yardımcı olacak bir aktivite takipçisi ve e-posta gönderebilmeniz için Dots'a özel e-posta adresleri gibi yeni ürün değişiklikleri duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "quote": "OpenAI also announced some product changes coming to Dots, including an activity tracker to help you follow what your Dot is doing and email addresses for Dots so you can send them emails."
+        }
+      ]
+    },
+    {
+      "claim": "Güncellenen ChatGPT mobil uygulamasında Ana Sayfa, Dots ve diğer özellikleri sabitleyebileceğiniz Keşfet sekmesinin bulunduğu bir sekme çubuğu yer alıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "quote": "The updated design for the ChatGPT mobile app has a tab bar with spots for a Home tab, a Dots tab, and an Explore tab where you can find other ChatGPT features, like Images or Health, that you can pin to the bar."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI sözcüsü Shaokyi Amdo, kasım ayında test edilmeye başlanan mobil uygulama yeniden tasarımının ücretsiz kullanıcılara ne zaman geleceğine dair somut bir takvime sahip olmadığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "quote": "The redesign, which OpenAI started testing in November, is coming first to Pro, Plus, and Business users; OpenAI doesn’t have a concrete timeline for when it will come to free users, spokesperson Shaokyi Amdo said."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign": 1943,
+    "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/": 2988,
+    "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/": 2190,
+    "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": 8369
+  }
+}
