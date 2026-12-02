@@ -1,0 +1,31 @@
+URL: https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference
+Erişim zamanı: 2026-12-02T09:16:47+03:00
+
+News Summary:
+- Joint engineering spans inference software, and rack-scale systems.
+- Initial deployment pairs NVIDIA GB300 NVL72 racks for prompt processing with Cerebras CS-3 systems for ultrafast token generation. NVIDIA Dynamo coordinates both stages.
+- The 2027 roadmap includes NVIDIA Vera Rubin NVL72 and Cerebras CS-4 and CS-5 systems. The companies are also exploring NVIDIA NVLink Fusion and the open NVIDIA MGX rack-scale architecture.
+- The solution will be available in Cerebras Cloud this year. Deployments in customers’ data centers have also begun.
+GTC Washington, D.C.—Cerebras Systems (NASDAQ: CBRS) and NVIDIA (NASDAQ: NVDA) today announced a multiyear strategic collaboration to bring NVIDIA accelerated computing and Dynamo inference software together with Cerebras’ ultrafast Wafer Scale Engine to accelerate agents with disaggregated inference.
+This solution delivers a heterogenous design that addresses the premium range of the inference market and creates new opportunities for developers.
+The initial solution pairs NVIDIA GB300 NVL72 systems for prompt processing with Cerebras CS-3 systems for token generation, coordinated by NVIDIA Dynamo. The disaggregated deployment separates prompt processing (prefill) from token generation (decode) to deliver ultrafast inference tokens at greater throughput per megawatt. This makes agents more responsive and productive so agents can respond sooner, complete multistep tasks faster and get more done in the same amount of time.
+“Every new generation of models changes the shape of inference. Reasoning models generate more tokens, and agents carry more context from one step to the next,” said Sean Lie, cofounder and chief technology officer of Cerebras. “Disaggregated solutions let us deliver faster inference at scale. The whole ecosystem benefits when developers can put both architectures to work in the same system.”
+“Agents are driving up demand for faster — and new — inference workloads,” said Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA. “Our collaboration with Cerebras brings together NVIDIA accelerated computing and Dynamo software with Cerebras systems. This provides long-context, extremely low-latency inference that expands the opportunity for agentic services.”
+Disaggregated Inference Reference Design
+The Cerebras reference design enables data center operators to deploy NVIDIA GPUs and Cerebras systems in a single interconnected cluster for disaggregated inference. The network architecture is defined to enable high-performance key-value (KV) transfers between NVIDIA GPUs and Cerebras systems. Operators can flexibly allocate NVIDIA GPUs between prompt processing for the combined solution and other workloads as demand changes.
+NVIDIA Dynamo, an open source inference framework, orchestrates workloads across the system, coordinating prompt processing and token generation through cache-aware routing, cache tiering and request scheduling.
+Cerebras KVPortal, hosted on NVIDIA GPUs, enables KV cache transfers between the systems using remote direct memory access over RoCE.
+Cerebras is currently implementing this reference design within the Cerebras Cloud, which is combining NVIDIA GB300 NVL72 racks with Cerebras CS-3s.
+Use Cases
+The collaboration enables differentiated inference services for customers with diverse computing requirements. Potential applications include:
+- Scientific discovery and drug development. Research agents can analyze experimental results, refine hypotheses and help researchers prioritize drug candidates.
+- Retail decision models and shopping services. Developers can build services that support retail decisions and help shoppers compare products and evaluate purchase options.
+- Financial research. Research agents can analyze new information and support analysts as they evaluate changing market conditions.
+- Software development. Coding agents can process project context, use development tools and validate changes across multistep tasks.
+Roadmap
+Cerebras’ 2027 roadmap extends its reference design to NVIDIA Vera Rubin NVL72 and Cerebras CS-4 and CS-5 systems.
+Cerebras is also exploring the NVIDIA NVLink Fusion™ platform and the open NVIDIA MGX™ rack-scale architecture to connect Cerebras WSE with NVIDIA infrastructure, enabling Cerebras to develop differentiated systems and services for its customers.
+NVLink Fusion extends NVIDIA’s open infrastructure platform to custom silicon through high-bandwidth, low-latency interconnects. Together with the standardized MGX rack-scale architecture and ecosystem, it enables silicon innovators to build on NVIDIA’s proven infrastructure, helping simplify deployment and accelerate time to market.
+The companies are also exploring additional approaches to disaggregated inference, including attention–FFN disaggregation.
+Availability
+The initial solution is expected to be available through Cerebras Cloud this year. Deployments in customers’ data centers have also begun.

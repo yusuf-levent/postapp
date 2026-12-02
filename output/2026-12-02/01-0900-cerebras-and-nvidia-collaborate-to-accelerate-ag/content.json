@@ -1,0 +1,73 @@
+{
+  "cover": {
+    "category_label": "YAPAY ZEKA VE DONANIM",
+    "title": "Cerebras ve NVIDIA Stratejik İş Birliği Başlattı",
+    "highlight_words": [
+      "Cerebras",
+      "NVIDIA"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "Wafer Scale Engine ve hızlandırılmış bilgi işlem bir araya geliyor.",
+    "source_tags": [
+      "NVIDIA NEWSROOM"
+    ]
+  },
+  "context": {
+    "heading": "İş Birliğinin Kapsamı",
+    "cards": [
+      {
+        "card_title": "Çok Yıllı Ortaklık",
+        "card_body": "Cerebras Systems ve NVIDIA, hızlandırılmış bilgi işlem ve Dynamo çıkarım yazılımını birleştiren çok yıllı bir iş birliği duyurdu."
+      },
+      {
+        "card_title": "Sistem Entegrasyonu",
+        "card_body": "Çözüm, NVIDIA hızlandırılmış bilgi işlem teknolojilerini Cerebras'ın Wafer Scale Engine mimarisiyle buluşturuyor."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "2027",
+    "stat_caption": "Yol Haritası Hedef Yılı",
+    "stat_quote": "The 2027 roadmap includes NVIDIA Vera Rubin NVL72 and Cerebras CS-4 and CS-5 systems."
+  },
+  "details": {
+    "heading": "Teknik Detaylar",
+    "cards": [
+      {
+        "card_title": "Başlangıç Çözümü",
+        "card_body": "İstem işleme için NVIDIA GB300 NVL72 rafları, token üretimi için Cerebras CS-3 sistemleriyle eşleştiriliyor."
+      },
+      {
+        "card_title": "Koordinasyon",
+        "card_body": "Her iki aşama da NVIDIA Dynamo yazılımı tarafından koordine ediliyor."
+      },
+      {
+        "card_title": "Gelecek Planı",
+        "card_body": "2027 yol haritası NVIDIA Vera Rubin NVL72 ile Cerebras CS-4 ve CS-5 sistemlerini kapsıyor."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Erişim ve Kurulum",
+    "cards": [
+      {
+        "card_title": "Cerebras Cloud",
+        "card_body": "Geliştirilen yeni çözümün bu yıl içerisinde Cerebras Cloud üzerinden kullanıma sunulması bekleniyor."
+      },
+      {
+        "card_title": "Veri Merkezi Kurulumları",
+        "card_body": "Müşterilerin veri merkezlerindeki donanım kurulumlarının başladığı resmi olarak belirtildi."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Bu donanım entegrasyonu yapay zeka çıkarım sürelerini sizce nasıl etkileyecek?",
+    "reminder_line": "Teknoloji dünyasındaki doğrulanmış gelişmeleri takip etmek için Tekno Pusula'yı izleyin."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}
