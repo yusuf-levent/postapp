@@ -1,0 +1,74 @@
+{
+  "cover": {
+    "category_label": "UZAY TEKNOLOJİLERİ",
+    "title": "Nvidia ve SpaceX Uzay Bilgisayarı Geliştiriyor",
+    "highlight_words": [
+      "Nvidia",
+      "SpaceX"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "Nvidia Kyber Galaxy adlı uzay konfigürasyonlu bilgisayar sistemi duyuruldu.",
+    "source_tags": [
+      "TECHCRUNCH",
+      "NVIDIA NEWSROOM"
+    ]
+  },
+  "context": {
+    "heading": "Uzay İçin Yeni Sistem",
+    "cards": [
+      {
+        "card_title": "Kyber Galaxy",
+        "card_body": "Nvidia, SpaceX ile birlikte tasarlanan yeni uzay konfigürasyonlu bilgisayar sistemi Kyber Galaxy'yi duyurdu."
+      },
+      {
+        "card_title": "Fırlatma Planı",
+        "card_body": "SpaceX CEO'su Elon Musk, ilk veri merkezlerinin gelecek yılın üçüncü çeyreğinde fırlatılmaya başlanmasını bekliyor."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "72 GPU",
+    "stat_caption": "Sistemde yer alan Vera Rubin GPU sayısı",
+    "stat_quote": "The new system includes 72 Vera Rubin GPUs and 36 Vera CPUs"
+  },
+  "details": {
+    "heading": "Sistem Detayları",
+    "cards": [
+      {
+        "card_title": "Donanım Bileşenleri",
+        "card_body": "Sistem 72 adet Vera Rubin GPU ve 36 adet Vera CPU içermektedir."
+      },
+      {
+        "card_title": "Çip Maliyeti",
+        "card_body": "Bilgisayardaki çiplerin maliyetinin toplamda yaklaşık 4 milyon dolar olacağı tahmin ediliyor."
+      },
+      {
+        "card_title": "Pazara Çıkış",
+        "card_body": "Nvidia, Kyber Galaxy sisteminin 2027 yılında müşterilerin kullanımına sunulmasını bekliyor."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Gelecek Planları",
+    "cards": [
+      {
+        "card_title": "FCC Lisansı",
+        "card_body": "FCC geçen hafta SpaceX'e takımyıldızının yarısını 2038 yılına kadar fırlatmasını gerektiren bir lisans verdi."
+      },
+      {
+        "card_title": "Yarı İletken Tesisi",
+        "card_body": "SpaceX, Tesla ve Intel iş birliğiyle kendi yarı iletken üretim tesisini kuracağını açıkladı."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Yörüngedeki veri merkezleri uzay araştırmalarının geleceğini sizce nasıl etkileyecek?",
+    "reminder_line": "Teknoloji dünyasındaki doğrulanmış gelişmeleri takip etmek için Tekno Pusula'yı takipte kalın."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}

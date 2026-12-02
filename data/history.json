@@ -12562,5 +12562,93 @@
     "topic": "chips",
     "primary_entity": "Cerebras",
     "event_key": "cerebras_nvidia_strategic_collaboration_inference"
+  },
+  {
+    "id": "2026-12-02-1200",
+    "date": "2026-12-02",
+    "slot": "12:00",
+    "type": "news",
+    "title_tr": "Nvidia ve SpaceX Uzay Bilgisayarı Geliştiriyor",
+    "original_title": "SpaceX is planning to launch $19 billion of chips into space every year",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year",
+    "entities": [
+      "SpaceX",
+      "Nvidia",
+      "Nvidia Kyber Galaxy",
+      "Jensen Huang",
+      "Vera Rubin Space-1"
+    ],
+    "event_type": "product_launch",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-02T12:13:49+03:00",
+    "verified_claims_count": 8,
+    "topic": "chips",
+    "primary_entity": "SpaceX",
+    "event_key": "spacex_nvidia_starmind_satellite_chips"
   }
 ]
