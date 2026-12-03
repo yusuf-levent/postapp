@@ -12908,5 +12908,97 @@
     "topic": "ai",
     "primary_entity": "Meta",
     "event_key": "meta_instagram_facebook_unlabeled_ai_ban"
+  },
+  {
+    "id": "2026-12-03-0900",
+    "date": "2026-12-03",
+    "slot": "09:00",
+    "type": "news",
+    "title_tr": "Nvidia CEO'su Jensen Huang Kongre'de İfade Verdi",
+    "original_title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes",
+    "entities": [
+      "Nvidia",
+      "NVIDIA",
+      "Jensen Huang",
+      "Alice Huang",
+      "Tim Teter",
+      "House Foreign Affairs Committee",
+      "House Select Committee on China",
+      "Senate Banking Committee",
+      "Megaspeed"
+    ],
+    "event_type": "congressional_hearing",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-03T09:14:58+03:00",
+    "verified_claims_count": 8,
+    "topic": "chips",
+    "primary_entity": "Nvidia",
+    "event_key": "nvidia_jensen_huang_congress_testimony_china"
   }
 ]
