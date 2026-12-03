@@ -56,7 +56,7 @@ from app.verify.crosscheck import (
 from app.verify.report import write_verification_report
 from app.verify.verifier import decide, validate_evidence, verify_claims_round
 from app.write.captions import generate_captions
-from app.write.slides import generate_edu_deck, generate_slides
+from app.write.slides import ContentValidationError, generate_edu_deck, generate_slides
 
 log = logging.getLogger("tekno-pusula")
 
@@ -147,6 +147,7 @@ def run(
     scored = shortlist(llm, scored, history, mode=ptype)
 
     selected: Candidate | None = None
+    deck_model = None
     verifications = []
     verified_claims = []
     source_texts: dict[str, str] = {}
@@ -202,7 +203,19 @@ def run(
             log.info("Doğrulama sonrası tekrar/çeşitlilik kontrolü: %s", reason)
             continue
 
+        candidate_deck = None
+        if ptype != "edu":
+            try:
+                candidate_deck = generate_slides(llm, result["usable"], result["source_names"])
+            except ContentValidationError as exc:
+                log.warning(
+                    "Aday slayt doğrulamasını geçemedi, sıradaki adaya geçiliyor (%s): %s",
+                    enriched.title[:60], exc,
+                )
+                continue
+
         selected = enriched
+        deck_model = candidate_deck
         verifications = result["verifications"]
         verified_claims = result["usable"]
         source_texts = result["source_texts"]
@@ -232,7 +245,16 @@ def run(
             if dup:
                 log.info("Doğrulama sonrası tekrar/çeşitlilik kontrolü: %s", reason)
                 continue
+            try:
+                candidate_deck = generate_slides(llm, result["usable"], result["source_names"])
+            except ContentValidationError as exc:
+                log.warning(
+                    "Tek kaynak aday slayt doğrulamasını geçemedi, sıradaki adaya geçiliyor (%s): %s",
+                    enriched.title[:60], exc,
+                )
+                continue
             selected = enriched
+            deck_model = candidate_deck
             verifications = result["verifications"]
             verified_claims = result["usable"]
             source_texts = result["source_texts"]
@@ -272,7 +294,8 @@ def run(
         deck_model = generate_edu_deck(llm, claims_text, source_names or ["Tekno Pusula"])
         deck = _edu_deck_to_dict(deck_model)
     else:
-        deck_model = generate_slides(llm, verified_claims, source_names)
+        if deck_model is None:
+            deck_model = generate_slides(llm, verified_claims, source_names)
         deck = _slide_deck_to_dict(deck_model, source_names)
 
     # content.json

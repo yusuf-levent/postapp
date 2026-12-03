@@ -13,6 +13,56 @@ log = logging.getLogger("tekno-pusula.slides")
 MAX_TITLE = 60
 MAX_BODY = 280
 
+# Doğrulanmış iddia/alıntılarda yazıyla geçen sayıların rakam karşılıkları.
+# Günlük dilde sayı dışında sık geçen kelimeler ('bir', 'on', 'altı', 'yüz', 'one') kasıtlı hariçtir.
+_WORD_NUMBERS: dict[str, str] = {
+    "iki": "2",
+    "üç": "3",
+    "uc": "3",
+    "dört": "4",
+    "dort": "4",
+    "beş": "5",
+    "bes": "5",
+    "yedi": "7",
+    "sekiz": "8",
+    "dokuz": "9",
+    "yirmi": "20",
+    "otuz": "30",
+    "kırk": "40",
+    "kirk": "40",
+    "elli": "50",
+    "altmış": "60",
+    "altmis": "60",
+    "yetmiş": "70",
+    "yetmis": "70",
+    "seksen": "80",
+    "doksan": "90",
+    "two": "2",
+    "twice": "2",
+    "three": "3",
+    "triple": "3",
+    "four": "4",
+    "five": "5",
+    "six": "6",
+    "seven": "7",
+    "eight": "8",
+    "nine": "9",
+    "ten": "10",
+    "eleven": "11",
+    "twelve": "12",
+    "fifteen": "15",
+    "twenty": "20",
+    "thirty": "30",
+    "forty": "40",
+    "fifty": "50",
+    "sixty": "60",
+    "seventy": "70",
+    "eighty": "80",
+    "ninety": "90",
+    "hundred": "100",
+    "thousand": "1000",
+}
+
 
 class ContentValidationError(ValueError):
     """Üretilen metin doğrulanmış iddiaları aşıyor."""
@@ -49,12 +99,15 @@ def generate_slides(
         deck = _shorten(llm, deck, violations)
 
     # Doğrulanmış iddia dışı bilgi kontrolü
-    if not _content_only_uses_verified(deck, verifications):
+    unverified = _find_unverified_numbers(deck, verifications)
+    if unverified:
         log.warning("Doğrulanmamış bilgi tespit edildi — metin yeniden üretiliyor")
         prompt2 = (
             prompt
-            + "\n\nÖNEMLİ: Önceki taslakta doğrulanmış iddialarda olmayan bilgiler vardı. "
-            "Yalnızca aşağıdaki iddialardaki bilgileri kullan, hiçbir rakam/isim/tarih ekleme:\n"
+            + "\n\nÖNEMLİ: Önceki taslakta doğrulanmış iddialarda olmayan şu sayısal ifadeler vardı: "
+            + ", ".join(unverified)
+            + ". Bu sayıları KULLANMA; yalnızca aşağıdaki doğrulanmış iddialar ve kanıtlardaki bilgileri kullan, "
+            "hiçbir rakam/isim/tarih ekleme:\n"
             + claims_text
         )
         deck = llm.generate_structured(
@@ -132,20 +185,68 @@ def _shorten(llm: GeminiClient, deck: SlideDeck, violations: list[str]) -> Slide
         return deck
 
 
+def _number_variants(num_str: str) -> set[str]:
+    """Bir sayısal ifadenin eşdeğer noktalama biçimlerini döndürür (0.39 ↔ 0,39, 2,000 ↔ 2.000 ↔ 2000)."""
+    clean = num_str.lower().strip().strip("%").rstrip(".,")
+    if not clean:
+        return set()
+    variants = {clean}
+    if re.fullmatch(r"\d{1,3}(?:[.,]\d{3})+", clean):
+        variants.add(clean.replace(".", "").replace(",", ""))
+        variants.add(clean.replace(",", "."))
+        variants.add(clean.replace(".", ","))
+    elif "." in clean and "," in clean:
+        last_sep = "." if clean.rfind(".") > clean.rfind(",") else ","
+        other_sep = "," if last_sep == "." else "."
+        compact = clean.replace(other_sep, "")
+        variants.add(compact)
+        variants.add(compact.replace(last_sep, other_sep))
+    elif "." in clean or "," in clean:
+        variants.add(clean.replace(".", ","))
+        variants.add(clean.replace(",", "."))
+    elif clean.isdigit() and len(clean) >= 4:
+        grouped = f"{int(clean):,}"
+        variants.add(grouped)
+        variants.add(grouped.replace(",", "."))
+    return variants
+
+
+def _find_unverified_numbers(
+    deck: SlideDeck, verifications: list[ClaimVerification]
+) -> list[str]:
+    """Doğrulanmış iddia ve kanıt alıntılarında geçmeyen sayısal ifadeleri döndürür."""
+    parts: list[str] = []
+    for v in verifications:
+        if v.verdict != "supported":
+            continue
+        parts.append(v.claim)
+        for ev in v.evidence:
+            if ev.quote:
+                parts.append(ev.quote)
+    verified_text = " ".join(parts).lower().replace("\u0307", "")
+
+    verified_numbers: set[str] = set()
+    for raw_num in re.findall(r"%?\d[\d.,]*%?", verified_text):
+        verified_numbers.update(_number_variants(raw_num))
+    for word in re.findall(r"[a-zçğıöşü]+", verified_text):
+        if mapped := _WORD_NUMBERS.get(word):
+            verified_numbers.add(mapped)
+
+    unverified: list[str] = []
+    for text in deck.all_text():
+        for num in re.findall(r"%?\d[\d.,]*%?", text):
+            variants = _number_variants(num)
+            if not variants:
+                continue
+            if not (variants & verified_numbers):
+                log.warning("Doğrulanmamış rakam: %r (metin: %r)", num, text[:60])
+                if num not in unverified:
+                    unverified.append(num)
+    return unverified
+
+
 def _content_only_uses_verified(
     deck: SlideDeck, verifications: list[ClaimVerification]
 ) -> bool:
-    """Metinde doğrulanmış iddialarda olmayan sayı/isim var mı? (kodla kontrol)"""
-    verified_text = " ".join(v.claim.lower() for v in verifications)
-    verified_tokens = set(re.findall(r"[a-zçğıöşü0-9%.,]+", verified_text))
-
-    for text in deck.all_text():
-        # Metindeki sayısal değerler doğrulanmış iddialarda geçmeli
-        for num in re.findall(r"%?\d[\d.,]*", text):
-            token = num.lower().rstrip(".,")
-            if token and token not in verified_tokens:
-                # Rakam doğrulanmış metnin içinde geçiyor mu?
-                if token not in verified_text:
-                    log.warning("Doğrulanmamış rakam: %r (metin: %r)", num, text[:60])
-                    return False
-    return True
+    """Metinde doğrulanmış iddialarda olmayan sayı var mı? (kodla kontrol)"""
+    return not _find_unverified_numbers(deck, verifications)

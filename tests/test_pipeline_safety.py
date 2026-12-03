@@ -107,3 +107,47 @@ def test_quality_repair_and_durable_history_before_publication(tmp_path, monkeyp
     else:
         assert len(saved) == 2
         assert all(s["state"] == "published" for s in saved[1]["status_per_platform"])
+
+
+def test_content_validation_error_falls_back_to_next_candidate(tmp_path, monkeypatch):
+    from types import SimpleNamespace
+    from app.models import Caption, Captions, ClaimVerification, Evidence, SlideDeck
+    from app.render.sample import sample_deck
+    from app.write.slides import ContentValidationError
+
+    post = tmp_path / "post"
+    post.mkdir()
+    monkeypatch.setattr(main, "OUTPUT_DIR", tmp_path)
+    monkeypatch.setattr(main, "_repo_root", lambda: tmp_path)
+    monkeypatch.setattr(main, "GeminiClient", lambda: SimpleNamespace(_model="test", call_count=0, model_usage={}))
+    monkeypatch.setattr(main.history_store, "slot_already_done", lambda *args: False)
+    monkeypatch.setattr(main.history_store, "load_history", lambda: [])
+    monkeypatch.setattr(main.history_store, "entries_for_day", lambda *args: [])
+
+    c1 = Candidate(title="First candidate with bad slides", url="https://a.com/1", published=datetime.now(timezone.utc))
+    c2 = Candidate(title="Second candidate with good slides", url="https://b.com/2", published=datetime.now(timezone.utc))
+    monkeypatch.setattr(main, "collect_all", lambda **kwargs: [c1, c2])
+    monkeypatch.setattr(main, "shortlist", lambda llm, candidates, history, **kwargs: candidates)
+    monkeypatch.setattr(main, "enrich_candidate", lambda c: c)
+    fact = ClaimVerification(claim="Kaynaklı olgu", verdict="supported", evidence=[Evidence(url="https://a.com", quote="source fact")])
+    monkeypatch.setattr(main, "_verify_candidate", lambda *args, **kwargs: {
+        "verifications": [fact], "usable": [fact], "source_texts": {}, "source_names": ["A"], "cross_urls": []
+    })
+
+    deck = SlideDeck.model_validate(sample_deck())
+    generate = Mock(side_effect=[ContentValidationError("unverified number"), deck])
+    monkeypatch.setattr(main, "generate_slides", generate)
+    monkeypatch.setattr(main, "_make_post_dir", lambda *args: post)
+    monkeypatch.setattr(main, "collect_images", lambda *args: [])
+    monkeypatch.setattr(main, "collect_video", lambda *args: None)
+    monkeypatch.setattr(main, "save_logo", lambda *args: False)
+    monkeypatch.setattr(main, "ensure_fonts", lambda: tmp_path)
+    monkeypatch.setattr(main, "_render_with_backgrounds", lambda *args: {"slides": [], "slides_9x16": []})
+    captions = Captions(**{p: Caption(text="Kaynaklı açıklama") for p in ("instagram", "tiktok", "x", "threads", "linkedin", "facebook")})
+    monkeypatch.setattr(main, "generate_captions", lambda *args: captions)
+    monkeypatch.setattr(main, "run_qa", lambda *args, **kwargs: (True, []))
+
+    assert main.run(slot="09:00", force_type="news", dry_run=True) == 0
+    assert generate.call_count == 2
+    assert (post / "content.json").exists()
+
