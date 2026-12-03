@@ -1,0 +1,69 @@
+{
+  "cover": {
+    "category_label": "SİBER GÜVENLİK",
+    "title": "Teknoloji Devlerinden Ortak Kriptografi Açıklaması",
+    "highlight_words": [
+      "Kriptografi"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "Amazon, Apple ve Google dahil dev şirketler şifreleme standartları için bir araya geldi.",
+    "source_tags": [
+      "WIRED",
+      "ENGADGET"
+    ]
+  },
+  "context": {
+    "heading": "Ortak Açıklama ve Gelişmeler",
+    "cards": [
+      {
+        "card_title": "Çarşamba Gecesi Bildirisi",
+        "card_body": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI ve Oracle ortak bir açıklama yayınladı."
+      },
+      {
+        "card_title": "SpaceX'in Katılımı",
+        "card_body": "SpaceX daha sonra adını ekledi ve Elon Musk toplantılar arasında bunu kaçırdığını söyledi."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "2029",
+    "stat_caption": "Cloudflare hedefini öne çekerek önümüzcü yılın sonuna kadar tamamen post-quantum olmayı planlıyor.",
+    "stat_quote": "Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum standards."
+  },
+  "details": {
+    "heading": "Algoritma ve Güvenlik Uyarıları",
+    "cards": [
+      {
+        "card_title": "Anthropic'in Keşfi",
+        "card_body": "Anthropic, verileri koruyan bazı kriptografik yöntemleri zayıflatabilecek bir algoritma keşfettiğini açıkladı."
+      },
+      {
+        "card_title": "Kurumların Görüşleri",
+        "card_body": "NSA tehdidin önemli olduğunu belirtirken, üç ABD ajansı acil ve yaygın bir tehdit oluşturmadığını değerlendirdi."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Sektörel Tepkiler",
+    "cards": [
+      {
+        "card_title": "Post-Kuantum Standartları",
+        "card_body": "Teknoloji şirketleri ABD hükümetinin PQC standartlarına geçiş rehberliğini güçlü bir şekilde destekliyor."
+      },
+      {
+        "card_title": "Uzman Tartışmaları",
+        "card_body": "Birleşik Krallık Ulusal Siber Güvenlik Merkezi eski başkanı Ciaran Martin, açıklamaların tarzını eleştirdi."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Şifreli sistemlerin post-kuantum standartlarına taşınması sizce ne kadar hızlı gerçekleşecek?",
+    "reminder_line": "Teknoloji dünyasındaki güvenli geçiş süreçlerini takip etmek için Tekno Pusula'yı takip edin."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Anthropic</title><path d=\"M17.3041 3.541h-3.6718l6.696 16.918H24Zm-10.6082 0L0 20.459h3.7442l1.3693-3.5527h7.0052l1.3693 3.5528h3.7442L10.5363 3.5409Zm-.3712 10.2232 2.2914-5.9456 2.2914 5.9456Z\"/></svg>"
+}

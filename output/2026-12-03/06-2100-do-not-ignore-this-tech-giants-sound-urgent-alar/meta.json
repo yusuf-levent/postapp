@@ -1,0 +1,41 @@
+{
+  "pipeline_version": 2,
+  "slot": "21:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 194.4,
+  "candidates_tried": 1,
+  "gemini_calls": 18,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 12
+  },
+  "canonical_url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+  "entities": [
+    "Anthropic",
+    "Amazon",
+    "Apple",
+    "Cloudflare",
+    "Google",
+    "Microsoft",
+    "OpenAI",
+    "Oracle",
+    "SpaceX",
+    "Matthew Prince",
+    "Musk"
+  ],
+  "event_type": "security_warning",
+  "topic": "security",
+  "primary_entity": "Anthropic",
+  "event_key": "do-not-ignore-this-tech-giants-sound-urg",
+  "editorial": {
+    "index": 5,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 9,
+    "topic": "security",
+    "primary_entity": "Anthropic",
+    "event_key": "",
+    "reason": "Teknoloji devleri, yapay zeka tehditleri nedeniyle post-kuantum şifrelemeye acil geçiş çağrısı yapıyor."
+  },
+  "generated_at": "2026-12-03T21:06:57+03:00"
+}

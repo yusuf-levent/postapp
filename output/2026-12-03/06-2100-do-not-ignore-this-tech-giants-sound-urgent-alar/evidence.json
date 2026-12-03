@@ -1,0 +1,311 @@
+{
+  "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
+  "canonical_url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+  "source_names": [
+    "Wired",
+    "Engadget",
+    "MIT Technology Review"
+  ],
+  "checked_at": "2026-12-03T21:05:00+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI ve Oracle çarşamba gecesi ortak bir açıklama yayınladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+          "quote": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued their joint statement Wednesday night supporting US government advice that organizations should transition to post-quantum cryptography."
+        },
+        {
+          "url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
+          "quote": "Large tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle concurred, saying in an announcement that they \"strongly support\" the US government's guidance about moving to PQC standards."
+        },
+        {
+          "url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
+          "quote": "Large tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle concurred, saying in an announcement that they “strongly support” the US government's guidance about moving to PQC standards."
+        }
+      ]
+    },
+    {
+      "claim": "SpaceX daha sonra açıklamaya adını ekledi ve Musk toplantılar arasında bunu kaçırdığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+          "quote": "SpaceX later added its name to the statement, with Musk saying he’d missed it between meetings."
+        }
+      ]
+    },
+    {
+      "claim": "Cloudflare CEO'su Matthew Prince, şifreli sistemlerin post-kuantum standartlarına taşınmasının acil olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+          "quote": "“Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.”\n—Matthew Prince, Cloudflare CEO"
+        },
+        {
+          "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+          "quote": "—Matthew Prince, Cloudflare CEO, warns on X that organisations must urgently upgrade to post-quantum encryption after technology companies received a classified briefing about a potential new threat to online security."
+        }
+      ]
+    },
+    {
+      "claim": "Cloudflare, önceki hedefi olan 2029 yılını öne çekerek önümüzcü yılın sonuna kadar tamamen post-quantum olmayı planladığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+          "quote": "In a blog post, Cloudflare said it planned to be “fully post-quantum” by the end of next year, moving up its previous target of 2029."
+        }
+      ]
+    },
+    {
+      "claim": "Birleşik Krallık Ulusal Siber Güvenlik Merkezi'nin eski icra kurulu başkanı Ciaran Martin, Prince'in paylaşımının son derece faydasız olduğunu söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+          "quote": "Ciaran Martin, former chief executive of the UK National Cyber Security Centre, told the BBC that Prince’s post was “wildly unhelpful,”"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic pazartesi günü, kuantum bilgisayarların teorik saldırısından verileri korumak için önerilen bazı kriptografik yöntemleri zayıflatabilecek bir algoritma keşfettiğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+          "quote": "On Monday, the company somewhat underwhelmingly said it had discovered an algorithm which could potentially undermine some of the cryptographic methods touted to protect data from a theoretical attack by quantum computers."
+        }
+      ]
+    },
+    {
+      "claim": "Üç ABD siber güvenlik ajansı çarşamba günü yaptığı ortak açıklamada, yapay zeka şirketlerinin açıklamalarının acil ve yaygın bir tehdit oluşturmadığını değerlendirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+          "quote": "In a joint statement on Wednesday, three US cybersecurity agencies assessed that while AI agencies “have disclosed discoveries that impact the security of some cryptography currently in use,” they “do not present an immediate and widespread threat.”"
+        },
+        {
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+          "quote": "In a joint statement on Wednesday, three US cybersecurity agencies assessed that while AI companies “have disclosed discoveries that impact the security of some cryptography currently in use,” they “do not present an immediate and widespread threat.”"
+        }
+      ]
+    },
+    {
+      "claim": "Ulusal Güvenlik Ajansı salı günü yaptığı ayrı bir uyarıda, yapay zeka şirketlerinin açıklamalarının hassas bilgileri koruyan kriptografik sistemler için önemli bir tehdit oluşturduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+          "quote": "Still, the National Security Agency separately warned on Tuesday that the AI companies’ disclosures present “a significant threat to cryptographic systems protecting sensitive information,”"
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI ve Oracle çarşamba gecesi ortak bir açıklama yayınladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+          "quote": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued their joint statement Wednesday night supporting US government advice that organizations should transition to post-quantum cryptography."
+        },
+        {
+          "url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
+          "quote": "Large tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle concurred, saying in an announcement that they \"strongly support\" the US government's guidance about moving to PQC standards."
+        },
+        {
+          "url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
+          "quote": "Large tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle concurred, saying in an announcement that they “strongly support” the US government's guidance about moving to PQC standards."
+        }
+      ]
+    },
+    {
+      "claim": "SpaceX daha sonra açıklamaya adını ekledi ve Musk toplantılar arasında bunu kaçırdığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+          "quote": "SpaceX later added its name to the statement, with Musk saying he’d missed it between meetings."
+        }
+      ]
+    },
+    {
+      "claim": "Cloudflare CEO'su Matthew Prince, şifreli sistemlerin post-kuantum standartlarına taşınmasının acil olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+          "quote": "“Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.”\n—Matthew Prince, Cloudflare CEO"
+        },
+        {
+          "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+          "quote": "—Matthew Prince, Cloudflare CEO, warns on X that organisations must urgently upgrade to post-quantum encryption after technology companies received a classified briefing about a potential new threat to online security."
+        }
+      ]
+    },
+    {
+      "claim": "Cloudflare, önceki hedefi olan 2029 yılını öne çekerek önümüzcü yılın sonuna kadar tamamen post-quantum olmayı planladığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+          "quote": "In a blog post, Cloudflare said it planned to be “fully post-quantum” by the end of next year, moving up its previous target of 2029."
+        }
+      ]
+    },
+    {
+      "claim": "Birleşik Krallık Ulusal Siber Güvenlik Merkezi'nin eski icra kurulu başkanı Ciaran Martin, Prince'in paylaşımının son derece faydasız olduğunu söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+          "quote": "Ciaran Martin, former chief executive of the UK National Cyber Security Centre, told the BBC that Prince’s post was “wildly unhelpful,”"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic pazartesi günü, kuantum bilgisayarların teorik saldırısından verileri korumak için önerilen bazı kriptografik yöntemleri zayıflatabilecek bir algoritma keşfettiğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+          "quote": "On Monday, the company somewhat underwhelmingly said it had discovered an algorithm which could potentially undermine some of the cryptographic methods touted to protect data from a theoretical attack by quantum computers."
+        }
+      ]
+    },
+    {
+      "claim": "Üç ABD siber güvenlik ajansı çarşamba günü yaptığı ortak açıklamada, yapay zeka şirketlerinin açıklamalarının acil ve yaygın bir tehdit oluşturmadığını değerlendirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+          "quote": "In a joint statement on Wednesday, three US cybersecurity agencies assessed that while AI agencies “have disclosed discoveries that impact the security of some cryptography currently in use,” they “do not present an immediate and widespread threat.”"
+        },
+        {
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+          "quote": "In a joint statement on Wednesday, three US cybersecurity agencies assessed that while AI companies “have disclosed discoveries that impact the security of some cryptography currently in use,” they “do not present an immediate and widespread threat.”"
+        }
+      ]
+    },
+    {
+      "claim": "Ulusal Güvenlik Ajansı salı günü yaptığı ayrı bir uyarıda, yapay zeka şirketlerinin açıklamalarının hassas bilgileri koruyan kriptografik sistemler için önemli bir tehdit oluşturduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+          "quote": "Still, the National Security Agency separately warned on Tuesday that the AI companies’ disclosures present “a significant threat to cryptographic systems protecting sensitive information,”"
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI ve Oracle çarşamba gecesi ortak bir açıklama yayınladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+          "quote": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued their joint statement Wednesday night supporting US government advice that organizations should transition to post-quantum cryptography."
+        },
+        {
+          "url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
+          "quote": "Large tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle concurred, saying in an announcement that they \"strongly support\" the US government's guidance about moving to PQC standards."
+        },
+        {
+          "url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
+          "quote": "Large tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle concurred, saying in an announcement that they “strongly support” the US government's guidance about moving to PQC standards."
+        }
+      ]
+    },
+    {
+      "claim": "SpaceX daha sonra açıklamaya adını ekledi ve Musk toplantılar arasında bunu kaçırdığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+          "quote": "SpaceX later added its name to the statement, with Musk saying he’d missed it between meetings."
+        }
+      ]
+    },
+    {
+      "claim": "Cloudflare CEO'su Matthew Prince, şifreli sistemlerin post-kuantum standartlarına taşınmasının acil olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+          "quote": "“Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.”\n—Matthew Prince, Cloudflare CEO"
+        },
+        {
+          "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+          "quote": "—Matthew Prince, Cloudflare CEO, warns on X that organisations must urgently upgrade to post-quantum encryption after technology companies received a classified briefing about a potential new threat to online security."
+        }
+      ]
+    },
+    {
+      "claim": "Cloudflare, önceki hedefi olan 2029 yılını öne çekerek önümüzcü yılın sonuna kadar tamamen post-quantum olmayı planladığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+          "quote": "In a blog post, Cloudflare said it planned to be “fully post-quantum” by the end of next year, moving up its previous target of 2029."
+        }
+      ]
+    },
+    {
+      "claim": "Birleşik Krallık Ulusal Siber Güvenlik Merkezi'nin eski icra kurulu başkanı Ciaran Martin, Prince'in paylaşımının son derece faydasız olduğunu söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+          "quote": "Ciaran Martin, former chief executive of the UK National Cyber Security Centre, told the BBC that Prince’s post was “wildly unhelpful,”"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic pazartesi günü, kuantum bilgisayarların teorik saldırısından verileri korumak için önerilen bazı kriptografik yöntemleri zayıflatabilecek bir algoritma keşfettiğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+          "quote": "On Monday, the company somewhat underwhelmingly said it had discovered an algorithm which could potentially undermine some of the cryptographic methods touted to protect data from a theoretical attack by quantum computers."
+        }
+      ]
+    },
+    {
+      "claim": "Üç ABD siber güvenlik ajansı çarşamba günü yaptığı ortak açıklamada, yapay zeka şirketlerinin açıklamalarının acil ve yaygın bir tehdit oluşturmadığını değerlendirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+          "quote": "In a joint statement on Wednesday, three US cybersecurity agencies assessed that while AI agencies “have disclosed discoveries that impact the security of some cryptography currently in use,” they “do not present an immediate and widespread threat.”"
+        },
+        {
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+          "quote": "In a joint statement on Wednesday, three US cybersecurity agencies assessed that while AI companies “have disclosed discoveries that impact the security of some cryptography currently in use,” they “do not present an immediate and widespread threat.”"
+        }
+      ]
+    },
+    {
+      "claim": "Ulusal Güvenlik Ajansı salı günü yaptığı ayrı bir uyarıda, yapay zeka şirketlerinin açıklamalarının hassas bilgileri koruyan kriptografik sistemler için önemli bir tehdit oluşturduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+          "quote": "Still, the National Security Agency separately warned on Tuesday that the AI companies’ disclosures present “a significant threat to cryptographic systems protecting sensitive information,”"
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/": 4009,
+    "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/": 2451,
+    "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/": 5950
+  }
+}
