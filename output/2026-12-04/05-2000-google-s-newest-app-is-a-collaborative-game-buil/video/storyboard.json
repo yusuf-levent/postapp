@@ -1,0 +1,44 @@
+{
+  "duration": 10.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Google Labs, Pillowfort ile oyun üretimini erişilebilir kılıyor",
+      "body": "2D ve 3D oyunlar tasarlamak için yeni web tabanlı tuval aracı yayında."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Geleneksel zorluklar",
+      "body": "Oyun geliştirmek genellikle derin kodlama bilgisi ve karmaşık motorlar gerektirir. Bu durum, yaratıcı fikirlerin hayata geçmesini zorlaştırabilir."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Bölgesel erişim",
+      "body": "Araç şu an için ABD, Hindistan, Japonya, Meksika, Nijerya, Pakistan ve Filipinler'de kullanıma sunuldu."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Playground entegrasyonu",
+      "body": "Google Labs, Ekim ayında komut tabanlı oyun yaratımı için Playground projesini başlatmıştı. Kullanıcılar yakında oyunlarını doğrudan Playground üzerinden yayınlayabilecek."
+    }
+  ],
+  "bounds": [
+    0.0,
+    2.5,
+    5.0,
+    7.5,
+    10.0
+  ],
+  "probe": {
+    "duration": 10.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 3489688
+  },
+  "music": true,
+  "orig_audio": false
+}

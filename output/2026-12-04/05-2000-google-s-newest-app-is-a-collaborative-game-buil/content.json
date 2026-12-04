@@ -1,0 +1,121 @@
+{
+  "cover": {
+    "category_label": "Yapay Zeka ve Oyun",
+    "title": "Google Labs, Pillowfort ile oyun üretimini erişilebilir kılıyor",
+    "highlight_words": [
+      "Pillowfort",
+      "Google Labs",
+      "Oyun"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "2D ve 3D oyunlar tasarlamak için yeni web tabanlı tuval aracı yayında.",
+    "source_tags": [
+      "TechCrunch",
+      "Google Blog"
+    ]
+  },
+  "problem": {
+    "heading": "Oyun geliştirmek karmaşık bir süreç mi?",
+    "cards": [
+      {
+        "card_title": "Geleneksel zorluklar",
+        "card_body": "Oyun geliştirmek genellikle derin kodlama bilgisi ve karmaşık motorlar gerektirir. Bu durum, yaratıcı fikirlerin hayata geçmesini zorlaştırabilir."
+      },
+      {
+        "card_title": "Pillowfort'un yaklaşımı",
+        "card_body": "Google Labs, bu süreci basitleştirmek için ustwo studios ve pl.ai ile iş birliği yaparak web tabanlı bir tuval aracı olan Pillowfort'u geliştirdi."
+      }
+    ],
+    "code_block": ""
+  },
+  "steps": [
+    {
+      "heading": "Pillowfort nedir ve ne sunar?",
+      "cards": [
+        {
+          "card_title": "Deneysel tuval",
+          "card_body": "Pillowfort, 2D ve 3D oyunlar oluşturmaya odaklanan, tarayıcı üzerinden çalışan deneysel bir platformdur."
+        },
+        {
+          "card_title": "Gemini desteği",
+          "card_body": "Platform, oyun oluşturma süreçlerinde Gemini 4 model ailesinden güç alarak kullanıcılara destek sunuyor."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "Kimler erişebilir?",
+      "cards": [
+        {
+          "card_title": "Bölgesel erişim",
+          "card_body": "Araç şu an için ABD, Hindistan, Japonya, Meksika, Nijerya, Pakistan ve Filipinler'de kullanıma sunuldu."
+        },
+        {
+          "card_title": "Kullanıcı şartı",
+          "card_body": "Pillowfort'u kullanabilmek için 18 yaş ve üzeri olma şartı aranıyor."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "Gelecek planları",
+      "cards": [
+        {
+          "card_title": "Playground entegrasyonu",
+          "card_body": "Google Labs, Ekim ayında komut tabanlı oyun yaratımı için Playground projesini başlatmıştı. Kullanıcılar yakında oyunlarını doğrudan Playground üzerinden yayınlayabilecek."
+        }
+      ],
+      "code_block": ""
+    }
+  ],
+  "cta": {
+    "question": "Sizce yapay zeka destekli oyun araçları, oyun geliştirme sürecini nasıl değiştirecek?",
+    "reminder_line": "Teknoloji dünyasındaki güncel gelişmeleri takip etmek için bizi izlemeye devam edin."
+  },
+  "context": {
+    "heading": "Oyun geliştirmek karmaşık bir süreç mi?",
+    "cards": [
+      {
+        "card_title": "Geleneksel zorluklar",
+        "card_body": "Oyun geliştirmek genellikle derin kodlama bilgisi ve karmaşık motorlar gerektirir. Bu durum, yaratıcı fikirlerin hayata geçmesini zorlaştırabilir."
+      },
+      {
+        "card_title": "Pillowfort'un yaklaşımı",
+        "card_body": "Google Labs, bu süreci basitleştirmek için ustwo studios ve pl.ai ile iş birliği yaparak web tabanlı bir tuval aracı olan Pillowfort'u geliştirdi."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "💡",
+    "stat_caption": "Pillowfort nedir ve ne sunar?",
+    "stat_quote": ""
+  },
+  "details": {
+    "heading": "Kimler erişebilir?",
+    "cards": [
+      {
+        "card_title": "Bölgesel erişim",
+        "card_body": "Araç şu an için ABD, Hindistan, Japonya, Meksika, Nijerya, Pakistan ve Filipinler'de kullanıma sunuldu."
+      },
+      {
+        "card_title": "Kullanıcı şartı",
+        "card_body": "Pillowfort'u kullanabilmek için 18 yaş ve üzeri olma şartı aranıyor."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Gelecek planları",
+    "cards": [
+      {
+        "card_title": "Playground entegrasyonu",
+        "card_body": "Google Labs, Ekim ayında komut tabanlı oyun yaratımı için Playground projesini başlatmıştı. Kullanıcılar yakında oyunlarını doğrudan Playground üzerinden yayınlayabilecek."
+      }
+    ]
+  },
+  "tag_label_2": "NEDEN ÖNEMLİ?",
+  "tag_label_3": "İPUCU",
+  "tag_label_4": "ADIM ADIM",
+  "tag_label_5": "PRATİK",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Google</title><path d=\"M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z\"/></svg>"
+}

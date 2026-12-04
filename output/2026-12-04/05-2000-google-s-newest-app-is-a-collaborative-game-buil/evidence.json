@@ -1,0 +1,297 @@
+{
+  "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+  "canonical_url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+  "source_names": [
+    "TechCrunch",
+    "Google Blog"
+  ],
+  "checked_at": "2026-12-04T20:04:31+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Google Labs, Pillowfort adında 2D ve 3D oyunlar oluşturmaya odaklanan deneysel bir web tabanlı tuval aracı yayınladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "quote": "Now, its latest experiment is focused on creating 2D and 3D games. The experimental app, called Pillowfort, was created alongside ustwo studios, pl.ai, and several other indie developers, the company said. The web-based canvas tool offers several ways to create games"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "quote": "Today we're introducing Pillowfort, a new experimental game creation canvas from Google Labs for crafting, tinkering with, remixing, and sharing 2D and 3D games."
+        }
+      ]
+    },
+    {
+      "claim": "Pillowfort, ustwo studios, pl.ai ve çeşitli bağımsız geliştiricilerle birlikte oluşturuldu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "quote": "The experimental app, called Pillowfort, was created alongside ustwo studios, pl.ai, and several other indie developers, the company said."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "quote": "Studios like ustwo studios and plai, along with a community of independent game makers and early testers, have been building original games in Pillowfort and documenting what works."
+        }
+      ]
+    },
+    {
+      "claim": "Pillowfort aracı, oyun oluşturmak için Gemini 4 model ailesini sunuyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "quote": "The web-based canvas tool offers several ways to create games using the Gemini 4 model family."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "quote": "Built with the Gemini 4 model family, Pillowfort is designed for hands-on co-creation with AI."
+        }
+      ]
+    },
+    {
+      "claim": "Google Labs, Ekim ayında komut tabanlı oyun yaratımına odaklanan Playground adlı bir proje yayınladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "quote": "It released a project called Playground in October, which was focused on prompt-based game creation."
+        }
+      ]
+    },
+    {
+      "claim": "Pillowfort, ABD, Hindistan, Japonya, Meksika, Nijerya, Pakistan ve Filipinler'deki 18 yaş ve üzeri kullanıcılara bugün itibarıyla sunuluyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "quote": "Pillowfort is available to users aged 18 or older starting today in the U.S., India, Japan, Mexico, Nigeria, Pakistan, and the Philippines"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "quote": "Starting today, Pillowfort is rolling out first in the US, India, Japan, Mexico, Nigeria, Pakistan, and the Philippines for users 18 and older"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "quote": "Pillowfort is available to users aged 18 or older starting today in the U.S., India, Japan, Mexico, Nigeria, Pakistan, and the Philippines, with a waitlist for users in other countries."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "quote": "Starting today, Pillowfort is rolling out first in the US, India, Japan, Mexico, Nigeria, Pakistan, and the Philippines for users 18 and older and to waitlist everywhere else."
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, kullanıcıların oyunları yakında doğrudan Playground'da yayınlayabileceğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "quote": "The company said that users will soon be able to publish games directly to Playground."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "quote": "In the coming months, you will be able to publish your games directly to Google's Playground."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "quote": "Coming soon — Publish to Playground: In the coming months, you will be able to publish your games directly to Google's Playground."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Google Labs, Pillowfort adında 2D ve 3D oyunlar oluşturmaya odaklanan deneysel bir web tabanlı tuval aracı yayınladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "quote": "Now, its latest experiment is focused on creating 2D and 3D games. The experimental app, called Pillowfort, was created alongside ustwo studios, pl.ai, and several other indie developers, the company said. The web-based canvas tool offers several ways to create games"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "quote": "Today we're introducing Pillowfort, a new experimental game creation canvas from Google Labs for crafting, tinkering with, remixing, and sharing 2D and 3D games."
+        }
+      ]
+    },
+    {
+      "claim": "Pillowfort, ustwo studios, pl.ai ve çeşitli bağımsız geliştiricilerle birlikte oluşturuldu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "quote": "The experimental app, called Pillowfort, was created alongside ustwo studios, pl.ai, and several other indie developers, the company said."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "quote": "Studios like ustwo studios and plai, along with a community of independent game makers and early testers, have been building original games in Pillowfort and documenting what works."
+        }
+      ]
+    },
+    {
+      "claim": "Pillowfort aracı, oyun oluşturmak için Gemini 4 model ailesini sunuyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "quote": "The web-based canvas tool offers several ways to create games using the Gemini 4 model family."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "quote": "Built with the Gemini 4 model family, Pillowfort is designed for hands-on co-creation with AI."
+        }
+      ]
+    },
+    {
+      "claim": "Google Labs, Ekim ayında komut tabanlı oyun yaratımına odaklanan Playground adlı bir proje yayınladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "quote": "It released a project called Playground in October, which was focused on prompt-based game creation."
+        }
+      ]
+    },
+    {
+      "claim": "Pillowfort, ABD, Hindistan, Japonya, Meksika, Nijerya, Pakistan ve Filipinler'deki 18 yaş ve üzeri kullanıcılara bugün itibarıyla sunuluyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "quote": "Pillowfort is available to users aged 18 or older starting today in the U.S., India, Japan, Mexico, Nigeria, Pakistan, and the Philippines"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "quote": "Starting today, Pillowfort is rolling out first in the US, India, Japan, Mexico, Nigeria, Pakistan, and the Philippines for users 18 and older"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "quote": "Pillowfort is available to users aged 18 or older starting today in the U.S., India, Japan, Mexico, Nigeria, Pakistan, and the Philippines, with a waitlist for users in other countries."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "quote": "Starting today, Pillowfort is rolling out first in the US, India, Japan, Mexico, Nigeria, Pakistan, and the Philippines for users 18 and older and to waitlist everywhere else."
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, kullanıcıların oyunları yakında doğrudan Playground'da yayınlayabileceğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "quote": "The company said that users will soon be able to publish games directly to Playground."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "quote": "In the coming months, you will be able to publish your games directly to Google's Playground."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "quote": "Coming soon — Publish to Playground: In the coming months, you will be able to publish your games directly to Google's Playground."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Google Labs, Pillowfort adında 2D ve 3D oyunlar oluşturmaya odaklanan deneysel bir web tabanlı tuval aracı yayınladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "quote": "Now, its latest experiment is focused on creating 2D and 3D games. The experimental app, called Pillowfort, was created alongside ustwo studios, pl.ai, and several other indie developers, the company said. The web-based canvas tool offers several ways to create games"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "quote": "Today we're introducing Pillowfort, a new experimental game creation canvas from Google Labs for crafting, tinkering with, remixing, and sharing 2D and 3D games."
+        }
+      ]
+    },
+    {
+      "claim": "Pillowfort, ustwo studios, pl.ai ve çeşitli bağımsız geliştiricilerle birlikte oluşturuldu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "quote": "The experimental app, called Pillowfort, was created alongside ustwo studios, pl.ai, and several other indie developers, the company said."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "quote": "Studios like ustwo studios and plai, along with a community of independent game makers and early testers, have been building original games in Pillowfort and documenting what works."
+        }
+      ]
+    },
+    {
+      "claim": "Pillowfort aracı, oyun oluşturmak için Gemini 4 model ailesini sunuyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "quote": "The web-based canvas tool offers several ways to create games using the Gemini 4 model family."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "quote": "Built with the Gemini 4 model family, Pillowfort is designed for hands-on co-creation with AI."
+        }
+      ]
+    },
+    {
+      "claim": "Google Labs, Ekim ayında komut tabanlı oyun yaratımına odaklanan Playground adlı bir proje yayınladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "quote": "It released a project called Playground in October, which was focused on prompt-based game creation."
+        }
+      ]
+    },
+    {
+      "claim": "Pillowfort, ABD, Hindistan, Japonya, Meksika, Nijerya, Pakistan ve Filipinler'deki 18 yaş ve üzeri kullanıcılara bugün itibarıyla sunuluyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "quote": "Pillowfort is available to users aged 18 or older starting today in the U.S., India, Japan, Mexico, Nigeria, Pakistan, and the Philippines"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "quote": "Starting today, Pillowfort is rolling out first in the US, India, Japan, Mexico, Nigeria, Pakistan, and the Philippines for users 18 and older"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "quote": "Pillowfort is available to users aged 18 or older starting today in the U.S., India, Japan, Mexico, Nigeria, Pakistan, and the Philippines, with a waitlist for users in other countries."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "quote": "Starting today, Pillowfort is rolling out first in the US, India, Japan, Mexico, Nigeria, Pakistan, and the Philippines for users 18 and older and to waitlist everywhere else."
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, kullanıcıların oyunları yakında doğrudan Playground'da yayınlayabileceğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "quote": "The company said that users will soon be able to publish games directly to Playground."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "quote": "In the coming months, you will be able to publish your games directly to Google's Playground."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "quote": "Coming soon — Publish to Playground: In the coming months, you will be able to publish your games directly to Google's Playground."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/": 2076,
+    "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/": 2844
+  }
+}
