@@ -13200,12 +13200,12 @@
     "status_per_platform": [
       {
         "platform": "instagram",
-        "state": "submitted",
+        "state": "published",
         "external_id": "6b12598e50a418a6463b0218",
-        "permalink": "",
+        "permalink": "https://www.instagram.com/reel/DghCECtO4dQ/",
         "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
+        "last_error": "",
+        "remote_status": "sent",
         "retry_at": 0
       },
       {
