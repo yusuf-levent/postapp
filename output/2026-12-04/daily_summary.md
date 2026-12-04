@@ -2,4 +2,4 @@
 
 - ✅ `09:00` [news] Meta Muse Charm Cihazını Satışa Sundu — 6/6 platform
 - ✅ `12:00` [news] Amazon ve Blue Origin 120 roket uçuşu için anlaştı — 6/6 platform
-- ⚠️ `18:00` [weetis] Ücretsiz bir yemek tarifi uygulamasında premium tarifler… — 3/6 platform
+- ⚠️ `18:00` [weetis] Ücretsiz bir yemek tarifi uygulamasında premium tarifler… — 4/6 platform
