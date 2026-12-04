@@ -1,0 +1,36 @@
+{
+  "pipeline_version": 2,
+  "slot": "09:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 470.9,
+  "candidates_tried": 5,
+  "gemini_calls": 13,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 8,
+    "gemini-3.1-flash-lite": 4
+  },
+  "canonical_url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+  "entities": [
+    "Meta",
+    "Muse Charm",
+    "Muse",
+    "Meta Lab",
+    "Verizon"
+  ],
+  "event_type": "product_launch",
+  "topic": "consumer",
+  "primary_entity": "Meta",
+  "event_key": "meta_muse_charm_physical_device_launch",
+  "editorial": {
+    "index": 9,
+    "publishable": true,
+    "importance": 6,
+    "education_value": 5,
+    "topic": "consumer",
+    "primary_entity": "Meta",
+    "event_key": "meta_muse_charm_physical_device_launch",
+    "reason": "Meta, Muse yapay zeka asistanı için ilk fiziksel cihazı tanıttı."
+  },
+  "generated_at": "2026-12-04T09:11:17+03:00"
+}

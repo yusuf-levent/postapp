@@ -1,0 +1,44 @@
+{
+  "duration": 10.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Meta Muse Charm Cihazını Satışa Sundu",
+      "body": "Kişisel yapay zeka asistanınızla her an iletişim kurmanızı sağlayan yeni cihaz Meta Lab mağazalarında."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Meta Lab Mağazaları",
+      "body": "Muse Charm, stoklarla sınırlı olarak Meta Lab mağazalarında bugünden itibaren satışa sunuldu."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Ekran ve Pil Ömrü",
+      "body": "Cihazda 2 inç OLED ekran yer alıyor ve 24 saate kadar pil ömrü sunuyor."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Aksesuar Paketleri",
+      "body": "Charcoal, Coral, Mint, Denim ve Ivory renklerindeki kılıf ve kayış paketleri gelecek yılın başlarında ayrı satılacak."
+    }
+  ],
+  "bounds": [
+    0.0,
+    2.5,
+    5.0,
+    7.5,
+    10.0
+  ],
+  "probe": {
+    "duration": 10.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1994826
+  },
+  "music": false,
+  "orig_audio": true
+}
