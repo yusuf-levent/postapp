@@ -1,0 +1,183 @@
+{
+  "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+  "canonical_url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+  "source_names": [
+    "Ars Technica",
+    "Wired"
+  ],
+  "checked_at": "2026-12-05T21:03:29+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Amazon, yapay zeka destekli çocuk oyuncaklarının platformda satılabilmesi için \"gelişmiş güvenlik listeleme uyumluluğu\" ön onay sürecinden geçmesini zorunlu hale getirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+          "quote": "Amazon has begun requiring that AI-enabled children’s toys go through an “enhanced safety listing compliance” pre-approval process before they can be sold on the platform."
+        }
+      ]
+    },
+    {
+      "claim": "Amazon'un Seller Central sayfasındaki yeni politika, 14 yaş altı çocuklara yönelik ve çocuğun sesine, metnine, çizimlerine, fotoğraflarına veya jestlerine dayalı yeni içerikler üreten yapay zeka ürünlerini kapsıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+          "quote": "The new policy applies to products that are intended for children under 14 years of age and which “use generative artificial intelligence (AI) to create new, non-repeating responses or content based on a child’s voice, text, drawings, photos, or gestures,” Amazon writes."
+        }
+      ]
+    },
+    {
+      "claim": "Yeni politikanın kapsamına yapay zeka işlevselliğine sahip bir yardımcı uygulama gerektiren oyuncaklar dahil edilirken, yetişkinler için tasarlanan veya yapay zeka özellikleri kapatılabilen ürünler hariç tutuluyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+          "quote": "That includes toys that “require a companion app with AI functionality” but excludes AI-enabled products designed for adults or products with optional AI features that can be turned off."
+        }
+      ]
+    },
+    {
+      "claim": "Amazon bu ek kısıtlamaları yangın söndürücüler, reçetesiz satılan ilaçlar, su ısıtıcıları, elektrikli kesici aletler ve yüzdürme cihazları gibi ürünlerle aynı kategoriye dahil ediyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+          "quote": "The additional restrictions group AI-enabled toys with other products that Amazon subjects to additional safety-related listing requirements, including fire extinguishers, over-the-counter medication, water heaters, electric cutting tools, and flotation devices."
+        },
+        {
+          "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+          "quote": "Amazon’s new preapproval policies (usually reserved for products like fire extinguishers and life jackets) are vague."
+        }
+      ]
+    },
+    {
+      "claim": "Fairplay for Kids liderliğindeki çocuk savunma grupları ittifakı, geçen hafta Amazon gibi çevrimiçi pazaryerlerine açık bir mektup göndererek bağımsız testler güvenli olduklarını gösterene kadar bu oyuncakların satışının durdurulmasını istedi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+          "quote": "Last week, an alliance of children’s advocacy groups led by Fairplay for Kids issued an open letter to online marketplaces such as Amazon urging them to stop selling these toys until “independent testing shows they are safe for children, including for psychological, developmental and privacy harms, not only physical safety.”"
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Amazon, yapay zeka destekli çocuk oyuncaklarının platformda satılabilmesi için \"gelişmiş güvenlik listeleme uyumluluğu\" ön onay sürecinden geçmesini zorunlu hale getirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+          "quote": "Amazon has begun requiring that AI-enabled children’s toys go through an “enhanced safety listing compliance” pre-approval process before they can be sold on the platform."
+        }
+      ]
+    },
+    {
+      "claim": "Amazon'un Seller Central sayfasındaki yeni politika, 14 yaş altı çocuklara yönelik ve çocuğun sesine, metnine, çizimlerine, fotoğraflarına veya jestlerine dayalı yeni içerikler üreten yapay zeka ürünlerini kapsıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+          "quote": "The new policy applies to products that are intended for children under 14 years of age and which “use generative artificial intelligence (AI) to create new, non-repeating responses or content based on a child’s voice, text, drawings, photos, or gestures,” Amazon writes."
+        }
+      ]
+    },
+    {
+      "claim": "Yeni politikanın kapsamına yapay zeka işlevselliğine sahip bir yardımcı uygulama gerektiren oyuncaklar dahil edilirken, yetişkinler için tasarlanan veya yapay zeka özellikleri kapatılabilen ürünler hariç tutuluyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+          "quote": "That includes toys that “require a companion app with AI functionality” but excludes AI-enabled products designed for adults or products with optional AI features that can be turned off."
+        }
+      ]
+    },
+    {
+      "claim": "Amazon bu ek kısıtlamaları yangın söndürücüler, reçetesiz satılan ilaçlar, su ısıtıcıları, elektrikli kesici aletler ve yüzdürme cihazları gibi ürünlerle aynı kategoriye dahil ediyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+          "quote": "The additional restrictions group AI-enabled toys with other products that Amazon subjects to additional safety-related listing requirements, including fire extinguishers, over-the-counter medication, water heaters, electric cutting tools, and flotation devices."
+        },
+        {
+          "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+          "quote": "Amazon’s new preapproval policies (usually reserved for products like fire extinguishers and life jackets) are vague."
+        }
+      ]
+    },
+    {
+      "claim": "Fairplay for Kids liderliğindeki çocuk savunma grupları ittifakı, geçen hafta Amazon gibi çevrimiçi pazaryerlerine açık bir mektup göndererek bağımsız testler güvenli olduklarını gösterene kadar bu oyuncakların satışının durdurulmasını istedi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+          "quote": "Last week, an alliance of children’s advocacy groups led by Fairplay for Kids issued an open letter to online marketplaces such as Amazon urging them to stop selling these toys until “independent testing shows they are safe for children, including for psychological, developmental and privacy harms, not only physical safety.”"
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Amazon, yapay zeka destekli çocuk oyuncaklarının platformda satılabilmesi için \"gelişmiş güvenlik listeleme uyumluluğu\" ön onay sürecinden geçmesini zorunlu hale getirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+          "quote": "Amazon has begun requiring that AI-enabled children’s toys go through an “enhanced safety listing compliance” pre-approval process before they can be sold on the platform."
+        }
+      ]
+    },
+    {
+      "claim": "Amazon'un Seller Central sayfasındaki yeni politika, 14 yaş altı çocuklara yönelik ve çocuğun sesine, metnine, çizimlerine, fotoğraflarına veya jestlerine dayalı yeni içerikler üreten yapay zeka ürünlerini kapsıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+          "quote": "The new policy applies to products that are intended for children under 14 years of age and which “use generative artificial intelligence (AI) to create new, non-repeating responses or content based on a child’s voice, text, drawings, photos, or gestures,” Amazon writes."
+        }
+      ]
+    },
+    {
+      "claim": "Yeni politikanın kapsamına yapay zeka işlevselliğine sahip bir yardımcı uygulama gerektiren oyuncaklar dahil edilirken, yetişkinler için tasarlanan veya yapay zeka özellikleri kapatılabilen ürünler hariç tutuluyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+          "quote": "That includes toys that “require a companion app with AI functionality” but excludes AI-enabled products designed for adults or products with optional AI features that can be turned off."
+        }
+      ]
+    },
+    {
+      "claim": "Amazon bu ek kısıtlamaları yangın söndürücüler, reçetesiz satılan ilaçlar, su ısıtıcıları, elektrikli kesici aletler ve yüzdürme cihazları gibi ürünlerle aynı kategoriye dahil ediyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+          "quote": "The additional restrictions group AI-enabled toys with other products that Amazon subjects to additional safety-related listing requirements, including fire extinguishers, over-the-counter medication, water heaters, electric cutting tools, and flotation devices."
+        },
+        {
+          "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+          "quote": "Amazon’s new preapproval policies (usually reserved for products like fire extinguishers and life jackets) are vague."
+        }
+      ]
+    },
+    {
+      "claim": "Fairplay for Kids liderliğindeki çocuk savunma grupları ittifakı, geçen hafta Amazon gibi çevrimiçi pazaryerlerine açık bir mektup göndererek bağımsız testler güvenli olduklarını gösterene kadar bu oyuncakların satışının durdurulmasını istedi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+          "quote": "Last week, an alliance of children’s advocacy groups led by Fairplay for Kids issued an open letter to online marketplaces such as Amazon urging them to stop selling these toys until “independent testing shows they are safe for children, including for psychological, developmental and privacy harms, not only physical safety.”"
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/": 2188,
+    "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/": 9097
+  }
+}
