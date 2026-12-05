@@ -5,3 +5,4 @@
 - ⚠️ `15:00` [news] Googlebooks ilk büyük güncellemesini aldı — 5/6 platform
 - ✅ `18:00` [weetis] Akıllı termostatın enerji tasarrufu için sıcaklığı otomatik… — 6/6 platform
 - ✅ `20:00` [edu] Oliver Cameron Robotik İçin Dünya Modelleri Geliştiriyor — 6/6 platform
+- ⚠️ `21:00` [news] Amazon'dan yapay zeka oyuncaklarına "güvenlik" freni — 3/6 platform
