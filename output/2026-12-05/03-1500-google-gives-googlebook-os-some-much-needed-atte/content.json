@@ -1,0 +1,75 @@
+{
+  "cover": {
+    "category_label": "YAZILIM GÜNCELLEMESİ",
+    "title": "Googlebooks ilk büyük güncellemesini aldı",
+    "highlight_words": [
+      "Googlebooks",
+      "ilk",
+      "güncellemesini"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "Ekim ayında piyasaya sürülen işletim sistemi için aralık güncellemesi yayınlandı.",
+    "source_tags": [
+      "ARS TECHNICA",
+      "GOOGLE BLOG"
+    ]
+  },
+  "context": {
+    "heading": "Güncellemenin Kapsamı",
+    "cards": [
+      {
+        "card_title": "Geniş Kapsamlı Yenilikler",
+        "card_body": "Aralık Googlebook güncellemesi klavye yeniden eşleme, dosya yönetimi, medya, oyun ve sanal masüstlerini kapsıyor."
+      },
+      {
+        "card_title": "Sanal Masaüstü Geliştirmeleri",
+        "card_body": "Görev çubuğuna katlanabilir bir masaüstü değiştirici eklendi ve pencereler sürükleyip bırakılabiliyor."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "İLK BÜYÜK",
+    "stat_caption": "Googlebooks için yayınlanan ilk büyük güncelleme ile masaüstü deneyimi gelişiyor.",
+    "stat_quote": "Googlebooks launched in October, turning Android into a proper desktop operating system."
+  },
+  "details": {
+    "heading": "Dosya ve Metin Yenilikleri",
+    "cards": [
+      {
+        "card_title": "Sabitlenmiş Klasörler",
+        "card_body": "Dosyalar uygulamasına sabitlenmiş klasörler ve ağ paylaşımları özellikleri eklendi."
+      },
+      {
+        "card_title": "Manuel Ağ Paylaşımı",
+        "card_body": "Ağ paylaşımları için ağ taraması bulunmuyor ve SMB URL adresinin manuel olarak girilmesi gerekiyor."
+      },
+      {
+        "card_title": "Sözdizimi Vurgulama",
+        "card_body": "Yeni metin uygulaması sürümü Markdown, Kotlin, JavaScript, TypeScript, Python, HTML ve CSS için sözdizimi vurgulama desteği sunuyor."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Kullanıcı Deneyimi",
+    "cards": [
+      {
+        "card_title": "Kolay Dosya Yönetimi",
+        "card_body": "Kullanıcılar yerel veya Google Drive klasörlerini kenar çubuğuna sabitleyebiliyor ve son dosyaları daha rahat açabiliyor."
+      },
+      {
+        "card_title": "Çoklu Masaüstü",
+        "card_body": "Genel bakış modunda pencereler masaüstleri arasında kolayca sürüklenip bırakılabiliyor."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Googlebooks üzerindeki bu yeni dosya yönetimi ve sanal masaüstü özellikleri iş akışınızı nasıl etkiler?",
+    "reminder_line": "Teknoloji dünyasındaki doğrulanmış gelişmeleri takip etmek için bizi izlemeye devam edin."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Google</title><path d=\"M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z\"/></svg>"
+}

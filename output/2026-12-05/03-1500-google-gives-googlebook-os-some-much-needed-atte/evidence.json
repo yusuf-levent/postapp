@@ -1,0 +1,309 @@
+{
+  "title": "Google gives Googlebook OS some much-needed attention in big December update",
+  "canonical_url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+  "source_names": [
+    "Ars Technica",
+    "Google Blog"
+  ],
+  "checked_at": "2026-12-05T15:03:43+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Googlebooks, ekim ayinda piyasaya sürüldü.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "Googlebooks launched in October, turning Android into a proper desktop operating system."
+        }
+      ]
+    },
+    {
+      "claim": "Aralik Googlebook güncellemesi klavye yeniden esleme, dosya yönetimi, medya, oyun ve sanal masaüstlerini kapsiyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "Keyboard remaping, file management, media and gaming, and virtual desktops are all getting some attention in the first major Googlebook update."
+        }
+      ]
+    },
+    {
+      "claim": "Güncelleme ile Dosyalar uygulamasina sabitlenmis klasörler ve ag paylasimlari özellikleri eklendi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "In this update, Google is getting with the program to add two highly requested features: pinned folders and network shares."
+        },
+        {
+          "url": "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/",
+          "quote": "- Easier file management: Pin local or Google Drive folders directly to your sidebar, connect shared network drives, and zip files from the “Recent” view."
+        }
+      ]
+    },
+    {
+      "claim": "Ag paylasimlari için ag taramasi bulunmuyor ve SMB URL adresinin manuel olarak girilmesi gerekiyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "you have to manually enter the SMB URL—there’s no network scanning."
+        },
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "the option is under Storage in the main system settings, but you have to manually enter the SMB URL—there’s no network scanning."
+        }
+      ]
+    },
+    {
+      "claim": "Güncelleme, görev çubuguna katlanabilir bir masaüstü degistirici ekledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "this update adds a collapsible desktop switcher to the taskbar."
+        }
+      ]
+    },
+    {
+      "claim": "Genel bakis modunda pencereler masaüstleri arasinda sürükleyip birakilabiliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "You can also drag and drop windows between desktops in overview mode now."
+        },
+        {
+          "url": "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/",
+          "quote": "Switch desks right from the Taskbar, drag windows between them"
+        },
+        {
+          "url": "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/",
+          "quote": "- Smoother virtual desks: Switch desks right from the Taskbar, drag windows between them, and enjoy safeguards that help you avoid accidentally closing a workspace."
+        }
+      ]
+    },
+    {
+      "claim": "Yeni metin uygulamasi sürümü Markdown, Kotlin, JavaScript, TypeScript, Python, HTML ve CSS için sözdizimi vurgulama destegi sunuyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "It also supports split view and syntax highlighting in Markdown, Kotlin, JavaScript, TypeScript, Python, HTML, and CSS."
+        }
+      ]
+    },
+    {
+      "claim": "Google, yeni metin uygulamasinin son dosyalari listeleme ve açma konusunda daha iyi olacagini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "Google notes the app will be better at listing and opening recent files, too."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Googlebooks, ekim ayinda piyasaya sürüldü.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "Googlebooks launched in October, turning Android into a proper desktop operating system."
+        }
+      ]
+    },
+    {
+      "claim": "Aralik Googlebook güncellemesi klavye yeniden esleme, dosya yönetimi, medya, oyun ve sanal masaüstlerini kapsiyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "Keyboard remaping, file management, media and gaming, and virtual desktops are all getting some attention in the first major Googlebook update."
+        }
+      ]
+    },
+    {
+      "claim": "Güncelleme ile Dosyalar uygulamasina sabitlenmis klasörler ve ag paylasimlari özellikleri eklendi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "In this update, Google is getting with the program to add two highly requested features: pinned folders and network shares."
+        },
+        {
+          "url": "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/",
+          "quote": "- Easier file management: Pin local or Google Drive folders directly to your sidebar, connect shared network drives, and zip files from the “Recent” view."
+        }
+      ]
+    },
+    {
+      "claim": "Ag paylasimlari için ag taramasi bulunmuyor ve SMB URL adresinin manuel olarak girilmesi gerekiyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "you have to manually enter the SMB URL—there’s no network scanning."
+        },
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "the option is under Storage in the main system settings, but you have to manually enter the SMB URL—there’s no network scanning."
+        }
+      ]
+    },
+    {
+      "claim": "Güncelleme, görev çubuguna katlanabilir bir masaüstü degistirici ekledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "this update adds a collapsible desktop switcher to the taskbar."
+        }
+      ]
+    },
+    {
+      "claim": "Genel bakis modunda pencereler masaüstleri arasinda sürükleyip birakilabiliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "You can also drag and drop windows between desktops in overview mode now."
+        },
+        {
+          "url": "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/",
+          "quote": "Switch desks right from the Taskbar, drag windows between them"
+        },
+        {
+          "url": "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/",
+          "quote": "- Smoother virtual desks: Switch desks right from the Taskbar, drag windows between them, and enjoy safeguards that help you avoid accidentally closing a workspace."
+        }
+      ]
+    },
+    {
+      "claim": "Yeni metin uygulamasi sürümü Markdown, Kotlin, JavaScript, TypeScript, Python, HTML ve CSS için sözdizimi vurgulama destegi sunuyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "It also supports split view and syntax highlighting in Markdown, Kotlin, JavaScript, TypeScript, Python, HTML, and CSS."
+        }
+      ]
+    },
+    {
+      "claim": "Google, yeni metin uygulamasinin son dosyalari listeleme ve açma konusunda daha iyi olacagini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "Google notes the app will be better at listing and opening recent files, too."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Googlebooks, ekim ayinda piyasaya sürüldü.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "Googlebooks launched in October, turning Android into a proper desktop operating system."
+        }
+      ]
+    },
+    {
+      "claim": "Aralik Googlebook güncellemesi klavye yeniden esleme, dosya yönetimi, medya, oyun ve sanal masaüstlerini kapsiyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "Keyboard remaping, file management, media and gaming, and virtual desktops are all getting some attention in the first major Googlebook update."
+        }
+      ]
+    },
+    {
+      "claim": "Güncelleme ile Dosyalar uygulamasina sabitlenmis klasörler ve ag paylasimlari özellikleri eklendi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "In this update, Google is getting with the program to add two highly requested features: pinned folders and network shares."
+        },
+        {
+          "url": "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/",
+          "quote": "- Easier file management: Pin local or Google Drive folders directly to your sidebar, connect shared network drives, and zip files from the “Recent” view."
+        }
+      ]
+    },
+    {
+      "claim": "Ag paylasimlari için ag taramasi bulunmuyor ve SMB URL adresinin manuel olarak girilmesi gerekiyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "you have to manually enter the SMB URL—there’s no network scanning."
+        },
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "the option is under Storage in the main system settings, but you have to manually enter the SMB URL—there’s no network scanning."
+        }
+      ]
+    },
+    {
+      "claim": "Güncelleme, görev çubuguna katlanabilir bir masaüstü degistirici ekledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "this update adds a collapsible desktop switcher to the taskbar."
+        }
+      ]
+    },
+    {
+      "claim": "Genel bakis modunda pencereler masaüstleri arasinda sürükleyip birakilabiliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "You can also drag and drop windows between desktops in overview mode now."
+        },
+        {
+          "url": "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/",
+          "quote": "Switch desks right from the Taskbar, drag windows between them"
+        },
+        {
+          "url": "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/",
+          "quote": "- Smoother virtual desks: Switch desks right from the Taskbar, drag windows between them, and enjoy safeguards that help you avoid accidentally closing a workspace."
+        }
+      ]
+    },
+    {
+      "claim": "Yeni metin uygulamasi sürümü Markdown, Kotlin, JavaScript, TypeScript, Python, HTML ve CSS için sözdizimi vurgulama destegi sunuyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "It also supports split view and syntax highlighting in Markdown, Kotlin, JavaScript, TypeScript, Python, HTML, and CSS."
+        }
+      ]
+    },
+    {
+      "claim": "Google, yeni metin uygulamasinin son dosyalari listeleme ve açma konusunda daha iyi olacagini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "quote": "Google notes the app will be better at listing and opening recent files, too."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/": 1998,
+    "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/": 1052
+  }
+}

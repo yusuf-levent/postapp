@@ -13711,5 +13711,92 @@
     "topic": "software",
     "primary_entity": "Meta",
     "event_key": "meta_whatsapp_third_party_group_chats_dma"
+  },
+  {
+    "id": "2026-12-05-1500",
+    "date": "2026-12-05",
+    "slot": "15:00",
+    "type": "news",
+    "title_tr": "Googlebooks ilk büyük güncellemesini aldı",
+    "original_title": "Google gives Googlebook OS some much-needed attention in big December update",
+    "source_urls": [
+      "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/"
+    ],
+    "canonical_url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more",
+    "entities": [
+      "Google",
+      "Googlebook OS",
+      "Android",
+      "Google Drive"
+    ],
+    "event_type": "software_update",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-05T15:04:34+03:00",
+    "verified_claims_count": 8,
+    "topic": "software",
+    "primary_entity": "Google",
+    "event_key": "google_googlebook_os_december_update"
   }
 ]
