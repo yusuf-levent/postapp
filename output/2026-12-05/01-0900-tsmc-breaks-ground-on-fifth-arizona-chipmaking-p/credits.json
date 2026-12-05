@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&amp;strip=all&amp;crop=0%2C11.170364418641%2C100%2C77.659271162718&amp;w=1200",
+      "local_path": "/home/runner/work/postapp/postapp/output/2026-12-05/01-0900-tsmc-breaks-ground-on-fifth-arizona-chipmaking-p/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "width": 4794,
+      "height": 3232,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2016/07/08/3741-174188012_large.mp4",
+      "license": "Pixabay License",
+      "author": "bellergy",
+      "credit_url": "https://pixabay.com/videos/id-3741/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Chipper Doodle v2",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Chipper%20Doodle%20v2.mp3"
+    }
+  ]
+}

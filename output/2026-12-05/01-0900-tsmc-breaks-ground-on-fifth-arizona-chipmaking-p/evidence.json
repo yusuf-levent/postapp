@@ -1,0 +1,267 @@
+{
+  "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+  "canonical_url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+  "source_names": [
+    "The Verge",
+    "TechCrunch"
+  ],
+  "checked_at": "2026-12-05T09:04:57+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "TSMC, Arizona'daki beşinci çip üretim tesisinin temelini cuma günü attı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "quote": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "quote": "The company said Friday it will invest another $100 billion into its massive chip-making campus in Arizona, which is already home to five factories. The announcement was made Friday during a groundbreaking ceremony for the fifth wafer factory."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "quote": "The announcement was made Friday during a groundbreaking ceremony for the fifth wafer factory."
+        }
+      ]
+    },
+    {
+      "claim": "Temel atma törenine Başkan Donald Trump ile birlikte Tim Cook, Lisa Su, Hock Tan ve Cristiano Amon katıldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "quote": "President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "quote": "Apple’s Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon were all in attendance and made remarks."
+        }
+      ]
+    },
+    {
+      "claim": "Tim Cook, Apple'ın bu yıl ABD'deki tesislerden Apple cihazları için 100 milyondan fazla çip üreteceğini söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "quote": "adding that the company’s US facilities will produce over 100 million chips for Apple devices this year."
+        }
+      ]
+    },
+    {
+      "claim": "Cristiano Amon, Qualcomm'un ABD'de üretilen TSMC çiplerini Snapdragon X serisi işlemcilerinde kullanmayı planladığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "quote": "Meanwhile, Qualcomm plans to use TSMC’s US-produced chips for its Snapdragon X series processor that Anduril will use in its BlueChip laptops, Amon said."
+        }
+      ]
+    },
+    {
+      "claim": "TSMC, ABD üretimini kapsayan 100 milyar dolarlık yatırımını temmuz ayında duyurduğunu vurguladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "quote": "TSMC also highlighted its $100 billion investment into US manufacturing, which it first announced in July."
+        }
+      ]
+    },
+    {
+      "claim": "TSMC'nin Arizona'daki ilk üretim tesisi 2024 yılında faaliyete geçti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "quote": "TSMC’s first fabrication plant in Arizona came online in 2024"
+        }
+      ]
+    },
+    {
+      "claim": "TSMC CEO'su C.C. Wei, nisan ayındaki kazanç çağrısında ikinci fabrikanın 3nm teknolojisini kullanacağını ve üretimin 2027'nin ikinci yarısında başlayacağını doğruladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "quote": "During an earnings call in April, TSMC CEO C.C. Wei confirmed the company’s second Arizona factory will use 3nm technologies, with production slated to begin in the second half of 2027"
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "TSMC, Arizona'daki beşinci çip üretim tesisinin temelini cuma günü attı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "quote": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "quote": "The company said Friday it will invest another $100 billion into its massive chip-making campus in Arizona, which is already home to five factories. The announcement was made Friday during a groundbreaking ceremony for the fifth wafer factory."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "quote": "The announcement was made Friday during a groundbreaking ceremony for the fifth wafer factory."
+        }
+      ]
+    },
+    {
+      "claim": "Temel atma törenine Başkan Donald Trump ile birlikte Tim Cook, Lisa Su, Hock Tan ve Cristiano Amon katıldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "quote": "President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "quote": "Apple’s Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon were all in attendance and made remarks."
+        }
+      ]
+    },
+    {
+      "claim": "Tim Cook, Apple'ın bu yıl ABD'deki tesislerden Apple cihazları için 100 milyondan fazla çip üreteceğini söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "quote": "adding that the company’s US facilities will produce over 100 million chips for Apple devices this year."
+        }
+      ]
+    },
+    {
+      "claim": "Cristiano Amon, Qualcomm'un ABD'de üretilen TSMC çiplerini Snapdragon X serisi işlemcilerinde kullanmayı planladığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "quote": "Meanwhile, Qualcomm plans to use TSMC’s US-produced chips for its Snapdragon X series processor that Anduril will use in its BlueChip laptops, Amon said."
+        }
+      ]
+    },
+    {
+      "claim": "TSMC, ABD üretimini kapsayan 100 milyar dolarlık yatırımını temmuz ayında duyurduğunu vurguladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "quote": "TSMC also highlighted its $100 billion investment into US manufacturing, which it first announced in July."
+        }
+      ]
+    },
+    {
+      "claim": "TSMC'nin Arizona'daki ilk üretim tesisi 2024 yılında faaliyete geçti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "quote": "TSMC’s first fabrication plant in Arizona came online in 2024"
+        }
+      ]
+    },
+    {
+      "claim": "TSMC CEO'su C.C. Wei, nisan ayındaki kazanç çağrısında ikinci fabrikanın 3nm teknolojisini kullanacağını ve üretimin 2027'nin ikinci yarısında başlayacağını doğruladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "quote": "During an earnings call in April, TSMC CEO C.C. Wei confirmed the company’s second Arizona factory will use 3nm technologies, with production slated to begin in the second half of 2027"
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "TSMC, Arizona'daki beşinci çip üretim tesisinin temelini cuma günü attı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "quote": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "quote": "The company said Friday it will invest another $100 billion into its massive chip-making campus in Arizona, which is already home to five factories. The announcement was made Friday during a groundbreaking ceremony for the fifth wafer factory."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "quote": "The announcement was made Friday during a groundbreaking ceremony for the fifth wafer factory."
+        }
+      ]
+    },
+    {
+      "claim": "Temel atma törenine Başkan Donald Trump ile birlikte Tim Cook, Lisa Su, Hock Tan ve Cristiano Amon katıldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "quote": "President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "quote": "Apple’s Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon were all in attendance and made remarks."
+        }
+      ]
+    },
+    {
+      "claim": "Tim Cook, Apple'ın bu yıl ABD'deki tesislerden Apple cihazları için 100 milyondan fazla çip üreteceğini söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "quote": "adding that the company’s US facilities will produce over 100 million chips for Apple devices this year."
+        }
+      ]
+    },
+    {
+      "claim": "Cristiano Amon, Qualcomm'un ABD'de üretilen TSMC çiplerini Snapdragon X serisi işlemcilerinde kullanmayı planladığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "quote": "Meanwhile, Qualcomm plans to use TSMC’s US-produced chips for its Snapdragon X series processor that Anduril will use in its BlueChip laptops, Amon said."
+        }
+      ]
+    },
+    {
+      "claim": "TSMC, ABD üretimini kapsayan 100 milyar dolarlık yatırımını temmuz ayında duyurduğunu vurguladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "quote": "TSMC also highlighted its $100 billion investment into US manufacturing, which it first announced in July."
+        }
+      ]
+    },
+    {
+      "claim": "TSMC'nin Arizona'daki ilk üretim tesisi 2024 yılında faaliyete geçti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "quote": "TSMC’s first fabrication plant in Arizona came online in 2024"
+        }
+      ]
+    },
+    {
+      "claim": "TSMC CEO'su C.C. Wei, nisan ayındaki kazanç çağrısında ikinci fabrikanın 3nm teknolojisini kullanacağını ve üretimin 2027'nin ikinci yarısında başlayacağını doğruladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "quote": "During an earnings call in April, TSMC CEO C.C. Wei confirmed the company’s second Arizona factory will use 3nm technologies, with production slated to begin in the second half of 2027"
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm": 1479,
+    "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/": 1245
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "pipeline_version": 2,
+  "slot": "09:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 192.3,
+  "candidates_tried": 1,
+  "gemini_calls": 16,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 16
+  },
+  "canonical_url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+  "entities": [
+    "TSMC",
+    "Donald Trump",
+    "Tim Cook",
+    "Lisa Su",
+    "Hock Tan",
+    "Cristiano Amon",
+    "Apple",
+    "AMD",
+    "Broadcom",
+    "Qualcomm",
+    "Anduril",
+    "C.C. Wei"
+  ],
+  "event_type": "groundbreaking_ceremony",
+  "topic": "chips",
+  "primary_entity": "TSMC",
+  "event_key": "tsmc_arizona_fifth_plant_groundbreaking",
+  "editorial": {
+    "index": 0,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 4,
+    "topic": "chips",
+    "primary_entity": "TSMC",
+    "event_key": "tsmc_arizona_fifth_plant_groundbreaking",
+    "reason": "TSMC'nin Arizona'da beşinci çip fabrikasının temelini atması ve yatırımı büyümesi sektör için önemli bir gelişme."
+  },
+  "generated_at": "2026-12-05T09:07:11+03:00"
+}
