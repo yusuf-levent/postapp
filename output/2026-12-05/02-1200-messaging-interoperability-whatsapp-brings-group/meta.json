@@ -1,0 +1,36 @@
+{
+  "pipeline_version": 2,
+  "slot": "12:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 103.6,
+  "candidates_tried": 3,
+  "gemini_calls": 19,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 19
+  },
+  "canonical_url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+  "entities": [
+    "Meta",
+    "WhatsApp",
+    "Digital Markets Act",
+    "DMA",
+    "Balsio",
+    "BirdyChat"
+  ],
+  "event_type": "product_launch",
+  "topic": "software",
+  "primary_entity": "Meta",
+  "event_key": "meta_whatsapp_third_party_group_chats_dma",
+  "editorial": {
+    "index": 15,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 5,
+    "topic": "software",
+    "primary_entity": "Meta",
+    "event_key": "meta_whatsapp_third_party_group_chats_dma",
+    "reason": "WhatsApp, AB düzenlemeleri kapsamında üçüncü taraf mesajlaşma uygulamalarıyla grup sohbeti desteğini genişletiyor."
+  },
+  "generated_at": "2026-12-05T12:04:39+03:00"
+}

@@ -1,0 +1,309 @@
+{
+  "title": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
+  "canonical_url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+  "source_names": [
+    "Meta Newsroom (resmi alternatif)",
+    "Engadget"
+  ],
+  "checked_at": "2026-12-05T12:03:22+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Avrupa'daki WhatsApp kullanıcıları, uygulamalarını WhatsApp ile uyumlu hale getiren diğer mesajlaşma platformlarındaki arkadaşları ve aileleriyle sohbet edebilmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "quote": "People using WhatsApp in Europe can already chat with friends and family on other messaging platforms that have chosen to make their apps interoperable with WhatsApp."
+        }
+      ]
+    },
+    {
+      "claim": "Meta, üçüncü taraf sohbetler özelliğini Dijital Piyasalar Kanunu gereklilikleri kapsamında inşa etmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "quote": "We call this feature third-party chats, and we built it as part of Meta’s requirements under the Digital Markets Act (DMA)."
+        }
+      ]
+    },
+    {
+      "claim": "WhatsApp, geçen yıl bire bir mesajlaşma özelliğini kullanıma sunmuştur.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "quote": "Last year we rolled out one-to-one messaging."
+        },
+        {
+          "url": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/",
+          "quote": "Last year, Meta opened up WhatsApp interoperability for one-to-one chats in Europe with a pair of third-party apps, BirdyChat (now Balsio) and Haiket, to comply with the bloc's Digital Markets Act (DMA)."
+        }
+      ]
+    },
+    {
+      "claim": "WhatsApp, üçüncü taraf grup sohbetlerini kademeli olarak kullanıma sokmaya başlamıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "quote": "Today we’re taking the next step and starting to roll out third-party group chats."
+        }
+      ]
+    },
+    {
+      "claim": "Balsio (eski adıyla BirdyChat), üçüncü taraf grup sohbetleriyle canlıya geçen ilk iş ortağıdır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "quote": "Balsio (formerly BirdyChat) is the first partner to go live with third-party group chats and we look forward to seeing other existing partners enable this feature soon."
+        },
+        {
+          "url": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/",
+          "quote": "\"Balsio (formerly BirdyChat) is the first partner to go live with third-party group chats and we look forward to seeing other existing partners enable this feature soon.\""
+        }
+      ]
+    },
+    {
+      "claim": "Üçüncü taraf mesajlaşma uygulamaları, WhatsApp ile aynı düzeyde uçtan uca şifreleme kullanmak zorundadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "quote": "In line with DMA requirements, third-party messaging apps must use the same level of E2EE as WhatsApp."
+        },
+        {
+          "url": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/",
+          "quote": "Those external apps must serve EU users, offer end-to-end encryption and follow Meta's onboarding process."
+        }
+      ]
+    },
+    {
+      "claim": "Üçüncü taraf sohbetler, Avrupa Bölgesi'ndeki kullanıcıların kullanımına sunulmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "quote": "In line with DMA requirements, third-party chats are available to people in the European Region."
+        }
+      ]
+    },
+    {
+      "claim": "Avrupa Bölgesi'nde üçüncü taraf sohbetleri açık olan WhatsApp kullanıcıları, grup sohbetlerinin nasıl çalıştığını anlatan bir bildirim görecektir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "quote": "Over the coming weeks, WhatsApp users in the European Region who have third-party chats turned on will see a notice explaining how group chats work and how to choose who can add them to a third-party group."
+        },
+        {
+          "url": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/",
+          "quote": "Over the next few weeks, WhatsApp users in the EU who have enabled third-party chats in settings will see a notice explaining how group chats work and how to choose who can add them to a third-party group, Meta explained."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Avrupa'daki WhatsApp kullanıcıları, uygulamalarını WhatsApp ile uyumlu hale getiren diğer mesajlaşma platformlarındaki arkadaşları ve aileleriyle sohbet edebilmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "quote": "People using WhatsApp in Europe can already chat with friends and family on other messaging platforms that have chosen to make their apps interoperable with WhatsApp."
+        }
+      ]
+    },
+    {
+      "claim": "Meta, üçüncü taraf sohbetler özelliğini Dijital Piyasalar Kanunu gereklilikleri kapsamında inşa etmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "quote": "We call this feature third-party chats, and we built it as part of Meta’s requirements under the Digital Markets Act (DMA)."
+        }
+      ]
+    },
+    {
+      "claim": "WhatsApp, geçen yıl bire bir mesajlaşma özelliğini kullanıma sunmuştur.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "quote": "Last year we rolled out one-to-one messaging."
+        },
+        {
+          "url": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/",
+          "quote": "Last year, Meta opened up WhatsApp interoperability for one-to-one chats in Europe with a pair of third-party apps, BirdyChat (now Balsio) and Haiket, to comply with the bloc's Digital Markets Act (DMA)."
+        }
+      ]
+    },
+    {
+      "claim": "WhatsApp, üçüncü taraf grup sohbetlerini kademeli olarak kullanıma sokmaya başlamıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "quote": "Today we’re taking the next step and starting to roll out third-party group chats."
+        }
+      ]
+    },
+    {
+      "claim": "Balsio (eski adıyla BirdyChat), üçüncü taraf grup sohbetleriyle canlıya geçen ilk iş ortağıdır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "quote": "Balsio (formerly BirdyChat) is the first partner to go live with third-party group chats and we look forward to seeing other existing partners enable this feature soon."
+        },
+        {
+          "url": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/",
+          "quote": "\"Balsio (formerly BirdyChat) is the first partner to go live with third-party group chats and we look forward to seeing other existing partners enable this feature soon.\""
+        }
+      ]
+    },
+    {
+      "claim": "Üçüncü taraf mesajlaşma uygulamaları, WhatsApp ile aynı düzeyde uçtan uca şifreleme kullanmak zorundadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "quote": "In line with DMA requirements, third-party messaging apps must use the same level of E2EE as WhatsApp."
+        },
+        {
+          "url": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/",
+          "quote": "Those external apps must serve EU users, offer end-to-end encryption and follow Meta's onboarding process."
+        }
+      ]
+    },
+    {
+      "claim": "Üçüncü taraf sohbetler, Avrupa Bölgesi'ndeki kullanıcıların kullanımına sunulmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "quote": "In line with DMA requirements, third-party chats are available to people in the European Region."
+        }
+      ]
+    },
+    {
+      "claim": "Avrupa Bölgesi'nde üçüncü taraf sohbetleri açık olan WhatsApp kullanıcıları, grup sohbetlerinin nasıl çalıştığını anlatan bir bildirim görecektir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "quote": "Over the coming weeks, WhatsApp users in the European Region who have third-party chats turned on will see a notice explaining how group chats work and how to choose who can add them to a third-party group."
+        },
+        {
+          "url": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/",
+          "quote": "Over the next few weeks, WhatsApp users in the EU who have enabled third-party chats in settings will see a notice explaining how group chats work and how to choose who can add them to a third-party group, Meta explained."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Avrupa'daki WhatsApp kullanıcıları, uygulamalarını WhatsApp ile uyumlu hale getiren diğer mesajlaşma platformlarındaki arkadaşları ve aileleriyle sohbet edebilmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "quote": "People using WhatsApp in Europe can already chat with friends and family on other messaging platforms that have chosen to make their apps interoperable with WhatsApp."
+        }
+      ]
+    },
+    {
+      "claim": "Meta, üçüncü taraf sohbetler özelliğini Dijital Piyasalar Kanunu gereklilikleri kapsamında inşa etmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "quote": "We call this feature third-party chats, and we built it as part of Meta’s requirements under the Digital Markets Act (DMA)."
+        }
+      ]
+    },
+    {
+      "claim": "WhatsApp, geçen yıl bire bir mesajlaşma özelliğini kullanıma sunmuştur.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "quote": "Last year we rolled out one-to-one messaging."
+        },
+        {
+          "url": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/",
+          "quote": "Last year, Meta opened up WhatsApp interoperability for one-to-one chats in Europe with a pair of third-party apps, BirdyChat (now Balsio) and Haiket, to comply with the bloc's Digital Markets Act (DMA)."
+        }
+      ]
+    },
+    {
+      "claim": "WhatsApp, üçüncü taraf grup sohbetlerini kademeli olarak kullanıma sokmaya başlamıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "quote": "Today we’re taking the next step and starting to roll out third-party group chats."
+        }
+      ]
+    },
+    {
+      "claim": "Balsio (eski adıyla BirdyChat), üçüncü taraf grup sohbetleriyle canlıya geçen ilk iş ortağıdır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "quote": "Balsio (formerly BirdyChat) is the first partner to go live with third-party group chats and we look forward to seeing other existing partners enable this feature soon."
+        },
+        {
+          "url": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/",
+          "quote": "\"Balsio (formerly BirdyChat) is the first partner to go live with third-party group chats and we look forward to seeing other existing partners enable this feature soon.\""
+        }
+      ]
+    },
+    {
+      "claim": "Üçüncü taraf mesajlaşma uygulamaları, WhatsApp ile aynı düzeyde uçtan uca şifreleme kullanmak zorundadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "quote": "In line with DMA requirements, third-party messaging apps must use the same level of E2EE as WhatsApp."
+        },
+        {
+          "url": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/",
+          "quote": "Those external apps must serve EU users, offer end-to-end encryption and follow Meta's onboarding process."
+        }
+      ]
+    },
+    {
+      "claim": "Üçüncü taraf sohbetler, Avrupa Bölgesi'ndeki kullanıcıların kullanımına sunulmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "quote": "In line with DMA requirements, third-party chats are available to people in the European Region."
+        }
+      ]
+    },
+    {
+      "claim": "Avrupa Bölgesi'nde üçüncü taraf sohbetleri açık olan WhatsApp kullanıcıları, grup sohbetlerinin nasıl çalıştığını anlatan bir bildirim görecektir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "quote": "Over the coming weeks, WhatsApp users in the European Region who have third-party chats turned on will see a notice explaining how group chats work and how to choose who can add them to a third-party group."
+        },
+        {
+          "url": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/",
+          "quote": "Over the next few weeks, WhatsApp users in the EU who have enabled third-party chats in settings will see a notice explaining how group chats work and how to choose who can add them to a third-party group, Meta explained."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/": 2057,
+    "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/": 1657
+  }
+}

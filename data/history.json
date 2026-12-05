@@ -13622,5 +13622,94 @@
     "topic": "chips",
     "primary_entity": "TSMC",
     "event_key": "tsmc_arizona_fifth_plant_groundbreaking"
+  },
+  {
+    "id": "2026-12-05-1200",
+    "date": "2026-12-05",
+    "slot": "12:00",
+    "type": "news",
+    "title_tr": "WhatsApp Avrupa'da üçüncü taraf grup sohbetlerini başlattı",
+    "original_title": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
+    "source_urls": [
+      "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/"
+    ],
+    "canonical_url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe",
+    "entities": [
+      "Meta",
+      "WhatsApp",
+      "Digital Markets Act",
+      "DMA",
+      "Balsio",
+      "BirdyChat"
+    ],
+    "event_type": "product_launch",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-05T12:04:39+03:00",
+    "verified_claims_count": 8,
+    "topic": "software",
+    "primary_entity": "Meta",
+    "event_key": "meta_whatsapp_third_party_group_chats_dma"
   }
 ]
