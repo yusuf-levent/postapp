@@ -1,0 +1,34 @@
+{
+  "pipeline_version": 2,
+  "slot": "20:00",
+  "type": "edu",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 166.0,
+  "candidates_tried": 3,
+  "gemini_calls": 26,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 22,
+    "gemini-3.1-flash-lite": 3
+  },
+  "canonical_url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+  "entities": [
+    "Odyssey",
+    "Oliver Cameron",
+    "AWS"
+  ],
+  "event_type": "podcast_interview",
+  "topic": "robotics",
+  "primary_entity": "Odyssey",
+  "event_key": "odyssey_ceo_world_models_robot_control",
+  "editorial": {
+    "index": 19,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 8,
+    "topic": "robotics",
+    "primary_entity": "Odyssey",
+    "event_key": "odyssey_ceo_world_models_robot_control",
+    "reason": "Dünya modelleri (world models) kullanarak robotları ve mekanik cihazları kontrol etme teknolojisi."
+  },
+  "generated_at": "2026-12-05T20:05:39+03:00"
+}

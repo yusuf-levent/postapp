@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.711631919237%2C100%2C78.576736161526&amp;w=1200",
+      "local_path": "/home/runner/work/postapp/postapp/output/2026-12-05/05-2000-how-to-train-your-robot-with-odyssey-ceo-oliver/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "width": 1840,
+      "height": 1226,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pexels",
+      "url": "https://videos.pexels.com/video-files/32386519/13814707_1920_1080_100fps.mp4",
+      "license": "Pexels License",
+      "author": "Usman AbdulrasheedGambo",
+      "credit_url": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Long Time Coming",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Time%20Coming.mp3"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "duration": 10.56,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Oliver Cameron Robotik İçin Dünya Modelleri Geliştiriyor",
+      "body": "Odyssey CEO'su Oliver Cameron ve robotik dünyasındaki video veri maliyetleri."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Odyssey ve Dünya Modelleri",
+      "body": "Oliver Cameron, robotları ve diğer mekanik cihazları kontrol edebilen dünya modelleri geliştiren Odyssey şirketinin CEO'sudur."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Teklif Edilen Yöntem",
+      "body": "Robotik modellerin eğitimi için gerekli olan video verilerini sağlamayı teklif ediyor."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Veri Sağlayıcı Rolü",
+      "body": "Veri sağlayıcıları, yapay zeka ve robotik şirketleri için özel video kaynakları sunmaktadır."
+    }
+  ],
+  "bounds": [
+    0.0,
+    2.64,
+    5.28,
+    7.92,
+    10.56
+  ],
+  "probe": {
+    "duration": 10.566667,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2512285
+  },
+  "music": true,
+  "orig_audio": false
+}
