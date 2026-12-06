@@ -1,0 +1,32 @@
+[
+  {
+    "slide": 1,
+    "problem": "Arkadaki büyük yarı saydam 'FACE' yazısı ve '4-35B-A3B' başlığı, öndeki ana metinle üst üste biniyor ve yazının okunabilirliğini ciddi şekilde bozuyor.",
+    "fix": "Arka plan katmanındaki filigran/yazıların opaklığını azaltın veya ana metnin arkasına koyu bir okuma paneli (gradient/overlay) ekleyin."
+  },
+  {
+    "slide": 2,
+    "problem": "Arkadaki büyük yarı saydam 'FACE' ve '4-35B-A3B' yazıları içerik kutularının arkasından okunuyor, bu da metinlerin okunmasını zorlaştırıyor.",
+    "fix": "Arka plandaki büyük yazıları kaldırın veya opaklığını düşürün."
+  },
+  {
+    "slide": 3,
+    "problem": "Arkadaki büyük yarı saydam yazı, ortadaki '56 MİLYAR' kutusunun arkasından belirgin şekilde görünüyor.",
+    "fix": "Arka plandaki büyük yazıları kaldırın veya opaklığını düşürün."
+  },
+  {
+    "slide": 4,
+    "problem": "Arkadaki büyük yarı saydam yazılar içerik kartlarının okunabilirliğini engelliyor.",
+    "fix": "Arka plandaki büyük yazıları kaldırın veya opaklığını düşürün."
+  },
+  {
+    "slide": 5,
+    "problem": "Arkadaki büyük yarı saydam yazılar içerik kartlarının arkasından okunuyor.",
+    "fix": "Arka plandaki büyük yazıları kaldırın veya opaklığını düşürün."
+  },
+  {
+    "slide": 6,
+    "problem": "Arkadaki büyük yarı saydam yazılar etkileşim kartlarının okunmasını zorlaştırıyor.",
+    "fix": "Arka plandaki büyük yazıları kaldırın veya opaklığını düşürün."
+  }
+]

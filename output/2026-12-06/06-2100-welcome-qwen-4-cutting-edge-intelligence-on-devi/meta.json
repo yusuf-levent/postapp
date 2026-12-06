@@ -1,0 +1,34 @@
+{
+  "pipeline_version": 2,
+  "slot": "21:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 95.4,
+  "candidates_tried": 1,
+  "gemini_calls": 23,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 23
+  },
+  "canonical_url": "https://huggingface.co/blog/qwen4",
+  "entities": [
+    "Hugging Face",
+    "Alibaba Qwen Team",
+    "Qwen4-35B-A3B",
+    "Apache-2.0"
+  ],
+  "event_type": "product_launch",
+  "topic": "ai",
+  "primary_entity": "Hugging Face",
+  "event_key": "qwen_4_on_device_ai_model_launch",
+  "editorial": {
+    "index": 23,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 7,
+    "topic": "ai",
+    "primary_entity": "Hugging Face",
+    "event_key": "qwen_4_on_device_ai_model_launch",
+    "reason": "Cihaz üstü çalışan yeni nesil Qwen 4 yapay zeka modelinin çıkışı önemli bir teknik gelişmedir."
+  },
+  "generated_at": "2026-12-06T21:14:10+03:00"
+}
