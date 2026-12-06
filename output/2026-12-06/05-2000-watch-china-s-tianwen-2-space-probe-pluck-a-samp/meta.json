@@ -1,0 +1,38 @@
+{
+  "pipeline_version": 2,
+  "slot": "20:00",
+  "type": "edu",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 82.3,
+  "candidates_tried": 1,
+  "gemini_calls": 23,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 10,
+    "gemini-3.1-flash-lite": 12
+  },
+  "canonical_url": "https://www.engadget.com/2337303/watch-chinas-tianwen-2-space-probe-pluck-a-sample-from-the-surface-of-an-asteroid/",
+  "entities": [
+    "China National Space Administration",
+    "Tianwen-2",
+    "CNSA",
+    "Kamoʻoalewa",
+    "2016 HO3",
+    "Chang'e-5",
+    "Chang'e-6"
+  ],
+  "event_type": "space_exploration",
+  "topic": "space",
+  "primary_entity": "China National Space Administration",
+  "event_key": "china_tianwen2_asteroid_sample_collection",
+  "editorial": {
+    "index": 21,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 7,
+    "topic": "space",
+    "primary_entity": "China National Space Administration",
+    "event_key": "china_tianwen2_asteroid_sample_collection",
+    "reason": "Çin'in Tianwen-2 uzay aracının asteroitten örnek alması uzay araştırmaları adına önemli ve somut bir bilimsel başarı."
+  },
+  "generated_at": "2026-12-06T20:04:30+03:00"
+}
