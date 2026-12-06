@@ -14234,5 +14234,87 @@
     "topic": "security",
     "primary_entity": "OpenAI",
     "event_key": "openai_anthropic_cryptography_weakness_disclosure"
+  },
+  {
+    "id": "2026-12-06-1800",
+    "date": "2026-12-06",
+    "slot": "18:00",
+    "type": "weetis",
+    "title_tr": "Bir yemek tarif uygulamasında sadece kalori bilgisi…",
+    "original_title": "Bir yemek tarif uygulamasında sadece kalori bilgisi gösterilirse ücretsiz sürümde kalır mısınız?",
+    "source_urls": [
+      "https://weetis.com/tr/d/3415f473-0b97-4076-9088-11a6e3a4bbb3"
+    ],
+    "canonical_url": "https://weetis.com/tr/d/3415f473-0b97-4076-9088-11a6e3a4bbb3",
+    "entities": [],
+    "event_type": "",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-06T18:03:26+03:00",
+    "verified_claims_count": 0,
+    "topic": "",
+    "primary_entity": "",
+    "event_key": "3415f473-0b97-4076-9088-11a6e3a4bbb3"
   }
 ]
