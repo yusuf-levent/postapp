@@ -1,0 +1,311 @@
+{
+  "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+  "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+  "source_names": [
+    "The Verge",
+    "OpenAI News",
+    "BBC News – Technology"
+  ],
+  "checked_at": "2026-12-06T15:02:27+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "OpenAI ve Anthropic, internet güvenliğinin temelini oluşturan kriptografide zayıflıklar tespit ettiklerini ortak bir açıklama ile duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "quote": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security."
+        },
+        {
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "quote": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+          "quote": "OpenAI and Anthropic have said they were responsible for discoveries that prompted US National Security Agency (NSA) to issue a warning about encryption. The two firms said in a joint statement that they separately identified weaknesses in some of the systems that protect sensitive data"
+        },
+        {
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "quote": "Joint statement from OpenAI and Anthropic on recent advances in cryptography. In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI ve Anthropic, 2 Aralık tarihli NSA duyurusunda bahsedilen 'sınır yapay zeka şirketleri' olduklarını kabul etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "quote": "The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the “frontier SI companies” referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards."
+        }
+      ]
+    },
+    {
+      "claim": "NSA, post-quantum kriptografi standartlarına geçişin hızlandırılmasını tavsiye eden bir duyuru yayınladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "quote": "The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the “frontier SI companies” referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards."
+        },
+        {
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "quote": "We strongly support the government’s call to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+          "quote": "The NSA has been advising organisations to migrate to post-quantum cryptography - new encryption methods designed to withstand attacks from quantum computers - for several years."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI ve Anthropic, tespit edilen kriptografi zayıflıklarının NIST'in post-quantum standartlarını etkilemediğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "quote": "These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public."
+        },
+        {
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "quote": "These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI ve Anthropic, post-quantum kriptografiye geçiş süreçlerini 2027 yılının ilk yarısına kadar hızlandırmayı planladıklarını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "quote": "OpenAI and Anthropic note that the US is not the only country with AI research labs, and are taking the threat seriously enough that they’re speeding their own migration to post-quantum cryptography, “from several years out to the first half of 2027.”"
+        },
+        {
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "quote": "OpenAI and Anthropic are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027 with critical systems finishing migration earlier."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+          "quote": "The companies said they were bringing forward their migration to the first half of 2027."
+        }
+      ]
+    },
+    {
+      "claim": "NSA, kötü niyetli aktörlerin gelecekte şifresi çözülebilecek şifreli bilgileri halihazırda topluyor olabileceğine dikkat çekti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "quote": "the NSA pointed out that it is likely some bad actors are likely already collecting encrypted information that could be decrypted at a later date, exposing sensitive data."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "quote": "While both OpenAI and Anthropic insist that these fundamental flaws in our current cryptography systems do not pose an “immediate threat to the public,” the NSA pointed out that it is likely some bad actors are likely already collecting encrypted information that could be decrypted at a later date, exposing sensitive data."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "OpenAI ve Anthropic, internet güvenliğinin temelini oluşturan kriptografide zayıflıklar tespit ettiklerini ortak bir açıklama ile duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "quote": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security."
+        },
+        {
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "quote": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+          "quote": "OpenAI and Anthropic have said they were responsible for discoveries that prompted US National Security Agency (NSA) to issue a warning about encryption. The two firms said in a joint statement that they separately identified weaknesses in some of the systems that protect sensitive data"
+        },
+        {
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "quote": "Joint statement from OpenAI and Anthropic on recent advances in cryptography. In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI ve Anthropic, 2 Aralık tarihli NSA duyurusunda bahsedilen 'sınır yapay zeka şirketleri' olduklarını kabul etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "quote": "The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the “frontier SI companies” referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards."
+        }
+      ]
+    },
+    {
+      "claim": "NSA, post-quantum kriptografi standartlarına geçişin hızlandırılmasını tavsiye eden bir duyuru yayınladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "quote": "The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the “frontier SI companies” referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards."
+        },
+        {
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "quote": "We strongly support the government’s call to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+          "quote": "The NSA has been advising organisations to migrate to post-quantum cryptography - new encryption methods designed to withstand attacks from quantum computers - for several years."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI ve Anthropic, tespit edilen kriptografi zayıflıklarının NIST'in post-quantum standartlarını etkilemediğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "quote": "These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public."
+        },
+        {
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "quote": "These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI ve Anthropic, post-quantum kriptografiye geçiş süreçlerini 2027 yılının ilk yarısına kadar hızlandırmayı planladıklarını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "quote": "OpenAI and Anthropic note that the US is not the only country with AI research labs, and are taking the threat seriously enough that they’re speeding their own migration to post-quantum cryptography, “from several years out to the first half of 2027.”"
+        },
+        {
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "quote": "OpenAI and Anthropic are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027 with critical systems finishing migration earlier."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+          "quote": "The companies said they were bringing forward their migration to the first half of 2027."
+        }
+      ]
+    },
+    {
+      "claim": "NSA, kötü niyetli aktörlerin gelecekte şifresi çözülebilecek şifreli bilgileri halihazırda topluyor olabileceğine dikkat çekti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "quote": "the NSA pointed out that it is likely some bad actors are likely already collecting encrypted information that could be decrypted at a later date, exposing sensitive data."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "quote": "While both OpenAI and Anthropic insist that these fundamental flaws in our current cryptography systems do not pose an “immediate threat to the public,” the NSA pointed out that it is likely some bad actors are likely already collecting encrypted information that could be decrypted at a later date, exposing sensitive data."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "OpenAI ve Anthropic, internet güvenliğinin temelini oluşturan kriptografide zayıflıklar tespit ettiklerini ortak bir açıklama ile duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "quote": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security."
+        },
+        {
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "quote": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+          "quote": "OpenAI and Anthropic have said they were responsible for discoveries that prompted US National Security Agency (NSA) to issue a warning about encryption. The two firms said in a joint statement that they separately identified weaknesses in some of the systems that protect sensitive data"
+        },
+        {
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "quote": "Joint statement from OpenAI and Anthropic on recent advances in cryptography. In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI ve Anthropic, 2 Aralık tarihli NSA duyurusunda bahsedilen 'sınır yapay zeka şirketleri' olduklarını kabul etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "quote": "The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the “frontier SI companies” referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards."
+        }
+      ]
+    },
+    {
+      "claim": "NSA, post-quantum kriptografi standartlarına geçişin hızlandırılmasını tavsiye eden bir duyuru yayınladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "quote": "The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the “frontier SI companies” referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards."
+        },
+        {
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "quote": "We strongly support the government’s call to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+          "quote": "The NSA has been advising organisations to migrate to post-quantum cryptography - new encryption methods designed to withstand attacks from quantum computers - for several years."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI ve Anthropic, tespit edilen kriptografi zayıflıklarının NIST'in post-quantum standartlarını etkilemediğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "quote": "These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public."
+        },
+        {
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "quote": "These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI ve Anthropic, post-quantum kriptografiye geçiş süreçlerini 2027 yılının ilk yarısına kadar hızlandırmayı planladıklarını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "quote": "OpenAI and Anthropic note that the US is not the only country with AI research labs, and are taking the threat seriously enough that they’re speeding their own migration to post-quantum cryptography, “from several years out to the first half of 2027.”"
+        },
+        {
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "quote": "OpenAI and Anthropic are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027 with critical systems finishing migration earlier."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+          "quote": "The companies said they were bringing forward their migration to the first half of 2027."
+        }
+      ]
+    },
+    {
+      "claim": "NSA, kötü niyetli aktörlerin gelecekte şifresi çözülebilecek şifreli bilgileri halihazırda topluyor olabileceğine dikkat çekti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "quote": "the NSA pointed out that it is likely some bad actors are likely already collecting encrypted information that could be decrypted at a later date, exposing sensitive data."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "quote": "While both OpenAI and Anthropic insist that these fundamental flaws in our current cryptography systems do not pose an “immediate threat to the public,” the NSA pointed out that it is likely some bad actors are likely already collecting encrypted information that could be decrypted at a later date, exposing sensitive data."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography": 1834,
+    "https://openai.com/index/joint-statement-recent-advances-cryptography": 2221,
+    "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss": 2515
+  }
+}
