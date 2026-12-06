@@ -1,0 +1,43 @@
+{
+  "pipeline_version": 2,
+  "slot": "09:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 160.8,
+  "candidates_tried": 1,
+  "gemini_calls": 30,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 5,
+    "gemini-3.1-flash-lite": 23
+  },
+  "canonical_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+  "entities": [
+    "TSMC",
+    "C.C. Wei",
+    "Nvidia",
+    "Jensen Huang",
+    "Apple",
+    "Tim Cook",
+    "AMD",
+    "Lisa Su",
+    "Broadcom",
+    "Hock Tan",
+    "Qualcomm",
+    "Cristiano Amon"
+  ],
+  "event_type": "investment_announcement",
+  "topic": "chips",
+  "primary_entity": "TSMC",
+  "event_key": "tsmc_arizona_factory_additional_investment",
+  "editorial": {
+    "index": 14,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 0,
+    "topic": "chips",
+    "primary_entity": "TSMC",
+    "event_key": "tsmc_arizona_factory_additional_investment",
+    "reason": "TSMC'nin Arizona fabrikasına dev ek yatırım yapması."
+  },
+  "generated_at": "2026-12-06T09:05:32+03:00"
+}

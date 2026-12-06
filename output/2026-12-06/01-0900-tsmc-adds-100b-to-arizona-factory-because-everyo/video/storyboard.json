@@ -1,0 +1,44 @@
+{
+  "duration": 17.8178,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "TSMC Arizona'ya 100 Milyar Dolar Yatırım Yapıyor",
+      "body": "Çip üretim kapasitesini artırmak için Arizona'daki kampüs genişliyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Yatırımın Geçmişi",
+      "body": "2020 yılında Phoenix'te başlayan süreç, 12 milyar dolarlık ilk yatırımdan 265 milyar dolara ulaştı."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Teknoloji Liderleri",
+      "body": "Apple'dan Tim Cook, AMD'den Lisa Su, Broadcom'dan Hock Tan ve Qualcomm'dan Cristiano Amon törene katıldı."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Ekosistem Hedefi",
+      "body": "TSMC, ABD topraklarında en gelişmiş çip üretim ekosistemini oluşturmayı hedefliyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    8.2726,
+    13.0452,
+    17.8178
+  ],
+  "probe": {
+    "duration": 17.833333,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2227345
+  },
+  "music": true,
+  "orig_audio": false
+}
