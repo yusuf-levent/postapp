@@ -14584,5 +14584,91 @@
     "topic": "software",
     "primary_entity": "Apple",
     "event_key": "apple-could-build-an-app-store-for-ai-ag"
+  },
+  {
+    "id": "2026-12-07-1200",
+    "date": "2026-12-07",
+    "slot": "12:00",
+    "type": "news",
+    "title_tr": "New Horizons Uzay Aracı Hidrojen Atomu Ölçtü",
+    "original_title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
+    "source_urls": [
+      "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/"
+    ],
+    "canonical_url": "https://wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed",
+    "entities": [
+      "NASA",
+      "New Horizons",
+      "Quanta Magazine"
+    ],
+    "event_type": "research_result",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-07T12:05:06+03:00",
+    "verified_claims_count": 5,
+    "topic": "science",
+    "primary_entity": "",
+    "event_key": "interstellar_medium_complex_map_research"
   }
 ]

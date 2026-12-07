@@ -1,0 +1,34 @@
+{
+  "pipeline_version": 2,
+  "slot": "12:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 111.6,
+  "candidates_tried": 2,
+  "gemini_calls": 35,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 31,
+    "gemini-3.1-flash-lite": 3
+  },
+  "canonical_url": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
+  "entities": [
+    "NASA",
+    "New Horizons",
+    "Quanta Magazine"
+  ],
+  "event_type": "research_result",
+  "topic": "science",
+  "primary_entity": "",
+  "event_key": "interstellar_medium_complex_map_research",
+  "editorial": {
+    "index": 23,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 8,
+    "topic": "science",
+    "primary_entity": "",
+    "event_key": "interstellar_medium_complex_map_research",
+    "reason": "Yıldızlararası maddenin karmaşık yapısını ortaya koyan yeni haritalama araştırması, bilim ve uzay alanında somut bir yeniliktir."
+  },
+  "generated_at": "2026-12-07T12:05:06+03:00"
+}
