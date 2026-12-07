@@ -1,0 +1,34 @@
+{
+  "pipeline_version": 2,
+  "slot": "15:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 663.6,
+  "candidates_tried": 2,
+  "gemini_calls": 62,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 6,
+    "gemini-3.5-flash-lite": 14
+  },
+  "canonical_url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+  "entities": [
+    "OpenAI",
+    "Jakub Pachocki",
+    "Anthropic"
+  ],
+  "event_type": "expert_interview",
+  "topic": "ai",
+  "primary_entity": "OpenAI",
+  "event_key": "openai_chief_scientist_ai_arms_race_warning",
+  "editorial": {
+    "index": 16,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 6,
+    "topic": "ai",
+    "primary_entity": "OpenAI",
+    "event_key": "openai_chief_scientist_ai_arms_race_warning",
+    "reason": "OpenAI baş bilim insanının yapay zeka geliştirme sürecinde bir 'durma noktası' ve silahlanma yarışı riskine dair yaptığı uyarılar, sektörün etik ve güvenlik tartışmalarını derinleştiriyor."
+  },
+  "generated_at": "2026-12-07T15:14:26+03:00"
+}

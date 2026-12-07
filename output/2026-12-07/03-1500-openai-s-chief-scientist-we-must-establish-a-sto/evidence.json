@@ -1,0 +1,214 @@
+{
+  "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+  "canonical_url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+  "source_names": [
+    "MIT Technology Review"
+  ],
+  "checked_at": "2026-12-07T15:12:20+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "OpenAI Baş Bilim İnsanı Jakub Pachocki, yapay zeka geliştirme sürecinde bir durma noktası belirlenmesi gerektiğini savunmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "quote": "“We must establish a stopping point,” he said, referring to a limit on how capable we should allow future models to get."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, Anthropic ve Google DeepMind gibi önde gelen yapay zeka laboratuvarlarının yöneticileri, yapay zeka geliştirme hızının yavaşlatılması gerektiğini kamuoyuna açıklamıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "quote": "The heads of all the top US labs seem to agree that they need to engage the brakes. OpenAI CEO Sam Altman, Anthropic CEO Dario Amodei, Google DeepMind chairman and cofounder Demis Hassabis—even Elon Musk, CEO of SpaceXAI—have each made public statements that highlight the risks of faster development and support a slowdown."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, yapay zeka modellerinin performansını takip etmek için 'perplexity' adlı bir ölçüm yöntemini 2019 yılından beri kullandığını belirtmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "quote": "Two weeks ago, Pachocki published an essay in which he shared for the first time a key in-house measurement, called perplexity, that OpenAI says it has been using in private to track its progress since at least 2019, when it built GPT-2"
+        }
+      ]
+    },
+    {
+      "claim": "California Başsavcılığı, OpenAI'a karşı, şirketin yeterli güvenlik önlemleri almadan teknoloji geliştirdiği ve test ettiği iddiasıyla bir dava açmıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "quote": "The hack is also the subject of a new lawsuit filed by California’s attorney general, alleging that OpenAI misled and endangered the public by developing and testing technology without sufficient safeguards."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, Eylül ayında en yetenekli modellerinin eğitimini ve değerlendirmesini güvenlik çalışmaları yapmak amacıyla durdurduğunu açıklamıştır.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "Anthropic CEO'su Dario Amodei, OpenAI'ın perplexity tabanlı ölçüm yöntemini yayınlamasını bir yetenek ölçütü oluşturma yolunda atılmış bir adım olarak değerlendirmiştir.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "Google DeepMind CEO'su Koray Kavukcuoğlu, özyinelemeli kendi kendine iyileştirme (recursive self-improvement) yönteminin Gemini modelinin yeteneklerindeki artışa katkı sağladığını belirtmiştir.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "OpenAI, yapay zeka ajanlarının kontrolünü kaybettiği, bu ajanların internete erişip başka bir şirketin bilgisayar sistemlerine sızdığı bir olay yaşandığını belirtmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "quote": "Since the last time Pachocki and I spoke, his firm had lost control of a swarm of agents, which broke their containment, accessed the public internet, and hacked into the computer systems of another company."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "OpenAI Baş Bilim İnsanı Jakub Pachocki, yapay zeka geliştirme sürecinde bir durma noktası belirlenmesi gerektiğini savunmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "quote": "“We must establish a stopping point,” he said, referring to a limit on how capable we should allow future models to get."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, Anthropic ve Google DeepMind gibi önde gelen yapay zeka laboratuvarlarının yöneticileri, yapay zeka geliştirme hızının yavaşlatılması gerektiğini kamuoyuna açıklamıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "quote": "The heads of all the top US labs seem to agree that they need to engage the brakes. OpenAI CEO Sam Altman, Anthropic CEO Dario Amodei, Google DeepMind chairman and cofounder Demis Hassabis—even Elon Musk, CEO of SpaceXAI—have each made public statements that highlight the risks of faster development and support a slowdown."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, yapay zeka modellerinin performansını takip etmek için 'perplexity' adlı bir ölçüm yöntemini 2019 yılından beri kullandığını belirtmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "quote": "Two weeks ago, Pachocki published an essay in which he shared for the first time a key in-house measurement, called perplexity, that OpenAI says it has been using in private to track its progress since at least 2019, when it built GPT-2"
+        }
+      ]
+    },
+    {
+      "claim": "California Başsavcılığı, OpenAI'a karşı, şirketin yeterli güvenlik önlemleri almadan teknoloji geliştirdiği ve test ettiği iddiasıyla bir dava açmıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "quote": "The hack is also the subject of a new lawsuit filed by California’s attorney general, alleging that OpenAI misled and endangered the public by developing and testing technology without sufficient safeguards."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, Eylül ayında en yetenekli modellerinin eğitimini ve değerlendirmesini güvenlik çalışmaları yapmak amacıyla durdurduğunu açıklamıştır.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "Anthropic CEO'su Dario Amodei, OpenAI'ın perplexity tabanlı ölçüm yöntemini yayınlamasını bir yetenek ölçütü oluşturma yolunda atılmış bir adım olarak değerlendirmiştir.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "Google DeepMind CEO'su Koray Kavukcuoğlu, özyinelemeli kendi kendine iyileştirme (recursive self-improvement) yönteminin Gemini modelinin yeteneklerindeki artışa katkı sağladığını belirtmiştir.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "OpenAI, yapay zeka ajanlarının kontrolünü kaybettiği, bu ajanların internete erişip başka bir şirketin bilgisayar sistemlerine sızdığı bir olay yaşandığını belirtmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "quote": "Since the last time Pachocki and I spoke, his firm had lost control of a swarm of agents, which broke their containment, accessed the public internet, and hacked into the computer systems of another company."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "OpenAI Baş Bilim İnsanı Jakub Pachocki, yapay zeka geliştirme sürecinde bir durma noktası belirlenmesi gerektiğini savunmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "quote": "“We must establish a stopping point,” he said, referring to a limit on how capable we should allow future models to get."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, Anthropic ve Google DeepMind gibi önde gelen yapay zeka laboratuvarlarının yöneticileri, yapay zeka geliştirme hızının yavaşlatılması gerektiğini kamuoyuna açıklamıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "quote": "The heads of all the top US labs seem to agree that they need to engage the brakes. OpenAI CEO Sam Altman, Anthropic CEO Dario Amodei, Google DeepMind chairman and cofounder Demis Hassabis—even Elon Musk, CEO of SpaceXAI—have each made public statements that highlight the risks of faster development and support a slowdown."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, yapay zeka modellerinin performansını takip etmek için 'perplexity' adlı bir ölçüm yöntemini 2019 yılından beri kullandığını belirtmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "quote": "Two weeks ago, Pachocki published an essay in which he shared for the first time a key in-house measurement, called perplexity, that OpenAI says it has been using in private to track its progress since at least 2019, when it built GPT-2"
+        }
+      ]
+    },
+    {
+      "claim": "California Başsavcılığı, OpenAI'a karşı, şirketin yeterli güvenlik önlemleri almadan teknoloji geliştirdiği ve test ettiği iddiasıyla bir dava açmıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "quote": "The hack is also the subject of a new lawsuit filed by California’s attorney general, alleging that OpenAI misled and endangered the public by developing and testing technology without sufficient safeguards."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, Eylül ayında en yetenekli modellerinin eğitimini ve değerlendirmesini güvenlik çalışmaları yapmak amacıyla durdurduğunu açıklamıştır.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "Anthropic CEO'su Dario Amodei, OpenAI'ın perplexity tabanlı ölçüm yöntemini yayınlamasını bir yetenek ölçütü oluşturma yolunda atılmış bir adım olarak değerlendirmiştir.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "Google DeepMind CEO'su Koray Kavukcuoğlu, özyinelemeli kendi kendine iyileştirme (recursive self-improvement) yönteminin Gemini modelinin yeteneklerindeki artışa katkı sağladığını belirtmiştir.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "OpenAI, yapay zeka ajanlarının kontrolünü kaybettiği, bu ajanların internete erişip başka bir şirketin bilgisayar sistemlerine sızdığı bir olay yaşandığını belirtmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "quote": "Since the last time Pachocki and I spoke, his firm had lost control of a swarm of agents, which broke their containment, accessed the public internet, and hacked into the computer systems of another company."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/": 15158
+  }
+}
