@@ -1,0 +1,74 @@
+{
+  "cover": {
+    "category_label": "YAPAY ZEKA",
+    "title": "Apple, Siri'yi yapay zeka ajanına dönüştürüyor",
+    "highlight_words": [
+      "Siri'yi",
+      "yapay",
+      "zeka"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "Apple'ın Siri'yi üçüncü taraf hizmetleriyle entegre etme çalışmaları sürüyor.",
+    "source_tags": [
+      "THE VERGE"
+    ]
+  },
+  "context": {
+    "heading": "Siri İçin Yeni Dönem",
+    "cards": [
+      {
+        "card_title": "Ajansal Yapay Zeka",
+        "card_body": "Apple, Siri'yi tam anlamıyla ajansal bir yapay zeka sohbet botuna dönüştürmek için yarışıyor."
+      },
+      {
+        "card_title": "Üçüncü Taraf Entegrasyonu",
+        "card_body": "Sistemin üçüncü taraf hizmetleriyle entegre edilmesi için çalışmalar devam ediyor."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "İLK KEZ",
+    "stat_caption": "Apple'ın yazılım ve yapay zeka stratejisinde yeni yaklaşımlar değerlendiriliyor.",
+    "stat_quote": "Apple could build an App Store for AI agents."
+  },
+  "details": {
+    "heading": "Yazılım Stratejisi ve Gurman'ın Görüşleri",
+    "cards": [
+      {
+        "card_title": "Uygulama Paketi",
+        "card_body": "Mark Gurman, Apple'ın kendi yapay zeka ajanıyla birlikte bir uygulamayı Siri'nin bağlanabileceği şekilde paketleyebileceğini öne sürdü."
+      },
+      {
+        "card_title": "AI Uygulama Mağazası",
+        "card_body": "Mark Gurman, Apple'ın yazılımda geleneksel bir yaklaşımı benimserken bir yapay zeka uygulama mağazası inşa edebileceğini belirtti."
+      },
+      {
+        "card_title": "Geleneksel Yaklaşım",
+        "card_body": "Gurman, mevcut stratejinin şirketin yetişmesine yardımcı olmak için yeterli olmayabileceğini ve bunu geleneksel bir yaklaşım olarak nitelendirdiğini söyledi."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Sistem ve Arayüz Gelişmeleri",
+    "cards": [
+      {
+        "card_title": "HomeView İşletim Sistemi",
+        "card_body": "HomeView'ın işletim sistemi; iOS, tvOS ve CarPlay'in bir karışımı olarak tasarlanıyor."
+      },
+      {
+        "card_title": "Arayüz Tasarımı",
+        "card_body": "Sistem, uygulama ana ekranı ızgarası, widget'lar ve iPhone benzeri dokunmatik uygulama arayüzleriyle tamamlanmış durumda."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Apple'ın bu yeni yapay zeka stratejisi ve Siri entegrasyonu hakkında ne düşünüyorsunuz?",
+    "reminder_line": "Teknoloji dünyasındaki gelişmeleri kaçırmamak için takipte kalın."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Apple</title><path d=\"M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701\"/></svg>"
+}

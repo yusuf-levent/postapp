@@ -14493,5 +14493,96 @@
     "topic": "ai",
     "primary_entity": "Hugging Face",
     "event_key": "qwen_4_on_device_ai_model_launch"
+  },
+  {
+    "id": "2026-12-07-0900",
+    "date": "2026-12-07",
+    "slot": "09:00",
+    "type": "news",
+    "title_tr": "Apple, Siri'yi yapay zeka ajanına dönüştürüyor",
+    "original_title": "Apple could build an App Store for AI agents",
+    "source_urls": [
+      "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+    ],
+    "canonical_url": "https://theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "entities": [
+      "Apple",
+      "Siri",
+      "Bloomberg",
+      "Mark Gurman",
+      "HomeView",
+      "iOS",
+      "tvOS",
+      "CarPlay"
+    ],
+    "event_type": "product_rumor",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-07T09:04:44+03:00",
+    "verified_claims_count": 5,
+    "topic": "software",
+    "primary_entity": "Apple",
+    "event_key": "apple-could-build-an-app-store-for-ai-ag"
   }
 ]

@@ -1,0 +1,39 @@
+{
+  "pipeline_version": 2,
+  "slot": "09:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 75.7,
+  "candidates_tried": 3,
+  "gemini_calls": 21,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 16,
+    "gemini-3.1-flash-lite": 4
+  },
+  "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+  "entities": [
+    "Apple",
+    "Siri",
+    "Bloomberg",
+    "Mark Gurman",
+    "HomeView",
+    "iOS",
+    "tvOS",
+    "CarPlay"
+  ],
+  "event_type": "product_rumor",
+  "topic": "software",
+  "primary_entity": "Apple",
+  "event_key": "apple-could-build-an-app-store-for-ai-ag",
+  "editorial": {
+    "index": 20,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 6,
+    "topic": "software",
+    "primary_entity": "Apple",
+    "event_key": "",
+    "reason": "Apple'ın yapay zeka ajanları için olası bir App Store geliştirme girişimi."
+  },
+  "generated_at": "2026-12-07T09:04:44+03:00"
+}
