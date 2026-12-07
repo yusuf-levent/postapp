@@ -4,3 +4,4 @@
 - ✅ `12:00` [news] New Horizons Uzay Aracı Hidrojen Atomu Ölçtü — 6/6 platform
 - ✅ `15:00` [news] OpenAI Baş Bilim İnsanı Durma Noktası Belirlenmeli Diyor — 6/6 platform
 - ✅ `18:00` [weetis] Ücretsiz bir yemek teslimat uygulamasında sipariş başına 1… — 6/6 platform
+- ⏭️ `20:00` slotu atlandı — editöryal ve doğrulama kurallarını geçen aday yok
