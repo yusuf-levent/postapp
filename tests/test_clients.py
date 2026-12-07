@@ -144,6 +144,86 @@ def test_buffer_assets_payload_shape():
     assert inp["assets"][0]["image"]["url"] == "https://example.com/a.png"
 
 
+@responses.activate
+def test_buffer_facebook_video_uses_reel_metadata_and_falls_back_to_post():
+    import json
+
+    seen_inputs = []
+
+    def _callback(request):
+        body = json.loads(request.body)
+        seen_inputs.append(body["variables"]["input"])
+        if len(seen_inputs) == 1:
+            return (
+                200,
+                {},
+                '{"data": {"createPost": {"__typename": "InvalidInputError", "message": "reel rejected"}}}',
+            )
+        return (
+            200,
+            {},
+            '{"data": {"createPost": {"__typename": "PostActionSuccess", '
+            '"post": {"id": "fb-vid-1", "status": "sent", "externalLink": "https://facebook.com/1"}}}}',
+        )
+
+    responses.add_callback(responses.POST, API_URL, callback=_callback)
+    client = BufferClient(access_token="t")
+    res = client.create_video_post(
+        channel_id="fb-ch",
+        text="Merhaba Facebook",
+        video_url="https://example.com/reel.mp4",
+        platform="facebook",
+        fallback_image_urls=["https://example.com/s1.png"],
+    )
+    assert res["id"] == "fb-vid-1"
+    assert res["status"] == "sent"
+    assert len(seen_inputs) == 2
+    assert seen_inputs[0]["metadata"] == {"facebook": {"type": "reel"}}
+    assert seen_inputs[0]["assets"] == [{"video": {"url": "https://example.com/reel.mp4"}}]
+    assert seen_inputs[1]["metadata"] == {"facebook": {"type": "post"}}
+
+
+@responses.activate
+def test_buffer_facebook_video_falls_back_to_slides_when_video_rejected():
+    import json
+
+    seen_inputs = []
+
+    def _callback(request):
+        body = json.loads(request.body)
+        inp = body["variables"]["input"]
+        seen_inputs.append(inp)
+        if any("video" in asset for asset in inp.get("assets", [])):
+            return (
+                200,
+                {},
+                '{"data": {"createPost": {"__typename": "InvalidInputError", "message": "video unsupported"}}}',
+            )
+        return (
+            200,
+            {},
+            '{"data": {"createPost": {"__typename": "PostActionSuccess", '
+            '"post": {"id": "fb-slides-1", "status": "sent", "externalLink": "https://facebook.com/2"}}}}',
+        )
+
+    responses.add_callback(responses.POST, API_URL, callback=_callback)
+    client = BufferClient(access_token="t")
+    res = client.create_video_post(
+        channel_id="fb-ch",
+        text="Merhaba Facebook",
+        video_url="https://example.com/reel.mp4",
+        platform="facebook",
+        fallback_image_urls=["https://example.com/s1.png", "https://example.com/s2.png"],
+    )
+    assert res["id"] == "fb-slides-1"
+    assert len(seen_inputs) == 4  # reel, post, {}, then slides create_post
+    assert seen_inputs[-1]["metadata"] == {"facebook": {"type": "post"}}
+    assert seen_inputs[-1]["assets"] == [
+        {"image": {"url": "https://example.com/s1.png"}},
+        {"image": {"url": "https://example.com/s2.png"}},
+    ]
+
+
 # ------------------------------------------------------------ ThreadsClient
 def test_threads_char_length_counts_emoji_as_utf8():
     # "a" = 1 byte, "💬" = 4 byte → toplam 5

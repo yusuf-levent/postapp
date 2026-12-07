@@ -65,7 +65,7 @@ def test_nearest_slot_late_night():
 
 
 def test_evening_slot_types():
-    assert slot_type("18:00") == "weetis"
+    assert slot_type("18:00") == "news"
     assert slot_type("20:00") == "edu"
 
 

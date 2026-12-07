@@ -355,7 +355,7 @@ def run(
             deck = _slide_deck_to_dict(generate_slides(llm, verified_claims, source_names, feedback=feedback), source_names)
         deck["logo_svg"] = logo_svg
 
-    # 11b) Reels & TikTok için gerçek video topla + modern telifsiz fon müziği + 9:16 video üret
+    # 11b) Instagram/Facebook Reels & TikTok için gerçek video topla + modern telifsiz fon müziği + 9:16 video üret
     reel_path: Path | None = None
     music_info: dict[str, Any] | None = None
     try:
@@ -394,15 +394,15 @@ def run(
                 fonts_dir=fonts_dir, music_info=music_info,
             )
     except Exception as exc:
-        log.warning("Reels/TikTok video üretim adımı atlandı: %s", exc)
+        log.warning("Reels/Facebook/TikTok video üretim adımı atlandı: %s", exc)
 
     # 11c) GERÇEK video bulunamadıysa SAHTE video (slayt zoom) ÜRETİLMEZ.
-    #      reel_path None kalır → Instagram/TikTok'a normal görsel carousel gönderilir.
+    #      reel_path None kalır → Instagram/Facebook/TikTok'a normal görsel carousel gönderilir.
     #      (Kullanıcı isteği: slaytı yakınlaştırıp "video" olarak gönderme!)
     if reel_path is None:
         log.info(
             "Bu haber için doğrulanmış gerçek video bulunamadı; "
-            "sahte slideshow video ÜRETİLMEDİ. Instagram/TikTok'a görsel carousel gönderilecek."
+            "sahte slideshow video ÜRETİLMEDİ. Instagram/Facebook/TikTok'a görsel carousel gönderilecek."
         )
 
     _write_captions(post_dir, captions, source_names, selected,

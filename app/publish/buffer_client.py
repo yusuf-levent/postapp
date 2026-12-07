@@ -303,7 +303,7 @@ class BufferClient:
         fallback_image_urls: list[str] | None = None,
         fallback_images: list[str] | None = None,
     ) -> dict[str, Any]:
-        """Instagram Reels veya TikTok için 9:16 video gönderisi oluşturur ve paylaşır."""
+        """Instagram Reels, Facebook Reels veya TikTok için 9:16 video gönderisi oluşturur ve paylaşır."""
         fallback_list = fallback_image_urls or fallback_images or []
         service = PLATFORM_SERVICE_KEY.get(platform, "")
         meta_candidates: list[dict[str, Any]] = [{}]
@@ -311,6 +311,12 @@ class BufferClient:
             meta_candidates = [
                 {"instagram": {"shouldShareToFeed": True, "type": "reel"}},
                 {"instagram": {"shouldShareToFeed": True, "type": "post"}},
+                {},
+            ]
+        elif service == "facebook":
+            meta_candidates = [
+                {"facebook": {"type": "reel"}},
+                {"facebook": {"type": "post"}},
                 {},
             ]
         elif service == "tiktok":

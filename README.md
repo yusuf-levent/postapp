@@ -1,6 +1,6 @@
 # Tekno Pusula 🧭
 
-Kaynakları kontrol edilen Türkçe teknoloji / yapay zekâ içeriği üretir; altı slayt ve uygun gerçek video varsa Reels/TikTok videosu hazırlar. GitHub Actions üzerinde çalışır.
+Kaynakları kontrol edilen Türkçe teknoloji / yapay zekâ içeriği üretir; altı slayt ve uygun gerçek video varsa Instagram/Facebook Reels ile TikTok videosu hazırlar. GitHub Actions üzerinde çalışır.
 
 ## İçerik politikası
 
@@ -18,9 +18,7 @@ Bu kontroller otomatik doğrulamadır; hatasız editörlük garantisi değildir.
 
 ## Zamanlama
 
-Türkiye saatiyle 09:00, 12:00, 15:00, 18:00 (Weetis), 20:00 (eğitim) ve 21:00 hedeflenir.
-
-Weetis slotu, Türkçe günün tartışmasını Weetis API'sinden alır. Tartışmanın editör hesabına ve İstanbul saatine göre bugüne ait olduğunu doğrular. Tekno Pusula'nın altı yazılı kartını üretir, açıklamalara tartışma bağlantısını ekler ve platformların yayın durumunu kaydeder. Günün tartışması henüz hazır değilse mevcut slot penceresinde tekrar kontrol edilir.
+Türkiye saatiyle 09:00, 12:00, 15:00, 18:00, 20:00 (eğitim) ve 21:00 hedeflenir.
 
 GitHub cron her 15 dakikada kontrol eder. İstenirse mevcut harici tetikleyici aynı workflow'u daha sık çağırabilir. `cancel-in-progress: false` sayesinde yeni tetik, devam eden üretimi iptal etmez. Önizlemeler ayrı concurrency grubundadır.
 

@@ -175,3 +175,78 @@ def test_recovery_runs_due_buffer_retry_after_normal_window(tmp_path, monkeypatc
     states = main.history_store.load_history()[0].status_per_platform
     assert [s.state for s in states] == ["published", "failed"]
     assert states[0].retry_at == 0
+
+
+def test_facebook_publishes_video_when_available_and_slides_otherwise(tmp_path, monkeypatch):
+    monkeypatch.setattr(publisher, "maybe_refresh_token", lambda: {})
+    monkeypatch.setattr(publisher, "wait_for_public_urls", lambda urls: True)
+
+    video_dir = tmp_path / "with_video"
+    video_dir.mkdir()
+    api_video = Mock()
+    api_video.create_video_post.return_value = {"id": "fb-v1", "status": "sent"}
+    monkeypatch.setattr(publisher, "client_for_account", lambda account: api_video)
+    st_video = publisher.publish_all(
+        video_dir,
+        captions={"facebook": "caption"},
+        image_urls=["https://example.com/s1.png", "https://example.com/s2.png"],
+        video_url="https://example.com/reel.mp4",
+        channel_map={"facebook": ("A", "fb-channel")},
+    )
+    assert st_video["facebook"].state == "published"
+    api_video.create_video_post.assert_called_once_with(
+        channel_id="fb-channel",
+        text="caption",
+        video_url="https://example.com/reel.mp4",
+        share_now=True,
+        platform="facebook",
+        fallback_image_urls=["https://example.com/s1.png", "https://example.com/s2.png"],
+    )
+    api_video.create_post.assert_not_called()
+
+    slides_dir = tmp_path / "without_video"
+    slides_dir.mkdir()
+    api_slides = Mock()
+    api_slides.create_post.return_value = {"id": "fb-s1", "status": "sent"}
+    monkeypatch.setattr(publisher, "client_for_account", lambda account: api_slides)
+    st_slides = publisher.publish_all(
+        slides_dir,
+        captions={"facebook": "caption"},
+        image_urls=["https://example.com/s1.png", "https://example.com/s2.png"],
+        video_url="",
+        channel_map={"facebook": ("A", "fb-channel")},
+    )
+    assert st_slides["facebook"].state == "published"
+    api_slides.create_post.assert_called_once_with(
+        channel_id="fb-channel",
+        text="caption",
+        image_urls=["https://example.com/s1.png", "https://example.com/s2.png"],
+        share_now=True,
+        platform="facebook",
+    )
+    api_slides.create_video_post.assert_not_called()
+
+
+def test_facebook_recovery_uses_video_when_available(tmp_path, monkeypatch):
+    monkeypatch.setattr(publisher, "wait_for_public_urls", lambda urls: True)
+    api = Mock()
+    api.create_video_post.return_value = {"id": "fb-rec-1", "status": "sent"}
+    monkeypatch.setattr(publisher, "client_for_account", lambda account: api)
+
+    result = publisher.recover_failed(
+        tmp_path,
+        captions={"facebook": "caption"},
+        image_urls=["https://example.com/s1.png"],
+        video_url="https://example.com/reel.mp4",
+        channel_map={"facebook": ("A", "fb-channel")},
+        history_statuses=[PlatformStatus(platform="facebook", state="failed", attempts=1)],
+    )
+    assert result["facebook"].state == "published"
+    api.create_video_post.assert_called_once_with(
+        channel_id="fb-channel",
+        text="caption",
+        video_url="https://example.com/reel.mp4",
+        share_now=True,
+        platform="facebook",
+        fallback_image_urls=["https://example.com/s1.png"],
+    )

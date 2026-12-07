@@ -32,11 +32,27 @@ def test_stale_or_manually_featured_discussion_is_ignored(author, day):
     assert fetch_discussion(DAY) is None
 
 
+def test_1800_default_schedule_runs_normal_news_not_weetis(tmp_path, monkeypatch):
+    monkeypatch.setattr(main, "today_label", lambda: DAY)
+    monkeypatch.setattr(main, "now_istanbul", lambda: datetime(2026, 11, 18, 18, 0, tzinfo=ISTANBUL))
+    monkeypatch.setattr(main, "OUTPUT_DIR", tmp_path / "output")
+    monkeypatch.setattr(main, "_repo_root", lambda: tmp_path)
+    monkeypatch.setattr(main.history_store, "HISTORY_FILE", tmp_path / "history.json")
+    monkeypatch.setattr(main.history_store, "SKIPPED_FILE", tmp_path / "skipped_slots.json")
+    monkeypatch.setattr(main, "commit_and_push", lambda *args: True)
+    monkeypatch.setattr(main, "_run_weetis", lambda *args, **kwargs: pytest.fail("18:00 must not run Weetis"))
+    monkeypatch.setattr(main, "GeminiClient", lambda: object())
+    monkeypatch.setattr(main, "collect_all", lambda **kwargs: [])
+
+    assert main.run(dry_run=True) == 0
+
+
 @responses.activate
-def test_1800_workflow_uses_weetis_source_and_preserves_platform_history(tmp_path, monkeypatch):
+def test_explicit_weetis_slot_uses_weetis_source_and_preserves_platform_history(tmp_path, monkeypatch):
     mock_discussion()
     monkeypatch.setattr(main, "today_label", lambda: DAY)
     monkeypatch.setattr(main, "now_istanbul", lambda: datetime(2026, 11, 18, 18, 0, tzinfo=ISTANBUL))
+    monkeypatch.setattr(main, "slot_type", lambda slot, force_type="auto": "weetis" if slot == "18:00" else "news")
     monkeypatch.setattr(main, "OUTPUT_DIR", tmp_path / "output")
     monkeypatch.setattr(main, "_repo_root", lambda: tmp_path)
     monkeypatch.setattr(main, "_channel_map", lambda: {})

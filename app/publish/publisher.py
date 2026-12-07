@@ -24,6 +24,8 @@ from app.scheduling import platform_recovery_due
 
 log = logging.getLogger("tekno-pusula.publisher")
 
+VIDEO_PLATFORMS = ("instagram", "tiktok", "facebook")
+
 
 class PublisherError(RuntimeError):
     pass
@@ -109,8 +111,8 @@ def publish_platform(
         client = client_for_account(account)
         max_images = platforms_config().platforms[platform].max_images
 
-        # Instagram Reels & TikTok: gerçek video (reel.mp4) varsa videolu paylaş
-        if platform in ("instagram", "tiktok") and video_url:
+        # Instagram Reels, Facebook Reels & TikTok: gerçek video (reel.mp4) varsa videolu paylaş
+        if platform in VIDEO_PLATFORMS and video_url:
             return client.create_video_post(
                 channel_id=channel_id,
                 text=caption,
@@ -270,7 +272,7 @@ def publish_all(
             name,
             caption=captions[name],
             image_urls=plat_urls,
-            video_url=video_url if name in ("instagram", "tiktok") else "",
+            video_url=video_url if name in VIDEO_PLATFORMS else "",
             channel_id=channel_id,
             account=account,
             status=prev,
@@ -337,7 +339,7 @@ def recover_failed(
             st.platform,
             caption=captions[st.platform],
             image_urls=plat_urls,
-            video_url=video_url if st.platform in ("instagram", "tiktok") else "",
+            video_url=video_url if st.platform in VIDEO_PLATFORMS else "",
             channel_id=channel_id,
             account=account,
             status=st,
