@@ -5,3 +5,4 @@
 - ✅ `15:00` [news] The New York Times, SpaceX'e Dava Açtı — 6/6 platform
 - ✅ `18:00` [news] Amazon Dört Ayaklı Robotu Sahada Test Ediyor — 6/6 platform
 - ✅ `20:00` [edu] Google, Nano Banana 3 Görsel Modelini Piyasaya Sürdü — 6/6 platform
+- ⚠️ `21:00` [news] WhatsApp, Scam Alert özelliğini kullanıma sunuyor — 3/6 platform
