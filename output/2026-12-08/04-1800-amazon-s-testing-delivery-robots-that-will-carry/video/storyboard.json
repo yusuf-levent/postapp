@@ -1,0 +1,44 @@
+{
+  "duration": 8.746667,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Amazon Dört Ayaklı Robotu Sahada Test Ediyor",
+      "body": "Amazon, park edilmiş araçlardan paket taşıyan robotları gerçek dünyada test ediyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Austin, Texas Testleri",
+      "body": "Amazon, yeni saha testlerini gerçek dünya ortamlarında Austin, Texas şehrinde gerçekleştiriyor."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Tekerlekli Tasarım",
+      "body": "Robot, ayak yerine tekerlekler kullanarak kaldırımlarda ve merdivenlerde ilerleyebiliyor."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Müşteri Tercihi",
+      "body": "Robotlu teslimat istemeyen müşteriler müşteri hizmetleriyle iletişime geçerek devre dışı kalabiliyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    2.18666675,
+    4.3733335,
+    6.56000025,
+    8.746667
+  ],
+  "probe": {
+    "duration": 8.747,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2754088
+  },
+  "music": true,
+  "orig_audio": false
+}

@@ -1,0 +1,36 @@
+{
+  "pipeline_version": 2,
+  "slot": "18:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 266.9,
+  "candidates_tried": 1,
+  "gemini_calls": 32,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 20
+  },
+  "canonical_url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+  "entities": [
+    "Amazon",
+    "RIVR",
+    "Boston Dynamics",
+    "Spot",
+    "Austin, Texas",
+    "Austin"
+  ],
+  "event_type": "product_testing",
+  "topic": "robotics",
+  "primary_entity": "Amazon",
+  "event_key": "amazon_delivery_robots_curb_doorstep_testing",
+  "editorial": {
+    "index": 2,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 6,
+    "topic": "robotics",
+    "primary_entity": "Amazon",
+    "event_key": "amazon_delivery_robots_curb_doorstep_testing",
+    "reason": "Amazon'un kapıya paket taşıyan dört ayaklı teslimat robotlarını sahada test etmeye başlaması somut bir robotik gelişmesidir."
+  },
+  "generated_at": "2026-12-08T18:08:03+03:00"
+}

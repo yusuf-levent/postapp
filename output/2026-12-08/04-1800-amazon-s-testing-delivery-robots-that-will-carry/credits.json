@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&amp;strip=all&amp;crop=0,10.75060072016,100,78.498798559681",
+      "local_path": "/home/runner/work/postapp/postapp/output/2026-12-08/04-1800-amazon-s-testing-delivery-robots-that-will-carry/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+      "width": 1114,
+      "height": 743,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pexels",
+      "url": "https://videos.pexels.com/video-files/8566722/8566722-hd_1920_1080_30fps.mp4",
+      "license": "Pexels License",
+      "author": "Kindel Media",
+      "credit_url": "https://www.pexels.com/video/an-unmanned-robotic-rover-moving-8566722/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Basement Floor",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Basement%20Floor.mp3"
+    }
+  ]
+}
