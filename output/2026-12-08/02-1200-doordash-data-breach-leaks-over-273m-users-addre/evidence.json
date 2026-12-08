@@ -1,0 +1,345 @@
+{
+  "title": "DoorDash data breach leaks over 273M users’ addresses",
+  "canonical_url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+  "source_names": [
+    "TechCrunch",
+    "Engadget"
+  ],
+  "checked_at": "2026-12-08T12:03:39+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Have I Been Pwned hizmetine göre DoorDash'teki siber saldırı ve veri hırsılığı 273 milyondan fazla müşteriyi etkiledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "quote": "A cyberattack and data theft at food delivery service DoorDash has affected more than 273 million customers, according to breach notification service Have I Been Pwned."
+        },
+        {
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+          "quote": "It has been reported that over 273 million customers were impacted, according to TechCrunch and the notification service Have I Been Pwned."
+        }
+      ]
+    },
+    {
+      "claim": "Güvenlik araştırmacısı Troy Hunt tarafından yürütülen hizmet, Kasım ayındaki ihlale ait çalınan verilerin bir kopyasını elde etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "quote": "The service, run by security researcher Troy Hunt, obtained a copy of the stolen data from a November breach."
+        }
+      ]
+    },
+    {
+      "claim": "Sızdırılan veriler müşteri adlarını, e-posta adreslerini, telefon numaralarını, bırakma noktasını ve adreslerini içeriyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "quote": "The leaked data includes customer names, email addresses, phone numbers, and the drop-off location and addresses of its customers."
+        },
+        {
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+          "quote": "This includes stuff like customer names, email addresses, phone numbers and drop-off locations."
+        },
+        {
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+          "quote": "This includes stuff like customer names, email addresses, phone numbers and drop-off locations. That last one is extremely dangerous, as it points to home and work addresses."
+        }
+      ]
+    },
+    {
+      "claim": "DoorDash yaptığı açıklamada, korsanların kullanıcı bilgilerine erişmek için yapay zeka araçları kullandığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "quote": "DoorDash said in a statement that hackers had “used AI tools to gain access to information about our users” during the attack."
+        },
+        {
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+          "quote": "The company said in a statement that the hackers \"used AI tools\" to exploit an unspecified vulnerability."
+        }
+      ]
+    },
+    {
+      "claim": "DoorDash yetkisiz erişimi durdurduğunu ve etkilenen sistemleri yamaladığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "quote": "DoorDash said it shut down the unauthorized access and patched the affected systems."
+        },
+        {
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+          "quote": "DoorDash says it has shut down the unauthorized access and patched the impacted systems."
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, korsanların kimliği veya motivasyonu hakkında hiçbir bilgiye sahip olmadığını bildirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "quote": "The company said it had no information about the identity or the motive of the hackers."
+        },
+        {
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+          "quote": "The company has offered no information on the identity of the hackers or their motivation."
+        }
+      ]
+    },
+    {
+      "claim": "DoorDash etkilenen kullanıcıları olay hakkında bilgilendirdiğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "quote": "The delivery app said it had notified affected users about the incident."
+        }
+      ]
+    },
+    {
+      "claim": "DoorDash 2019 yılında müşteriler, çalışanlar ve üye iş yerleriyle ilgili 4,9 milyon kaydın çalındığı bir güvenlik ihlali açıklamıştı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "quote": "The company in 2019 disclosed a security incident almost a year after hackers stole 4.9 million records relating to DoorDash customers, workers, and merchants."
+        },
+        {
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+          "quote": "The first one was all the way back in 2019, in which hackers stole nearly 5 million records related to customers, employees and partner merchants."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Have I Been Pwned hizmetine göre DoorDash'teki siber saldırı ve veri hırsılığı 273 milyondan fazla müşteriyi etkiledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "quote": "A cyberattack and data theft at food delivery service DoorDash has affected more than 273 million customers, according to breach notification service Have I Been Pwned."
+        },
+        {
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+          "quote": "It has been reported that over 273 million customers were impacted, according to TechCrunch and the notification service Have I Been Pwned."
+        }
+      ]
+    },
+    {
+      "claim": "Güvenlik araştırmacısı Troy Hunt tarafından yürütülen hizmet, Kasım ayındaki ihlale ait çalınan verilerin bir kopyasını elde etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "quote": "The service, run by security researcher Troy Hunt, obtained a copy of the stolen data from a November breach."
+        }
+      ]
+    },
+    {
+      "claim": "Sızdırılan veriler müşteri adlarını, e-posta adreslerini, telefon numaralarını, bırakma noktasını ve adreslerini içeriyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "quote": "The leaked data includes customer names, email addresses, phone numbers, and the drop-off location and addresses of its customers."
+        },
+        {
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+          "quote": "This includes stuff like customer names, email addresses, phone numbers and drop-off locations."
+        },
+        {
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+          "quote": "This includes stuff like customer names, email addresses, phone numbers and drop-off locations. That last one is extremely dangerous, as it points to home and work addresses."
+        }
+      ]
+    },
+    {
+      "claim": "DoorDash yaptığı açıklamada, korsanların kullanıcı bilgilerine erişmek için yapay zeka araçları kullandığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "quote": "DoorDash said in a statement that hackers had “used AI tools to gain access to information about our users” during the attack."
+        },
+        {
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+          "quote": "The company said in a statement that the hackers \"used AI tools\" to exploit an unspecified vulnerability."
+        }
+      ]
+    },
+    {
+      "claim": "DoorDash yetkisiz erişimi durdurduğunu ve etkilenen sistemleri yamaladığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "quote": "DoorDash said it shut down the unauthorized access and patched the affected systems."
+        },
+        {
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+          "quote": "DoorDash says it has shut down the unauthorized access and patched the impacted systems."
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, korsanların kimliği veya motivasyonu hakkında hiçbir bilgiye sahip olmadığını bildirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "quote": "The company said it had no information about the identity or the motive of the hackers."
+        },
+        {
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+          "quote": "The company has offered no information on the identity of the hackers or their motivation."
+        }
+      ]
+    },
+    {
+      "claim": "DoorDash etkilenen kullanıcıları olay hakkında bilgilendirdiğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "quote": "The delivery app said it had notified affected users about the incident."
+        }
+      ]
+    },
+    {
+      "claim": "DoorDash 2019 yılında müşteriler, çalışanlar ve üye iş yerleriyle ilgili 4,9 milyon kaydın çalındığı bir güvenlik ihlali açıklamıştı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "quote": "The company in 2019 disclosed a security incident almost a year after hackers stole 4.9 million records relating to DoorDash customers, workers, and merchants."
+        },
+        {
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+          "quote": "The first one was all the way back in 2019, in which hackers stole nearly 5 million records related to customers, employees and partner merchants."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Have I Been Pwned hizmetine göre DoorDash'teki siber saldırı ve veri hırsılığı 273 milyondan fazla müşteriyi etkiledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "quote": "A cyberattack and data theft at food delivery service DoorDash has affected more than 273 million customers, according to breach notification service Have I Been Pwned."
+        },
+        {
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+          "quote": "It has been reported that over 273 million customers were impacted, according to TechCrunch and the notification service Have I Been Pwned."
+        }
+      ]
+    },
+    {
+      "claim": "Güvenlik araştırmacısı Troy Hunt tarafından yürütülen hizmet, Kasım ayındaki ihlale ait çalınan verilerin bir kopyasını elde etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "quote": "The service, run by security researcher Troy Hunt, obtained a copy of the stolen data from a November breach."
+        }
+      ]
+    },
+    {
+      "claim": "Sızdırılan veriler müşteri adlarını, e-posta adreslerini, telefon numaralarını, bırakma noktasını ve adreslerini içeriyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "quote": "The leaked data includes customer names, email addresses, phone numbers, and the drop-off location and addresses of its customers."
+        },
+        {
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+          "quote": "This includes stuff like customer names, email addresses, phone numbers and drop-off locations."
+        },
+        {
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+          "quote": "This includes stuff like customer names, email addresses, phone numbers and drop-off locations. That last one is extremely dangerous, as it points to home and work addresses."
+        }
+      ]
+    },
+    {
+      "claim": "DoorDash yaptığı açıklamada, korsanların kullanıcı bilgilerine erişmek için yapay zeka araçları kullandığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "quote": "DoorDash said in a statement that hackers had “used AI tools to gain access to information about our users” during the attack."
+        },
+        {
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+          "quote": "The company said in a statement that the hackers \"used AI tools\" to exploit an unspecified vulnerability."
+        }
+      ]
+    },
+    {
+      "claim": "DoorDash yetkisiz erişimi durdurduğunu ve etkilenen sistemleri yamaladığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "quote": "DoorDash said it shut down the unauthorized access and patched the affected systems."
+        },
+        {
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+          "quote": "DoorDash says it has shut down the unauthorized access and patched the impacted systems."
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, korsanların kimliği veya motivasyonu hakkında hiçbir bilgiye sahip olmadığını bildirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "quote": "The company said it had no information about the identity or the motive of the hackers."
+        },
+        {
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+          "quote": "The company has offered no information on the identity of the hackers or their motivation."
+        }
+      ]
+    },
+    {
+      "claim": "DoorDash etkilenen kullanıcıları olay hakkında bilgilendirdiğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "quote": "The delivery app said it had notified affected users about the incident."
+        }
+      ]
+    },
+    {
+      "claim": "DoorDash 2019 yılında müşteriler, çalışanlar ve üye iş yerleriyle ilgili 4,9 milyon kaydın çalındığı bir güvenlik ihlali açıklamıştı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "quote": "The company in 2019 disclosed a security incident almost a year after hackers stole 4.9 million records relating to DoorDash customers, workers, and merchants."
+        },
+        {
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+          "quote": "The first one was all the way back in 2019, in which hackers stole nearly 5 million records related to customers, employees and partner merchants."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/": 2005,
+    "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/": 2026
+  }
+}

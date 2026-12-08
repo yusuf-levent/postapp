@@ -1,0 +1,73 @@
+{
+  "cover": {
+    "category_label": "SİBER GÜVENLİK",
+    "title": "DoorDash 273 Milyon Kullanıcı Verisini Sızdırdı",
+    "highlight_words": [
+      "273 Milyon"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "Popüler yemek teslimat platformunda gerçekleşen siber saldırının detayları belli oldu.",
+    "source_tags": [
+      "TECHCRUNCH",
+      "ENGADGET"
+    ]
+  },
+  "context": {
+    "heading": "İhlalin Arka Planı",
+    "cards": [
+      {
+        "card_title": "İhlalin Kapsamı",
+        "card_body": "Have I Been Pwned hizmeti, Kasım ayındaki saldırıda 273 milyondan fazla kullanıcının verisinin çalındığını doğruladı."
+      },
+      {
+        "card_title": "Müdahale Süreci",
+        "card_body": "DoorDash, yetkisiz erişimi durdurduğunu ve etkilenen sistemleri yamalayarak güvenlik önlemlerini aldığını açıkladı."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "273 MİLYON+",
+    "stat_caption": "Siber saldırıdan etkilenen toplam kullanıcı sayısı.",
+    "stat_quote": "Korsanlar, kullanıcı bilgilerine erişmek için yapay zeka araçları kullandı."
+  },
+  "details": {
+    "heading": "Neler Çalındı?",
+    "cards": [
+      {
+        "card_title": "Kişisel Bilgiler",
+        "card_body": "Sızdırılan veriler arasında müşteri isimleri, e-posta adresleri ve telefon numaraları yer alıyor."
+      },
+      {
+        "card_title": "Konum Verileri",
+        "card_body": "Kullanıcıların bırakma noktaları ve ev/iş adresi gibi hassas konum bilgileri de saldırganların eline geçti."
+      },
+      {
+        "card_title": "Bilinmeyenler",
+        "card_body": "Şirket, saldırıyı gerçekleştirenlerin kimliği veya motivasyonu hakkında henüz bir bilgiye sahip değil."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Güvenlik Riskleri",
+    "cards": [
+      {
+        "card_title": "Kullanıcı Etkisi",
+        "card_body": "Ev ve iş adresi gibi kritik bilgilerin sızması, kullanıcılar için ciddi bir güvenlik riski oluşturuyor."
+      },
+      {
+        "card_title": "Geçmiş Veriler",
+        "card_body": "Şirket daha önce 2019 yılında da 4,9 milyon kaydın çalındığı bir güvenlik ihlali yaşamıştı."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Yapay zeka destekli siber saldırılar karşısında kişisel verilerimizi nasıl koruyabiliriz?",
+    "reminder_line": "Tekno Pusula ile güncel teknoloji haberlerini takipte kalın."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}
