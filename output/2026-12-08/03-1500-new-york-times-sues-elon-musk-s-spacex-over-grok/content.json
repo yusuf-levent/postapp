@@ -1,0 +1,68 @@
+{
+  "cover": {
+    "category_label": "HUKUK VE TEKNOLOJİ",
+    "title": "The New York Times, SpaceX'e Dava Açtı",
+    "highlight_words": [
+      "Dava Açtı"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "NYT, Grok yapay zeka modelinin haberlerini izinsiz kullandığını iddia ediyor.",
+    "source_tags": [
+      "THE VERGE"
+    ]
+  },
+  "context": {
+    "heading": "Davanın Temel Gerekçesi",
+    "cards": [
+      {
+        "card_title": "Telif Hakkı İhlali İddiası",
+        "card_body": "NYT, SpaceX'in Grok sohbet botunu eğitmek ve çalıştırmak için haberlerini izinsiz kullandığını savunuyor."
+      },
+      {
+        "card_title": "San Francisco Federal Mahkemesi",
+        "card_body": "Dava, Pazartesi günü San Francisco'daki federal mahkemeye resmi olarak sunuldu."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "1,5 MİLYAR DOLAR",
+    "stat_caption": "Anthropic'in yazarlarla yaptığı anlaşmanın tutarı.",
+    "stat_quote": "Anthropic, geçen yıl yazarlara 1,5 milyar dolar ödemeyi kabul eden bir anlaşmaya vardı."
+  },
+  "details": {
+    "heading": "NYT'nin Hukuki Süreçleri",
+    "cards": [
+      {
+        "card_title": "Microsoft ve OpenAI",
+        "card_body": "NYT, 2023 yılında Microsoft ve OpenAI'a telif hakkı ihlali gerekçesiyle dava açmıştı."
+      },
+      {
+        "card_title": "Perplexity ve Brave",
+        "card_body": "NYT, bir yıl önce Perplexity'ye ve geçen ay Brave tarayıcısının üreticisine veri kazıma nedeniyle dava açtı."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Sektörel Yansımalar",
+    "cards": [
+      {
+        "card_title": "Haber Kaynaklarının Korunması",
+        "card_body": "Yayıncılar, yapay zeka modellerinin içeriklerini izinsiz kullanmasına karşı hukuki yollara başvuruyor."
+      },
+      {
+        "card_title": "Model Eğitimi ve Telif",
+        "card_body": "Şirketlerin yapay zeka modellerini eğitirken kullandığı verilerin telif hakları, teknoloji dünyasının ana gündemi."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Sizce yapay zeka modelleri, haber içeriklerini kullanırken yayıncılara ödeme yapmalı mı?",
+    "reminder_line": "Tekno Pusula ile güncel kalmaya devam edin."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}

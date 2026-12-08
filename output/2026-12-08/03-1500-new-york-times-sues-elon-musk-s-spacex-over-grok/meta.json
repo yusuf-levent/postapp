@@ -1,0 +1,37 @@
+{
+  "pipeline_version": 2,
+  "slot": "15:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 273.7,
+  "candidates_tried": 2,
+  "gemini_calls": 23,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 20
+  },
+  "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+  "entities": [
+    "SpaceX",
+    "The New York Times",
+    "Elon Musk",
+    "Grok",
+    "OpenAI",
+    "Microsoft",
+    "Perplexity"
+  ],
+  "event_type": "lawsuit",
+  "topic": "ai",
+  "primary_entity": "SpaceX",
+  "event_key": "nyt_lawsuit_spacex_grok_copyright",
+  "editorial": {
+    "index": 5,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 5,
+    "topic": "ai",
+    "primary_entity": "SpaceX",
+    "event_key": "nyt_lawsuit_spacex_grok_copyright",
+    "reason": "New York Times'ın Grok'un eğitim verileri için SpaceX'e açtığı telif davası, AI modellerinin eğitim verisi kullanımı konusunda hukuki bir emsal oluşturabilir."
+  },
+  "generated_at": "2026-12-08T15:07:48+03:00"
+}
