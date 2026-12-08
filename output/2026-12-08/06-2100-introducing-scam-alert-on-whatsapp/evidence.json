@@ -1,0 +1,345 @@
+{
+  "title": "Introducing Scam Alert on WhatsApp",
+  "canonical_url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+  "source_names": [
+    "Meta Newsroom (resmi alternatif)",
+    "Engadget"
+  ],
+  "checked_at": "2026-12-08T21:13:51+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "WhatsApp, tanımadığınız kişilerden gelen mesajların dolandırıcılık riski taşıyıp taşımadığını belirten Scam Alert özelliğini kullanıma sunmaya başladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "That’s why we’re starting to roll out Scam Alert on WhatsApp, an optional feature that warns you when a message from someone you don’t know might be a scam."
+        },
+        {
+          "url": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
+          "quote": "The app is getting a new \"Scam Alert\" feature that can alert users if they receive a message from an unknown sender that the company's systems flag as potentially fraudulent."
+        }
+      ]
+    },
+    {
+      "claim": "Scam Alert özelliği, sohbeti duraklatarak gönderenin konum bilgisi ve ortak gruplar gibi detayları kullanıcıya sunar.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "Scam Alert will pause the chat and give you more information, like where the sender is messaging you from and any groups you have in common."
+        },
+        {
+          "url": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
+          "quote": "It will also show additional contextual info, like the sender's location, and if you are in any of the same WhatsApp groups."
+        },
+        {
+          "url": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
+          "quote": "When enabled, the feature will interrupt a chat with a notification that a chat contains \"common scam patterns.\" It will also show additional contextual info, like the sender's location, and if you are in any of the same WhatsApp groups."
+        }
+      ]
+    },
+    {
+      "claim": "Scam Alert özelliği tamamen kullanıcının telefonunda çalışır ve uçtan uca şifreleme ile korunur.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "When turned on, Scam Alert runs entirely on your phone, and your personal messages stay private and protected with end-to-end encryption."
+        },
+        {
+          "url": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
+          "quote": "\"When turned on, Scam Alert runs entirely on your phone and your personal messages stay private and protected with end-to-end encryption,\" the company explains in an update."
+        }
+      ]
+    },
+    {
+      "claim": "WhatsApp, Scam Alert özelliğinin teknik detaylarının şirketin mühendislik blogunda yer aldığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "If you want to go deeper on the tech, head to our engineering blog to read about how our engineers built Scam Alert."
+        }
+      ]
+    },
+    {
+      "claim": "Scam Alert özelliğini aktif etmek için Ayarlar, Hesap ve ardından Scam Alert adımlarının izlenmesi gerekir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "To turn this feature on, go to Settings, then Account, then select Scam Alert."
+        },
+        {
+          "url": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
+          "quote": "Scam Alert can be enabled in the app's settings by navigating to \"account\" and selecting \"scam alert.\""
+        }
+      ]
+    },
+    {
+      "claim": "WhatsApp, Scam Alert özelliğini başlangıçta İngilizcenin yaygın olarak konuşulduğu ülkelerde kullanıma sunduğunu açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "We’re starting with countries where English is widely spoken"
+        },
+        {
+          "url": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
+          "quote": "For now, Scam Alert is starting to roll out on WhatsApp in \"countries where English is widely spoken.\""
+        }
+      ]
+    },
+    {
+      "claim": "WhatsApp, Scam Alert özelliğini gelecek yıl daha fazla dilde kullanıma sunmayı planladığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "we’re working to expand into more languages next year."
+        },
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "We’re starting with countries where English is widely spoken and we’re working to expand into more languages next year."
+        }
+      ]
+    },
+    {
+      "claim": "WhatsApp kullanıcıları, grup ekleme izinlerini yönetebilir, bilinmeyen arayanları sessize alabilir ve iki adımlı doğrulama ekleyebilir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "If you ever want to add even more layers, you can always control who can add you to groups, silence unknown callers, and add two-step verification to your account."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "WhatsApp, tanımadığınız kişilerden gelen mesajların dolandırıcılık riski taşıyıp taşımadığını belirten Scam Alert özelliğini kullanıma sunmaya başladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "That’s why we’re starting to roll out Scam Alert on WhatsApp, an optional feature that warns you when a message from someone you don’t know might be a scam."
+        },
+        {
+          "url": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
+          "quote": "The app is getting a new \"Scam Alert\" feature that can alert users if they receive a message from an unknown sender that the company's systems flag as potentially fraudulent."
+        }
+      ]
+    },
+    {
+      "claim": "Scam Alert özelliği, sohbeti duraklatarak gönderenin konum bilgisi ve ortak gruplar gibi detayları kullanıcıya sunar.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "Scam Alert will pause the chat and give you more information, like where the sender is messaging you from and any groups you have in common."
+        },
+        {
+          "url": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
+          "quote": "It will also show additional contextual info, like the sender's location, and if you are in any of the same WhatsApp groups."
+        },
+        {
+          "url": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
+          "quote": "When enabled, the feature will interrupt a chat with a notification that a chat contains \"common scam patterns.\" It will also show additional contextual info, like the sender's location, and if you are in any of the same WhatsApp groups."
+        }
+      ]
+    },
+    {
+      "claim": "Scam Alert özelliği tamamen kullanıcının telefonunda çalışır ve uçtan uca şifreleme ile korunur.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "When turned on, Scam Alert runs entirely on your phone, and your personal messages stay private and protected with end-to-end encryption."
+        },
+        {
+          "url": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
+          "quote": "\"When turned on, Scam Alert runs entirely on your phone and your personal messages stay private and protected with end-to-end encryption,\" the company explains in an update."
+        }
+      ]
+    },
+    {
+      "claim": "WhatsApp, Scam Alert özelliğinin teknik detaylarının şirketin mühendislik blogunda yer aldığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "If you want to go deeper on the tech, head to our engineering blog to read about how our engineers built Scam Alert."
+        }
+      ]
+    },
+    {
+      "claim": "Scam Alert özelliğini aktif etmek için Ayarlar, Hesap ve ardından Scam Alert adımlarının izlenmesi gerekir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "To turn this feature on, go to Settings, then Account, then select Scam Alert."
+        },
+        {
+          "url": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
+          "quote": "Scam Alert can be enabled in the app's settings by navigating to \"account\" and selecting \"scam alert.\""
+        }
+      ]
+    },
+    {
+      "claim": "WhatsApp, Scam Alert özelliğini başlangıçta İngilizcenin yaygın olarak konuşulduğu ülkelerde kullanıma sunduğunu açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "We’re starting with countries where English is widely spoken"
+        },
+        {
+          "url": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
+          "quote": "For now, Scam Alert is starting to roll out on WhatsApp in \"countries where English is widely spoken.\""
+        }
+      ]
+    },
+    {
+      "claim": "WhatsApp, Scam Alert özelliğini gelecek yıl daha fazla dilde kullanıma sunmayı planladığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "we’re working to expand into more languages next year."
+        },
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "We’re starting with countries where English is widely spoken and we’re working to expand into more languages next year."
+        }
+      ]
+    },
+    {
+      "claim": "WhatsApp kullanıcıları, grup ekleme izinlerini yönetebilir, bilinmeyen arayanları sessize alabilir ve iki adımlı doğrulama ekleyebilir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "If you ever want to add even more layers, you can always control who can add you to groups, silence unknown callers, and add two-step verification to your account."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "WhatsApp, tanımadığınız kişilerden gelen mesajların dolandırıcılık riski taşıyıp taşımadığını belirten Scam Alert özelliğini kullanıma sunmaya başladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "That’s why we’re starting to roll out Scam Alert on WhatsApp, an optional feature that warns you when a message from someone you don’t know might be a scam."
+        },
+        {
+          "url": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
+          "quote": "The app is getting a new \"Scam Alert\" feature that can alert users if they receive a message from an unknown sender that the company's systems flag as potentially fraudulent."
+        }
+      ]
+    },
+    {
+      "claim": "Scam Alert özelliği, sohbeti duraklatarak gönderenin konum bilgisi ve ortak gruplar gibi detayları kullanıcıya sunar.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "Scam Alert will pause the chat and give you more information, like where the sender is messaging you from and any groups you have in common."
+        },
+        {
+          "url": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
+          "quote": "It will also show additional contextual info, like the sender's location, and if you are in any of the same WhatsApp groups."
+        },
+        {
+          "url": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
+          "quote": "When enabled, the feature will interrupt a chat with a notification that a chat contains \"common scam patterns.\" It will also show additional contextual info, like the sender's location, and if you are in any of the same WhatsApp groups."
+        }
+      ]
+    },
+    {
+      "claim": "Scam Alert özelliği tamamen kullanıcının telefonunda çalışır ve uçtan uca şifreleme ile korunur.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "When turned on, Scam Alert runs entirely on your phone, and your personal messages stay private and protected with end-to-end encryption."
+        },
+        {
+          "url": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
+          "quote": "\"When turned on, Scam Alert runs entirely on your phone and your personal messages stay private and protected with end-to-end encryption,\" the company explains in an update."
+        }
+      ]
+    },
+    {
+      "claim": "WhatsApp, Scam Alert özelliğinin teknik detaylarının şirketin mühendislik blogunda yer aldığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "If you want to go deeper on the tech, head to our engineering blog to read about how our engineers built Scam Alert."
+        }
+      ]
+    },
+    {
+      "claim": "Scam Alert özelliğini aktif etmek için Ayarlar, Hesap ve ardından Scam Alert adımlarının izlenmesi gerekir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "To turn this feature on, go to Settings, then Account, then select Scam Alert."
+        },
+        {
+          "url": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
+          "quote": "Scam Alert can be enabled in the app's settings by navigating to \"account\" and selecting \"scam alert.\""
+        }
+      ]
+    },
+    {
+      "claim": "WhatsApp, Scam Alert özelliğini başlangıçta İngilizcenin yaygın olarak konuşulduğu ülkelerde kullanıma sunduğunu açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "We’re starting with countries where English is widely spoken"
+        },
+        {
+          "url": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
+          "quote": "For now, Scam Alert is starting to roll out on WhatsApp in \"countries where English is widely spoken.\""
+        }
+      ]
+    },
+    {
+      "claim": "WhatsApp, Scam Alert özelliğini gelecek yıl daha fazla dilde kullanıma sunmayı planladığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "we’re working to expand into more languages next year."
+        },
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "We’re starting with countries where English is widely spoken and we’re working to expand into more languages next year."
+        }
+      ]
+    },
+    {
+      "claim": "WhatsApp kullanıcıları, grup ekleme izinlerini yönetebilir, bilinmeyen arayanları sessize alabilir ve iki adımlı doğrulama ekleyebilir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+          "quote": "If you ever want to add even more layers, you can always control who can add you to groups, silence unknown callers, and add two-step verification to your account."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/": 1739,
+    "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/": 2520
+  }
+}

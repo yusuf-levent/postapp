@@ -1,0 +1,34 @@
+{
+  "pipeline_version": 2,
+  "slot": "21:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 331.6,
+  "candidates_tried": 1,
+  "gemini_calls": 25,
+  "model_usage": {
+    "gemma-4-31b-it": 1,
+    "gemini-3.1-flash-lite": 18
+  },
+  "canonical_url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+  "entities": [
+    "WhatsApp",
+    "Meta",
+    "Scam Alert"
+  ],
+  "event_type": "product_launch",
+  "topic": "security",
+  "primary_entity": "WhatsApp",
+  "event_key": "whatsapp_scam_alert_feature",
+  "editorial": {
+    "index": 3,
+    "publishable": true,
+    "importance": 6,
+    "education_value": 0,
+    "topic": "security",
+    "primary_entity": "WhatsApp",
+    "event_key": "whatsapp_scam_alert_feature",
+    "reason": "Kullanıcıların dolandırıcılık mesajlarını tespit etmesini sağlayan yeni bir güvenlik özelliği."
+  },
+  "generated_at": "2026-12-08T21:14:39+03:00"
+}
