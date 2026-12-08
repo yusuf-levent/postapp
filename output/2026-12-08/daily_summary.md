@@ -4,4 +4,4 @@
 - ✅ `12:00` [news] DoorDash 273 Milyon Kullanıcı Verisini Sızdırdı — 6/6 platform
 - ✅ `15:00` [news] The New York Times, SpaceX'e Dava Açtı — 6/6 platform
 - ✅ `18:00` [news] Amazon Dört Ayaklı Robotu Sahada Test Ediyor — 6/6 platform
-- ⚠️ `20:00` [edu] Google, Nano Banana 3 Görsel Modelini Piyasaya Sürdü — 3/6 platform
+- ⚠️ `20:00` [edu] Google, Nano Banana 3 Görsel Modelini Piyasaya Sürdü — 5/6 platform
