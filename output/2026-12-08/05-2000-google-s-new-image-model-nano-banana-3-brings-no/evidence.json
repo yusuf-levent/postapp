@@ -1,0 +1,297 @@
+{
+  "title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
+  "canonical_url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+  "source_names": [
+    "TechCrunch",
+    "Google Blog"
+  ],
+  "checked_at": "2026-12-08T20:07:01+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Google, Nano Banana 3 adlı yeni görsel oluşturma modelini Salı günü piyasaya sürdü.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "Google on Tuesday released its latest image generation model, Nano Banana 3"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "Google on Tuesday released its latest image generation model, Nano Banana 3, which takes aim at the professional image editing market with the ability to break images down into layers."
+        }
+      ]
+    },
+    {
+      "claim": "Nano Banana 3 modeli, görselleri katmanlara ayırma ve şeffaf arka planlar ekleme yeteneğine sahiptir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "Google said the model is also able to separate an image into multiple layers, make images with transparent backgrounds"
+        },
+        {
+          "url": "https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/",
+          "quote": "Layer editing: Split images into layers to edit individual elements without recreating the rest."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "Google said the model is also able to separate an image into multiple layers, make images with transparent backgrounds or separate a subject into icons and stickers."
+        }
+      ]
+    },
+    {
+      "claim": "Nano Banana 3 ile oluşturulan tüm görsellerde Synth ID filigranı bulunacaktır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "All images generated using Nano Banana 3 will have a Synth ID watermark."
+        }
+      ]
+    },
+    {
+      "claim": "Nano Banana 3 modeli Gemini uygulaması, Google Arama, Google Antigravity ve Gemini Notebook üzerinden erişilebilir durumdadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "Nano Banana 3 is available via the Gemini app, Google Search, Google Antigravity, and Gemini Notebook."
+        }
+      ]
+    },
+    {
+      "claim": "Google, Ultra ve Pro plan abonelerinin yeni modeli Google Pics, Docs ve Slides üzerinde kullanabileceğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "Subscribers to the company’s Ultra and Pro plans can use the new model in Google Pics, Docs and Slides."
+        }
+      ]
+    },
+    {
+      "claim": "Google, Nano Banana modelleri ile bugüne kadar 50 milyardan fazla görsel oluşturulduğunu açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "The company said users have so far generated more than 50 billion images using its Nano Banana models."
+        }
+      ]
+    },
+    {
+      "claim": "Google, Nano Banana'nın ilk sürümünü Ağustos 2025'te, ikinci sürümünü ise bu yılın başlarında yayınladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "The company released the first version of the Nano Banana in August 2025 and the second version earlier this year."
+        }
+      ]
+    },
+    {
+      "claim": "Google, Nano Banana 3 modelinin Adobe, Figma, Comfy ve Unreal Engine gibi araçlarda da kullanılabileceğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "Google said the model is also available in other tools such as Adobe, Figma, Comfy, and Unreal Engine."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Google, Nano Banana 3 adlı yeni görsel oluşturma modelini Salı günü piyasaya sürdü.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "Google on Tuesday released its latest image generation model, Nano Banana 3"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "Google on Tuesday released its latest image generation model, Nano Banana 3, which takes aim at the professional image editing market with the ability to break images down into layers."
+        }
+      ]
+    },
+    {
+      "claim": "Nano Banana 3 modeli, görselleri katmanlara ayırma ve şeffaf arka planlar ekleme yeteneğine sahiptir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "Google said the model is also able to separate an image into multiple layers, make images with transparent backgrounds"
+        },
+        {
+          "url": "https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/",
+          "quote": "Layer editing: Split images into layers to edit individual elements without recreating the rest."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "Google said the model is also able to separate an image into multiple layers, make images with transparent backgrounds or separate a subject into icons and stickers."
+        }
+      ]
+    },
+    {
+      "claim": "Nano Banana 3 ile oluşturulan tüm görsellerde Synth ID filigranı bulunacaktır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "All images generated using Nano Banana 3 will have a Synth ID watermark."
+        }
+      ]
+    },
+    {
+      "claim": "Nano Banana 3 modeli Gemini uygulaması, Google Arama, Google Antigravity ve Gemini Notebook üzerinden erişilebilir durumdadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "Nano Banana 3 is available via the Gemini app, Google Search, Google Antigravity, and Gemini Notebook."
+        }
+      ]
+    },
+    {
+      "claim": "Google, Ultra ve Pro plan abonelerinin yeni modeli Google Pics, Docs ve Slides üzerinde kullanabileceğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "Subscribers to the company’s Ultra and Pro plans can use the new model in Google Pics, Docs and Slides."
+        }
+      ]
+    },
+    {
+      "claim": "Google, Nano Banana modelleri ile bugüne kadar 50 milyardan fazla görsel oluşturulduğunu açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "The company said users have so far generated more than 50 billion images using its Nano Banana models."
+        }
+      ]
+    },
+    {
+      "claim": "Google, Nano Banana'nın ilk sürümünü Ağustos 2025'te, ikinci sürümünü ise bu yılın başlarında yayınladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "The company released the first version of the Nano Banana in August 2025 and the second version earlier this year."
+        }
+      ]
+    },
+    {
+      "claim": "Google, Nano Banana 3 modelinin Adobe, Figma, Comfy ve Unreal Engine gibi araçlarda da kullanılabileceğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "Google said the model is also available in other tools such as Adobe, Figma, Comfy, and Unreal Engine."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Google, Nano Banana 3 adlı yeni görsel oluşturma modelini Salı günü piyasaya sürdü.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "Google on Tuesday released its latest image generation model, Nano Banana 3"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "Google on Tuesday released its latest image generation model, Nano Banana 3, which takes aim at the professional image editing market with the ability to break images down into layers."
+        }
+      ]
+    },
+    {
+      "claim": "Nano Banana 3 modeli, görselleri katmanlara ayırma ve şeffaf arka planlar ekleme yeteneğine sahiptir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "Google said the model is also able to separate an image into multiple layers, make images with transparent backgrounds"
+        },
+        {
+          "url": "https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/",
+          "quote": "Layer editing: Split images into layers to edit individual elements without recreating the rest."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "Google said the model is also able to separate an image into multiple layers, make images with transparent backgrounds or separate a subject into icons and stickers."
+        }
+      ]
+    },
+    {
+      "claim": "Nano Banana 3 ile oluşturulan tüm görsellerde Synth ID filigranı bulunacaktır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "All images generated using Nano Banana 3 will have a Synth ID watermark."
+        }
+      ]
+    },
+    {
+      "claim": "Nano Banana 3 modeli Gemini uygulaması, Google Arama, Google Antigravity ve Gemini Notebook üzerinden erişilebilir durumdadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "Nano Banana 3 is available via the Gemini app, Google Search, Google Antigravity, and Gemini Notebook."
+        }
+      ]
+    },
+    {
+      "claim": "Google, Ultra ve Pro plan abonelerinin yeni modeli Google Pics, Docs ve Slides üzerinde kullanabileceğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "Subscribers to the company’s Ultra and Pro plans can use the new model in Google Pics, Docs and Slides."
+        }
+      ]
+    },
+    {
+      "claim": "Google, Nano Banana modelleri ile bugüne kadar 50 milyardan fazla görsel oluşturulduğunu açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "The company said users have so far generated more than 50 billion images using its Nano Banana models."
+        }
+      ]
+    },
+    {
+      "claim": "Google, Nano Banana'nın ilk sürümünü Ağustos 2025'te, ikinci sürümünü ise bu yılın başlarında yayınladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "The company released the first version of the Nano Banana in August 2025 and the second version earlier this year."
+        }
+      ]
+    },
+    {
+      "claim": "Google, Nano Banana 3 modelinin Adobe, Figma, Comfy ve Unreal Engine gibi araçlarda da kullanılabileceğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "quote": "Google said the model is also available in other tools such as Adobe, Figma, Comfy, and Unreal Engine."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/": 2186,
+    "https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/": 1143
+  }
+}

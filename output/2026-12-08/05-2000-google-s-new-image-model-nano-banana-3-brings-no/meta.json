@@ -1,0 +1,39 @@
+{
+  "pipeline_version": 2,
+  "slot": "20:00",
+  "type": "edu",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 329.9,
+  "candidates_tried": 1,
+  "gemini_calls": 27,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 4,
+    "gemma-4-31b-it": 1,
+    "gemini-3.5-flash-lite": 6
+  },
+  "canonical_url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+  "entities": [
+    "Google",
+    "Nano Banana 3",
+    "Gemini app",
+    "Google Search",
+    "Google Antigravity",
+    "Gemini Notebook",
+    "Synth ID"
+  ],
+  "event_type": "product_launch",
+  "topic": "ai",
+  "primary_entity": "Google",
+  "event_key": "google_nano_banana_3_image_model_launch",
+  "editorial": {
+    "index": 10,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 7,
+    "topic": "ai",
+    "primary_entity": "Google",
+    "event_key": "google_nano_banana_3_image_model_launch",
+    "reason": "Google'ın yeni görsel modeli Nano Banana 3, katman tabanlı düzenleme ve nesne ayrıştırma yetenekleriyle yapay zeka destekli görüntü işleme teknolojisinde önemli bir adım."
+  },
+  "generated_at": "2026-12-08T20:08:58+03:00"
+}
