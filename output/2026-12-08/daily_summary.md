@@ -2,4 +2,4 @@
 
 - ✅ `09:00` [news] NASA Roman Teleskobu İlk Görüntüleri Yayınladı — 6/6 platform
 - ✅ `12:00` [news] DoorDash 273 Milyon Kullanıcı Verisini Sızdırdı — 6/6 platform
-- ⚠️ `15:00` [news] The New York Times, SpaceX'e Dava Açtı — 3/6 platform
+- ✅ `15:00` [news] The New York Times, SpaceX'e Dava Açtı — 6/6 platform
