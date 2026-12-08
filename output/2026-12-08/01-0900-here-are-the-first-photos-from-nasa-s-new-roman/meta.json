@@ -1,0 +1,34 @@
+{
+  "pipeline_version": 2,
+  "slot": "09:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 268.6,
+  "candidates_tried": 1,
+  "gemini_calls": 26,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 22
+  },
+  "canonical_url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+  "entities": [
+    "NASA",
+    "Roman Space Telescope",
+    "Nancy Grace Roman Space Telescope",
+    "Jared Isaacman"
+  ],
+  "event_type": "product_launch",
+  "topic": "space",
+  "primary_entity": "NASA",
+  "event_key": "nasa_roman_space_telescope_first_images",
+  "editorial": {
+    "index": 2,
+    "publishable": true,
+    "importance": 9,
+    "education_value": 8,
+    "topic": "space",
+    "primary_entity": "NASA",
+    "event_key": "nasa_roman_space_telescope_first_images",
+    "reason": "NASA'nın yeni Roman Uzay Teleskobu'ndan gelen ilk yüksek çözünürlüklü evren görüntüleri astronomi ve uzay bilimi için devrim niteliğinde."
+  },
+  "generated_at": "2026-12-08T09:07:33+03:00"
+}
