@@ -1,3 +1,4 @@
 # Günlük Özet — 2026-12-09
 
 - ✅ `09:00` [news] ABD Adalet Bakanlığı çip kaçakçılığı davasını genişletti — 6/6 platform
+- ⚠️ `12:00` [news] Microsoft En Tehlikeli Modeller İçin Yasal Sınır İstedi — 3/6 platform
