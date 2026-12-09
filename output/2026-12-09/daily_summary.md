@@ -5,3 +5,4 @@
 - ✅ `15:00` [news] Google Quantum AI ve MIT Kuantum Anlaşması — 6/6 platform
 - ✅ `18:00` [news] Rivian D2 Robotaksi Modelini Tanıttı — 6/6 platform
 - ✅ `20:00` [edu] Veri Merkezleri ve Artan Elektrik İhtiyacı — 6/6 platform
+- ⚠️ `21:00` [news] Anthropic, Claude'un Kriptografi Yeteneğini Kısıtlıyor — 2/6 platform
