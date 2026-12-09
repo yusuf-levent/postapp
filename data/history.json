@@ -15722,5 +15722,92 @@
     "topic": "science",
     "primary_entity": "Google",
     "event_key": "google_quantum_computer_mit_campus_installation"
+  },
+  {
+    "id": "2026-12-09-1800",
+    "date": "2026-12-09",
+    "slot": "18:00",
+    "type": "news",
+    "title_tr": "Rivian D2 Robotaksi Modelini Tanıttı",
+    "original_title": "Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network",
+    "source_urls": [
+      "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv"
+    ],
+    "canonical_url": "https://theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv",
+    "entities": [
+      "Rivian",
+      "D2",
+      "Uber",
+      "R2 SUV"
+    ],
+    "event_type": "product_launch",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-09T18:11:04+03:00",
+    "verified_claims_count": 8,
+    "topic": "robotics",
+    "primary_entity": "Rivian",
+    "event_key": "rivian_d2_robotaxi_launch"
   }
 ]
