@@ -15454,5 +15454,98 @@
     "topic": "security",
     "primary_entity": "WhatsApp",
     "event_key": "whatsapp_scam_alert_feature"
+  },
+  {
+    "id": "2026-12-09-0900",
+    "date": "2026-12-09",
+    "slot": "09:00",
+    "type": "news",
+    "title_tr": "ABD Adalet Bakanlığı çip kaçakçılığı davasını genişletti",
+    "original_title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+    "source_urls": [
+      "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+    ],
+    "canonical_url": "https://theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+    "entities": [
+      "Megaspeed",
+      "NVIDIA",
+      "Nvidia",
+      "DOJ",
+      "Yih-Shyan Wally Liaw",
+      "Shuwei Sam Shao",
+      "Jensen Huang",
+      "Alice Huang",
+      "The Associated Press",
+      "The New York Times"
+    ],
+    "event_type": "legal_investigation",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-09T09:05:33+03:00",
+    "verified_claims_count": 8,
+    "topic": "chips",
+    "primary_entity": "Megaspeed",
+    "event_key": "doj_megaspeed_nvidia_chip_smuggling_indictment"
   }
 ]
