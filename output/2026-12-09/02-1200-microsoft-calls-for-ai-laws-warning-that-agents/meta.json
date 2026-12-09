@@ -1,0 +1,35 @@
+{
+  "pipeline_version": 2,
+  "slot": "12:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 115.0,
+  "candidates_tried": 1,
+  "gemini_calls": 27,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 16,
+    "gemini-3.1-flash-lite": 10
+  },
+  "canonical_url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+  "entities": [
+    "Microsoft",
+    "Satya Nadella",
+    "Brad Smith",
+    "Anthropic"
+  ],
+  "event_type": "regulatory_call",
+  "topic": "ai",
+  "primary_entity": "Microsoft",
+  "event_key": "microsoft_brad_smith_ai_loss_of_control_warning",
+  "editorial": {
+    "index": 4,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 0,
+    "topic": "ai",
+    "primary_entity": "Microsoft",
+    "event_key": "microsoft_brad_smith_ai_loss_of_control_warning",
+    "reason": "Microsoft başkanının yapay zeka ajanlarının kontrolünün yitirildiği uyarısı ve düzenleme çağrısı kritik bir gelişme."
+  },
+  "generated_at": "2026-12-09T12:05:40+03:00"
+}

@@ -15547,5 +15547,92 @@
     "topic": "chips",
     "primary_entity": "Megaspeed",
     "event_key": "doj_megaspeed_nvidia_chip_smuggling_indictment"
+  },
+  {
+    "id": "2026-12-09-1200",
+    "date": "2026-12-09",
+    "slot": "12:00",
+    "type": "news",
+    "title_tr": "Microsoft En Tehlikeli Modeller İçin Yasal Sınır İstedi",
+    "original_title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+    "entities": [
+      "Microsoft",
+      "Satya Nadella",
+      "Brad Smith",
+      "Anthropic"
+    ],
+    "event_type": "regulatory_call",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-09T12:05:40+03:00",
+    "verified_claims_count": 6,
+    "topic": "ai",
+    "primary_entity": "Microsoft",
+    "event_key": "microsoft_brad_smith_ai_loss_of_control_warning"
   }
 ]

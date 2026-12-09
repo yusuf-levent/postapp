@@ -1,0 +1,74 @@
+{
+  "cover": {
+    "category_label": "YAPAY ZEKA GÜVENLİĞİ",
+    "title": "Microsoft En Tehlikeli Modeller İçin Yasal Sınır İstedi",
+    "highlight_words": [
+      "Yasal",
+      "Sınır"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "Microsoft liderleri en tehlikeli yapay zeka modelleri için düzenleme çağrısı yaptı.",
+    "source_tags": [
+      "TECHCRUNCH",
+      "THE VERGE"
+    ]
+  },
+  "context": {
+    "heading": "Yapay Zeka Güvenliği İçin Uyarı",
+    "cards": [
+      {
+        "card_title": "Microsoft'un Açıklaması",
+        "card_body": "Microsoft, en tehlikeli modeller üzerinde çalışan yapay zeka laboratuvarlarının düzenlenmesi gerektiğini Salı günü açıkladı."
+      },
+      {
+        "card_title": "Brad Smith'in Uyarısı",
+        "card_body": "Microsoft Başkanı Brad Smith, Washington'daki bir etkinlikte insanlığın yaratılan yapay zeka üzerindeki kontrolü kaybettiğini belirtti."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "5",
+    "stat_caption": "Microsoft tarafından hazırlanan plandaki madde sayısı",
+    "stat_quote": "Microsoft President Brad Smith wrote in a lengthy post outlining the company’s five-point plan."
+  },
+  "details": {
+    "heading": "Yasal Sınırlar ve Maliyetler",
+    "cards": [
+      {
+        "card_title": "Satya Nadella'nın Mesajı",
+        "card_body": "Microsoft CEO'su Satya Nadella, en tehlikeli yapay zeka yeteneklerinin geliştirilmesi için yasal sınırlamalar getirilmesini istedi."
+      },
+      {
+        "card_title": "Güvenlik Maliyeti",
+        "card_body": "Nadella, modelleri oluşturan laboratuvarların güvenli inşa etme ve riski yönetme maliyetini üstlenmesi gerektiğini belirtti."
+      },
+      {
+        "card_title": "Bulut Sağlayıcıları",
+        "card_body": "Microsoft, bulut sağlayıcılarının yapay zeka modellerine erişen müşterileri bilmesini zorunlu kılan düzenlemeleri destekliyor."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Sektör Üzerindeki Yansımalar",
+    "cards": [
+      {
+        "card_title": "Kendi Kendine İyileştirme",
+        "card_body": "Anthropic geçen ay özyinelemeli kendi kendine iyileştirmeye yakın olduğunu ve bunu başardığını açıklamıştı."
+      },
+      {
+        "card_title": "Maliyetlerin Dağılımı",
+        "card_body": "Ekonominin geri kalanı, savunma yükü olmadan bu araçları güvenli bir şekilde kullanabilecek."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Yapay zeka laboratuvarlarına yasal sınırlamalar getirilmesi sektörün geleceğini nasıl etkiler?",
+    "reminder_line": "En güncel gelişmeler için Tekno Pusula'yı takipte kalın."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Microsoft</title><path d=\"M0 0v11.408h11.408V0zm12.594 0v11.408H24V0zM0 12.594V24h11.408V12.594zm12.594 0V24H24V12.594z\"/></svg>"
+}

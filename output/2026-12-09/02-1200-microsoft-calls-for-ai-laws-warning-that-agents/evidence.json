@@ -1,0 +1,225 @@
+{
+  "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+  "canonical_url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+  "source_names": [
+    "TechCrunch",
+    "The Verge"
+  ],
+  "checked_at": "2026-12-09T12:04:07+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Microsoft, en tehlikeli modeller üzerinde çalışan yapay zeka laboratuvarlarının düzenlenmesi gerektiğini Salı günü açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "quote": "Microsoft said Tuesday that it’s time to regulate AI labs working on the most dangerous models."
+        },
+        {
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+          "quote": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: “Humanity has lost control, collectively, over the AI we have created.”"
+        }
+      ]
+    },
+    {
+      "claim": "Microsoft CEO'su Satya Nadella, X platformundaki bir gönderide en tehlikeli yapay zeka yeteneklerinin geliştirilmesi ve kullanımına yasal sınırlamalar getirilmesini istedi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "quote": "“AI safety can’t wait,” Microsoft CEO Satya Nadella wrote in a post on X: “Place legal limits on the development and use of the most dangerous AI capabilities.”"
+        }
+      ]
+    },
+    {
+      "claim": "Microsoft Başkanı Brad Smith, şirketin beş maddelik planını içeren uzun bir gönderi kaleme aldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "quote": "Microsoft President Brad Smith wrote in a lengthy post outlining the company’s five-point plan."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "quote": "in which models build and improve themselves with little human involvement, Microsoft President Brad Smith wrote in a lengthy post outlining the company’s five-point plan."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic geçen ay özyinelemeli kendi kendine iyileştirmeye yakın olduğunu ve bazı iç tanımlarına göre bunu çoktan başardığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "quote": "Anthropic said last month that it was close to RSI and, by some of its own internal definitions, had already achieved it."
+        }
+      ]
+    },
+    {
+      "claim": "Nadella, yapay zeka modellerini oluşturan laboratuvarların güvenli bir şekilde inşa etme ve riski yönetme maliyetini üstlenmesi gerektiğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "quote": "Nadella said the labs building those models should “bear the cost of building safely and managing the risk, so the rest of the economy can use the tool without the tax of defending against it.”"
+        }
+      ]
+    },
+    {
+      "claim": "Nadella, bulut sağlayıcılarının yapay zeka modellerine erişen müşterileri bilmesini zorunlu kılan düzenlemeleri desteklediklerini söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "quote": "Microsoft also supports regulations to “require cloud provider to know the customers who are accessing AI models,” Nadella said."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Microsoft, en tehlikeli modeller üzerinde çalışan yapay zeka laboratuvarlarının düzenlenmesi gerektiğini Salı günü açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "quote": "Microsoft said Tuesday that it’s time to regulate AI labs working on the most dangerous models."
+        },
+        {
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+          "quote": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: “Humanity has lost control, collectively, over the AI we have created.”"
+        }
+      ]
+    },
+    {
+      "claim": "Microsoft CEO'su Satya Nadella, X platformundaki bir gönderide en tehlikeli yapay zeka yeteneklerinin geliştirilmesi ve kullanımına yasal sınırlamalar getirilmesini istedi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "quote": "“AI safety can’t wait,” Microsoft CEO Satya Nadella wrote in a post on X: “Place legal limits on the development and use of the most dangerous AI capabilities.”"
+        }
+      ]
+    },
+    {
+      "claim": "Microsoft Başkanı Brad Smith, şirketin beş maddelik planını içeren uzun bir gönderi kaleme aldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "quote": "Microsoft President Brad Smith wrote in a lengthy post outlining the company’s five-point plan."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "quote": "in which models build and improve themselves with little human involvement, Microsoft President Brad Smith wrote in a lengthy post outlining the company’s five-point plan."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic geçen ay özyinelemeli kendi kendine iyileştirmeye yakın olduğunu ve bazı iç tanımlarına göre bunu çoktan başardığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "quote": "Anthropic said last month that it was close to RSI and, by some of its own internal definitions, had already achieved it."
+        }
+      ]
+    },
+    {
+      "claim": "Nadella, yapay zeka modellerini oluşturan laboratuvarların güvenli bir şekilde inşa etme ve riski yönetme maliyetini üstlenmesi gerektiğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "quote": "Nadella said the labs building those models should “bear the cost of building safely and managing the risk, so the rest of the economy can use the tool without the tax of defending against it.”"
+        }
+      ]
+    },
+    {
+      "claim": "Nadella, bulut sağlayıcılarının yapay zeka modellerine erişen müşterileri bilmesini zorunlu kılan düzenlemeleri desteklediklerini söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "quote": "Microsoft also supports regulations to “require cloud provider to know the customers who are accessing AI models,” Nadella said."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Microsoft, en tehlikeli modeller üzerinde çalışan yapay zeka laboratuvarlarının düzenlenmesi gerektiğini Salı günü açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "quote": "Microsoft said Tuesday that it’s time to regulate AI labs working on the most dangerous models."
+        },
+        {
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+          "quote": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: “Humanity has lost control, collectively, over the AI we have created.”"
+        }
+      ]
+    },
+    {
+      "claim": "Microsoft CEO'su Satya Nadella, X platformundaki bir gönderide en tehlikeli yapay zeka yeteneklerinin geliştirilmesi ve kullanımına yasal sınırlamalar getirilmesini istedi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "quote": "“AI safety can’t wait,” Microsoft CEO Satya Nadella wrote in a post on X: “Place legal limits on the development and use of the most dangerous AI capabilities.”"
+        }
+      ]
+    },
+    {
+      "claim": "Microsoft Başkanı Brad Smith, şirketin beş maddelik planını içeren uzun bir gönderi kaleme aldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "quote": "Microsoft President Brad Smith wrote in a lengthy post outlining the company’s five-point plan."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "quote": "in which models build and improve themselves with little human involvement, Microsoft President Brad Smith wrote in a lengthy post outlining the company’s five-point plan."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic geçen ay özyinelemeli kendi kendine iyileştirmeye yakın olduğunu ve bazı iç tanımlarına göre bunu çoktan başardığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "quote": "Anthropic said last month that it was close to RSI and, by some of its own internal definitions, had already achieved it."
+        }
+      ]
+    },
+    {
+      "claim": "Nadella, yapay zeka modellerini oluşturan laboratuvarların güvenli bir şekilde inşa etme ve riski yönetme maliyetini üstlenmesi gerektiğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "quote": "Nadella said the labs building those models should “bear the cost of building safely and managing the risk, so the rest of the economy can use the tool without the tax of defending against it.”"
+        }
+      ]
+    },
+    {
+      "claim": "Nadella, bulut sağlayıcılarının yapay zeka modellerine erişen müşterileri bilmesini zorunlu kılan düzenlemeleri desteklediklerini söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "quote": "Microsoft also supports regulations to “require cloud provider to know the customers who are accessing AI models,” Nadella said."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/": 3587,
+    "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety": 4946
+  }
+}
