@@ -1,0 +1,44 @@
+{
+  "duration": 14.335,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Veri Merkezleri ve Artan Elektrik İhtiyacı",
+      "body": "Yapay zeka ve dijitalleşme enerji tüketimini nasıl etkiliyor?"
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Mevcut Durum",
+      "body": "EPRI verilerine göre, Amerika Birleşik Devletleri'ndeki veri merkezleri halihazırda üretilen tüm elektriğin yaklaşık yüzde 5'ini tüketiyor."
+    },
+    {
+      "label": "DETAY",
+      "heading": "İş Birliği Modeli",
+      "body": "EPRI, 2024 yılında teknoloji ve enerji şirketlerini bir araya getiren DCFlex girişimini başlattı."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Yeni Nesil Veri Merkezi",
+      "body": "2027'nin başlarında faaliyete geçecek 96 megavatlık bir veri merkezi, şebeke zorlandığında elektrik kullanımını otomatik olarak azaltacak şekilde tasarlandı."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    7.111666666666666,
+    10.723333333333333,
+    14.335
+  ],
+  "probe": {
+    "duration": 14.335,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1081644
+  },
+  "music": true,
+  "orig_audio": false
+}

@@ -1,0 +1,129 @@
+{
+  "cover": {
+    "category_label": "Enerji Teknolojileri",
+    "title": "Veri Merkezleri ve Artan Elektrik İhtiyacı",
+    "highlight_words": [
+      "Veri Merkezleri",
+      "Elektrik"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "Yapay zeka ve dijitalleşme enerji tüketimini nasıl etkiliyor?",
+    "source_tags": [
+      "IEEE Spectrum",
+      "EPRI",
+      "Enerji Yönetimi"
+    ]
+  },
+  "problem": {
+    "heading": "Veri Merkezlerinin Artan Yükü",
+    "cards": [
+      {
+        "card_title": "Mevcut Durum",
+        "card_body": "EPRI verilerine göre, Amerika Birleşik Devletleri'ndeki veri merkezleri halihazırda üretilen tüm elektriğin yaklaşık yüzde 5'ini tüketiyor."
+      },
+      {
+        "card_title": "Gelecek Projeksiyonu",
+        "card_body": "EPRI tahminleri, bu tüketimin 2030 yılına kadar üç katına çıkarak toplam elektrik üretiminin yüzde 17'sine ulaşabileceğini gösteriyor."
+      }
+    ],
+    "code_block": ""
+  },
+  "steps": [
+    {
+      "heading": "Şebeke Üzerindeki Baskı",
+      "cards": [
+        {
+          "card_title": "Kapasite Kullanımı",
+          "card_body": "Duke Üniversitesi Nicholas Enstitüsü'nün 2025 raporuna göre, ABD'deki elektrik üretim kapasitesinin ortalama yüzde 53'ü kullanılıyor."
+        },
+        {
+          "card_title": "Rekor Talep",
+          "card_body": "PJM Interconnection bölgesindeki elektrik talebi, 2 Temmuz 2026 tarihinde 168 gigawatt ile tüm zamanların en yüksek seviyesine ulaştı."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "DCFlex Girişimi",
+      "cards": [
+        {
+          "card_title": "İş Birliği Modeli",
+          "card_body": "EPRI, 2024 yılında teknoloji ve enerji şirketlerini bir araya getiren DCFlex girişimini başlattı."
+        },
+        {
+          "card_title": "Amaç",
+          "card_body": "Bu girişim, veri merkezlerinin enerji şebekesiyle daha uyumlu çalışmasını ve esnek enerji yönetimi sağlamayı hedefliyor."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "Otomatik Enerji Yönetimi",
+      "cards": [
+        {
+          "card_title": "Yeni Nesil Veri Merkezi",
+          "card_body": "2027'nin başlarında faaliyete geçecek 96 megavatlık bir veri merkezi, şebeke zorlandığında elektrik kullanımını otomatik olarak azaltacak şekilde tasarlandı."
+        },
+        {
+          "card_title": "Çalışma Prensibi",
+          "card_body": "Sistem, şebeke yükünü algılayarak veri merkezi operasyonlarını optimize ediyor ve enerji talebini anlık olarak düşürebiliyor."
+        }
+      ],
+      "code_block": ""
+    }
+  ],
+  "cta": {
+    "question": "Sizce veri merkezlerinin enerji verimliliği konusunda atacağı bu adımlar, küresel enerji krizini çözmek için yeterli mi?",
+    "reminder_line": "Teknoloji dünyasındaki gelişmeleri tarafsız ve veriye dayalı takip etmek için Tekno Pusula'yı izlemeye devam edin."
+  },
+  "context": {
+    "heading": "Veri Merkezlerinin Artan Yükü",
+    "cards": [
+      {
+        "card_title": "Mevcut Durum",
+        "card_body": "EPRI verilerine göre, Amerika Birleşik Devletleri'ndeki veri merkezleri halihazırda üretilen tüm elektriğin yaklaşık yüzde 5'ini tüketiyor."
+      },
+      {
+        "card_title": "Gelecek Projeksiyonu",
+        "card_body": "EPRI tahminleri, bu tüketimin 2030 yılına kadar üç katına çıkarak toplam elektrik üretiminin yüzde 17'sine ulaşabileceğini gösteriyor."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "💡",
+    "stat_caption": "Şebeke Üzerindeki Baskı",
+    "stat_quote": ""
+  },
+  "details": {
+    "heading": "DCFlex Girişimi",
+    "cards": [
+      {
+        "card_title": "İş Birliği Modeli",
+        "card_body": "EPRI, 2024 yılında teknoloji ve enerji şirketlerini bir araya getiren DCFlex girişimini başlattı."
+      },
+      {
+        "card_title": "Amaç",
+        "card_body": "Bu girişim, veri merkezlerinin enerji şebekesiyle daha uyumlu çalışmasını ve esnek enerji yönetimi sağlamayı hedefliyor."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Otomatik Enerji Yönetimi",
+    "cards": [
+      {
+        "card_title": "Yeni Nesil Veri Merkezi",
+        "card_body": "2027'nin başlarında faaliyete geçecek 96 megavatlık bir veri merkezi, şebeke zorlandığında elektrik kullanımını otomatik olarak azaltacak şekilde tasarlandı."
+      },
+      {
+        "card_title": "Çalışma Prensibi",
+        "card_body": "Sistem, şebeke yükünü algılayarak veri merkezi operasyonlarını optimize ediyor ve enerji talebini anlık olarak düşürebiliyor."
+      }
+    ]
+  },
+  "tag_label_2": "NEDEN ÖNEMLİ?",
+  "tag_label_3": "İPUCU",
+  "tag_label_4": "ADIM ADIM",
+  "tag_label_5": "PRATİK",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}

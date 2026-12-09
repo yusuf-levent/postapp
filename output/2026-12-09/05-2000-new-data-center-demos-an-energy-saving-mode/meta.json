@@ -1,0 +1,34 @@
+{
+  "pipeline_version": 2,
+  "slot": "20:00",
+  "type": "edu",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 139.7,
+  "candidates_tried": 1,
+  "gemini_calls": 20,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 2,
+    "gemini-3.1-flash-lite": 17
+  },
+  "canonical_url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+  "entities": [
+    "IEEE",
+    "Nvidia",
+    "Emerald AI"
+  ],
+  "event_type": "infrastructure_announcement",
+  "topic": "software",
+  "primary_entity": "IEEE",
+  "event_key": "energy_saving_ai_data_center_workloads",
+  "editorial": {
+    "index": 18,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 8,
+    "topic": "software",
+    "primary_entity": "IEEE",
+    "event_key": "energy_saving_ai_data_center_workloads",
+    "reason": "Yapay zeka veri merkezlerinin sebeke yogunluguna gore is yukunu yavaslatma stratejisi."
+  },
+  "generated_at": "2026-12-09T20:09:31+03:00"
+}

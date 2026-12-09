@@ -1,0 +1,253 @@
+{
+  "title": "New Data Center Demos an Energy-Saving Mode",
+  "canonical_url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+  "source_names": [
+    "IEEE Spectrum"
+  ],
+  "checked_at": "2026-12-09T20:07:54+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "2027'nin başlarında faaliyete geçecek 96 megavatlık veri merkezinin, şebeke zorlandığında elektrik kullanımını otomatik olarak azaltması planlanıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "quote": "When it begins operating in early 2027, this 96-megawatt facility will automatically dial down its electricity use when it receives signals that the grid is strained."
+        }
+      ]
+    },
+    {
+      "claim": "EPRI verilerine göre, Amerika Birleşik Devletleri'ndeki veri merkezleri üretilen tüm elektriğin yaklaşık yüzde 5'ini tüketiyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "quote": "In the United States, data centers consume about 5 percent of all electricity generated, according to the nonprofit research organization EPRI"
+        },
+        {
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "quote": "In the United States, data centers consume about 5 percent of all electricity generated, according to the nonprofit research organization EPRI (formerly known as the Electric Power Research Institute)."
+        }
+      ]
+    },
+    {
+      "claim": "EPRI tahminlerine göre, veri merkezlerinin elektrik tüketiminin 2030 yılına kadar üç katına çıkarak yüzde 17'ye ulaşabileceği öngörülüyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "quote": "By 2030, this figure could nearly triple to 17 percent."
+        }
+      ]
+    },
+    {
+      "claim": "PJM Interconnection bölgesindeki elektrik talebi 2 Temmuz 2026 tarihinde 168 gigawatt ile tüm zamanların en yüksek seviyesine ulaştı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "quote": "For example, in PJM’s territory, demand hovers around 100 gigawatts on a mild day, but it topped 168 GW—an all-time high—on 2 July 2026, according to preliminary figures."
+        }
+      ]
+    },
+    {
+      "claim": "Duke Üniversitesi Nicholas Enstitüsü'nün 2025 tarihli raporuna göre, ABD'deki elektrik üretim kapasitesinin ortalama yüzde 53'ü kullanılıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "quote": "Indeed, the U.S. uses only about 53 percent of its capacity on average, according to an influential 2025 report from Duke University’s Nicholas Institute for Energy, Environment & Sustainability."
+        }
+      ]
+    },
+    {
+      "claim": "EPRI, 2024 yılında DCFlex adında, teknoloji ve enerji şirketlerinin iş birliği yaptığı bir girişim başlattı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "quote": "Most notably, EPRI in 2024 launched an initiative, called DCFlex, which has amassed dozens of big tech, utility, and equipment-supplier collaborators"
+        },
+        {
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "quote": "Most notably, EPRI in 2024 launched an initiative, called DCFlex, which has amassed dozens of big tech, utility, and equipment-supplier collaborators who have been conducting small-scale demonstrations."
+        }
+      ]
+    },
+    {
+      "claim": "Aurora veri merkezinin, Dominion Energy veya PJM'den sinyal geldiğinde elektrik talebini yüzde 20 oranında azaltması hedefleniyor.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "Piedmont Çevre Konseyi'nden Julie Bolthouse, Data Center Alley bölgesinde yaklaşık 5.000 adet dizel jeneratör bulunduğunu belirtti.",
+      "verdict": "not_found",
+      "evidence": []
+    }
+  ],
+  "round1": [
+    {
+      "claim": "2027'nin başlarında faaliyete geçecek 96 megavatlık veri merkezinin, şebeke zorlandığında elektrik kullanımını otomatik olarak azaltması planlanıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "quote": "When it begins operating in early 2027, this 96-megawatt facility will automatically dial down its electricity use when it receives signals that the grid is strained."
+        }
+      ]
+    },
+    {
+      "claim": "EPRI verilerine göre, Amerika Birleşik Devletleri'ndeki veri merkezleri üretilen tüm elektriğin yaklaşık yüzde 5'ini tüketiyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "quote": "In the United States, data centers consume about 5 percent of all electricity generated, according to the nonprofit research organization EPRI"
+        },
+        {
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "quote": "In the United States, data centers consume about 5 percent of all electricity generated, according to the nonprofit research organization EPRI (formerly known as the Electric Power Research Institute)."
+        }
+      ]
+    },
+    {
+      "claim": "EPRI tahminlerine göre, veri merkezlerinin elektrik tüketiminin 2030 yılına kadar üç katına çıkarak yüzde 17'ye ulaşabileceği öngörülüyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "quote": "By 2030, this figure could nearly triple to 17 percent."
+        }
+      ]
+    },
+    {
+      "claim": "PJM Interconnection bölgesindeki elektrik talebi 2 Temmuz 2026 tarihinde 168 gigawatt ile tüm zamanların en yüksek seviyesine ulaştı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "quote": "For example, in PJM’s territory, demand hovers around 100 gigawatts on a mild day, but it topped 168 GW—an all-time high—on 2 July 2026, according to preliminary figures."
+        }
+      ]
+    },
+    {
+      "claim": "Duke Üniversitesi Nicholas Enstitüsü'nün 2025 tarihli raporuna göre, ABD'deki elektrik üretim kapasitesinin ortalama yüzde 53'ü kullanılıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "quote": "Indeed, the U.S. uses only about 53 percent of its capacity on average, according to an influential 2025 report from Duke University’s Nicholas Institute for Energy, Environment & Sustainability."
+        }
+      ]
+    },
+    {
+      "claim": "EPRI, 2024 yılında DCFlex adında, teknoloji ve enerji şirketlerinin iş birliği yaptığı bir girişim başlattı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "quote": "Most notably, EPRI in 2024 launched an initiative, called DCFlex, which has amassed dozens of big tech, utility, and equipment-supplier collaborators"
+        },
+        {
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "quote": "Most notably, EPRI in 2024 launched an initiative, called DCFlex, which has amassed dozens of big tech, utility, and equipment-supplier collaborators who have been conducting small-scale demonstrations."
+        }
+      ]
+    },
+    {
+      "claim": "Aurora veri merkezinin, Dominion Energy veya PJM'den sinyal geldiğinde elektrik talebini yüzde 20 oranında azaltması hedefleniyor.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "Piedmont Çevre Konseyi'nden Julie Bolthouse, Data Center Alley bölgesinde yaklaşık 5.000 adet dizel jeneratör bulunduğunu belirtti.",
+      "verdict": "not_found",
+      "evidence": []
+    }
+  ],
+  "round2": [
+    {
+      "claim": "2027'nin başlarında faaliyete geçecek 96 megavatlık veri merkezinin, şebeke zorlandığında elektrik kullanımını otomatik olarak azaltması planlanıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "quote": "When it begins operating in early 2027, this 96-megawatt facility will automatically dial down its electricity use when it receives signals that the grid is strained."
+        }
+      ]
+    },
+    {
+      "claim": "EPRI verilerine göre, Amerika Birleşik Devletleri'ndeki veri merkezleri üretilen tüm elektriğin yaklaşık yüzde 5'ini tüketiyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "quote": "In the United States, data centers consume about 5 percent of all electricity generated, according to the nonprofit research organization EPRI"
+        },
+        {
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "quote": "In the United States, data centers consume about 5 percent of all electricity generated, according to the nonprofit research organization EPRI (formerly known as the Electric Power Research Institute)."
+        }
+      ]
+    },
+    {
+      "claim": "EPRI tahminlerine göre, veri merkezlerinin elektrik tüketiminin 2030 yılına kadar üç katına çıkarak yüzde 17'ye ulaşabileceği öngörülüyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "quote": "By 2030, this figure could nearly triple to 17 percent."
+        }
+      ]
+    },
+    {
+      "claim": "PJM Interconnection bölgesindeki elektrik talebi 2 Temmuz 2026 tarihinde 168 gigawatt ile tüm zamanların en yüksek seviyesine ulaştı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "quote": "For example, in PJM’s territory, demand hovers around 100 gigawatts on a mild day, but it topped 168 GW—an all-time high—on 2 July 2026, according to preliminary figures."
+        }
+      ]
+    },
+    {
+      "claim": "Duke Üniversitesi Nicholas Enstitüsü'nün 2025 tarihli raporuna göre, ABD'deki elektrik üretim kapasitesinin ortalama yüzde 53'ü kullanılıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "quote": "Indeed, the U.S. uses only about 53 percent of its capacity on average, according to an influential 2025 report from Duke University’s Nicholas Institute for Energy, Environment & Sustainability."
+        }
+      ]
+    },
+    {
+      "claim": "EPRI, 2024 yılında DCFlex adında, teknoloji ve enerji şirketlerinin iş birliği yaptığı bir girişim başlattı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "quote": "Most notably, EPRI in 2024 launched an initiative, called DCFlex, which has amassed dozens of big tech, utility, and equipment-supplier collaborators"
+        },
+        {
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "quote": "Most notably, EPRI in 2024 launched an initiative, called DCFlex, which has amassed dozens of big tech, utility, and equipment-supplier collaborators who have been conducting small-scale demonstrations."
+        }
+      ]
+    },
+    {
+      "claim": "Aurora veri merkezinin, Dominion Energy veya PJM'den sinyal geldiğinde elektrik talebini yüzde 20 oranında azaltması hedefleniyor.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "Piedmont Çevre Konseyi'nden Julie Bolthouse, Data Center Alley bölgesinde yaklaşık 5.000 adet dizel jeneratör bulunduğunu belirtti.",
+      "verdict": "not_found",
+      "evidence": []
+    }
+  ],
+  "source_texts": {
+    "https://spectrum.ieee.org/aurora-energy-flexible-data-center": 12129
+  }
+}
