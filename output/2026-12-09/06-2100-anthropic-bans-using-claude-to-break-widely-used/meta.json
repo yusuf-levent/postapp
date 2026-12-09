@@ -1,0 +1,35 @@
+{
+  "pipeline_version": 2,
+  "slot": "21:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 141.9,
+  "candidates_tried": 1,
+  "gemini_calls": 19,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 18
+  },
+  "canonical_url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/",
+  "entities": [
+    "Anthropic",
+    "Claude",
+    "Opus 5.5",
+    "Fable 5.2",
+    "Mythos 5.2"
+  ],
+  "event_type": "policy_update",
+  "topic": "ai",
+  "primary_entity": "Anthropic",
+  "event_key": "anthropic_claude_cryptography_ban",
+  "editorial": {
+    "index": 4,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 7,
+    "topic": "ai",
+    "primary_entity": "Anthropic",
+    "event_key": "anthropic_claude_cryptography_ban",
+    "reason": "AI modellerinin güvenlik açıklarını istismar etmesini engellemeye yönelik önemli bir etik ve güvenlik kısıtlaması."
+  },
+  "generated_at": "2026-12-09T21:06:17+03:00"
+}

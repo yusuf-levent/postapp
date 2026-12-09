@@ -1,0 +1,74 @@
+{
+  "cover": {
+    "category_label": "GÜVENLİK VE YAPAY ZEKA",
+    "title": "Anthropic, Claude'un Kriptografi Yeteneğini Kısıtlıyor",
+    "highlight_words": [
+      "Kriptografi",
+      "Kısıtlıyor"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "Yapay zeka modellerinin dijital güvenlik sistemlerini kırma potansiyeline karşı yeni önlemler alındı.",
+    "source_tags": [
+      "ENGADGET",
+      "BBC NEWS"
+    ]
+  },
+  "context": {
+    "heading": "Yeni Güvenlik Politikası",
+    "cards": [
+      {
+        "card_title": "Kapsam Genişletildi",
+        "card_body": "Claude'un yaygın kriptografiyi kırmak veya buna dayalı matematiksel problemleri çözmek için kullanılması yasaklandı."
+      },
+      {
+        "card_title": "Güncel Modeller",
+        "card_body": "Bu güvenlik önlemleri Opus 5.5, Fable 5.2 ve Mythos 5.2 modellerinde aktif hale getirildi."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "%0,006",
+    "stat_caption": "Yeni güvenlik önlemlerinin Opus üzerindeki oturumların ne kadarını etkileyeceği tahmin ediliyor.",
+    "stat_quote": "Yeni güvenlik önlemleri Opus üzerindeki oturumların yüzde 0,006'sından daha azını etkileyecek."
+  },
+  "details": {
+    "heading": "Neden Şimdi?",
+    "cards": [
+      {
+        "card_title": "Matematiksel Risk",
+        "card_body": "Anthropic, 30 Kasım'da post-kuantum standartlarının arkasındaki matematiksel problemleri çözen bir algoritma yayınladı."
+      },
+      {
+        "card_title": "Ortak Bildiri",
+        "card_body": "Şirket, 3 Aralık'ta NSA ve CISA'nın post-kuantum kriptografiye geçiş çağrılarını destekleyen bildiriyi imzaladı."
+      },
+      {
+        "card_title": "Zayıflık Tespiti",
+        "card_body": "Anthropic ve OpenAI, yapay zeka modellerinin interneti koruyan kriptografide zayıflıklar bulduğunu doğruladı."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Sektörel Etkiler",
+    "cards": [
+      {
+        "card_title": "Dijital Güvenlik",
+        "card_body": "Yapay zeka modellerinin bankacılık ve internet güvenliği gibi kritik sistemleri tehdit etme riski kontrol altına alınıyor."
+      },
+      {
+        "card_title": "Standartlara Uyum",
+        "card_body": "Şirketler, NSA ve CISA gibi kurumların yönlendirmeleriyle post-kuantum kriptografiye geçiş sürecine destek veriyor."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Yapay zekanın kriptografik sistemleri çözme yeteneği, dijital güvenliğimiz için sizce ne kadar büyük bir risk oluşturuyor?",
+    "reminder_line": "Teknoloji dünyasındaki güncel gelişmeleri takip etmek için Tekno Pusula'yı izlemeye devam edin."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Anthropic</title><path d=\"M17.3041 3.541h-3.6718l6.696 16.918H24Zm-10.6082 0L0 20.459h3.7442l1.3693-3.5527h7.0052l1.3693 3.5528h3.7442L10.5363 3.5409Zm-.3712 10.2232 2.2914-5.9456 2.2914 5.9456Z\"/></svg>"
+}
