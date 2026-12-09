@@ -1,0 +1,35 @@
+{
+  "pipeline_version": 2,
+  "slot": "15:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 183.2,
+  "candidates_tried": 2,
+  "gemini_calls": 31,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 25
+  },
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+  "entities": [
+    "Google",
+    "Google Quantum AI",
+    "Massachusetts Institute of Technology",
+    "MIT",
+    "Quantum Systems Laboratory"
+  ],
+  "event_type": "partnership",
+  "topic": "science",
+  "primary_entity": "Google",
+  "event_key": "google_quantum_computer_mit_campus_installation",
+  "editorial": {
+    "index": 21,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 8,
+    "topic": "science",
+    "primary_entity": "Google",
+    "event_key": "google_quantum_computer_mit_campus_installation",
+    "reason": "Google kuantum bilgisayar sisteminin MIT kampüsüne taşınması somut bir akademik/teknolojik gelişmedir."
+  },
+  "generated_at": "2026-12-09T15:06:20+03:00"
+}
