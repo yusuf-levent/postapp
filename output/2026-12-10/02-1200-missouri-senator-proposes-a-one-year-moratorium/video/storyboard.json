@@ -1,0 +1,44 @@
+{
+  "duration": 14.826667,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "ABD'de Yapay Zeka Veri Merkezlerine Bir Yıl Durdurma Tedbiri",
+      "body": "Missouri Senatörü Josh Hawley yeni veri merkezi inşaatlarını askıya alan bir yasa tasarı sundu."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Tasarının Kapsamı",
+      "body": "Missouri Senatörü Josh Hawley, ABD'de yeni yapay zeka veri merkezi inşaatlarını ve mevcut tesislerin yükseltilmelerini bir yıl süreyle durdurmayı teklif etti."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Yüksek Elektrik Faturaları",
+      "body": "Senatör Hawley, ülke genelindeki devasa veri merkezi yapılanmasının Amerikan ailelerine yüksek elektrik faturaları olarak yansıdığını belirtti."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Sektörel Sınırlamalar",
+      "body": "Teknoloji devlerinin altyapı yatırımları ve veri merkezi inşaat planları, bir yıllık askıya alma teklifi nedeniyle yavaşlama riskiyle karşı karşıya."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    7.275555666666667,
+    11.051111333333335,
+    14.826667
+  ],
+  "probe": {
+    "duration": 14.833008,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1627315
+  },
+  "music": true,
+  "orig_audio": false
+}

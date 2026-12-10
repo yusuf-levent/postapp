@@ -1,0 +1,34 @@
+{
+  "pipeline_version": 2,
+  "slot": "12:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 135.1,
+  "candidates_tried": 3,
+  "gemini_calls": 18,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 18
+  },
+  "canonical_url": "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/",
+  "entities": [
+    "US Senate",
+    "Josh Hawley",
+    "Alexandria Ocasio-Cortez",
+    "Bernie Sanders"
+  ],
+  "event_type": "legislative_proposal",
+  "topic": "software",
+  "primary_entity": "US Senate",
+  "event_key": "missouri_senator_ai_data_center_moratorium",
+  "editorial": {
+    "index": 12,
+    "publishable": true,
+    "importance": 6,
+    "education_value": 5,
+    "topic": "software",
+    "primary_entity": "US Senate",
+    "event_key": "missouri_senator_ai_data_center_moratorium",
+    "reason": "Yapay zeka veri merkezlerine yönelik ilk federal moratoryum teklifi sektörel açıdan önemli."
+  },
+  "generated_at": "2026-12-10T12:05:46+03:00"
+}

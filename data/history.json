@@ -16070,5 +16070,92 @@
     "topic": "ai",
     "primary_entity": "OpenAI",
     "event_key": "openai_chatgpt_violence_risk_interventions"
+  },
+  {
+    "id": "2026-12-10-1200",
+    "date": "2026-12-10",
+    "slot": "12:00",
+    "type": "news",
+    "title_tr": "ABD'de Yapay Zeka Veri Merkezlerine Bir Yıl Durdurma Tedbiri",
+    "original_title": "Missouri senator proposes a one-year moratorium on AI data center construction",
+    "source_urls": [
+      "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/"
+    ],
+    "canonical_url": "https://engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction",
+    "entities": [
+      "US Senate",
+      "Josh Hawley",
+      "Alexandria Ocasio-Cortez",
+      "Bernie Sanders"
+    ],
+    "event_type": "legislative_proposal",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-10T12:05:46+03:00",
+    "verified_claims_count": 6,
+    "topic": "software",
+    "primary_entity": "US Senate",
+    "event_key": "missouri_senator_ai_data_center_moratorium"
   }
 ]
