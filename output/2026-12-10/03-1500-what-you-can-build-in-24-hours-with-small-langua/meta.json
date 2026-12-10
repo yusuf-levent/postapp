@@ -1,0 +1,36 @@
+{
+  "pipeline_version": 2,
+  "slot": "15:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 97.0,
+  "candidates_tried": 3,
+  "gemini_calls": 24,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 24
+  },
+  "canonical_url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+  "entities": [
+    "Hugging Face",
+    "NVIDIA",
+    "Dharma-AI",
+    "Lenovo",
+    "ThinkStation PGX",
+    "GB10 Grace Blackwell"
+  ],
+  "event_type": "hackathon_project",
+  "topic": "ai",
+  "primary_entity": "Hugging Face",
+  "event_key": "huggingface_lenovo_thinkstation_slm_guide",
+  "editorial": {
+    "index": 17,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 8,
+    "topic": "ai",
+    "primary_entity": "Hugging Face",
+    "event_key": "huggingface_lenovo_thinkstation_slm_guide",
+    "reason": "Küçük dil modellerinin iş istasyonlarında kullanımına dair pratik bir rehberdir."
+  },
+  "generated_at": "2026-12-10T15:05:04+03:00"
+}
