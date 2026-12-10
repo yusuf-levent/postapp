@@ -14,12 +14,12 @@
     "tiktok": {
       "platform": "tiktok",
       "state": "submitted",
-      "external_id": "",
+      "external_id": "6b1a6b8c9e60d6d5f692bb1d",
       "permalink": "",
       "attempts": 1,
-      "last_error": "",
-      "remote_status": "",
-      "retry_at": 0
+      "last_error": "Buffer rate limit (429), bekleme: 680259s",
+      "remote_status": "sending",
+      "retry_at": 1797573854
     },
     "x": {
       "platform": "x",
