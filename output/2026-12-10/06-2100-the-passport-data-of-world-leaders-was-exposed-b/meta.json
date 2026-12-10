@@ -1,0 +1,44 @@
+{
+  "pipeline_version": 2,
+  "slot": "21:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 382.5,
+  "candidates_tried": 1,
+  "gemini_calls": 34,
+  "model_usage": {
+    "gemma-4-31b-it": 1,
+    "gemini-3.5-flash-lite": 16,
+    "gemini-3.1-flash-lite": 2
+  },
+  "canonical_url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+  "entities": [
+    "Border Systems",
+    "Eaton Zveare",
+    "Black Hat Europe",
+    "Sam Altman",
+    "OpenAI",
+    "Mastercard",
+    "Ethiopia",
+    "Fiji",
+    "Ghana",
+    "Nigeria",
+    "Sri Lanka",
+    "Zambia"
+  ],
+  "event_type": "research_result",
+  "topic": "security",
+  "primary_entity": "Border Systems",
+  "event_key": "global_border_systems_passport_data_leak_leaders",
+  "editorial": {
+    "index": 15,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 0,
+    "topic": "security",
+    "primary_entity": "Border Systems",
+    "event_key": "global_border_systems_passport_data_leak_leaders",
+    "reason": "Dünya liderlerinin verilerinin sızması, ciddi siber güvenlik ihlali."
+  },
+  "generated_at": "2026-12-10T21:10:57+03:00"
+}

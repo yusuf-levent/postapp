@@ -1,0 +1,8 @@
+[
+  {
+    "slide": 3,
+    "problem": "Slayt ortasındaki kartın içinde, tasarım şablonuna ait olmayan ve İngilizce kalan bir test/haber metni ('OpenAI confirmed Altman was impacted and says he has replaced his passport.') yer almaktadır.",
+    "problem_en": "An unintended English test/news text ('OpenAI confirmed Altman was impacted and says he has replaced his passport.') appears inside the center card on slide 3.",
+    "fix": "Metni kaldırın ve sadece ana başlık ile alt açıklamayı bırakın."
+  }
+]
