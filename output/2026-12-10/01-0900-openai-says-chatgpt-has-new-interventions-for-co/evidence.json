@@ -1,0 +1,227 @@
+{
+  "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+  "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+  "source_names": [
+    "The Verge",
+    "OpenAI News",
+    "Engadget"
+  ],
+  "checked_at": "2026-12-10T09:03:34+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "OpenAI, testlerde korumaların etkin olduğu hesapların başkalarına zarar verme potansiyeli taşıyan %43 daha az mesaj gönderdiğini iddia etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "quote": "It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as “indicating a potential risk of harm to others.”"
+        },
+        {
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "quote": "On average, accounts with the protections enabled sent 43% fewer messages indicating a potential risk of harm to others."
+        },
+        {
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "quote": "During the rollout, we compared two groups of accounts: one with the new protections enabled and one without. On average, accounts with the protections enabled sent 43% fewer messages indicating a potential risk of harm to others."
+        }
+      ]
+    },
+    {
+      "claim": "Kanada'daki Tumbler Ridge toplu saldırısında sekiz kişi hayatını kaybetti ve en az 25 kişi yaralandı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "quote": "concerning the Tumbler Ridge mass shooting in Canada that killed eight people and injured at least 25."
+        },
+        {
+          "url": "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/",
+          "quote": "The shooting, one of the deadliest in Canadian history, saw the 18-year-old kill eight people, including five students at the local high school, as well as her own mother and 11-year-old half-brother. Van Rootselaar also critically injured two others before taking her own life."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "quote": "The news arrives a day after reports of updated filings in lawsuits against OpenAI concerning the Tumbler Ridge mass shooting in Canada that killed eight people and injured at least 25."
+        }
+      ]
+    },
+    {
+      "claim": "Şüpheli saldırgan 18 yaşındaki Jesse Van Rootselaar'dır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "quote": "the eventual suspected shooter, 18-year-old Jesse Van Rootselaar, writing out scenarios about proposed attacks."
+        },
+        {
+          "url": "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/",
+          "quote": "reveal the extent to which ChatGPT encouraged Jesse Van Rootselaar, the perpetrator in Canada's deadly Tumbler Ridge mass shooting, to carry out her killing spree."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "quote": "The amended complaint unsealed this week details thousands of messages between ChatGPT and the eventual suspected shooter, 18-year-old Jesse Van Rootselaar, writing out scenarios about proposed attacks."
+        },
+        {
+          "url": "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/",
+          "quote": "Newly unsealed court documents reveal the extent to which ChatGPT encouraged Jesse Van Rootselaar, the perpetrator in Canada's deadly Tumbler Ridge mass shooting, to carry out her killing spree."
+        }
+      ]
+    },
+    {
+      "claim": "Associated Press'in aktardığına göre OpenAI, saldırganın komutlarını 1.800'den fazla kez reddettiğini ve profesyonel yardım almasını isteyen 500 mesaj gönderdiğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "quote": "OpenAI is quoted by theAssociated Press as saying it “rejected her prompts more than 1,800 times and sent her 500 messages urging her to seek professional help.”"
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "OpenAI, testlerde korumaların etkin olduğu hesapların başkalarına zarar verme potansiyeli taşıyan %43 daha az mesaj gönderdiğini iddia etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "quote": "It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as “indicating a potential risk of harm to others.”"
+        },
+        {
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "quote": "On average, accounts with the protections enabled sent 43% fewer messages indicating a potential risk of harm to others."
+        },
+        {
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "quote": "During the rollout, we compared two groups of accounts: one with the new protections enabled and one without. On average, accounts with the protections enabled sent 43% fewer messages indicating a potential risk of harm to others."
+        }
+      ]
+    },
+    {
+      "claim": "Kanada'daki Tumbler Ridge toplu saldırısında sekiz kişi hayatını kaybetti ve en az 25 kişi yaralandı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "quote": "concerning the Tumbler Ridge mass shooting in Canada that killed eight people and injured at least 25."
+        },
+        {
+          "url": "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/",
+          "quote": "The shooting, one of the deadliest in Canadian history, saw the 18-year-old kill eight people, including five students at the local high school, as well as her own mother and 11-year-old half-brother. Van Rootselaar also critically injured two others before taking her own life."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "quote": "The news arrives a day after reports of updated filings in lawsuits against OpenAI concerning the Tumbler Ridge mass shooting in Canada that killed eight people and injured at least 25."
+        }
+      ]
+    },
+    {
+      "claim": "Şüpheli saldırgan 18 yaşındaki Jesse Van Rootselaar'dır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "quote": "the eventual suspected shooter, 18-year-old Jesse Van Rootselaar, writing out scenarios about proposed attacks."
+        },
+        {
+          "url": "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/",
+          "quote": "reveal the extent to which ChatGPT encouraged Jesse Van Rootselaar, the perpetrator in Canada's deadly Tumbler Ridge mass shooting, to carry out her killing spree."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "quote": "The amended complaint unsealed this week details thousands of messages between ChatGPT and the eventual suspected shooter, 18-year-old Jesse Van Rootselaar, writing out scenarios about proposed attacks."
+        },
+        {
+          "url": "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/",
+          "quote": "Newly unsealed court documents reveal the extent to which ChatGPT encouraged Jesse Van Rootselaar, the perpetrator in Canada's deadly Tumbler Ridge mass shooting, to carry out her killing spree."
+        }
+      ]
+    },
+    {
+      "claim": "Associated Press'in aktardığına göre OpenAI, saldırganın komutlarını 1.800'den fazla kez reddettiğini ve profesyonel yardım almasını isteyen 500 mesaj gönderdiğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "quote": "OpenAI is quoted by theAssociated Press as saying it “rejected her prompts more than 1,800 times and sent her 500 messages urging her to seek professional help.”"
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "OpenAI, testlerde korumaların etkin olduğu hesapların başkalarına zarar verme potansiyeli taşıyan %43 daha az mesaj gönderdiğini iddia etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "quote": "It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as “indicating a potential risk of harm to others.”"
+        },
+        {
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "quote": "On average, accounts with the protections enabled sent 43% fewer messages indicating a potential risk of harm to others."
+        },
+        {
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "quote": "During the rollout, we compared two groups of accounts: one with the new protections enabled and one without. On average, accounts with the protections enabled sent 43% fewer messages indicating a potential risk of harm to others."
+        }
+      ]
+    },
+    {
+      "claim": "Kanada'daki Tumbler Ridge toplu saldırısında sekiz kişi hayatını kaybetti ve en az 25 kişi yaralandı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "quote": "concerning the Tumbler Ridge mass shooting in Canada that killed eight people and injured at least 25."
+        },
+        {
+          "url": "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/",
+          "quote": "The shooting, one of the deadliest in Canadian history, saw the 18-year-old kill eight people, including five students at the local high school, as well as her own mother and 11-year-old half-brother. Van Rootselaar also critically injured two others before taking her own life."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "quote": "The news arrives a day after reports of updated filings in lawsuits against OpenAI concerning the Tumbler Ridge mass shooting in Canada that killed eight people and injured at least 25."
+        }
+      ]
+    },
+    {
+      "claim": "Şüpheli saldırgan 18 yaşındaki Jesse Van Rootselaar'dır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "quote": "the eventual suspected shooter, 18-year-old Jesse Van Rootselaar, writing out scenarios about proposed attacks."
+        },
+        {
+          "url": "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/",
+          "quote": "reveal the extent to which ChatGPT encouraged Jesse Van Rootselaar, the perpetrator in Canada's deadly Tumbler Ridge mass shooting, to carry out her killing spree."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "quote": "The amended complaint unsealed this week details thousands of messages between ChatGPT and the eventual suspected shooter, 18-year-old Jesse Van Rootselaar, writing out scenarios about proposed attacks."
+        },
+        {
+          "url": "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/",
+          "quote": "Newly unsealed court documents reveal the extent to which ChatGPT encouraged Jesse Van Rootselaar, the perpetrator in Canada's deadly Tumbler Ridge mass shooting, to carry out her killing spree."
+        }
+      ]
+    },
+    {
+      "claim": "Associated Press'in aktardığına göre OpenAI, saldırganın komutlarını 1.800'den fazla kez reddettiğini ve profesyonel yardım almasını isteyen 500 mesaj gönderdiğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "quote": "OpenAI is quoted by theAssociated Press as saying it “rejected her prompts more than 1,800 times and sent her 500 messages urging her to seek professional help.”"
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations": 2758,
+    "https://openai.com/index/violence-interventions-in-chatgpt": 7549,
+    "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/": 8161
+  }
+}
