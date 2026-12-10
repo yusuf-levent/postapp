@@ -1,0 +1,321 @@
+{
+  "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
+  "canonical_url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+  "source_names": [
+    "TechCrunch",
+    "Wired"
+  ],
+  "checked_at": "2026-12-10T20:06:56+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Guvenlik arastirmacisi Eaton Zveare, bircok ulkenin internete acilan devlet gocmenlik portallarinda guvenlik aciklari buldugunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "For the past year, security researcher Eaton Zveare has spent much of his time alerting several countries to major weaknesses at their borders. He’s been pointing out security flaws in their internet-facing government immigration portals"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "security researcher Eaton Zveare has spent much of his time alerting several countries to major weaknesses at their borders. He’s been pointing out security flaws in their internet-facing government immigration portals"
+        },
+        {
+          "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+          "quote": "Vulnerabilities in the passport, visa, and immigration systems of six countries—Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia—had flaws that would have allowed an attacker to access vast troves of sensitive traveler data"
+        }
+      ]
+    },
+    {
+      "claim": "Zveare bulgularini persembe gunu Londra'daki Black Hat Europe 2026 konferansinda acikladi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "Now that the bugs have been resolved after several months of disclosures, Zveare on Thursday disclosed his findings at the Black Hat Europe 2026 conference in London."
+        }
+      ]
+    },
+    {
+      "claim": "Zveare, Nijerya'nin gocmenlik portalinin arka uc sisteminin internete acik oldugunu web arama sonuclari sayesinde kesfetti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "In his now-published findings, Zveare explained how he initially found the backend system for Nigeria’s immigration portal exposed to the web by perusing web search results."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "Zveare explained how he initially found the backend system for Nigeria’s immigration portal exposed to the web by perusing web search results."
+        }
+      ]
+    },
+    {
+      "claim": "Zveare; Etiyopya, Fiji, Gana, Sri Lanka, Zambiya ve Nijerya gibi ulkelerin gocmenlik portallari ve sinir web sitelerinde veri sizintisi oldugunu tespit etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "He later found that several other governments’ immigration portals and border websites were exposing data on their systems, including Ethiopia, Fiji, Ghana, Sri Lanka, Zambia, and Nigeria (again)"
+        },
+        {
+          "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+          "quote": "Vulnerabilities in the passport, visa, and immigration systems of six countries—Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia—had flaws that would have allowed an attacker to access vast troves of sensitive traveler data"
+        }
+      ]
+    },
+    {
+      "claim": "Etkilenen kisiler arasinda 2023 yilinda Nijerya'yi ziyaret eden OpenAI CEO'su Sam Altman da bulunuyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "One of the people affected is OpenAI’s CEO, Sam Altman, who visited Nigeria in 2023."
+        },
+        {
+          "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+          "quote": "He also found that data on multiple employees from OpenAI, including CEO Sam Altman, were exposed"
+        }
+      ]
+    },
+    {
+      "claim": "Zveare, Nijerya'nin ABD ve Kanada'dan basvuran on binlerce kisinin vize basvurularini isledigini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "Zveare said Nigeria’s embassies processed visa applications from tens of thousands of people who applied in the U.S. and Canada."
+        }
+      ]
+    },
+    {
+      "claim": "Zveare'e gore Zambiya'nin gocmenlik sistemi Kuzey Kore'den gelen 1.200 kisinin islemini gerceklestirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "Zambia’s immigration system processed 1,200 people from North Korea, according to Zveare"
+        }
+      ]
+    },
+    {
+      "claim": "Zveare, tum bu guvenlik aciklarinin artik kapatildigini ve savunmasiz bir sistemin bilindigi kadariyla kalmadigini ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "Zveare told TechCrunch that while all of the vulnerabilities are now fixed, and he is not aware of any system vulnerable to the same flaws"
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Guvenlik arastirmacisi Eaton Zveare, bircok ulkenin internete acilan devlet gocmenlik portallarinda guvenlik aciklari buldugunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "For the past year, security researcher Eaton Zveare has spent much of his time alerting several countries to major weaknesses at their borders. He’s been pointing out security flaws in their internet-facing government immigration portals"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "security researcher Eaton Zveare has spent much of his time alerting several countries to major weaknesses at their borders. He’s been pointing out security flaws in their internet-facing government immigration portals"
+        },
+        {
+          "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+          "quote": "Vulnerabilities in the passport, visa, and immigration systems of six countries—Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia—had flaws that would have allowed an attacker to access vast troves of sensitive traveler data"
+        }
+      ]
+    },
+    {
+      "claim": "Zveare bulgularini persembe gunu Londra'daki Black Hat Europe 2026 konferansinda acikladi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "Now that the bugs have been resolved after several months of disclosures, Zveare on Thursday disclosed his findings at the Black Hat Europe 2026 conference in London."
+        }
+      ]
+    },
+    {
+      "claim": "Zveare, Nijerya'nin gocmenlik portalinin arka uc sisteminin internete acik oldugunu web arama sonuclari sayesinde kesfetti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "In his now-published findings, Zveare explained how he initially found the backend system for Nigeria’s immigration portal exposed to the web by perusing web search results."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "Zveare explained how he initially found the backend system for Nigeria’s immigration portal exposed to the web by perusing web search results."
+        }
+      ]
+    },
+    {
+      "claim": "Zveare; Etiyopya, Fiji, Gana, Sri Lanka, Zambiya ve Nijerya gibi ulkelerin gocmenlik portallari ve sinir web sitelerinde veri sizintisi oldugunu tespit etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "He later found that several other governments’ immigration portals and border websites were exposing data on their systems, including Ethiopia, Fiji, Ghana, Sri Lanka, Zambia, and Nigeria (again)"
+        },
+        {
+          "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+          "quote": "Vulnerabilities in the passport, visa, and immigration systems of six countries—Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia—had flaws that would have allowed an attacker to access vast troves of sensitive traveler data"
+        }
+      ]
+    },
+    {
+      "claim": "Etkilenen kisiler arasinda 2023 yilinda Nijerya'yi ziyaret eden OpenAI CEO'su Sam Altman da bulunuyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "One of the people affected is OpenAI’s CEO, Sam Altman, who visited Nigeria in 2023."
+        },
+        {
+          "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+          "quote": "He also found that data on multiple employees from OpenAI, including CEO Sam Altman, were exposed"
+        }
+      ]
+    },
+    {
+      "claim": "Zveare, Nijerya'nin ABD ve Kanada'dan basvuran on binlerce kisinin vize basvurularini isledigini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "Zveare said Nigeria’s embassies processed visa applications from tens of thousands of people who applied in the U.S. and Canada."
+        }
+      ]
+    },
+    {
+      "claim": "Zveare'e gore Zambiya'nin gocmenlik sistemi Kuzey Kore'den gelen 1.200 kisinin islemini gerceklestirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "Zambia’s immigration system processed 1,200 people from North Korea, according to Zveare"
+        }
+      ]
+    },
+    {
+      "claim": "Zveare, tum bu guvenlik aciklarinin artik kapatildigini ve savunmasiz bir sistemin bilindigi kadariyla kalmadigini ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "Zveare told TechCrunch that while all of the vulnerabilities are now fixed, and he is not aware of any system vulnerable to the same flaws"
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Guvenlik arastirmacisi Eaton Zveare, bircok ulkenin internete acilan devlet gocmenlik portallarinda guvenlik aciklari buldugunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "For the past year, security researcher Eaton Zveare has spent much of his time alerting several countries to major weaknesses at their borders. He’s been pointing out security flaws in their internet-facing government immigration portals"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "security researcher Eaton Zveare has spent much of his time alerting several countries to major weaknesses at their borders. He’s been pointing out security flaws in their internet-facing government immigration portals"
+        },
+        {
+          "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+          "quote": "Vulnerabilities in the passport, visa, and immigration systems of six countries—Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia—had flaws that would have allowed an attacker to access vast troves of sensitive traveler data"
+        }
+      ]
+    },
+    {
+      "claim": "Zveare bulgularini persembe gunu Londra'daki Black Hat Europe 2026 konferansinda acikladi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "Now that the bugs have been resolved after several months of disclosures, Zveare on Thursday disclosed his findings at the Black Hat Europe 2026 conference in London."
+        }
+      ]
+    },
+    {
+      "claim": "Zveare, Nijerya'nin gocmenlik portalinin arka uc sisteminin internete acik oldugunu web arama sonuclari sayesinde kesfetti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "In his now-published findings, Zveare explained how he initially found the backend system for Nigeria’s immigration portal exposed to the web by perusing web search results."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "Zveare explained how he initially found the backend system for Nigeria’s immigration portal exposed to the web by perusing web search results."
+        }
+      ]
+    },
+    {
+      "claim": "Zveare; Etiyopya, Fiji, Gana, Sri Lanka, Zambiya ve Nijerya gibi ulkelerin gocmenlik portallari ve sinir web sitelerinde veri sizintisi oldugunu tespit etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "He later found that several other governments’ immigration portals and border websites were exposing data on their systems, including Ethiopia, Fiji, Ghana, Sri Lanka, Zambia, and Nigeria (again)"
+        },
+        {
+          "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+          "quote": "Vulnerabilities in the passport, visa, and immigration systems of six countries—Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia—had flaws that would have allowed an attacker to access vast troves of sensitive traveler data"
+        }
+      ]
+    },
+    {
+      "claim": "Etkilenen kisiler arasinda 2023 yilinda Nijerya'yi ziyaret eden OpenAI CEO'su Sam Altman da bulunuyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "One of the people affected is OpenAI’s CEO, Sam Altman, who visited Nigeria in 2023."
+        },
+        {
+          "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+          "quote": "He also found that data on multiple employees from OpenAI, including CEO Sam Altman, were exposed"
+        }
+      ]
+    },
+    {
+      "claim": "Zveare, Nijerya'nin ABD ve Kanada'dan basvuran on binlerce kisinin vize basvurularini isledigini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "Zveare said Nigeria’s embassies processed visa applications from tens of thousands of people who applied in the U.S. and Canada."
+        }
+      ]
+    },
+    {
+      "claim": "Zveare'e gore Zambiya'nin gocmenlik sistemi Kuzey Kore'den gelen 1.200 kisinin islemini gerceklestirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "Zambia’s immigration system processed 1,200 people from North Korea, according to Zveare"
+        }
+      ]
+    },
+    {
+      "claim": "Zveare, tum bu guvenlik aciklarinin artik kapatildigini ve savunmasiz bir sistemin bilindigi kadariyla kalmadigini ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "quote": "Zveare told TechCrunch that while all of the vulnerabilities are now fixed, and he is not aware of any system vulnerable to the same flaws"
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/": 4206,
+    "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/": 7318
+  }
+}

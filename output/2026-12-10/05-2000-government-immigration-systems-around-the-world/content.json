@@ -1,0 +1,128 @@
+{
+  "cover": {
+    "category_label": "Siber Güvenlik",
+    "title": "Devlet Göçmenlik Portalları Veri Sızıntısı Yaşadı",
+    "highlight_words": [
+      "Veri Sızıntısı",
+      "Güvenlik Açığı"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "Eaton Zveare, birçok ülkenin göçmenlik sistemindeki kritik açıkları Black Hat Europe 2026'da açıkladı.",
+    "source_tags": [
+      "TechCrunch",
+      "Wired"
+    ]
+  },
+  "problem": {
+    "heading": "Tespit Edilen Güvenlik Açıkları",
+    "cards": [
+      {
+        "card_title": "Kritik Ülkeler",
+        "card_body": "Etiyopya, Fiji, Gana, Sri Lanka, Zambiya ve Nijerya gibi ülkelerin göçmenlik portallarında sızıntı tespit edildi."
+      },
+      {
+        "card_title": "Sistem Zafiyeti",
+        "card_body": "Nijerya'nın göçmenlik portalı arka uç sistemi, web arama sonuçları aracılığıyla internete açık hale gelmişti."
+      }
+    ],
+    "code_block": ""
+  },
+  "steps": [
+    {
+      "heading": "Sızıntının Kapsamı",
+      "cards": [
+        {
+          "card_title": "Nijerya Örneği",
+          "card_body": "Sistem, ABD ve Kanada'dan başvuran on binlerce kişinin vize bilgilerini işliyordu."
+        },
+        {
+          "card_title": "Etkilenen İsimler",
+          "card_body": "Sızıntıdan OpenAI CEO'su Sam Altman da dahil olmak üzere birçok kişi etkilendi."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "Zambiya ve Veri Akışı",
+      "cards": [
+        {
+          "card_title": "Kuzey Kore Verileri",
+          "card_body": "Zambiya'nın göçmenlik sistemi üzerinden Kuzey Kore'den gelen 1.200 kişinin işlemi gerçekleştirildi."
+        },
+        {
+          "card_title": "Sınır Web Siteleri",
+          "card_body": "Sadece portallar değil, çeşitli sınır web siteleri de veri sızıntısına maruz kaldı."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "Güncel Durum",
+      "cards": [
+        {
+          "card_title": "Açıklar Kapatıldı",
+          "card_body": "Güvenlik araştırmacısı Zveare, tüm bu güvenlik açıklarının artık kapatıldığını belirtti."
+        },
+        {
+          "card_title": "Mevcut Durum",
+          "card_body": "Bilinen kadarıyla şu an savunmasız bir sistem bulunmuyor."
+        }
+      ],
+      "code_block": ""
+    }
+  ],
+  "cta": {
+    "question": "Devletlerin dijital altyapı güvenliği hakkında ne düşünüyorsunuz?",
+    "reminder_line": "Düşüncelerini yorumlarda paylaşmayı unutma! 💬"
+  },
+  "context": {
+    "heading": "Tespit Edilen Güvenlik Açıkları",
+    "cards": [
+      {
+        "card_title": "Kritik Ülkeler",
+        "card_body": "Etiyopya, Fiji, Gana, Sri Lanka, Zambiya ve Nijerya gibi ülkelerin göçmenlik portallarında sızıntı tespit edildi."
+      },
+      {
+        "card_title": "Sistem Zafiyeti",
+        "card_body": "Nijerya'nın göçmenlik portalı arka uç sistemi, web arama sonuçları aracılığıyla internete açık hale gelmişti."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "💡",
+    "stat_caption": "Sızıntının Kapsamı",
+    "stat_quote": ""
+  },
+  "details": {
+    "heading": "Zambiya ve Veri Akışı",
+    "cards": [
+      {
+        "card_title": "Kuzey Kore Verileri",
+        "card_body": "Zambiya'nın göçmenlik sistemi üzerinden Kuzey Kore'den gelen 1.200 kişinin işlemi gerçekleştirildi."
+      },
+      {
+        "card_title": "Sınır Web Siteleri",
+        "card_body": "Sadece portallar değil, çeşitli sınır web siteleri de veri sızıntısına maruz kaldı."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Güncel Durum",
+    "cards": [
+      {
+        "card_title": "Açıklar Kapatıldı",
+        "card_body": "Güvenlik araştırmacısı Zveare, tüm bu güvenlik açıklarının artık kapatıldığını belirtti."
+      },
+      {
+        "card_title": "Mevcut Durum",
+        "card_body": "Bilinen kadarıyla şu an savunmasız bir sistem bulunmuyor."
+      }
+    ]
+  },
+  "tag_label_2": "NEDEN ÖNEMLİ?",
+  "tag_label_3": "İPUCU",
+  "tag_label_4": "ADIM ADIM",
+  "tag_label_5": "PRATİK",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}

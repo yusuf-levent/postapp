@@ -16335,5 +16335,92 @@
     "topic": "chips",
     "primary_entity": "Nscale",
     "event_key": "nscale_anthropic_datacenter_halt"
+  },
+  {
+    "id": "2026-12-10-2000",
+    "date": "2026-12-10",
+    "slot": "20:00",
+    "type": "edu",
+    "title_tr": "Devlet Göçmenlik Portalları Veri Sızıntısı Yaşadı",
+    "original_title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data",
+    "entities": [
+      "Immigration Systems",
+      "Eaton Zveare",
+      "Black Hat Europe",
+      "TechCrunch"
+    ],
+    "event_type": "research_result",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-10T20:10:22+03:00",
+    "verified_claims_count": 8,
+    "topic": "security",
+    "primary_entity": "Immigration Systems",
+    "event_key": "global_border_systems_passport_data_leak"
   }
 ]
