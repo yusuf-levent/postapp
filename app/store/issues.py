@@ -5,6 +5,10 @@ Aynı hata için yinelenen issue AÇILMAZ. Sorun çözülünce issue otomatik ka
 from __future__ import annotations
 
 import logging
+import os
+import smtplib
+from email.mime.multipart import MIMEMultipart
+from email.mime.text import MIMEText
 
 import requests
 
@@ -56,6 +60,29 @@ def find_existing_issue(platform: str, date: str) -> int | None:
     return None
 
 
+def _send_smtp(subject: str, body: str) -> bool:
+    """Opsiyonel doğrudan SMTP e-posta (SMTP_USER, SMTP_PASS, NOTIFY_EMAIL tanımlıysa)."""
+    smtp_user = os.environ.get("SMTP_USER", "").strip()
+    smtp_pass = os.environ.get("SMTP_PASS", "").strip()
+    notify_email = os.environ.get("NOTIFY_EMAIL", "").strip() or smtp_user
+    if not (smtp_user and smtp_pass and notify_email):
+        return False
+    try:
+        msg = MIMEMultipart("alternative")
+        msg["Subject"] = subject
+        msg["From"] = smtp_user
+        msg["To"] = notify_email
+        msg.attach(MIMEText(body, "plain", "utf-8"))
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=20) as server:
+            server.login(smtp_user, smtp_pass)
+            server.sendmail(smtp_user, [notify_email], msg.as_string())
+        log.info("SMTP e-posta bildirimi gönderildi: %s", notify_email)
+        return True
+    except Exception as exc:
+        log.warning("SMTP e-posta gönderilemedi: %s", exc)
+        return False
+
+
 def open_issue(platform: str, date: str, error_detail: str) -> int | None:
     """Paylaşım hatası için issue açar. Aynı hata için tekrar açılmaz."""
     cfg = settings()
@@ -80,6 +107,7 @@ def open_issue(platform: str, date: str, error_detail: str) -> int | None:
         f"Sorun çözüldüğünde manuel olarak kapatın veya bir sonraki başarılı "
         f"paylaşımda otomatik kapanacaktır.\n"
     )
+    _send_smtp(title, body)
     payload: dict = {"title": title, "body": body}
     if owner:
         payload["assignees"] = [owner]
@@ -150,17 +178,20 @@ def notify_post_published(
     caption_preview: str = "",
     source_urls: list[str] | None = None,
 ) -> int | None:
-    """Her post paylaşıldığında bildirim gönderir (GitHub Issue e-posta bildirimi + opsiyonel SMTP).
+    """Yalnızca en az bir platformda paylaşım hatası (failed) varsa bildirim gönderir.
 
-    github-actions[bot] üzerinden @repo_owner etiketlenerek Issue açıldığı için
-    GitHub, kullanıcının kayıtlı e-posta adresine otomatik olarak post özetini ve
-    slayt görsellerini içeren bir e-posta gönderir.
+    Başarılı veya beklemedeki (published/submitted/pending) paylaşımlar için
+    GitHub Issue veya e-posta bildirimi GÖNDERİLMEZ.
     """
-    import os
-    import smtplib
-    from email.mime.multipart import MIMEMultipart
-    from email.mime.text import MIMEText
+    failed = {
+        name: st for name, st in statuses.items()
+        if getattr(st, "state", "") == "failed"
+    }
+    if not failed:
+        log.info("Başarısız platform yok; bildirim gönderilmedi (%s %s).", date_label, slot)
+        return None
 
+    failed_count = len(failed)
     published_count = sum(1 for s in statuses.values() if getattr(s, "state", "") == "published")
     total_count = len(statuses)
     owner = _repo_owner()
@@ -181,14 +212,14 @@ def notify_post_published(
     )
     sources_md = "\n".join(f"- {u}" for u in (source_urls or []) if u) or "- (Eğitim / Hap Bilgi)"
 
-    subject = f"📬 Post Paylaşıldı ({published_count}/{total_count}): {date_label} {slot} – {title_tr[:60]}"
+    subject = f"❌ Paylaşım Hatası ({failed_count}/{total_count} başarısız): {date_label} {slot} – {title_tr[:60]}"
     body = (
-        f"{mention}Yeni sosyal medya gönderisi otomatik olarak hazırlandı ve paylaşıldı!\n\n"
+        f"{mention}Sosyal medya paylaşımında hata oluştu!\n\n"
         f"## 📌 Gönderi Özeti\n"
         f"- **Tarih / Saat:** `{date_label} {slot}` (İstanbul)\n"
         f"- **Tür:** `{ptype.upper()}`\n"
         f"- **Başlık:** **{title_tr}**\n"
-        f"- **Paylaşım Durumu:** **{published_count} / {total_count} platform başarılı**\n\n"
+        f"- **Paylaşım Durumu:** **{published_count} / {total_count} platform başarılı, {failed_count} başarısız**\n\n"
         f"## 🌐 Platform Durumları\n"
         f"| Platform | Durum | Detay |\n"
         f"|---|---|---|\n"
@@ -200,22 +231,7 @@ def notify_post_published(
     )
 
     # 1) Opsiyonel doğrudan SMTP e-posta (SMTP_USER, SMTP_PASS, NOTIFY_EMAIL tanımlıysa)
-    smtp_user = os.environ.get("SMTP_USER", "").strip()
-    smtp_pass = os.environ.get("SMTP_PASS", "").strip()
-    notify_email = os.environ.get("NOTIFY_EMAIL", "").strip() or smtp_user
-    if smtp_user and smtp_pass and notify_email:
-        try:
-            msg = MIMEMultipart("alternative")
-            msg["Subject"] = subject
-            msg["From"] = smtp_user
-            msg["To"] = notify_email
-            msg.attach(MIMEText(body, "plain", "utf-8"))
-            with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=20) as server:
-                server.login(smtp_user, smtp_pass)
-                server.sendmail(smtp_user, [notify_email], msg.as_string())
-            log.info("SMTP e-posta bildirimi gönderildi: %s", notify_email)
-        except Exception as exc:
-            log.warning("SMTP e-posta gönderilemedi: %s", exc)
+    _send_smtp(subject, body)
 
     # 2) GitHub Issue bildirimi (GitHub otomatik olarak repo sahibine e-posta atar)
     cfg = settings()
@@ -233,16 +249,9 @@ def notify_post_published(
         )
         if resp.status_code == 201:
             num = resp.json().get("number")
-            log.info("Paylaşım bildirim issue'su açıldı (e-posta tetiklendi): #%s", num)
-            # Bildirim e-postası tetiklendikten sonra issue listesi kirlenmesin diye kapat
-            requests.patch(
-                f"{API}/repos/{cfg.github_repository}/issues/{num}",
-                headers=_headers(),
-                json={"state": "closed"},
-                timeout=30,
-            )
+            log.info("Hata bildirim issue'su açıldı (e-posta tetiklendi): #%s", num)
             return num
-        log.warning("Paylaşım bildirim issue'su açılamadı: HTTP %s", resp.status_code)
+        log.warning("Hata bildirim issue'su açılamadı: HTTP %s", resp.status_code)
     except Exception as exc:
-        log.warning("Paylaşım bildirim hatası: %s", exc)
+        log.warning("Hata bildirim hatası: %s", exc)
     return None

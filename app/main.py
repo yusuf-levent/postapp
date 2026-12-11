@@ -46,7 +46,7 @@ from app.scheduling import due_slots as find_due_slots
 from app.scheduling import needs_recovery, within_recovery_window
 from app.store import history as history_store
 from app.store.git_ops import commit_and_push
-from app.store.issues import close_resolved_issues, notify_post_published, open_issue
+from app.store.issues import close_resolved_issues, open_issue
 from app.verify.crosscheck import (
     corroborating_from_rss,
     crosscheck_query,
@@ -554,38 +554,26 @@ def _publish_prepared(
     ):
         raise RuntimeError("Paylaşım günlüğü GitHub'a kaydedilemedi.")
 
-    # 18) Başarısız platformlar için issue; başarılılar için açık issue kapat.
+    # 18) Yalnızca başarısız platformlar için hata issue'su aç (e-posta bildirimi);
+    # başarılılar için varsa açık hata issue'sunu kapat. Başarılı postlar için
+    # ayrıca "Post Paylaşıldı" bildirimi/e-postası gönderilmez.
     # Bu adımlar ASLA workflow'u çökertmemeli (history zaten yukarıda push edildi).
     failed = [s for s in statuses.values() if s.state == "failed"]
-    try:
-        for st in failed:
-            try:
-                open_issue(st.platform, date_label, st.last_error)
-            except Exception as exc:
-                log.warning("Issue açılamadı (%s): %s", st.platform, exc)
-        for st in statuses.values():
-            if st.state == "published":
+    if not dry_run:
+        try:
+            for st in failed:
                 try:
-                    close_resolved_issues(st.platform)
+                    open_issue(st.platform, date_label, st.last_error)
                 except Exception as exc:
-                    log.warning("Issue kapatılamadı (%s): %s", st.platform, exc)
-
-        if not dry_run:
-            try:
-                notify_post_published(
-                    date_label=date_label,
-                    slot=slot,
-                    ptype=entry.type,
-                    title_tr=entry.title_tr,
-                    statuses=statuses,
-                    image_urls=image_urls,
-                    caption_preview=status_caption_map.get("instagram", ""),
-                    source_urls=entry.source_urls,
-                )
-            except Exception as exc:
-                log.warning("Bildirim gönderilemedi: %s", exc)
-    except Exception as exc:
-        log.warning("Yayın sonrası bakım adımları atlandı: %s", exc)
+                    log.warning("Issue açılamadı (%s): %s", st.platform, exc)
+            for st in statuses.values():
+                if st.state == "published":
+                    try:
+                        close_resolved_issues(st.platform)
+                    except Exception as exc:
+                        log.warning("Issue kapatılamadı (%s): %s", st.platform, exc)
+        except Exception as exc:
+            log.warning("Yayın sonrası bakım adımları atlandı: %s", exc)
 
     elapsed = time.time() - started
     log.info("Tamamlandı: %s %s (%.1fs, %d denenen aday)", date_label, slot, elapsed, tried)
@@ -716,22 +704,20 @@ def _publish_existing_dry_run(
         raise RuntimeError("Yayın geçmişi kaydedilemedi.")
 
     failed = [s for s in statuses.values() if s.state == "failed"]
-    for st in failed:
-        open_issue(st.platform, date_label, st.last_error)
-    for st in statuses.values():
-        if st.state == "published":
-            close_resolved_issues(st.platform)
-
-    notify_post_published(
-        date_label=date_label,
-        slot=slot,
-        ptype=ptype,
-        title_tr=title_tr,
-        statuses=statuses,
-        image_urls=image_urls,
-        caption_preview=status_caption_map.get("instagram", ""),
-        source_urls=[canonical_url] if canonical_url else [],
-    )
+    try:
+        for st in failed:
+            try:
+                open_issue(st.platform, date_label, st.last_error)
+            except Exception as exc:
+                log.warning("Issue açılamadı (%s): %s", st.platform, exc)
+        for st in statuses.values():
+            if st.state == "published":
+                try:
+                    close_resolved_issues(st.platform)
+                except Exception as exc:
+                    log.warning("Issue kapatılamadı (%s): %s", st.platform, exc)
+    except Exception as exc:
+        log.warning("Yayın sonrası bakım adımları atlandı: %s", exc)
 
     _update_daily_summary(date_label)
     summary_path = OUTPUT_DIR / date_label / "daily_summary.md"
@@ -911,6 +897,16 @@ def _recovery_pass(*, dry_run: bool) -> None:
             video_url = _public_video_url(post_dir, reel_path if reel_path.exists() else None)
             if channel_map is None:
                 channel_map = _channel_map()
+            prev_states = {st.platform: st.state for st in entry.status_per_platform}
+            status_file = post_dir / "status.json"
+            if status_file.exists():
+                try:
+                    saved_platforms = json.loads(status_file.read_text(encoding="utf-8")).get("platforms", {})
+                    for plat_name, plat_data in saved_platforms.items():
+                        if isinstance(plat_data, dict) and plat_data.get("state"):
+                            prev_states[plat_name] = plat_data["state"]
+                except Exception:
+                    pass
             recovered = recover_failed(
                 post_dir,
                 captions=captions,
@@ -928,7 +924,15 @@ def _recovery_pass(*, dry_run: bool) -> None:
                 history_store.append_entry(entry)
                 for st in recovered.values():
                     if st.state == "published":
-                        close_resolved_issues(st.platform)
+                        try:
+                            close_resolved_issues(st.platform)
+                        except Exception as exc:
+                            log.warning("Issue kapatılamadı (%s): %s", st.platform, exc)
+                    elif st.state == "failed" and prev_states.get(st.platform) != "failed":
+                        try:
+                            open_issue(st.platform, entry.date, st.last_error)
+                        except Exception as exc:
+                            log.warning("Issue açılamadı (%s): %s", st.platform, exc)
                 _update_daily_summary(entry.date)
                 summary_path = OUTPUT_DIR / entry.date / "daily_summary.md"
                 commit_and_push(

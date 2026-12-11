@@ -60,7 +60,7 @@ def test_explicit_weetis_slot_uses_weetis_source_and_preserves_platform_history(
     monkeypatch.setattr(main.history_store, "SKIPPED_FILE", tmp_path / "skipped_slots.json")
     monkeypatch.setattr(main, "commit_and_push", lambda *args: True)
     monkeypatch.setattr(main, "close_resolved_issues", lambda *args: None)
-    monkeypatch.setattr(main, "notify_post_published", lambda **kwargs: None)
+    monkeypatch.setattr(main, "open_issue", lambda *args: pytest.fail("Success must not open issue"))
     monkeypatch.setattr(main, "ensure_fonts", lambda: tmp_path)
     monkeypatch.setattr(main, "make_abstract_background", lambda path, **kwargs: path)
     monkeypatch.setattr(main, "GeminiClient", lambda: pytest.fail("Weetis should use published text"))

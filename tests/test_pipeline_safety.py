@@ -94,7 +94,8 @@ def test_quality_repair_and_durable_history_before_publication(tmp_path, monkeyp
             assert "data/history.json" in commit.call_args.args[1]
             return {p:PlatformStatus(platform=p, state="published") for p in type(captions).model_fields}
         monkeypatch.setattr(main, "publish_all", publish)
-        monkeypatch.setattr(main, "notify_post_published", Mock())
+        opened = Mock()
+        monkeypatch.setattr(main, "open_issue", opened)
         monkeypatch.setattr(main, "close_resolved_issues", Mock())
     assert main.run(slot="09:00", force_type="news", dry_run=dry_run) == 0
     assert generate.call_count == 2 and review.call_count == 2
@@ -105,6 +106,7 @@ def test_quality_repair_and_durable_history_before_publication(tmp_path, monkeyp
         channels.assert_not_called()
         assert not saved
     else:
+        opened.assert_not_called()
         assert len(saved) == 2
         assert all(s["state"] == "published" for s in saved[1]["status_per_platform"])
 
