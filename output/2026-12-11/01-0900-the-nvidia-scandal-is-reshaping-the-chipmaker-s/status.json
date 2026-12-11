@@ -13,13 +13,13 @@
     },
     "tiktok": {
       "platform": "tiktok",
-      "state": "submitted",
+      "state": "pending",
       "external_id": "",
       "permalink": "",
-      "attempts": 1,
-      "last_error": "",
+      "attempts": 0,
+      "last_error": "Buffer rate limit (429), bekleme: 604637s",
       "remote_status": "",
-      "retry_at": 0
+      "retry_at": 1797573853
     },
     "x": {
       "platform": "x",
