@@ -1,0 +1,256 @@
+{
+  "title": "Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue",
+  "canonical_url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+  "source_names": [
+    "The Verge"
+  ],
+  "checked_at": "2026-12-11T21:03:25+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Epilogue, GB Operator cihazını 50 dolar, SN Operator cihazını ise 60 dolar fiyatla satmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "quote": "the $50 GB Operator (Game Boy, Game Boy Color, Game Boy Advance) and $60 SN Operator (SNES) can read, write, and address the sensors, real-time-clock, and peripherals inside many Nintendo cartridges"
+        },
+        {
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "quote": "With a firmware update that’ll start rolling out slowly at first, and Epilogue’s just-announced SDK, the $50 GB Operator (Game Boy, Game Boy Color, Game Boy Advance) and $60 SN Operator (SNES) can read, write, and address the sensors, real-time-clock, and peripherals inside many Nintendo cartridges"
+        }
+      ]
+    },
+    {
+      "claim": "Epilogue, GB Operator, SN Operator ve gelecekte çıkacak Nintendo 64 Operator cihazları için bir SDK yayınlamıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "quote": "With a firmware update that’ll start rolling out slowly at first, and Epilogue’s just-announced SDK, the $50 GB Operator (Game Boy, Game Boy Color, Game Boy Advance) and $60 SN Operator (SNES) can read, write, and address the sensors, real-time-clock, and peripherals inside many Nintendo cartridges, as well as the Operator’s own multi-color LED. Epilogue’s upcoming Nintendo 64 Operator will support the SDK too"
+        }
+      ]
+    },
+    {
+      "claim": "Epilogue'un Playback uygulaması, yaklaşık 6.188 farklı kartuşun müziklerini tanımlayabilmektedir.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "Epilogue, Game Boy ve SNES oyunları için ekran görünümünü orijinal donanıma benzetmeyi amaçlayan shader'ları Noel öncesinde yayınlamayı planladığını açıklamıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "quote": "Second, before Christmas, Epilogue is planning to release its own homegrown shaders to make Game Boy games look more like they’re actually playing on a Game Boy screen, or your SNES games on a CRT."
+        }
+      ]
+    },
+    {
+      "claim": "Epilogue, Playback uygulamasının gamepad uyumlu sürümünü Ocak ayında Steam'e getirmeyi planladığını belirtmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "quote": "Fourth, Epilogue says it’s finally bringing a gamepad-native version of Epilogue Playback to Steam, likely in January."
+        }
+      ]
+    },
+    {
+      "claim": "Epilogue, kartuş okuyucularını otomatik senkronizasyon sağlayan bulut tabanlı emülatör sistemi Afterplay ile entegre etmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "quote": "Third, following its work with the Delta Emulator, Epilogue has worked with Afterplay to integrate its cartridge readers into its automatically syncing cloud emulator system across web and mobile apps."
+        }
+      ]
+    },
+    {
+      "claim": "Epilogue Playback uygulaması halihazırda Windows, Mac ve Linux işletim sistemlerine kurulabilmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "quote": "You can already install Epilogue Playback on Windows, Mac, and Linux"
+        }
+      ]
+    },
+    {
+      "claim": "Epilogue şirketi, 11 Aralık güncellemesi itibarıyla müzik çaların tanıyabildiği kartuş sayısının 6.188 olduğunu doğrulamıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "quote": "Update, December 11th: Epilogue now has an updated total of carts its music player can recognize: 6,188."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Epilogue, GB Operator cihazını 50 dolar, SN Operator cihazını ise 60 dolar fiyatla satmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "quote": "the $50 GB Operator (Game Boy, Game Boy Color, Game Boy Advance) and $60 SN Operator (SNES) can read, write, and address the sensors, real-time-clock, and peripherals inside many Nintendo cartridges"
+        },
+        {
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "quote": "With a firmware update that’ll start rolling out slowly at first, and Epilogue’s just-announced SDK, the $50 GB Operator (Game Boy, Game Boy Color, Game Boy Advance) and $60 SN Operator (SNES) can read, write, and address the sensors, real-time-clock, and peripherals inside many Nintendo cartridges"
+        }
+      ]
+    },
+    {
+      "claim": "Epilogue, GB Operator, SN Operator ve gelecekte çıkacak Nintendo 64 Operator cihazları için bir SDK yayınlamıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "quote": "With a firmware update that’ll start rolling out slowly at first, and Epilogue’s just-announced SDK, the $50 GB Operator (Game Boy, Game Boy Color, Game Boy Advance) and $60 SN Operator (SNES) can read, write, and address the sensors, real-time-clock, and peripherals inside many Nintendo cartridges, as well as the Operator’s own multi-color LED. Epilogue’s upcoming Nintendo 64 Operator will support the SDK too"
+        }
+      ]
+    },
+    {
+      "claim": "Epilogue'un Playback uygulaması, yaklaşık 6.188 farklı kartuşun müziklerini tanımlayabilmektedir.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "Epilogue, Game Boy ve SNES oyunları için ekran görünümünü orijinal donanıma benzetmeyi amaçlayan shader'ları Noel öncesinde yayınlamayı planladığını açıklamıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "quote": "Second, before Christmas, Epilogue is planning to release its own homegrown shaders to make Game Boy games look more like they’re actually playing on a Game Boy screen, or your SNES games on a CRT."
+        }
+      ]
+    },
+    {
+      "claim": "Epilogue, Playback uygulamasının gamepad uyumlu sürümünü Ocak ayında Steam'e getirmeyi planladığını belirtmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "quote": "Fourth, Epilogue says it’s finally bringing a gamepad-native version of Epilogue Playback to Steam, likely in January."
+        }
+      ]
+    },
+    {
+      "claim": "Epilogue, kartuş okuyucularını otomatik senkronizasyon sağlayan bulut tabanlı emülatör sistemi Afterplay ile entegre etmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "quote": "Third, following its work with the Delta Emulator, Epilogue has worked with Afterplay to integrate its cartridge readers into its automatically syncing cloud emulator system across web and mobile apps."
+        }
+      ]
+    },
+    {
+      "claim": "Epilogue Playback uygulaması halihazırda Windows, Mac ve Linux işletim sistemlerine kurulabilmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "quote": "You can already install Epilogue Playback on Windows, Mac, and Linux"
+        }
+      ]
+    },
+    {
+      "claim": "Epilogue şirketi, 11 Aralık güncellemesi itibarıyla müzik çaların tanıyabildiği kartuş sayısının 6.188 olduğunu doğrulamıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "quote": "Update, December 11th: Epilogue now has an updated total of carts its music player can recognize: 6,188."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Epilogue, GB Operator cihazını 50 dolar, SN Operator cihazını ise 60 dolar fiyatla satmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "quote": "the $50 GB Operator (Game Boy, Game Boy Color, Game Boy Advance) and $60 SN Operator (SNES) can read, write, and address the sensors, real-time-clock, and peripherals inside many Nintendo cartridges"
+        },
+        {
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "quote": "With a firmware update that’ll start rolling out slowly at first, and Epilogue’s just-announced SDK, the $50 GB Operator (Game Boy, Game Boy Color, Game Boy Advance) and $60 SN Operator (SNES) can read, write, and address the sensors, real-time-clock, and peripherals inside many Nintendo cartridges"
+        }
+      ]
+    },
+    {
+      "claim": "Epilogue, GB Operator, SN Operator ve gelecekte çıkacak Nintendo 64 Operator cihazları için bir SDK yayınlamıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "quote": "With a firmware update that’ll start rolling out slowly at first, and Epilogue’s just-announced SDK, the $50 GB Operator (Game Boy, Game Boy Color, Game Boy Advance) and $60 SN Operator (SNES) can read, write, and address the sensors, real-time-clock, and peripherals inside many Nintendo cartridges, as well as the Operator’s own multi-color LED. Epilogue’s upcoming Nintendo 64 Operator will support the SDK too"
+        }
+      ]
+    },
+    {
+      "claim": "Epilogue'un Playback uygulaması, yaklaşık 6.188 farklı kartuşun müziklerini tanımlayabilmektedir.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "Epilogue, Game Boy ve SNES oyunları için ekran görünümünü orijinal donanıma benzetmeyi amaçlayan shader'ları Noel öncesinde yayınlamayı planladığını açıklamıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "quote": "Second, before Christmas, Epilogue is planning to release its own homegrown shaders to make Game Boy games look more like they’re actually playing on a Game Boy screen, or your SNES games on a CRT."
+        }
+      ]
+    },
+    {
+      "claim": "Epilogue, Playback uygulamasının gamepad uyumlu sürümünü Ocak ayında Steam'e getirmeyi planladığını belirtmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "quote": "Fourth, Epilogue says it’s finally bringing a gamepad-native version of Epilogue Playback to Steam, likely in January."
+        }
+      ]
+    },
+    {
+      "claim": "Epilogue, kartuş okuyucularını otomatik senkronizasyon sağlayan bulut tabanlı emülatör sistemi Afterplay ile entegre etmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "quote": "Third, following its work with the Delta Emulator, Epilogue has worked with Afterplay to integrate its cartridge readers into its automatically syncing cloud emulator system across web and mobile apps."
+        }
+      ]
+    },
+    {
+      "claim": "Epilogue Playback uygulaması halihazırda Windows, Mac ve Linux işletim sistemlerine kurulabilmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "quote": "You can already install Epilogue Playback on Windows, Mac, and Linux"
+        }
+      ]
+    },
+    {
+      "claim": "Epilogue şirketi, 11 Aralık güncellemesi itibarıyla müzik çaların tanıyabildiği kartuş sayısının 6.188 olduğunu doğrulamıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "quote": "Update, December 11th: Epilogue now has an updated total of carts its music player can recognize: 6,188."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam": 5754
+  }
+}

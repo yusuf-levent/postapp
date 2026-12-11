@@ -1,0 +1,41 @@
+{
+  "pipeline_version": 2,
+  "slot": "21:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 134.4,
+  "candidates_tried": 2,
+  "gemini_calls": 33,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 2,
+    "gemini-3.1-flash-lite": 30
+  },
+  "canonical_url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+  "entities": [
+    "Epilogue",
+    "Nintendo",
+    "Hideo Kojima",
+    "Petru Sebastian Toader",
+    "Ozana Lisandra",
+    "GB Operator",
+    "SN Operator",
+    "Claude",
+    "Codex",
+    "Boktai"
+  ],
+  "event_type": "product_update",
+  "topic": "software",
+  "primary_entity": "Epilogue",
+  "event_key": "epilogue_nintendo_cartridge_vibe_coding",
+  "editorial": {
+    "index": 6,
+    "publishable": true,
+    "importance": 6,
+    "education_value": 6,
+    "topic": "software",
+    "primary_entity": "Epilogue",
+    "event_key": "epilogue_nintendo_cartridge_vibe_coding",
+    "reason": "Donanım ve yazılım entegrasyonuyla ilgili ilginç bir yaratıcı kodlama/retro teknoloji gelişmesi."
+  },
+  "generated_at": "2026-12-11T21:04:55+03:00"
+}
