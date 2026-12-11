@@ -1,0 +1,259 @@
+{
+  "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+  "canonical_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+  "source_names": [
+    "TechCrunch"
+  ],
+  "checked_at": "2026-12-11T20:03:27+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Karman Industries, 320 milyon dolar yatırım alarak şirket değerlemesini 1,6 milyar dolara çıkardığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "quote": "Heat pump startup Karman Industries on Friday said it had raised $320 million at a $1.6 billion post-money valuation"
+        }
+      ]
+    },
+    {
+      "claim": "Karman Industries, iki yıldan biraz daha uzun bir süre önce 4 milyon dolarlık bir pre-seed yatırım turuyla kuruldu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "quote": "When Karman launched just over two years ago with a $4 million pre-seed round"
+        }
+      ]
+    },
+    {
+      "claim": "Nvidia'nın Rubin Ultra rafının gelecek yıl piyasaya sürüldüğünde 600 kilowatt güç çekeceği bildirildi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "quote": "Nvidia’s Rubin Ultra rack will reportedly draw 600 kilowatts when it debuts next year"
+        }
+      ]
+    },
+    {
+      "claim": "Karman, HPU adlı soğutma sisteminin 10 megawatt ısı taşıyabildiğini ve beş geleneksel soğutucunun yerini alarak %10 daha az güç tükettiğini iddia ediyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "quote": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
+        }
+      ]
+    },
+    {
+      "claim": "Karman, HPU sisteminin geleneksel ekipmanlara göre %80 daha az yer kapladığını belirtiyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "quote": "Karman says it takes up 80% less space than conventional equipment."
+        }
+      ]
+    },
+    {
+      "claim": "Karman'ın HPU sistemi su yerine çalışma sıvısı olarak karbondioksit kullanıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "quote": "The system doesn’t use water, either, instead relying on carbon dioxide as the working fluid to move heat from GPUs out of the data center."
+        }
+      ]
+    },
+    {
+      "claim": "Karman'ın B Serisi yatırım turuna Interlagos ve Riot Ventures liderlik ederken, Google, Microsoft ve Jane Street de katıldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "quote": "The Series B round was led by Interlagos and Riot Ventures, with participation from Google, Microsoft, Jane Street and other investors."
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, Los Angeles yakınlarında Gigawerx-1 fabrikasını kurmayı ve ilk ticari ünitelerini 2027 yazında üretmeyi planladığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "quote": "The funding will help build the company’s Gigawerx-1 factory near Los Angeles, where it plans to produce its first commercial units in summer 2027."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Karman Industries, 320 milyon dolar yatırım alarak şirket değerlemesini 1,6 milyar dolara çıkardığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "quote": "Heat pump startup Karman Industries on Friday said it had raised $320 million at a $1.6 billion post-money valuation"
+        }
+      ]
+    },
+    {
+      "claim": "Karman Industries, iki yıldan biraz daha uzun bir süre önce 4 milyon dolarlık bir pre-seed yatırım turuyla kuruldu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "quote": "When Karman launched just over two years ago with a $4 million pre-seed round"
+        }
+      ]
+    },
+    {
+      "claim": "Nvidia'nın Rubin Ultra rafının gelecek yıl piyasaya sürüldüğünde 600 kilowatt güç çekeceği bildirildi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "quote": "Nvidia’s Rubin Ultra rack will reportedly draw 600 kilowatts when it debuts next year"
+        }
+      ]
+    },
+    {
+      "claim": "Karman, HPU adlı soğutma sisteminin 10 megawatt ısı taşıyabildiğini ve beş geleneksel soğutucunun yerini alarak %10 daha az güç tükettiğini iddia ediyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "quote": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
+        }
+      ]
+    },
+    {
+      "claim": "Karman, HPU sisteminin geleneksel ekipmanlara göre %80 daha az yer kapladığını belirtiyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "quote": "Karman says it takes up 80% less space than conventional equipment."
+        }
+      ]
+    },
+    {
+      "claim": "Karman'ın HPU sistemi su yerine çalışma sıvısı olarak karbondioksit kullanıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "quote": "The system doesn’t use water, either, instead relying on carbon dioxide as the working fluid to move heat from GPUs out of the data center."
+        }
+      ]
+    },
+    {
+      "claim": "Karman'ın B Serisi yatırım turuna Interlagos ve Riot Ventures liderlik ederken, Google, Microsoft ve Jane Street de katıldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "quote": "The Series B round was led by Interlagos and Riot Ventures, with participation from Google, Microsoft, Jane Street and other investors."
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, Los Angeles yakınlarında Gigawerx-1 fabrikasını kurmayı ve ilk ticari ünitelerini 2027 yazında üretmeyi planladığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "quote": "The funding will help build the company’s Gigawerx-1 factory near Los Angeles, where it plans to produce its first commercial units in summer 2027."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Karman Industries, 320 milyon dolar yatırım alarak şirket değerlemesini 1,6 milyar dolara çıkardığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "quote": "Heat pump startup Karman Industries on Friday said it had raised $320 million at a $1.6 billion post-money valuation"
+        }
+      ]
+    },
+    {
+      "claim": "Karman Industries, iki yıldan biraz daha uzun bir süre önce 4 milyon dolarlık bir pre-seed yatırım turuyla kuruldu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "quote": "When Karman launched just over two years ago with a $4 million pre-seed round"
+        }
+      ]
+    },
+    {
+      "claim": "Nvidia'nın Rubin Ultra rafının gelecek yıl piyasaya sürüldüğünde 600 kilowatt güç çekeceği bildirildi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "quote": "Nvidia’s Rubin Ultra rack will reportedly draw 600 kilowatts when it debuts next year"
+        }
+      ]
+    },
+    {
+      "claim": "Karman, HPU adlı soğutma sisteminin 10 megawatt ısı taşıyabildiğini ve beş geleneksel soğutucunun yerini alarak %10 daha az güç tükettiğini iddia ediyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "quote": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
+        }
+      ]
+    },
+    {
+      "claim": "Karman, HPU sisteminin geleneksel ekipmanlara göre %80 daha az yer kapladığını belirtiyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "quote": "Karman says it takes up 80% less space than conventional equipment."
+        }
+      ]
+    },
+    {
+      "claim": "Karman'ın HPU sistemi su yerine çalışma sıvısı olarak karbondioksit kullanıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "quote": "The system doesn’t use water, either, instead relying on carbon dioxide as the working fluid to move heat from GPUs out of the data center."
+        }
+      ]
+    },
+    {
+      "claim": "Karman'ın B Serisi yatırım turuna Interlagos ve Riot Ventures liderlik ederken, Google, Microsoft ve Jane Street de katıldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "quote": "The Series B round was led by Interlagos and Riot Ventures, with participation from Google, Microsoft, Jane Street and other investors."
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, Los Angeles yakınlarında Gigawerx-1 fabrikasını kurmayı ve ilk ticari ünitelerini 2027 yazında üretmeyi planladığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "quote": "The funding will help build the company’s Gigawerx-1 factory near Los Angeles, where it plans to produce its first commercial units in summer 2027."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/": 2378
+  }
+}

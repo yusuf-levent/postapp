@@ -1,0 +1,130 @@
+{
+  "cover": {
+    "category_label": "Veri Merkezi Teknolojileri",
+    "title": "Karman Industries 320 Milyon Dolar Yatırım Aldı",
+    "highlight_words": [
+      "320 Milyon Dolar",
+      "Veri Merkezi",
+      "Soğutma"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "Veri merkezlerinin soğutma ihtiyacına yönelik yeni bir yaklaşım geliştiriliyor.",
+    "source_tags": [
+      "TechCrunch",
+      "Yatırım",
+      "Donanım"
+    ]
+  },
+  "problem": {
+    "heading": "Veri Merkezlerinde Isı Sorunu",
+    "cards": [
+      {
+        "card_title": "Artan Güç İhtiyacı",
+        "card_body": "Nvidia'nın Rubin Ultra rafı, gelecek yıl piyasaya sürüldüğünde tek başına 600 kilowatt güç çekecek. Bu durum, soğutma sistemleri üzerindeki yükü ciddi oranda artırıyor."
+      },
+      {
+        "card_title": "Geleneksel Yöntemlerin Sınırları",
+        "card_body": "Mevcut soğutma sistemleri, yüksek enerji tüketimi ve kapladıkları geniş alan nedeniyle büyük veri merkezleri için verimlilik zorlukları yaratıyor."
+      }
+    ],
+    "code_block": ""
+  },
+  "steps": [
+    {
+      "heading": "Karman'ın HPU Sistemi Nedir?",
+      "cards": [
+        {
+          "card_title": "Yüksek Kapasiteli Soğutma",
+          "card_body": "Karman'ın geliştirdiği HPU sistemi, 10 megawatt ısıyı taşıyabiliyor. Bu sistem, beş geleneksel soğutucunun yerini alabiliyor."
+        },
+        {
+          "card_title": "Verimlilik ve Alan Tasarrufu",
+          "card_body": "Sistem, geleneksel ekipmanlara kıyasla %10 daha az güç tüketiyor ve %80 daha az yer kaplıyor."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "Teknik Fark: Karbondioksit Kullanımı",
+      "cards": [
+        {
+          "card_title": "Su Yerine CO2",
+          "card_body": "Karman'ın HPU sistemi, ısıyı GPU'lardan veri merkezinin dışına taşımak için su yerine çalışma sıvısı olarak karbondioksit kullanıyor."
+        },
+        {
+          "card_title": "Neden CO2?",
+          "card_body": "Karbondioksit kullanımı, sistemin ısı transferi sürecinde geleneksel su bazlı yöntemlere göre farklı bir verimlilik profili sunmasını sağlıyor."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "Gelecek Planları ve Yatırım",
+      "cards": [
+        {
+          "card_title": "Büyük Yatırım Desteği",
+          "card_body": "Interlagos ve Riot Ventures liderliğindeki B Serisi tura Google, Microsoft ve Jane Street gibi devler katıldı. Şirket değerlemesi 1,6 milyar dolara ulaştı."
+        },
+        {
+          "card_title": "Üretim Takvimi",
+          "card_body": "Los Angeles yakınlarında kurulacak Gigawerx-1 fabrikasında, ilk ticari ünitelerin 2027 yazında üretilmesi hedefleniyor."
+        }
+      ],
+      "code_block": ""
+    }
+  ],
+  "cta": {
+    "question": "Veri merkezlerinde enerji verimliliği sizce donanım odaklı mı yoksa yazılım odaklı mı çözülmeli?",
+    "reminder_line": "Teknoloji dünyasındaki gelişmeleri takip etmek için bizi izlemeye devam edin."
+  },
+  "context": {
+    "heading": "Veri Merkezlerinde Isı Sorunu",
+    "cards": [
+      {
+        "card_title": "Artan Güç İhtiyacı",
+        "card_body": "Nvidia'nın Rubin Ultra rafı, gelecek yıl piyasaya sürüldüğünde tek başına 600 kilowatt güç çekecek. Bu durum, soğutma sistemleri üzerindeki yükü ciddi oranda artırıyor."
+      },
+      {
+        "card_title": "Geleneksel Yöntemlerin Sınırları",
+        "card_body": "Mevcut soğutma sistemleri, yüksek enerji tüketimi ve kapladıkları geniş alan nedeniyle büyük veri merkezleri için verimlilik zorlukları yaratıyor."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "💡",
+    "stat_caption": "Karman'ın HPU Sistemi Nedir?",
+    "stat_quote": ""
+  },
+  "details": {
+    "heading": "Teknik Fark: Karbondioksit Kullanımı",
+    "cards": [
+      {
+        "card_title": "Su Yerine CO2",
+        "card_body": "Karman'ın HPU sistemi, ısıyı GPU'lardan veri merkezinin dışına taşımak için su yerine çalışma sıvısı olarak karbondioksit kullanıyor."
+      },
+      {
+        "card_title": "Neden CO2?",
+        "card_body": "Karbondioksit kullanımı, sistemin ısı transferi sürecinde geleneksel su bazlı yöntemlere göre farklı bir verimlilik profili sunmasını sağlıyor."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Gelecek Planları ve Yatırım",
+    "cards": [
+      {
+        "card_title": "Büyük Yatırım Desteği",
+        "card_body": "Interlagos ve Riot Ventures liderliğindeki B Serisi tura Google, Microsoft ve Jane Street gibi devler katıldı. Şirket değerlemesi 1,6 milyar dolara ulaştı."
+      },
+      {
+        "card_title": "Üretim Takvimi",
+        "card_body": "Los Angeles yakınlarında kurulacak Gigawerx-1 fabrikasında, ilk ticari ünitelerin 2027 yazında üretilmesi hedefleniyor."
+      }
+    ]
+  },
+  "tag_label_2": "NEDEN ÖNEMLİ?",
+  "tag_label_3": "İPUCU",
+  "tag_label_4": "ADIM ADIM",
+  "tag_label_5": "PRATİK",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}

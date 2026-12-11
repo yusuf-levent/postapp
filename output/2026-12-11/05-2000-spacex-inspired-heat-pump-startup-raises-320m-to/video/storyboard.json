@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Karman Industries 320 Milyon Dolar Yatırım Aldı",
+      "body": "Veri merkezlerinin soğutma ihtiyacına yönelik yeni bir yaklaşım geliştiriliyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Artan Güç İhtiyacı",
+      "body": "Nvidia'nın Rubin Ultra rafı, gelecek yıl piyasaya sürüldüğünde tek başına 600 kilowatt güç çekecek. Bu durum, soğutma sistemleri üzerindeki yükü ciddi oranda artırıyor."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Su Yerine CO2",
+      "body": "Karman'ın HPU sistemi, ısıyı GPU'lardan veri merkezinin dışına taşımak için su yerine çalışma sıvısı olarak karbondioksit kullanıyor."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Büyük Yatırım Desteği",
+      "body": "Interlagos ve Riot Ventures liderliğindeki B Serisi tura Google, Microsoft ve Jane Street gibi devler katıldı. Şirket değerlemesi 1,6 milyar dolara ulaştı."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 7963993
+  },
+  "music": true,
+  "orig_audio": false
+}
