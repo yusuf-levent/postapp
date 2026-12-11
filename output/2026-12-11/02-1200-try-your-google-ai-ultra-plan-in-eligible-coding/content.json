@@ -1,0 +1,73 @@
+{
+  "cover": {
+    "category_label": "YAPAY ZEKA VE GELİŞTİRİCİ ARAÇLARI",
+    "title": "Google AI Ultra Aboneleri Kodlama Araçlarına Erişiyor",
+    "highlight_words": [
+      "Google AI Ultra",
+      "Kodlama Araçları"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "Google AI Ultra aboneleri kişisel planlarını üçüncü taraf araçlarda doğrudan kullanıyor.",
+    "source_tags": [
+      "GOOGLE BLOG"
+    ]
+  },
+  "context": {
+    "heading": "Pilot Programın Kapsamı",
+    "cards": [
+      {
+        "card_title": "Üçüncü Taraf Araçlar",
+        "card_body": "Pilot program Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode ve Pi araçlarını kapsamaktadır."
+      },
+      {
+        "card_title": "Son Tarih",
+        "card_body": "Başlatılan yeni pilot uygulama 9 Ocak 2027 tarihine kadar devam edecektir."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "2027",
+    "stat_caption": "Pilot uygulamanın sona ereceği tarih",
+    "stat_quote": "beginning with Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi, through January 9, 2027."
+  },
+  "details": {
+    "heading": "Model Seçenekleri ve Ödenek",
+    "cards": [
+      {
+        "card_title": "Ayrı Aylık Ödenek",
+        "card_body": "Ultra aboneleri mevcut kullanım limitlerini etkilemeden yeni Gemini 4 modellerini denemek için ayrı bir ödenek almaktadır."
+      },
+      {
+        "card_title": "Gemini 4 Modelleri",
+        "card_body": "Entegrasyon kilidi açılan modeller arasında Gemini 4 Neon, Carbon, Hydrogen ve Gemini 3.5 Flash-Lite yer almaktadır."
+      },
+      {
+        "card_title": "Birincil Ev Antigravity",
+        "card_body": "Google Antigravity, en yüksek haftalık limitler ve en derin entegrasyon ile günlük kodlama için ana merkezdir."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Kapsam ve Katılım Şartları",
+    "cards": [
+      {
+        "card_title": "Kimler Yararlanabilir?",
+        "card_body": "Bireysel Google AI Ultra aboneleri ve kişisel Google hesabına sahip aile planı yöneticileri bu hizmetten yararlanabilmektedir."
+      },
+      {
+        "card_title": "Gelecek Planları",
+        "card_body": "Şirket, pilot programı uzatmak ve daha fazla uygun ortak eklemek için potansiyel planlarının olduğunu belirtti."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Hangi kodlama aracını pilot programda ilk olarak denemeyi düşünüyorsunuz?",
+    "reminder_line": "Teknoloji dünyasındaki doğrulanmış gelişmeleri takip etmek için Tekno Pusula'yı izleyin."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Google</title><path d=\"M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z\"/></svg>"
+}

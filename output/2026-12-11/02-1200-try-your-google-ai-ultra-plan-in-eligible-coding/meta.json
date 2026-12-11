@@ -1,0 +1,41 @@
+{
+  "pipeline_version": 2,
+  "slot": "12:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 79.9,
+  "candidates_tried": 1,
+  "gemini_calls": 12,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 12
+  },
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+  "entities": [
+    "Google",
+    "Google AI Ultra",
+    "Gemini 4",
+    "Amp",
+    "Vercel",
+    "Hermes Agent",
+    "OpenClaw",
+    "OpenCode",
+    "Pi",
+    "Google Antigravity",
+    "Google AI Studio"
+  ],
+  "event_type": "product_launch",
+  "topic": "ai",
+  "primary_entity": "Google",
+  "event_key": "google_ai_ultra_coding_agents_integration",
+  "editorial": {
+    "index": 0,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 6,
+    "topic": "ai",
+    "primary_entity": "Google",
+    "event_key": "google_ai_ultra_coding_agents_integration",
+    "reason": "Google, AI Ultra planını popüler kodlama ajanlarına entegre ederek geliştirici ekosistemini genişletiyor."
+  },
+  "generated_at": "2026-12-11T12:04:51+03:00"
+}

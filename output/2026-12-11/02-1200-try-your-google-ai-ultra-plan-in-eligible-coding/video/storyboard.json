@@ -1,0 +1,44 @@
+{
+  "duration": 12.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Google AI Ultra Aboneleri Kodlama Araçlarına Erişiyor",
+      "body": "Google AI Ultra aboneleri kişisel planlarını üçüncü taraf araçlarda doğrudan kullanıyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Üçüncü Taraf Araçlar",
+      "body": "Pilot program Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode ve Pi araçlarını kapsamaktadır."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Ayrı Aylık Ödenek",
+      "body": "Ultra aboneleri mevcut kullanım limitlerini etkilemeden yeni Gemini 4 modellerini denemek için ayrı bir ödenek almaktadır."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Kimler Yararlanabilir?",
+      "body": "Bireysel Google AI Ultra aboneleri ve kişisel Google hesabına sahip aile planı yöneticileri bu hizmetten yararlanabilmektedir."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.0,
+    6.0,
+    9.0,
+    12.0
+  ],
+  "probe": {
+    "duration": 12.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 462622
+  },
+  "music": true,
+  "orig_audio": false
+}
