@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://media.wired.com/photos/6b1afaaa0f41584849e929df/191:100/w_1280,c_limit/GettyImages-2309233877.jpg",
+      "local_path": "/home/runner/work/postapp/postapp/output/2026-12-11/01-0900-the-nvidia-scandal-is-reshaping-the-chipmaker-s/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "width": 1280,
+      "height": 670,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pexels",
+      "url": "https://videos.pexels.com/video-files/6754834/6754834-hd_1920_1080_25fps.mp4",
+      "license": "Pexels License",
+      "author": "Tima Miroshnichenko",
+      "credit_url": "https://www.pexels.com/video/close-up-of-a-motherboard-components-6754834/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Realizer",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Realizer.mp3"
+    }
+  ]
+}

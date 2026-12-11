@@ -1,0 +1,347 @@
+{
+  "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+  "canonical_url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+  "source_names": [
+    "Wired",
+    "The Verge",
+    "Engadget"
+  ],
+  "checked_at": "2026-12-11T09:04:52+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Nvidia CEO'su Jensen Huang, Washington DC'de düzenlenen kapalı bir oturumda, bölgesel bulut sağlayıcılarına tedarik edilen yapay zeka çiplerinin mülkiyetini satmak yerine ellerinde tutmayı planladıklarını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "quote": "Nvidia plans to retain ownership of the AI chips it supplies to regional cloud providers rather than selling them outright, CEO Jensen Huang told US lawmakers during a classified hearing in Washington, DC, on Thursday."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "quote": "Huang says Nvidia will “retain ownership” of the computer systems it supplies to regional cloud providers"
+        },
+        {
+          "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+          "quote": "Under the new policies, NVIDIA will retain ownership of the integrated computer systems that it had been selling to those clients."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "quote": "In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will “retain ownership” of the computer systems it supplies to regional cloud providers"
+        }
+      ]
+    },
+    {
+      "claim": "Jensen Huang, Nvidia'nın yeni iş modelini Vera Rubin adlı yeni nesil yapay zeka çiplerinde uygulamaya başlayacağını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "quote": "In his opening remarks to the House Intelligence Committee, Huang said that Nvidia would immediately begin implementing the new business model for Vera Rubin, its latest generation of AI chips."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "quote": "Starting immediately, and in coordination with the U.S. government, we plan to offer Vera Rubin to regional cloud providers only under this framework."
+        }
+      ]
+    },
+    {
+      "claim": "Nvidia'nın politika iletişimi başkanı John Rizzo, konuyla ilgili yorum yapmayı reddetti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "quote": "Nvidia’s head of policy communications, John Rizzo, declined to comment."
+        }
+      ]
+    },
+    {
+      "claim": "Jensen Huang'ın Kongre'deki oturumu, bu ay gerçekleştirdiği üçüncü Kongre katılımı oldu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "quote": "The hearing marked Huang's third appearance before Congress this month."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "quote": "This marks the third congressional hearing for Huang, who recently faced questions from skeptical lawmakers about his affairs and chip-smuggling concerns."
+        }
+      ]
+    },
+    {
+      "claim": "Geçtiğimiz hafta Nvidia CEO'su Jensen Huang ve genel danışman Tim Teter, ABD ihracat kontrolleriyle ilgili ihlaller ve teknoloji güvenliği konularında milletvekilleri tarafından sorgulandı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "quote": "Last week, the CEO and Nvidia general counsel Tim Teter were grilled for hours by lawmakers about the chipmaker’s possible violations of US export controls and its efforts to safeguard its technology."
+        }
+      ]
+    },
+    {
+      "claim": "ABD Ticaret Bakanlığı, geçen ay Çinli şirketlerin diğer ülkelerdeki veri merkezleri üzerinden gelişmiş yapay zeka çiplerine uzaktan erişimini engellemeyi amaçlayan yeni ihracat kontrolleri duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "quote": "Last month, the US Commerce Department announced new export controls aimed at preventing Chinese companies from remotely accessing large quantities of advanced AI chips through data centers in other countries."
+        }
+      ]
+    },
+    {
+      "claim": "Nvidia, Çarşamba günü yayınlanan gecikmeli bir kazanç raporunda, daha küçük bulut şirketlerinin sermaye artırımı, arazi ve enerji temini veya veri merkezi altyapısını tamamlama konusunda zorluklar yaşayabileceği konusunda yatırımcıları uyardı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "quote": "In a delayed earnings filing on Wednesday, Nvidia warned investors that neoclouds—smaller cloud companies, relative to hyperscalers like Amazon, Google, or Meta—have been experiencing and may continue to experience “delays or changes in planned capital raising and challenges securing land and power or completing data center infrastructure on schedule.”"
+        }
+      ]
+    },
+    {
+      "claim": "Jensen Huang, yeni iş modelinin Nvidia'nın Fleet Intelligence sisteminin kullanımını ve daha fazla denetimi içereceğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "quote": "Huang also said that this new business model would include more inspections and the use of Nvidia’s Fleet Intelligence system to track GPUs."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "quote": "The framework will include performing periodic physical inspections and deploying NVIDIA Fleet Intelligence designed to verify GPU identity and location."
+        },
+        {
+          "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+          "quote": "NVIDIA also plans to use a system called Fleet Intelligence to verify the location and identify of each of its GPUs sold to regional cloud providers and will hold periodic in-person inspections for an additional layer of confirmation."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Nvidia CEO'su Jensen Huang, Washington DC'de düzenlenen kapalı bir oturumda, bölgesel bulut sağlayıcılarına tedarik edilen yapay zeka çiplerinin mülkiyetini satmak yerine ellerinde tutmayı planladıklarını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "quote": "Nvidia plans to retain ownership of the AI chips it supplies to regional cloud providers rather than selling them outright, CEO Jensen Huang told US lawmakers during a classified hearing in Washington, DC, on Thursday."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "quote": "Huang says Nvidia will “retain ownership” of the computer systems it supplies to regional cloud providers"
+        },
+        {
+          "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+          "quote": "Under the new policies, NVIDIA will retain ownership of the integrated computer systems that it had been selling to those clients."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "quote": "In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will “retain ownership” of the computer systems it supplies to regional cloud providers"
+        }
+      ]
+    },
+    {
+      "claim": "Jensen Huang, Nvidia'nın yeni iş modelini Vera Rubin adlı yeni nesil yapay zeka çiplerinde uygulamaya başlayacağını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "quote": "In his opening remarks to the House Intelligence Committee, Huang said that Nvidia would immediately begin implementing the new business model for Vera Rubin, its latest generation of AI chips."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "quote": "Starting immediately, and in coordination with the U.S. government, we plan to offer Vera Rubin to regional cloud providers only under this framework."
+        }
+      ]
+    },
+    {
+      "claim": "Nvidia'nın politika iletişimi başkanı John Rizzo, konuyla ilgili yorum yapmayı reddetti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "quote": "Nvidia’s head of policy communications, John Rizzo, declined to comment."
+        }
+      ]
+    },
+    {
+      "claim": "Jensen Huang'ın Kongre'deki oturumu, bu ay gerçekleştirdiği üçüncü Kongre katılımı oldu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "quote": "The hearing marked Huang's third appearance before Congress this month."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "quote": "This marks the third congressional hearing for Huang, who recently faced questions from skeptical lawmakers about his affairs and chip-smuggling concerns."
+        }
+      ]
+    },
+    {
+      "claim": "Geçtiğimiz hafta Nvidia CEO'su Jensen Huang ve genel danışman Tim Teter, ABD ihracat kontrolleriyle ilgili ihlaller ve teknoloji güvenliği konularında milletvekilleri tarafından sorgulandı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "quote": "Last week, the CEO and Nvidia general counsel Tim Teter were grilled for hours by lawmakers about the chipmaker’s possible violations of US export controls and its efforts to safeguard its technology."
+        }
+      ]
+    },
+    {
+      "claim": "ABD Ticaret Bakanlığı, geçen ay Çinli şirketlerin diğer ülkelerdeki veri merkezleri üzerinden gelişmiş yapay zeka çiplerine uzaktan erişimini engellemeyi amaçlayan yeni ihracat kontrolleri duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "quote": "Last month, the US Commerce Department announced new export controls aimed at preventing Chinese companies from remotely accessing large quantities of advanced AI chips through data centers in other countries."
+        }
+      ]
+    },
+    {
+      "claim": "Nvidia, Çarşamba günü yayınlanan gecikmeli bir kazanç raporunda, daha küçük bulut şirketlerinin sermaye artırımı, arazi ve enerji temini veya veri merkezi altyapısını tamamlama konusunda zorluklar yaşayabileceği konusunda yatırımcıları uyardı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "quote": "In a delayed earnings filing on Wednesday, Nvidia warned investors that neoclouds—smaller cloud companies, relative to hyperscalers like Amazon, Google, or Meta—have been experiencing and may continue to experience “delays or changes in planned capital raising and challenges securing land and power or completing data center infrastructure on schedule.”"
+        }
+      ]
+    },
+    {
+      "claim": "Jensen Huang, yeni iş modelinin Nvidia'nın Fleet Intelligence sisteminin kullanımını ve daha fazla denetimi içereceğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "quote": "Huang also said that this new business model would include more inspections and the use of Nvidia’s Fleet Intelligence system to track GPUs."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "quote": "The framework will include performing periodic physical inspections and deploying NVIDIA Fleet Intelligence designed to verify GPU identity and location."
+        },
+        {
+          "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+          "quote": "NVIDIA also plans to use a system called Fleet Intelligence to verify the location and identify of each of its GPUs sold to regional cloud providers and will hold periodic in-person inspections for an additional layer of confirmation."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Nvidia CEO'su Jensen Huang, Washington DC'de düzenlenen kapalı bir oturumda, bölgesel bulut sağlayıcılarına tedarik edilen yapay zeka çiplerinin mülkiyetini satmak yerine ellerinde tutmayı planladıklarını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "quote": "Nvidia plans to retain ownership of the AI chips it supplies to regional cloud providers rather than selling them outright, CEO Jensen Huang told US lawmakers during a classified hearing in Washington, DC, on Thursday."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "quote": "Huang says Nvidia will “retain ownership” of the computer systems it supplies to regional cloud providers"
+        },
+        {
+          "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+          "quote": "Under the new policies, NVIDIA will retain ownership of the integrated computer systems that it had been selling to those clients."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "quote": "In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will “retain ownership” of the computer systems it supplies to regional cloud providers"
+        }
+      ]
+    },
+    {
+      "claim": "Jensen Huang, Nvidia'nın yeni iş modelini Vera Rubin adlı yeni nesil yapay zeka çiplerinde uygulamaya başlayacağını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "quote": "In his opening remarks to the House Intelligence Committee, Huang said that Nvidia would immediately begin implementing the new business model for Vera Rubin, its latest generation of AI chips."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "quote": "Starting immediately, and in coordination with the U.S. government, we plan to offer Vera Rubin to regional cloud providers only under this framework."
+        }
+      ]
+    },
+    {
+      "claim": "Nvidia'nın politika iletişimi başkanı John Rizzo, konuyla ilgili yorum yapmayı reddetti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "quote": "Nvidia’s head of policy communications, John Rizzo, declined to comment."
+        }
+      ]
+    },
+    {
+      "claim": "Jensen Huang'ın Kongre'deki oturumu, bu ay gerçekleştirdiği üçüncü Kongre katılımı oldu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "quote": "The hearing marked Huang's third appearance before Congress this month."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "quote": "This marks the third congressional hearing for Huang, who recently faced questions from skeptical lawmakers about his affairs and chip-smuggling concerns."
+        }
+      ]
+    },
+    {
+      "claim": "Geçtiğimiz hafta Nvidia CEO'su Jensen Huang ve genel danışman Tim Teter, ABD ihracat kontrolleriyle ilgili ihlaller ve teknoloji güvenliği konularında milletvekilleri tarafından sorgulandı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "quote": "Last week, the CEO and Nvidia general counsel Tim Teter were grilled for hours by lawmakers about the chipmaker’s possible violations of US export controls and its efforts to safeguard its technology."
+        }
+      ]
+    },
+    {
+      "claim": "ABD Ticaret Bakanlığı, geçen ay Çinli şirketlerin diğer ülkelerdeki veri merkezleri üzerinden gelişmiş yapay zeka çiplerine uzaktan erişimini engellemeyi amaçlayan yeni ihracat kontrolleri duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "quote": "Last month, the US Commerce Department announced new export controls aimed at preventing Chinese companies from remotely accessing large quantities of advanced AI chips through data centers in other countries."
+        }
+      ]
+    },
+    {
+      "claim": "Nvidia, Çarşamba günü yayınlanan gecikmeli bir kazanç raporunda, daha küçük bulut şirketlerinin sermaye artırımı, arazi ve enerji temini veya veri merkezi altyapısını tamamlama konusunda zorluklar yaşayabileceği konusunda yatırımcıları uyardı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "quote": "In a delayed earnings filing on Wednesday, Nvidia warned investors that neoclouds—smaller cloud companies, relative to hyperscalers like Amazon, Google, or Meta—have been experiencing and may continue to experience “delays or changes in planned capital raising and challenges securing land and power or completing data center infrastructure on schedule.”"
+        }
+      ]
+    },
+    {
+      "claim": "Jensen Huang, yeni iş modelinin Nvidia'nın Fleet Intelligence sisteminin kullanımını ve daha fazla denetimi içereceğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "quote": "Huang also said that this new business model would include more inspections and the use of Nvidia’s Fleet Intelligence system to track GPUs."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "quote": "The framework will include performing periodic physical inspections and deploying NVIDIA Fleet Intelligence designed to verify GPU identity and location."
+        },
+        {
+          "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+          "quote": "NVIDIA also plans to use a system called Fleet Intelligence to verify the location and identify of each of its GPUs sold to regional cloud providers and will hold periodic in-person inspections for an additional layer of confirmation."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/": 4131,
+    "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing": 6305,
+    "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/": 3097
+  }
+}

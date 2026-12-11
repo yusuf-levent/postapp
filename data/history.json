@@ -16517,5 +16517,96 @@
     "topic": "security",
     "primary_entity": "Border Systems",
     "event_key": "global_border_systems_passport_data_leak_leaders"
+  },
+  {
+    "id": "2026-12-11-0900",
+    "date": "2026-12-11",
+    "slot": "09:00",
+    "type": "news",
+    "title_tr": "Nvidia çip mülkiyetini elinde tutacak",
+    "original_title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+    "source_urls": [
+      "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
+    ],
+    "canonical_url": "https://wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model",
+    "entities": [
+      "Nvidia",
+      "NVIDIA",
+      "Jensen Huang",
+      "Vera Rubin",
+      "House Intelligence Committee",
+      "John Rizzo",
+      "Tim Teter",
+      "WIRED"
+    ],
+    "event_type": "business_model_change",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-11T09:06:20+03:00",
+    "verified_claims_count": 8,
+    "topic": "chips",
+    "primary_entity": "Nvidia",
+    "event_key": "nvidia_business_model_shift_chip_ownership"
   }
 ]

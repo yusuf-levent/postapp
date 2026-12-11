@@ -1,0 +1,74 @@
+{
+  "cover": {
+    "category_label": "TEKNOLOJİ DÜNYASI",
+    "title": "Nvidia çip mülkiyetini elinde tutacak",
+    "highlight_words": [
+      "mülkiyetini",
+      "elinde tutacak"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "Bölgesel bulut sağlayıcılarına giden çipler için yeni dönem başlıyor.",
+    "source_tags": [
+      "WIRED",
+      "THE VERGE"
+    ]
+  },
+  "context": {
+    "heading": "Kongre'de kritik oturum",
+    "cards": [
+      {
+        "card_title": "İhracat kontrolleri gündemde",
+        "card_body": "Nvidia CEO'su Jensen Huang, ABD Kongresi'nde ihracat kontrolleri ve teknoloji güvenliği üzerine milletvekillerince sorgulandı."
+      },
+      {
+        "card_title": "Üçüncü kez katılım",
+        "card_body": "Huang, bu ay içinde Kongre'de üçüncü kez ifade vererek süreçle ilgili milletvekillerinin sorularını yanıtladı."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "VERA RUBIN",
+    "stat_caption": "Nvidia'nın yeni iş modelini uygulayacağı ilk çip nesli.",
+    "stat_quote": "Nvidia, bölgesel bulut sağlayıcılarına tedarik ettiği bilgisayar sistemlerinin mülkiyetini elinde tutacak."
+  },
+  "details": {
+    "heading": "Yeni denetim mekanizması",
+    "cards": [
+      {
+        "card_title": "Fleet Intelligence sistemi",
+        "card_body": "Nvidia, çiplerin konumunu ve kimliğini doğrulamak için Fleet Intelligence sistemini devreye alıyor."
+      },
+      {
+        "card_title": "Fiziksel denetimler",
+        "card_body": "Şirket, çiplerin kullanımını doğrulamak amacıyla periyodik olarak yerinde fiziksel denetimler gerçekleştirecek."
+      },
+      {
+        "card_title": "Çin'e erişim kısıtı",
+        "card_body": "Yeni model, Çinli şirketlerin veri merkezleri üzerinden gelişmiş çiplere uzaktan erişimini engellemeyi hedefliyor."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Sektörel yansımalar",
+    "cards": [
+      {
+        "card_title": "Küçük bulut şirketleri",
+        "card_body": "Nvidia, daha küçük ölçekli bulut şirketlerinin sermaye ve altyapı kurulumunda zorluk yaşayabileceği konusunda uyardı."
+      },
+      {
+        "card_title": "İş modeli değişimi",
+        "card_body": "Nvidia, bölgesel sağlayıcılara satış yapmak yerine sistem mülkiyetini koruyarak teknoloji güvenliğini artırmayı amaçlıyor."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Sizce Nvidia'nın bu merkezi denetim modeli, bulut bilişim sektöründe nasıl bir değişikliğe yol açar?",
+    "reminder_line": "Tekno Pusula ile güncel kalmaya devam edin."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>NVIDIA</title><path d=\"M8.948 8.798v-1.43a6.7 6.7 0 0 1 .424-.018c3.922-.124 6.493 3.374 6.493 3.374s-2.774 3.851-5.75 3.851c-.398 0-.787-.062-1.158-.185v-4.346c1.528.185 1.837.857 2.747 2.385l2.04-1.714s-1.492-1.952-4-1.952a6.016 6.016 0 0 0-.796.035m0-4.735v2.138l.424-.027c5.45-.185 9.01 4.47 9.01 4.47s-4.08 4.964-8.33 4.964c-.37 0-.733-.035-1.095-.097v1.325c.3.035.61.062.91.062 3.957 0 6.82-2.023 9.593-4.408.459.371 2.34 1.263 2.73 1.652-2.633 2.208-8.772 3.984-12.253 3.984-.335 0-.653-.018-.971-.053v1.864H24V4.063zm0 10.326v1.131c-3.657-.654-4.673-4.46-4.673-4.46s1.758-1.944 4.673-2.262v1.237H8.94c-1.528-.186-2.73 1.245-2.73 1.245s.68 2.412 2.739 3.11M2.456 10.9s2.164-3.197 6.5-3.533V6.201C4.153 6.59 0 10.653 0 10.653s2.35 6.802 8.948 7.42v-1.237c-4.84-.6-6.492-5.936-6.492-5.936z\"/></svg>"
+}

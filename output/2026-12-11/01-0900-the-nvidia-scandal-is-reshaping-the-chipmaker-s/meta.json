@@ -1,0 +1,39 @@
+{
+  "pipeline_version": 2,
+  "slot": "09:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 160.8,
+  "candidates_tried": 1,
+  "gemini_calls": 24,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 8,
+    "gemini-3.5-flash-lite": 12
+  },
+  "canonical_url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+  "entities": [
+    "Nvidia",
+    "NVIDIA",
+    "Jensen Huang",
+    "Vera Rubin",
+    "House Intelligence Committee",
+    "John Rizzo",
+    "Tim Teter",
+    "WIRED"
+  ],
+  "event_type": "business_model_change",
+  "topic": "chips",
+  "primary_entity": "Nvidia",
+  "event_key": "nvidia_business_model_shift_chip_ownership",
+  "editorial": {
+    "index": 6,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 5,
+    "topic": "chips",
+    "primary_entity": "Nvidia",
+    "event_key": "nvidia_business_model_shift_chip_ownership",
+    "reason": "Nvidia'nın çip kaçakçılığını önlemek için donanım sahipliğini elinde tutma kararı, AI donanım dağıtım modelinde köklü bir değişikliğe işaret ediyor."
+  },
+  "generated_at": "2026-12-11T09:06:20+03:00"
+}
