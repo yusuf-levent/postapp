@@ -23,12 +23,12 @@
     },
     "x": {
       "platform": "x",
-      "state": "submitted",
-      "external_id": "",
+      "state": "failed",
+      "external_id": "6b1c2dc0493a6639d4859b1b",
       "permalink": "",
       "attempts": 1,
-      "last_error": "",
-      "remote_status": "",
+      "last_error": "Buffer gönderimi hata ile tamamlandı.",
+      "remote_status": "error",
       "retry_at": 0
     },
     "threads": {
