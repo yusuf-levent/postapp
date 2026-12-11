@@ -1,0 +1,42 @@
+{
+  "pipeline_version": 2,
+  "slot": "15:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 104.8,
+  "candidates_tried": 3,
+  "gemini_calls": 20,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 20
+  },
+  "canonical_url": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/",
+  "entities": [
+    "Adobe",
+    "Meta",
+    "Muse AI agent",
+    "Photoshop",
+    "Express",
+    "Lightroom",
+    "Acrobat",
+    "Microsoft",
+    "Copilot Cowork",
+    "Firefly",
+    "ChatGPT",
+    "Claude"
+  ],
+  "event_type": "product_launch",
+  "topic": "ai",
+  "primary_entity": "Adobe",
+  "event_key": "adobe_meta_muse_ai_agent_integration",
+  "editorial": {
+    "index": 4,
+    "publishable": true,
+    "importance": 6,
+    "education_value": 5,
+    "topic": "ai",
+    "primary_entity": "Adobe",
+    "event_key": "adobe_meta_muse_ai_agent_integration",
+    "reason": "Adobe araçlarının Meta Muse yapay zeka ajanı iş akışlarıyla entegre edileceği duyuruldu."
+  },
+  "generated_at": "2026-12-11T15:04:51+03:00"
+}
