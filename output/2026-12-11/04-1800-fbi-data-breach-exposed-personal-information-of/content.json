@@ -1,0 +1,72 @@
+{
+  "cover": {
+    "category_label": "SİBER GÜVENLİK",
+    "title": "FBI veritabanında büyük veri ihlali yaşandı",
+    "highlight_words": [
+      "veri ihlali"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "Eylül ayında gerçekleşen siber saldırıda 100.000 kişinin kişisel bilgileri çalındı.",
+    "source_tags": [
+      "TECHCRUNCH"
+    ]
+  },
+  "context": {
+    "heading": "İhlalin Detayları",
+    "cards": [
+      {
+        "card_title": "Saldırının Hedefi",
+        "card_body": "FBI'ın kariyer ve işe alım portalındaki yamalanmamış bir güvenlik açığı, ShinyHunters grubu tarafından kullanıldı."
+      },
+      {
+        "card_title": "Çalınan Veriler",
+        "card_body": "Beyaz Saray personeli, federal hakimler ve FBI ajanlarına ait güvenlik soruşturması dosyaları ele geçirildi."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "100.000",
+    "stat_caption": "Eylül ayındaki saldırıda kişisel bilgileri çalınan kişi sayısı.",
+    "stat_quote": "Çalınan veriler arasında isimler, adresler, unvanlar ve Sosyal Güvenlik numaraları yer alıyor."
+  },
+  "details": {
+    "heading": "İkinci İhlal İddiası",
+    "cards": [
+      {
+        "card_title": "NCIC Veritabanı",
+        "card_body": "Jamie Raskin, Kasım ayında 18 milyondan fazla kayıt içeren Ulusal Suç Bilgi Merkezi'nde ikinci bir ihlal olduğunu iddia etti."
+      },
+      {
+        "card_title": "Yazılı Talimat İddiası",
+        "card_body": "Raskin, FBI Direktörü Kash Patel'in personele Kasım ayındaki ihlalle ilgili yazılı hiçbir şey bırakmamalarını söylediğini öne sürdü."
+      },
+      {
+        "card_title": "Resmi Açıklama",
+        "card_body": "FBI, Kongre'yi yasal olarak zorunlu olan süreden önce bilgilendirdiğini belirterek iddialara yanıt verdi."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Güvenlik ve Sorumluluk",
+    "cards": [
+      {
+        "card_title": "Kurumsal Etki",
+        "card_body": "Saldırılar, CISA gibi siber güvenlik kurumlarındaki kesintilerin ve işten çıkarmaların bir sonucu olarak değerlendiriliyor."
+      },
+      {
+        "card_title": "Siyasi Tartışmalar",
+        "card_body": "Kongre üyeleri, güvenlik açıklarının yönetimi ve kurum içi iletişim süreçleri hakkında FBI Direktörü'nün ifade vermesini talep ediyor."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Devlet kurumlarının siber güvenlik altyapısı sizce yeterince korunuyor mu?",
+    "reminder_line": "Tekno Pusula ile güncel teknoloji haberlerini takipte kalın."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}

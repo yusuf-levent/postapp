@@ -16797,5 +16797,95 @@
     "topic": "ai",
     "primary_entity": "Adobe",
     "event_key": "adobe_meta_muse_ai_agent_integration"
+  },
+  {
+    "id": "2026-12-11-1800",
+    "date": "2026-12-11",
+    "slot": "18:00",
+    "type": "news",
+    "title_tr": "FBI veritabanında büyük veri ihlali yaşandı",
+    "original_title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says",
+    "entities": [
+      "FBI",
+      "Jamie Raskin",
+      "House Judiciary Committee",
+      "Kash Patel",
+      "National Crime Information Center",
+      "ShinyHunters",
+      "TechCrunch"
+    ],
+    "event_type": "cybersecurity_breach",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-11T18:06:06+03:00",
+    "verified_claims_count": 8,
+    "topic": "security",
+    "primary_entity": "FBI",
+    "event_key": "fbi_data_breach_2026"
   }
 ]

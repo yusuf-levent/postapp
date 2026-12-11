@@ -1,0 +1,37 @@
+{
+  "pipeline_version": 2,
+  "slot": "18:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 218.6,
+  "candidates_tried": 2,
+  "gemini_calls": 32,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 27
+  },
+  "canonical_url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+  "entities": [
+    "FBI",
+    "Jamie Raskin",
+    "House Judiciary Committee",
+    "Kash Patel",
+    "National Crime Information Center",
+    "ShinyHunters",
+    "TechCrunch"
+  ],
+  "event_type": "cybersecurity_breach",
+  "topic": "security",
+  "primary_entity": "FBI",
+  "event_key": "fbi_data_breach_2026",
+  "editorial": {
+    "index": 22,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 0,
+    "topic": "security",
+    "primary_entity": "FBI",
+    "event_key": "fbi_data_breach_2026",
+    "reason": "FBI gibi kritik bir kurumun veri ihlali yaşaması, siber güvenlik ve devlet verilerinin korunması açısından ciddi bir olay."
+  },
+  "generated_at": "2026-12-11T18:06:06+03:00"
+}
