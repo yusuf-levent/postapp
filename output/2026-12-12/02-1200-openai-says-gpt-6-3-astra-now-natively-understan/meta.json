@@ -1,0 +1,37 @@
+{
+  "pipeline_version": 2,
+  "slot": "12:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 78.8,
+  "candidates_tried": 1,
+  "gemini_calls": 20,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 4,
+    "gemini-3.1-flash-lite": 15
+  },
+  "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+  "entities": [
+    "OpenAI",
+    "GPT-6.3 Astra",
+    "Mia Glaese",
+    "Gemini 4 Neon",
+    "Claude Fable 5.2",
+    "Terminal-Bench 4.1"
+  ],
+  "event_type": "product_launch",
+  "topic": "ai",
+  "primary_entity": "OpenAI",
+  "event_key": "openai_gpt_6_3_astra_native_audio_video",
+  "editorial": {
+    "index": 23,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 7,
+    "topic": "ai",
+    "primary_entity": "OpenAI",
+    "event_key": "openai_gpt_6_3_astra_native_audio_video",
+    "reason": "OpenAI'ın ses ve videoyu doğrudan (yerel olarak) işleyebilen yeni amiral gemisi modeli GPT-6.3 Astra'yı duyurması büyük bir AI kırılması."
+  },
+  "generated_at": "2026-12-12T12:03:41+03:00"
+}

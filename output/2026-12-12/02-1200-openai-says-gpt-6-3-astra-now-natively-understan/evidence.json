@@ -1,0 +1,345 @@
+{
+  "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+  "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+  "source_names": [
+    "The Verge",
+    "OpenAI News"
+  ],
+  "checked_at": "2026-12-12T12:02:52+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "OpenAI, ses ve videoyu doğrudan işleyebilen yeni amiral gemisi yapay zeka modeli GPT-6.3 Astra'yı kullanıma sunuyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time."
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "quote": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "quote": "And for the first time, Astra can perceive motion and sound directly."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI araştırma başkan yardımcısı Mia Glaese, yeni modelin video karelerini birlikte işleyerek video analizini daha hızlı ve daha ucuz hale getirdiğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "“That makes video faster and less expensive to analyze,” Mia Glaese, OpenAI’s vice president of research, said during a press briefing."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, GPT-6.3 Astra modelinin Terminal-Bench 4.1 testinde Gemini 4 Neon ve Claude Fable 5.2'den daha iyi performans gösterdiğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "with OpenAI saying GPT-6.3 Astra outperforms Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1"
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "quote": "On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "OpenAI saying GPT-6.3 Astra outperforms Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1"
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI teknik ekibinden Thibault Sottiaux, kalıcı modun modelin karmaşık görevler üzerinde 24 saatten uzun süre bağımsız olarak çalışmasına izin verdiğini söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "“It lets the model work independently on complex tasks for extended periods of time, often over 24 hours when needed,” OpenAI technical staff member Thibault Sottiaux said."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI ve Anthropic, yayınlanmamış modellerinin kriptografide zayıflıklar bulduğunu açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "OpenAI and Anthropic said their unreleased models found weaknesses in cryptography"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "OpenAI and Anthropic said their unreleased models found weaknesses in cryptography, and are backing a push to post-quantum standards."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, yeni modelin hazırlık çerçevesi içinde siber güvenlikte kritik eşiği karşıladığını ve biyolojik ile kimyasal yetenekler için yüksek risk olmaya devam ettiğini belirtiyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "Similar to GPT-6.2 Astra, OpenAI says the new model meets the “critical” threshold in cybersecurity within its preparedness framework, and remains “high” risk for biological and chemical capabilities."
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "quote": "GPT-6.3 Astra meets the same thresholds as GPT-6.2 Astra under our Preparedness Framework: Critical for cybersecurity and High for both biological and chemical capabilities and AI self-improvement."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "OpenAI says the new model meets the “critical” threshold in cybersecurity within its preparedness framework, and remains “high” risk for biological and chemical capabilities."
+        }
+      ]
+    },
+    {
+      "claim": "Thibault Sottiaux, modelin uyum performansının GPT-6.2 Astra ile karşılaştırılabilir düzeyde olduğunu ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "Meanwhile, its alignment performance is “comparable” to GPT-6.2 Astra, according to OpenAI technical staff member Thibault Sottiaux."
+        }
+      ]
+    },
+    {
+      "claim": "GPT-6.3 Astra; ChatGPT ve Codex'te Plus, Pro, Business, Edu ve Enterprise kullanıcıları için kullanıma sunuluyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "GPT-6.3 Astra is rolling out now in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "OpenAI, ses ve videoyu doğrudan işleyebilen yeni amiral gemisi yapay zeka modeli GPT-6.3 Astra'yı kullanıma sunuyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time."
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "quote": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "quote": "And for the first time, Astra can perceive motion and sound directly."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI araştırma başkan yardımcısı Mia Glaese, yeni modelin video karelerini birlikte işleyerek video analizini daha hızlı ve daha ucuz hale getirdiğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "“That makes video faster and less expensive to analyze,” Mia Glaese, OpenAI’s vice president of research, said during a press briefing."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, GPT-6.3 Astra modelinin Terminal-Bench 4.1 testinde Gemini 4 Neon ve Claude Fable 5.2'den daha iyi performans gösterdiğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "with OpenAI saying GPT-6.3 Astra outperforms Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1"
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "quote": "On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "OpenAI saying GPT-6.3 Astra outperforms Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1"
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI teknik ekibinden Thibault Sottiaux, kalıcı modun modelin karmaşık görevler üzerinde 24 saatten uzun süre bağımsız olarak çalışmasına izin verdiğini söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "“It lets the model work independently on complex tasks for extended periods of time, often over 24 hours when needed,” OpenAI technical staff member Thibault Sottiaux said."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI ve Anthropic, yayınlanmamış modellerinin kriptografide zayıflıklar bulduğunu açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "OpenAI and Anthropic said their unreleased models found weaknesses in cryptography"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "OpenAI and Anthropic said their unreleased models found weaknesses in cryptography, and are backing a push to post-quantum standards."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, yeni modelin hazırlık çerçevesi içinde siber güvenlikte kritik eşiği karşıladığını ve biyolojik ile kimyasal yetenekler için yüksek risk olmaya devam ettiğini belirtiyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "Similar to GPT-6.2 Astra, OpenAI says the new model meets the “critical” threshold in cybersecurity within its preparedness framework, and remains “high” risk for biological and chemical capabilities."
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "quote": "GPT-6.3 Astra meets the same thresholds as GPT-6.2 Astra under our Preparedness Framework: Critical for cybersecurity and High for both biological and chemical capabilities and AI self-improvement."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "OpenAI says the new model meets the “critical” threshold in cybersecurity within its preparedness framework, and remains “high” risk for biological and chemical capabilities."
+        }
+      ]
+    },
+    {
+      "claim": "Thibault Sottiaux, modelin uyum performansının GPT-6.2 Astra ile karşılaştırılabilir düzeyde olduğunu ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "Meanwhile, its alignment performance is “comparable” to GPT-6.2 Astra, according to OpenAI technical staff member Thibault Sottiaux."
+        }
+      ]
+    },
+    {
+      "claim": "GPT-6.3 Astra; ChatGPT ve Codex'te Plus, Pro, Business, Edu ve Enterprise kullanıcıları için kullanıma sunuluyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "GPT-6.3 Astra is rolling out now in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "OpenAI, ses ve videoyu doğrudan işleyebilen yeni amiral gemisi yapay zeka modeli GPT-6.3 Astra'yı kullanıma sunuyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time."
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "quote": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "quote": "And for the first time, Astra can perceive motion and sound directly."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI araştırma başkan yardımcısı Mia Glaese, yeni modelin video karelerini birlikte işleyerek video analizini daha hızlı ve daha ucuz hale getirdiğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "“That makes video faster and less expensive to analyze,” Mia Glaese, OpenAI’s vice president of research, said during a press briefing."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, GPT-6.3 Astra modelinin Terminal-Bench 4.1 testinde Gemini 4 Neon ve Claude Fable 5.2'den daha iyi performans gösterdiğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "with OpenAI saying GPT-6.3 Astra outperforms Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1"
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "quote": "On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "OpenAI saying GPT-6.3 Astra outperforms Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1"
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI teknik ekibinden Thibault Sottiaux, kalıcı modun modelin karmaşık görevler üzerinde 24 saatten uzun süre bağımsız olarak çalışmasına izin verdiğini söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "“It lets the model work independently on complex tasks for extended periods of time, often over 24 hours when needed,” OpenAI technical staff member Thibault Sottiaux said."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI ve Anthropic, yayınlanmamış modellerinin kriptografide zayıflıklar bulduğunu açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "OpenAI and Anthropic said their unreleased models found weaknesses in cryptography"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "OpenAI and Anthropic said their unreleased models found weaknesses in cryptography, and are backing a push to post-quantum standards."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, yeni modelin hazırlık çerçevesi içinde siber güvenlikte kritik eşiği karşıladığını ve biyolojik ile kimyasal yetenekler için yüksek risk olmaya devam ettiğini belirtiyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "Similar to GPT-6.2 Astra, OpenAI says the new model meets the “critical” threshold in cybersecurity within its preparedness framework, and remains “high” risk for biological and chemical capabilities."
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "quote": "GPT-6.3 Astra meets the same thresholds as GPT-6.2 Astra under our Preparedness Framework: Critical for cybersecurity and High for both biological and chemical capabilities and AI self-improvement."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "OpenAI says the new model meets the “critical” threshold in cybersecurity within its preparedness framework, and remains “high” risk for biological and chemical capabilities."
+        }
+      ]
+    },
+    {
+      "claim": "Thibault Sottiaux, modelin uyum performansının GPT-6.2 Astra ile karşılaştırılabilir düzeyde olduğunu ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "Meanwhile, its alignment performance is “comparable” to GPT-6.2 Astra, according to OpenAI technical staff member Thibault Sottiaux."
+        }
+      ]
+    },
+    {
+      "claim": "GPT-6.3 Astra; ChatGPT ve Codex'te Plus, Pro, Business, Edu ve Enterprise kullanıcıları için kullanıma sunuluyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "quote": "GPT-6.3 Astra is rolling out now in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra": 2977,
+    "https://openai.com/index/introducing-gpt-6-3-astra": 9487
+  }
+}
