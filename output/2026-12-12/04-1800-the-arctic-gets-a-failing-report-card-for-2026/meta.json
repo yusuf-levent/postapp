@@ -1,0 +1,35 @@
+{
+  "pipeline_version": 2,
+  "slot": "18:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 105.7,
+  "candidates_tried": 3,
+  "gemini_calls": 24,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 23
+  },
+  "canonical_url": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/",
+  "entities": [
+    "Arctic Monitoring",
+    "Arctic Report Card",
+    "Bering Sea",
+    "Chukchi Sea",
+    "Beaufort Sea"
+  ],
+  "event_type": "research_result",
+  "topic": "science",
+  "primary_entity": "Arctic Monitoring",
+  "event_key": "arctic_2026_environmental_report_card",
+  "editorial": {
+    "index": 3,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 6,
+    "topic": "science",
+    "primary_entity": "Arctic Monitoring",
+    "event_key": "arctic_2026_environmental_report_card",
+    "reason": "Arktik bölgesindeki çevresel bozulmanın ve okyanus asitlenmesinin somut, bilimsel verilerle raporlanması, iklim değişikliği etkilerini anlamak için kritik."
+  },
+  "generated_at": "2026-12-12T18:04:18+03:00"
+}
