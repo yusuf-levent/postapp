@@ -1,0 +1,74 @@
+{
+  "cover": {
+    "category_label": "YAPAY ZEKA GÜVENLİĞİ",
+    "title": "Google SynthID artık C2PA verilerini tespit ediyor",
+    "highlight_words": [
+      "SynthID",
+      "C2PA"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "Yapay zeka içeriklerini tanımlama teknolojileri tek bir çatıda birleşiyor.",
+    "source_tags": [
+      "THE VERGE",
+      "GOOGLE BLOG"
+    ]
+  },
+  "context": {
+    "heading": "Yeni Güncelleme Ne Getiriyor?",
+    "cards": [
+      {
+        "card_title": "Genişletilmiş Tespit Yeteneği",
+        "card_body": "Google SynthID Detector, artık sadece kendi filigranlarını değil, C2PA içerik kimlik bilgilerini de tarayabiliyor."
+      },
+      {
+        "card_title": "Kapsamlı Format Desteği",
+        "card_body": "Bu güncelleme ile görsellerin yanı sıra video ve ses dosyalarındaki içerik kimlik bilgileri de kontrol edilebiliyor."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "ÇOKLU DESTEK",
+    "stat_caption": "SynthID teknolojisi, sektörün önde gelen isimleri tarafından destekleniyor.",
+    "stat_quote": "OpenAI, Nvidia, Kakao, Apple ve yeni partner HeyGen, SynthID teknolojisini kullanan şirketler arasında yer alıyor."
+  },
+  "details": {
+    "heading": "Teknolojinin Ekosistemi",
+    "cards": [
+      {
+        "card_title": "C2PA Standartları",
+        "card_body": "Adobe Photoshop ile Canon, Nikon ve Sony kameralar, C2PA içerik kimlik bilgilerini destekleyen araçlar arasında."
+      },
+      {
+        "card_title": "Verify AI API",
+        "card_body": "Google Cloud, görüntü piksellerini ve C2PA meta verilerini kontrol eden Verify AI API'sini genel kullanıma açtı."
+      },
+      {
+        "card_title": "HeyGen Entegrasyonu",
+        "card_body": "Video ve avatar platformu HeyGen, içeriklerini doğrulanabilir kılmak için SynthID kullanmaya başlayacağını duyurdu."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Sektörel ve Kullanıcı Etkisi",
+    "cards": [
+      {
+        "card_title": "İçerik Doğrulama",
+        "card_body": "Verify AI API, üretken yapay zeka özelliklerini ve meta verileri tek bir noktadan kontrol ederek doğrulama sürecini hızlandırıyor."
+      },
+      {
+        "card_title": "Standartlaşma",
+        "card_body": "Farklı şirketlerin ve donanım üreticilerinin aynı standartlarda buluşması, dijital içeriklerin kökenini anlamayı kolaylaştırıyor."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Sizce yapay zeka içeriklerini etiketlemek, dijital güven sorununu çözmek için yeterli mi?",
+    "reminder_line": "Teknoloji dünyasındaki güncel gelişmeleri takip etmek için Tekno Pusula'yı izlemeye devam edin."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Google</title><path d=\"M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z\"/></svg>"
+}

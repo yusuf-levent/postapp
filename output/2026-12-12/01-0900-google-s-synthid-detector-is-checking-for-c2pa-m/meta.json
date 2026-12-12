@@ -1,0 +1,44 @@
+{
+  "pipeline_version": 2,
+  "slot": "09:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 101.2,
+  "candidates_tried": 1,
+  "gemini_calls": 17,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 16
+  },
+  "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+  "entities": [
+    "Google",
+    "SynthID Detector",
+    "C2PA",
+    "OpenAI",
+    "Nvidia",
+    "Kakao",
+    "Apple",
+    "Adobe Photoshop",
+    "Canon",
+    "Nikon",
+    "Sony",
+    "HeyGen",
+    "Google Cloud",
+    "Verify AI API"
+  ],
+  "event_type": "product_update",
+  "topic": "security",
+  "primary_entity": "Google",
+  "event_key": "google_synthid_c2pa_support",
+  "editorial": {
+    "index": 7,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 6,
+    "topic": "security",
+    "primary_entity": "Google",
+    "event_key": "google_synthid_c2pa_support",
+    "reason": "Google'ın SynthID aracına C2PA standardını eklemesi, yapay zeka tarafından üretilen içeriklerin doğrulanması ve dijital güvenilirlik için kritik bir teknik standart adımıdır."
+  },
+  "generated_at": "2026-12-12T09:04:06+03:00"
+}

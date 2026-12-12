@@ -1,0 +1,273 @@
+{
+  "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+  "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+  "source_names": [
+    "The Verge",
+    "Google Blog"
+  ],
+  "checked_at": "2026-12-12T09:03:04+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Google SynthID Detector artık C2PA içerik kimlik bilgilerini tespit edebiliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "quote": "Now Google’s SynthID Detector can also spot C2PA content credentials"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "quote": "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials"
+        }
+      ]
+    },
+    {
+      "claim": "SynthID, OpenAI, Nvidia, Kakao ve Apple gibi şirketler tarafından desteklenmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "quote": "SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it’s only supported by a few companies currently, including OpenAI, Nvidia, Kakao, and Apple."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "quote": "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "quote": "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple, and new partner HeyGen"
+        }
+      ]
+    },
+    {
+      "claim": "C2PA içerik kimlik bilgileri Adobe Photoshop ile Canon, Nikon ve Sony kameralar tarafından desteklenmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "quote": "C2PA content credentials have support from a wider list of tools, including Adobe Photoshop and cameras from companies like Canon, Nikon, and Sony."
+        }
+      ]
+    },
+    {
+      "claim": "Google, HeyGen platformunun SynthID kullanmaya başlayacağını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "quote": "Google also said in the blog post that AI video and avatar platform HeyGen will begin using SynthID."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "quote": "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple, and new partner HeyGen"
+        }
+      ]
+    },
+    {
+      "claim": "Google Cloud, Verify AI API'sini görüntüler için Perşembe gününden itibaren genel kullanıma sunuyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "quote": "Additionally, Google Cloud is making its Verify AI API generally available for images starting on Thursday."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "quote": "Today, Google Cloud is also making the Verify AI API generally available for images"
+        }
+      ]
+    },
+    {
+      "claim": "Verify AI, görüntü piksellerini üretken yapay zeka özellikleri ve C2PA meta verileri açısından kontrol etmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "quote": "Verify AI checks image pixels for generative AI characteristics and checks for C2PA metadata"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "quote": "bringing together C2PA Content Credentials and broader AI image detection in a single API."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Google SynthID Detector artık C2PA içerik kimlik bilgilerini tespit edebiliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "quote": "Now Google’s SynthID Detector can also spot C2PA content credentials"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "quote": "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials"
+        }
+      ]
+    },
+    {
+      "claim": "SynthID, OpenAI, Nvidia, Kakao ve Apple gibi şirketler tarafından desteklenmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "quote": "SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it’s only supported by a few companies currently, including OpenAI, Nvidia, Kakao, and Apple."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "quote": "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "quote": "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple, and new partner HeyGen"
+        }
+      ]
+    },
+    {
+      "claim": "C2PA içerik kimlik bilgileri Adobe Photoshop ile Canon, Nikon ve Sony kameralar tarafından desteklenmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "quote": "C2PA content credentials have support from a wider list of tools, including Adobe Photoshop and cameras from companies like Canon, Nikon, and Sony."
+        }
+      ]
+    },
+    {
+      "claim": "Google, HeyGen platformunun SynthID kullanmaya başlayacağını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "quote": "Google also said in the blog post that AI video and avatar platform HeyGen will begin using SynthID."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "quote": "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple, and new partner HeyGen"
+        }
+      ]
+    },
+    {
+      "claim": "Google Cloud, Verify AI API'sini görüntüler için Perşembe gününden itibaren genel kullanıma sunuyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "quote": "Additionally, Google Cloud is making its Verify AI API generally available for images starting on Thursday."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "quote": "Today, Google Cloud is also making the Verify AI API generally available for images"
+        }
+      ]
+    },
+    {
+      "claim": "Verify AI, görüntü piksellerini üretken yapay zeka özellikleri ve C2PA meta verileri açısından kontrol etmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "quote": "Verify AI checks image pixels for generative AI characteristics and checks for C2PA metadata"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "quote": "bringing together C2PA Content Credentials and broader AI image detection in a single API."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Google SynthID Detector artık C2PA içerik kimlik bilgilerini tespit edebiliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "quote": "Now Google’s SynthID Detector can also spot C2PA content credentials"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "quote": "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials"
+        }
+      ]
+    },
+    {
+      "claim": "SynthID, OpenAI, Nvidia, Kakao ve Apple gibi şirketler tarafından desteklenmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "quote": "SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it’s only supported by a few companies currently, including OpenAI, Nvidia, Kakao, and Apple."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "quote": "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "quote": "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple, and new partner HeyGen"
+        }
+      ]
+    },
+    {
+      "claim": "C2PA içerik kimlik bilgileri Adobe Photoshop ile Canon, Nikon ve Sony kameralar tarafından desteklenmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "quote": "C2PA content credentials have support from a wider list of tools, including Adobe Photoshop and cameras from companies like Canon, Nikon, and Sony."
+        }
+      ]
+    },
+    {
+      "claim": "Google, HeyGen platformunun SynthID kullanmaya başlayacağını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "quote": "Google also said in the blog post that AI video and avatar platform HeyGen will begin using SynthID."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "quote": "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple, and new partner HeyGen"
+        }
+      ]
+    },
+    {
+      "claim": "Google Cloud, Verify AI API'sini görüntüler için Perşembe gününden itibaren genel kullanıma sunuyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "quote": "Additionally, Google Cloud is making its Verify AI API generally available for images starting on Thursday."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "quote": "Today, Google Cloud is also making the Verify AI API generally available for images"
+        }
+      ]
+    },
+    {
+      "claim": "Verify AI, görüntü piksellerini üretken yapay zeka özellikleri ve C2PA meta verileri açısından kontrol etmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "quote": "Verify AI checks image pixels for generative AI characteristics and checks for C2PA metadata"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "quote": "bringing together C2PA Content Credentials and broader AI image detection in a single API."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": 1301,
+    "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/": 469
+  }
+}
