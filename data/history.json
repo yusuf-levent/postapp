@@ -17431,5 +17431,95 @@
     "topic": "science",
     "primary_entity": "Arctic Monitoring",
     "event_key": "arctic_2026_environmental_report_card"
+  },
+  {
+    "id": "2026-12-12-2000",
+    "date": "2026-12-12",
+    "slot": "20:00",
+    "type": "edu",
+    "title_tr": "Matic, 'Droid' adlı yeni ev yardımcısını duyurdu",
+    "original_title": "Matic is making a robot with arms",
+    "source_urls": [
+      "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser"
+    ],
+    "canonical_url": "https://theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+    "entities": [
+      "Matic",
+      "Matic Robots",
+      "Droid",
+      "Mehul Nariyawala",
+      "Google Nest",
+      "Roborock",
+      "Dreame"
+    ],
+    "event_type": "product_announcement",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-12T20:04:19+03:00",
+    "verified_claims_count": 8,
+    "topic": "robotics",
+    "primary_entity": "Matic",
+    "event_key": "matic_robot_housekeeper_arms_launch"
   }
 ]
