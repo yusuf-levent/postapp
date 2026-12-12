@@ -1,0 +1,38 @@
+{
+  "pipeline_version": 2,
+  "slot": "21:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 98.7,
+  "candidates_tried": 1,
+  "gemini_calls": 23,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 22
+  },
+  "canonical_url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+  "entities": [
+    "Eaton Zveare",
+    "Electronic Arts",
+    "Sri Lanka",
+    "Ghana",
+    "Zambia",
+    "Nigeria",
+    "Fiji",
+    "Ethiopia"
+  ],
+  "event_type": "cybersecurity_vulnerability_disclosure",
+  "topic": "security",
+  "primary_entity": "Eaton Zveare",
+  "event_key": "flaws-exposed-by-an-ethical-hacker-highl",
+  "editorial": {
+    "index": 15,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 7,
+    "topic": "security",
+    "primary_entity": "Eaton Zveare",
+    "event_key": "",
+    "reason": "Yapay zekanın siber güvenlik açıklarını bulma ve istismar etme süreçlerini nasıl değiştirdiğine dair etik hacker perspektifi, güvenlik okuryazarlığı için önemli."
+  },
+  "generated_at": "2026-12-12T21:04:51+03:00"
+}

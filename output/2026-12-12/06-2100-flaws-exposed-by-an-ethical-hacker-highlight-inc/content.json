@@ -1,0 +1,73 @@
+{
+  "cover": {
+    "category_label": "SİBER GÜVENLİK",
+    "title": "Göçmenlik sistemlerinde büyük veri açığı tespit edildi",
+    "highlight_words": [
+      "veri açığı"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "Altı ülkenin resmi sistemlerinde pasaport görüntüleri erişime açık hale geldi.",
+    "source_tags": [
+      "BBC NEWS",
+      "ARS TECHNICA"
+    ]
+  },
+  "context": {
+    "heading": "Olayın arka planı",
+    "cards": [
+      {
+        "card_title": "Sistemlere erişim",
+        "card_body": "Güvenlik araştırmacısı Eaton Zveare; Sri Lanka, Gana, Zambiya, Nijerya, Fiji ve Etiyopya'nın resmi göçmenlik sistemlerine erişti."
+      },
+      {
+        "card_title": "Yöntem ve teknikler",
+        "card_body": "Zveare, bu açıkları yapay zeka kullanmadan, klasik web ve API hataları gibi geleneksel tekniklerle bulduğunu belirtti."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "830.000",
+    "stat_caption": "Erişilen pasaport görüntüsü sayısı",
+    "stat_quote": "On a technical level these are just classic, well-known web and API bugs. There’s no secret zero-day that was used here or anything. - Eaton Zveare"
+  },
+  "details": {
+    "heading": "Etkilenen isimler ve tepkiler",
+    "cards": [
+      {
+        "card_title": "Ünlü isimler",
+        "card_body": "Zveare'in paylaştığı örneklerde Sussex Dükü ve Düşesi, Angelina Jolie, Boris Johnson ve Sam Altman gibi isimlerin pasaportları yer aldı."
+      },
+      {
+        "card_title": "OpenAI'ın açıklaması",
+        "card_body": "OpenAI, Sam Altman'ın yeni bir pasaport aldığını ve eski pasaportunun kötüye kullanıldığına dair bir kanıt olmadığını duyurdu."
+      },
+      {
+        "card_title": "Hükümetlerin tutumu",
+        "card_body": "Nijerya hükümeti, Zveare'in bulgularıyla ilgili olarak endişelenecek gerçek bir durum olmadığını ifade etti."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Sektörel yansımalar",
+    "cards": [
+      {
+        "card_title": "Siber güvenlik riski",
+        "card_body": "Singapur Changi Havalimanı'nda yaşanan 1,7 milyon yolcunun verisinin çalındığı olay, sınır sistemlerinin hassasiyetini hatırlatıyor."
+      },
+      {
+        "card_title": "Araştırmacı profili",
+        "card_body": "Eaton Zveare, 2016 yılında Electronic Arts'a yönelik siber saldırı nedeniyle hüküm giymiş bir isim olarak biliniyor."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Resmi kurumların dijital güvenlik altyapıları yeterince denetleniyor mu?",
+    "reminder_line": "Tekno Pusula ile güncel siber güvenlik gelişmelerini takipte kalın."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}
