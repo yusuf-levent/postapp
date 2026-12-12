@@ -1,0 +1,45 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
+      "local_path": "/home/runner/work/postapp/postapp/output/2026-12-12/03-1500-here-is-jensen-huang-s-plan-to-stop-nvidia-chip/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "width": 1024,
+      "height": 683,
+      "alt_text": ""
+    },
+    {
+      "source": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "local_path": "/home/runner/work/postapp/postapp/output/2026-12-12/03-1500-here-is-jensen-huang-s-plan-to-stop-nvidia-chip/images/img-2.png",
+      "license": "",
+      "author": "",
+      "credit_url": "https://en.wikipedia.org/wiki/Jensen%20Huang",
+      "width": 1745,
+      "height": 2324,
+      "alt_text": "Jensen Huang"
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2020/08/14/47215-450995786_large.mp4",
+      "license": "Pixabay License",
+      "author": "nanoslavic",
+      "credit_url": "https://pixabay.com/videos/id-47215/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Video Dungeon Boss",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Video%20Dungeon%20Boss.mp3"
+    }
+  ]
+}

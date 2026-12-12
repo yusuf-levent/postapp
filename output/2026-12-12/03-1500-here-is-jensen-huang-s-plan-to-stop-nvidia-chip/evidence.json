@@ -1,0 +1,299 @@
+{
+  "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+  "canonical_url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+  "source_names": [
+    "TechCrunch",
+    "Engadget",
+    "BBC News – Technology"
+  ],
+  "checked_at": "2026-12-12T15:02:54+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Jensen Huang, bu ay Kongre huzuruna üçüncü kez çıktı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "quote": "In his third appearance before Congress this month, Jensen Huang shared a change Nvidia is making to its business that he thinks will better protect U.S. national security."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+          "quote": "Appearing for his third congressional grilling in little more than a week, Huang pledged to ensure Nvidia \"does not do business with bad actors\" and shared his plans to reduce Beijing's access to his company's chips."
+        }
+      ]
+    },
+    {
+      "claim": "Jensen Huang, Temsilciler Meclisi İstihbarat Komitesi'ndeki kapalı oturumda Nvidia'nın uçtan uca uyumluluk iş modelini benimseyeceğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "quote": "In his opening statement for a closed-door briefing with the House Intelligence Committee, Huang said that the company will adopt an “end-to-end compliance business model when delivering Nvidia AI infrastructure.”"
+        }
+      ]
+    },
+    {
+      "claim": "Nvidia, bulut sağlayıcılarına bireysel parça yerine eksiksiz bilgisayar sistemleri tedarik edeceğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "quote": "This means that the company will supply complete computer systems, rather than individual parts, to its cloud providers."
+        }
+      ]
+    },
+    {
+      "claim": "Bulut sağlayıcıları, tüm son kullanıcıları Nvidia'ya bildirmek zorunda olacak.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "quote": "Nvidia will retain ownership of these computer systems throughout their use and require cloud providers to disclose all end users to Nvidia."
+        }
+      ]
+    },
+    {
+      "claim": "Nvidia, bulut müşterilerinin güvenlik standartlarına uyup uymadığını doğrulamak için bilgisayarları fiziksel olarak denetleyecek.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "quote": "Nvidia will also conduct physical inspections of these computers to verify that its cloud customers are complying with its security standards."
+        }
+      ]
+    },
+    {
+      "claim": "ABD dışındaki tüm neocloud müşterilerinin Fleet intelligence yazılımını kullanması zorunlu hale getirilecek.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "quote": "As Nvidia previously stated, the company will also now require all non-U.S. neocloud customers to use its Fleet intelligence software, which is an open source monitoring program that tracks GPU activity after deployment."
+        }
+      ]
+    },
+    {
+      "claim": "Megaspeed, Singapur merkezli bir şirkettir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "quote": "Though Megaspeed is a Singaporean company, the U.S. government suspects that the business was involved in diverting advanced Nvidia chips to China and evading U.S. export controls."
+        },
+        {
+          "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+          "quote": "...through her role as an executive at Singaporean company Megaspeed."
+        },
+        {
+          "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+          "quote": "...an alleged Chinese spy who had reportedly been selling NVIDIA chips to unauthorized buyers in China through her role as an executive at Singaporean company Megaspeed."
+        }
+      ]
+    },
+    {
+      "claim": "Senatör Mark Warner, Jensen Huang'ı Ocak ayında yeniden ifade vermeye çağırmak istediğini söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "quote": "Sen. Mark Warner (D-VA) already said he wants to call Huang back to testify in January."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Jensen Huang, bu ay Kongre huzuruna üçüncü kez çıktı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "quote": "In his third appearance before Congress this month, Jensen Huang shared a change Nvidia is making to its business that he thinks will better protect U.S. national security."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+          "quote": "Appearing for his third congressional grilling in little more than a week, Huang pledged to ensure Nvidia \"does not do business with bad actors\" and shared his plans to reduce Beijing's access to his company's chips."
+        }
+      ]
+    },
+    {
+      "claim": "Jensen Huang, Temsilciler Meclisi İstihbarat Komitesi'ndeki kapalı oturumda Nvidia'nın uçtan uca uyumluluk iş modelini benimseyeceğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "quote": "In his opening statement for a closed-door briefing with the House Intelligence Committee, Huang said that the company will adopt an “end-to-end compliance business model when delivering Nvidia AI infrastructure.”"
+        }
+      ]
+    },
+    {
+      "claim": "Nvidia, bulut sağlayıcılarına bireysel parça yerine eksiksiz bilgisayar sistemleri tedarik edeceğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "quote": "This means that the company will supply complete computer systems, rather than individual parts, to its cloud providers."
+        }
+      ]
+    },
+    {
+      "claim": "Bulut sağlayıcıları, tüm son kullanıcıları Nvidia'ya bildirmek zorunda olacak.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "quote": "Nvidia will retain ownership of these computer systems throughout their use and require cloud providers to disclose all end users to Nvidia."
+        }
+      ]
+    },
+    {
+      "claim": "Nvidia, bulut müşterilerinin güvenlik standartlarına uyup uymadığını doğrulamak için bilgisayarları fiziksel olarak denetleyecek.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "quote": "Nvidia will also conduct physical inspections of these computers to verify that its cloud customers are complying with its security standards."
+        }
+      ]
+    },
+    {
+      "claim": "ABD dışındaki tüm neocloud müşterilerinin Fleet intelligence yazılımını kullanması zorunlu hale getirilecek.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "quote": "As Nvidia previously stated, the company will also now require all non-U.S. neocloud customers to use its Fleet intelligence software, which is an open source monitoring program that tracks GPU activity after deployment."
+        }
+      ]
+    },
+    {
+      "claim": "Megaspeed, Singapur merkezli bir şirkettir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "quote": "Though Megaspeed is a Singaporean company, the U.S. government suspects that the business was involved in diverting advanced Nvidia chips to China and evading U.S. export controls."
+        },
+        {
+          "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+          "quote": "...through her role as an executive at Singaporean company Megaspeed."
+        },
+        {
+          "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+          "quote": "...an alleged Chinese spy who had reportedly been selling NVIDIA chips to unauthorized buyers in China through her role as an executive at Singaporean company Megaspeed."
+        }
+      ]
+    },
+    {
+      "claim": "Senatör Mark Warner, Jensen Huang'ı Ocak ayında yeniden ifade vermeye çağırmak istediğini söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "quote": "Sen. Mark Warner (D-VA) already said he wants to call Huang back to testify in January."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Jensen Huang, bu ay Kongre huzuruna üçüncü kez çıktı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "quote": "In his third appearance before Congress this month, Jensen Huang shared a change Nvidia is making to its business that he thinks will better protect U.S. national security."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+          "quote": "Appearing for his third congressional grilling in little more than a week, Huang pledged to ensure Nvidia \"does not do business with bad actors\" and shared his plans to reduce Beijing's access to his company's chips."
+        }
+      ]
+    },
+    {
+      "claim": "Jensen Huang, Temsilciler Meclisi İstihbarat Komitesi'ndeki kapalı oturumda Nvidia'nın uçtan uca uyumluluk iş modelini benimseyeceğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "quote": "In his opening statement for a closed-door briefing with the House Intelligence Committee, Huang said that the company will adopt an “end-to-end compliance business model when delivering Nvidia AI infrastructure.”"
+        }
+      ]
+    },
+    {
+      "claim": "Nvidia, bulut sağlayıcılarına bireysel parça yerine eksiksiz bilgisayar sistemleri tedarik edeceğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "quote": "This means that the company will supply complete computer systems, rather than individual parts, to its cloud providers."
+        }
+      ]
+    },
+    {
+      "claim": "Bulut sağlayıcıları, tüm son kullanıcıları Nvidia'ya bildirmek zorunda olacak.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "quote": "Nvidia will retain ownership of these computer systems throughout their use and require cloud providers to disclose all end users to Nvidia."
+        }
+      ]
+    },
+    {
+      "claim": "Nvidia, bulut müşterilerinin güvenlik standartlarına uyup uymadığını doğrulamak için bilgisayarları fiziksel olarak denetleyecek.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "quote": "Nvidia will also conduct physical inspections of these computers to verify that its cloud customers are complying with its security standards."
+        }
+      ]
+    },
+    {
+      "claim": "ABD dışındaki tüm neocloud müşterilerinin Fleet intelligence yazılımını kullanması zorunlu hale getirilecek.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "quote": "As Nvidia previously stated, the company will also now require all non-U.S. neocloud customers to use its Fleet intelligence software, which is an open source monitoring program that tracks GPU activity after deployment."
+        }
+      ]
+    },
+    {
+      "claim": "Megaspeed, Singapur merkezli bir şirkettir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "quote": "Though Megaspeed is a Singaporean company, the U.S. government suspects that the business was involved in diverting advanced Nvidia chips to China and evading U.S. export controls."
+        },
+        {
+          "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+          "quote": "...through her role as an executive at Singaporean company Megaspeed."
+        },
+        {
+          "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+          "quote": "...an alleged Chinese spy who had reportedly been selling NVIDIA chips to unauthorized buyers in China through her role as an executive at Singaporean company Megaspeed."
+        }
+      ]
+    },
+    {
+      "claim": "Senatör Mark Warner, Jensen Huang'ı Ocak ayında yeniden ifade vermeye çağırmak istediğini söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "quote": "Sen. Mark Warner (D-VA) already said he wants to call Huang back to testify in January."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/": 3077,
+    "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/": 3097,
+    "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss": 5445
+  }
+}
