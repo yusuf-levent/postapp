@@ -2,3 +2,4 @@
 
 - ⚠️ `09:00` [news] Google SynthID artık C2PA verilerini tespit ediyor — 4/6 platform
 - ⚠️ `12:00` [news] OpenAI, GPT-6.3 Astra modelini kullanıma sunuyor — 4/6 platform
+- ⚠️ `15:00` [news] Jensen Huang Kongre'de Yeni Modeli Açıkladı — 3/6 platform
