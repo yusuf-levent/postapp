@@ -48,14 +48,10 @@ def generate_captions(
 def _effective_length(platform: str, text: str) -> int:
     """Platforma özel uzunluk: X'te URL 23 karakter sayılır, Threads'te emoji UTF-8 byte."""
     rules = platforms_config().platforms[platform]
-    if platform == "x" and rules.url_length:
-        import re
+    if platform == "x":
+        from app.common import x_weighted_length
 
-        urls = re.findall(r"https?://\S+", text)
-        length = len(text)
-        for u in urls:
-            length += rules.url_length - len(u)
-        return length
+        return x_weighted_length(text, rules.url_length or 23)
     if platform == "threads":
         return len(text.encode("utf-8"))
     return len(text)

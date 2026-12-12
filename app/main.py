@@ -586,16 +586,24 @@ def _publish_prepared(
 # ============================================================ yardımcı fonksiyonlar
 def _format_caption_text(platform: str, text: str, hashtags: list[str] | None = None) -> str:
     """Açıklama metnine platform karakter/byte limitini aşmayacak şekilde hashtag ekler."""
+    from app.write.captions import _effective_length
+
     base = (text or "").strip()
-    if not hashtags:
-        return base
     rules = platforms_config().platforms.get(platform)
     limit = rules.limit if rules else 2000
+    if rules and _effective_length(platform, base) > limit:
+        # Eski/yanlış sayılmış açıklamalar (ör. X'te emoji 2 karakter) kurtarmada da sınırı aşmasın.
+        while base and _effective_length(platform, base + "…") > limit:
+            parts = base.rsplit(None, 1)
+            base = parts[0] if len(parts) > 1 else base[:-1]
+        base = base.rstrip(" .,") + "…"
+    if not hashtags:
+        return base
     tags_str = " ".join(f"#{h.lstrip('#').strip()}" for h in hashtags if h.lstrip("#").strip())
     if not tags_str or tags_str in base:
         return base
     combined = f"{base}\n\n{tags_str}"
-    length = len(combined.encode("utf-8")) if platform == "threads" else len(combined)
+    length = _effective_length(platform, combined) if rules else len(combined)
     if length <= limit:
         return combined
     return base

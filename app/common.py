@@ -21,6 +21,24 @@ USER_AGENT = (
 _TRANS_TABLE = str.maketrans("çÇğĞıIİöÖşŞüÜ", "cCgGiIioOsSuU")
 
 
+_X_URL_RE = re.compile(r"https?://\S+")
+# twitter-text v3: bu aralıklardaki karakterler 1, diğerleri (emoji, "…", CJK) 2 sayılır.
+_X_LIGHT_RANGES = ((0x0000, 0x10FF), (0x2000, 0x200D), (0x2010, 0x201F), (0x2032, 0x2037))
+
+
+def x_weighted_length(text: str, url_length: int = 23) -> int:
+    """X'in kendi sayımına göre uzunluk (emoji 2, URL 23 karakter).
+
+    Emoji dizileri için güvenli tarafta kalacak şekilde fazla sayabilir, asla eksik saymaz.
+    """
+    total = 0
+    for part in _X_URL_RE.split(text or ""):
+        for ch in part:
+            cp = ord(ch)
+            total += 1 if any(lo <= cp <= hi for lo, hi in _X_LIGHT_RANGES) else 2
+    return total + url_length * len(_X_URL_RE.findall(text or ""))
+
+
 def setup_logging(level: int = logging.INFO) -> logging.Logger:
     logging.basicConfig(
         level=level,
