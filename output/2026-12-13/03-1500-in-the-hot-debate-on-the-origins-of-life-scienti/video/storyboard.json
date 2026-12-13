@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Güneş Sisteminin Oluşumu ve Yaşamın Kökeni",
+      "body": "Evrenin doğumundan milyarlarca yıl sonra başlayan süreç ve bilim insanlarının çalışmaları."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "4,6 Milyar Yıl Önce",
+      "body": "Evrenin doğumundan yaklaşık 9 milyar yıl sonra, bir gaz ve toz bulutu çökerek Güneş sistemini oluşturdu."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Stanley Miller Deneyi",
+      "body": "1952 yılında Chicago Üniversitesinde yüksek lisans öğrencisi olan Stanley Miller cesur bir deney gerçekleştirdi."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Bilimsel Krizler",
+      "body": "Betül Kaçar, bilimsel bir alan için kriz anından daha heyecan verici bir şey olmadığını ifade etti."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1497749
+  },
+  "music": true,
+  "orig_audio": false
+}

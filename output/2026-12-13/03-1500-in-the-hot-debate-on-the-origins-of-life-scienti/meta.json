@@ -1,0 +1,33 @@
+{
+  "pipeline_version": 2,
+  "slot": "15:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 83.7,
+  "candidates_tried": 2,
+  "gemini_calls": 18,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 12,
+    "gemini-3.1-flash-lite": 5
+  },
+  "canonical_url": "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/",
+  "entities": [
+    "Wired",
+    "Quanta Magazine"
+  ],
+  "event_type": "research_result",
+  "topic": "science",
+  "primary_entity": "Wired",
+  "event_key": "origins_of_life_scientific_debate_breakthrough",
+  "editorial": {
+    "index": 8,
+    "publishable": true,
+    "importance": 6,
+    "education_value": 7,
+    "topic": "science",
+    "primary_entity": "Wired",
+    "event_key": "origins_of_life_scientific_debate_breakthrough",
+    "reason": "Yaşamın kökenine dair bilimsel teorilerde yeni yaklaşım ve kriz tartışması."
+  },
+  "generated_at": "2026-12-13T15:03:52+03:00"
+}
