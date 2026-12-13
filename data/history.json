@@ -17870,5 +17870,95 @@
     "topic": "science",
     "primary_entity": "Wired",
     "event_key": "origins_of_life_scientific_debate_breakthrough"
+  },
+  {
+    "id": "2026-12-13-1800",
+    "date": "2026-12-13",
+    "slot": "18:00",
+    "type": "news",
+    "title_tr": "Boox Picco e-kitap okuyucuyu duyurdu",
+    "original_title": "Boox’s Picco takes the tiny e-reader crown",
+    "source_urls": [
+      "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on"
+    ],
+    "canonical_url": "https://theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+    "entities": [
+      "Boox",
+      "Picco",
+      "Xteink",
+      "X4 Pro",
+      "Kindle",
+      "Kobo",
+      "Palma"
+    ],
+    "event_type": "product_launch",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-13T18:04:47+03:00",
+    "verified_claims_count": 8,
+    "topic": "consumer",
+    "primary_entity": "Boox",
+    "event_key": "boox_picco_mini_ereader_launch"
   }
 ]

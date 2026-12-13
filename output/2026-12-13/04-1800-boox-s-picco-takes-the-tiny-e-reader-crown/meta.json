@@ -1,0 +1,38 @@
+{
+  "pipeline_version": 2,
+  "slot": "18:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 130.0,
+  "candidates_tried": 3,
+  "gemini_calls": 31,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 4,
+    "gemini-3.1-flash-lite": 26
+  },
+  "canonical_url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+  "entities": [
+    "Boox",
+    "Picco",
+    "Xteink",
+    "X4 Pro",
+    "Kindle",
+    "Kobo",
+    "Palma"
+  ],
+  "event_type": "product_launch",
+  "topic": "consumer",
+  "primary_entity": "Boox",
+  "event_key": "boox_picco_mini_ereader_launch",
+  "editorial": {
+    "index": 11,
+    "publishable": true,
+    "importance": 6,
+    "education_value": 7,
+    "topic": "consumer",
+    "primary_entity": "Boox",
+    "event_key": "boox_picco_mini_ereader_launch",
+    "reason": "Android yerine sadeleştirilmiş yazılımla gelen yeni cep boyu e-okuyucu."
+  },
+  "generated_at": "2026-12-13T18:04:47+03:00"
+}
