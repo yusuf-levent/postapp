@@ -1,0 +1,259 @@
+{
+  "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+  "canonical_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+  "source_names": [
+    "TechCrunch"
+  ],
+  "checked_at": "2026-12-13T12:03:17+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Eski Anthropic çalışanı Gavin Weinberg ve eski OpenAI çalışanı Jasmine Wang, yapay zeka politikaları konusunda danışmanlık yapmak üzere Encode adlı kâr amacı gütmeyen kuruluşa katıldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "quote": "Gavin Weinberg, formerly at Anthropic, announced his week resignation that he has resigned to join Encode, a nonprofit that advocates for responsible AI development. Jasmine Wang, a former OpenAI safety employee who was recently fired under what she called “suspicious circumstances,” has also joined Encode. Both will advise on the more technical aspects of AI policymaking."
+        }
+      ]
+    },
+    {
+      "claim": "Encode, 2020 yılında kurulmuş olup California'nın SB 53 sayılı yasasının ortak sponsorluğunu yapmıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "quote": "Encode, founded in 2020, has become an active player in AI lawmaking. It co-sponsored California’s SB 53, a 2025 law requiring major AI developers to be more open about safety"
+        }
+      ]
+    },
+    {
+      "claim": "California'da sunulan SB 27 sayılı yasa tasarısı, eyaletin sınır yapay zeka araştırmalarında kullanılan işlem gücünü sınırlama yetkisi vermeyi hedeflemektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "quote": "Now it is co-sponsoring California bill SB 27, dubbed the Keeping Human Control of AI Act, which would give the state escalating ways to force a slowdown. For example, the bill would allow the state to limit the compute used for frontier AI research and development"
+        }
+      ]
+    },
+    {
+      "claim": "Gavin Weinberg, Şubat ayında Anthropic'e katıldığında Claude modelinin araştırma ve geliştirmesinin yaklaşık %1'inin yapay zeka tarafından yürütüldüğünü, bu oranın Ağustos ayında %26'ya çıktığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "quote": "When he joined Anthropic in February, he said, the company’s AI model Claude was leading about 1% of its research and development. By August, that figure had grown to about 26%."
+        }
+      ]
+    },
+    {
+      "claim": "METR adlı kâr amacı gütmeyen kuruluş, Kasım ayındaki raporunda Anthropic modellerindeki hızlanmanın yaklaşık %80'inden yapay zekanın sorumlu olduğunu tahmin etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "quote": "In a November report, METR, a nonprofit that evaluates AI systems, estimated that AI itself was likely responsible for about 80% of the recent speedup in how fast Anthropic’s models are improving"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic CEO'su Dario Amodei, şirketin daha yetenekli modelleri kullanmadan önce 14 günlük bir bekleme süresi uyguladığını ve bir sonraki modelin ön eğitimini en az altı hafta ertelediğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "quote": "He said that Anthropic had put in place a 14-day waiting period before using significantly more capable models to advance future models and delayed pre-training of its next model by at least six weeks"
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI sözcüsü, şirketin liderlik kararıyla sınır model eğitimini iki kez durdurduğunu ve GPT-6.1 Astra'nın yayınlanmasını güvenlik standartlarını karşılamadığı gerekçesiyle ertelediğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "quote": "OpenAI pushed back on that characterization, pointing to leadership’s decisions to pause frontier model training on two occasions and delay releasing GPT-6.1 Astra because it didn’t meet the company’s safety standards."
+        }
+      ]
+    },
+    {
+      "claim": "New York eyaletinde sunulan RAISE Act 2.0 tasarısı, düzenleyicilere geliştiricilerin yeni modelleri eğitmek için ayırabileceği işlem gücünü sınırlama yetkisi vermeyi amaçlamaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "quote": "New York lawmakers have recently introduced the RAISE Act 2.0, which would build on the state’s existing AI safety law by giving regulators the power to limit the computing power developers can devote to training new models or automating AI research."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Eski Anthropic çalışanı Gavin Weinberg ve eski OpenAI çalışanı Jasmine Wang, yapay zeka politikaları konusunda danışmanlık yapmak üzere Encode adlı kâr amacı gütmeyen kuruluşa katıldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "quote": "Gavin Weinberg, formerly at Anthropic, announced his week resignation that he has resigned to join Encode, a nonprofit that advocates for responsible AI development. Jasmine Wang, a former OpenAI safety employee who was recently fired under what she called “suspicious circumstances,” has also joined Encode. Both will advise on the more technical aspects of AI policymaking."
+        }
+      ]
+    },
+    {
+      "claim": "Encode, 2020 yılında kurulmuş olup California'nın SB 53 sayılı yasasının ortak sponsorluğunu yapmıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "quote": "Encode, founded in 2020, has become an active player in AI lawmaking. It co-sponsored California’s SB 53, a 2025 law requiring major AI developers to be more open about safety"
+        }
+      ]
+    },
+    {
+      "claim": "California'da sunulan SB 27 sayılı yasa tasarısı, eyaletin sınır yapay zeka araştırmalarında kullanılan işlem gücünü sınırlama yetkisi vermeyi hedeflemektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "quote": "Now it is co-sponsoring California bill SB 27, dubbed the Keeping Human Control of AI Act, which would give the state escalating ways to force a slowdown. For example, the bill would allow the state to limit the compute used for frontier AI research and development"
+        }
+      ]
+    },
+    {
+      "claim": "Gavin Weinberg, Şubat ayında Anthropic'e katıldığında Claude modelinin araştırma ve geliştirmesinin yaklaşık %1'inin yapay zeka tarafından yürütüldüğünü, bu oranın Ağustos ayında %26'ya çıktığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "quote": "When he joined Anthropic in February, he said, the company’s AI model Claude was leading about 1% of its research and development. By August, that figure had grown to about 26%."
+        }
+      ]
+    },
+    {
+      "claim": "METR adlı kâr amacı gütmeyen kuruluş, Kasım ayındaki raporunda Anthropic modellerindeki hızlanmanın yaklaşık %80'inden yapay zekanın sorumlu olduğunu tahmin etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "quote": "In a November report, METR, a nonprofit that evaluates AI systems, estimated that AI itself was likely responsible for about 80% of the recent speedup in how fast Anthropic’s models are improving"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic CEO'su Dario Amodei, şirketin daha yetenekli modelleri kullanmadan önce 14 günlük bir bekleme süresi uyguladığını ve bir sonraki modelin ön eğitimini en az altı hafta ertelediğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "quote": "He said that Anthropic had put in place a 14-day waiting period before using significantly more capable models to advance future models and delayed pre-training of its next model by at least six weeks"
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI sözcüsü, şirketin liderlik kararıyla sınır model eğitimini iki kez durdurduğunu ve GPT-6.1 Astra'nın yayınlanmasını güvenlik standartlarını karşılamadığı gerekçesiyle ertelediğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "quote": "OpenAI pushed back on that characterization, pointing to leadership’s decisions to pause frontier model training on two occasions and delay releasing GPT-6.1 Astra because it didn’t meet the company’s safety standards."
+        }
+      ]
+    },
+    {
+      "claim": "New York eyaletinde sunulan RAISE Act 2.0 tasarısı, düzenleyicilere geliştiricilerin yeni modelleri eğitmek için ayırabileceği işlem gücünü sınırlama yetkisi vermeyi amaçlamaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "quote": "New York lawmakers have recently introduced the RAISE Act 2.0, which would build on the state’s existing AI safety law by giving regulators the power to limit the computing power developers can devote to training new models or automating AI research."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Eski Anthropic çalışanı Gavin Weinberg ve eski OpenAI çalışanı Jasmine Wang, yapay zeka politikaları konusunda danışmanlık yapmak üzere Encode adlı kâr amacı gütmeyen kuruluşa katıldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "quote": "Gavin Weinberg, formerly at Anthropic, announced his week resignation that he has resigned to join Encode, a nonprofit that advocates for responsible AI development. Jasmine Wang, a former OpenAI safety employee who was recently fired under what she called “suspicious circumstances,” has also joined Encode. Both will advise on the more technical aspects of AI policymaking."
+        }
+      ]
+    },
+    {
+      "claim": "Encode, 2020 yılında kurulmuş olup California'nın SB 53 sayılı yasasının ortak sponsorluğunu yapmıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "quote": "Encode, founded in 2020, has become an active player in AI lawmaking. It co-sponsored California’s SB 53, a 2025 law requiring major AI developers to be more open about safety"
+        }
+      ]
+    },
+    {
+      "claim": "California'da sunulan SB 27 sayılı yasa tasarısı, eyaletin sınır yapay zeka araştırmalarında kullanılan işlem gücünü sınırlama yetkisi vermeyi hedeflemektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "quote": "Now it is co-sponsoring California bill SB 27, dubbed the Keeping Human Control of AI Act, which would give the state escalating ways to force a slowdown. For example, the bill would allow the state to limit the compute used for frontier AI research and development"
+        }
+      ]
+    },
+    {
+      "claim": "Gavin Weinberg, Şubat ayında Anthropic'e katıldığında Claude modelinin araştırma ve geliştirmesinin yaklaşık %1'inin yapay zeka tarafından yürütüldüğünü, bu oranın Ağustos ayında %26'ya çıktığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "quote": "When he joined Anthropic in February, he said, the company’s AI model Claude was leading about 1% of its research and development. By August, that figure had grown to about 26%."
+        }
+      ]
+    },
+    {
+      "claim": "METR adlı kâr amacı gütmeyen kuruluş, Kasım ayındaki raporunda Anthropic modellerindeki hızlanmanın yaklaşık %80'inden yapay zekanın sorumlu olduğunu tahmin etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "quote": "In a November report, METR, a nonprofit that evaluates AI systems, estimated that AI itself was likely responsible for about 80% of the recent speedup in how fast Anthropic’s models are improving"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic CEO'su Dario Amodei, şirketin daha yetenekli modelleri kullanmadan önce 14 günlük bir bekleme süresi uyguladığını ve bir sonraki modelin ön eğitimini en az altı hafta ertelediğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "quote": "He said that Anthropic had put in place a 14-day waiting period before using significantly more capable models to advance future models and delayed pre-training of its next model by at least six weeks"
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI sözcüsü, şirketin liderlik kararıyla sınır model eğitimini iki kez durdurduğunu ve GPT-6.1 Astra'nın yayınlanmasını güvenlik standartlarını karşılamadığı gerekçesiyle ertelediğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "quote": "OpenAI pushed back on that characterization, pointing to leadership’s decisions to pause frontier model training on two occasions and delay releasing GPT-6.1 Astra because it didn’t meet the company’s safety standards."
+        }
+      ]
+    },
+    {
+      "claim": "New York eyaletinde sunulan RAISE Act 2.0 tasarısı, düzenleyicilere geliştiricilerin yeni modelleri eğitmek için ayırabileceği işlem gücünü sınırlama yetkisi vermeyi amaçlamaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "quote": "New York lawmakers have recently introduced the RAISE Act 2.0, which would build on the state’s existing AI safety law by giving regulators the power to limit the computing power developers can devote to training new models or automating AI research."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/": 8775
+  }
+}
