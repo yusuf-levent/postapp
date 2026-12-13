@@ -1,0 +1,220 @@
+{
+  "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+  "canonical_url": "https://huggingface.co/blog/hf-s3ream",
+  "source_names": [
+    "Hugging Face Blog"
+  ],
+  "checked_at": "2026-12-13T21:03:31+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "hf-s3ream is an open source tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "quote": "Today we introduce hf-s3ream, a tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket."
+        },
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "quote": "It is open source, and it is the tool we suggest to partners who bring large datasets from S3."
+        },
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "quote": "hf-s3ream is built for large datasets: many terabytes, and hundreds of thousands of files. It is open source, and it is the tool we suggest to partners who bring large datasets from S3."
+        }
+      ]
+    },
+    {
+      "claim": "hf-s3ream runs on HF Jobs, which are billed by the minute.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "quote": "The copy itself runs on HF Jobs, billed by the minute."
+        }
+      ]
+    },
+    {
+      "claim": "In the largest test, hf-s3ream copied more than 1,000 TiB across 11.7 million files in less than 6 hours for less than $1 of Jobs per TiB.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "quote": "In our largest test, hf-s3ream copied more than 1,000 TiB across 11.7 million files in less than 6 hours, for less than $1 of Jobs per TiB."
+        }
+      ]
+    },
+    {
+      "claim": "The hf CLI version 2.4 or later is required to install the hf-s3ream extension from the terminal.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "quote": "# if you don't have the hf CLI yet (version 2.4 or later):"
+        },
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "quote": "# if you don't have the hf CLI yet (version 2.4 or later):\ncurl -LsSf https://hf.co/cli/install.sh | bash\n# add the hf-s3ream extension\nhf extensions install glutamatt/hf-s3ream"
+        }
+      ]
+    },
+    {
+      "claim": "On 10 December 2026, the author copied one million gigabytes (1,017 TiB) of model checkpoints from an S3 bucket into a Hugging Face Bucket in 5 hours and 40 minutes.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "Public sources like the buckets of the AWS Open Data registry do not require any AWS key.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "quote": "A public source needs no AWS key at all, for example the buckets of the AWS Open Data registry."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "hf-s3ream is an open source tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "quote": "Today we introduce hf-s3ream, a tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket."
+        },
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "quote": "It is open source, and it is the tool we suggest to partners who bring large datasets from S3."
+        },
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "quote": "hf-s3ream is built for large datasets: many terabytes, and hundreds of thousands of files. It is open source, and it is the tool we suggest to partners who bring large datasets from S3."
+        }
+      ]
+    },
+    {
+      "claim": "hf-s3ream runs on HF Jobs, which are billed by the minute.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "quote": "The copy itself runs on HF Jobs, billed by the minute."
+        }
+      ]
+    },
+    {
+      "claim": "In the largest test, hf-s3ream copied more than 1,000 TiB across 11.7 million files in less than 6 hours for less than $1 of Jobs per TiB.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "quote": "In our largest test, hf-s3ream copied more than 1,000 TiB across 11.7 million files in less than 6 hours, for less than $1 of Jobs per TiB."
+        }
+      ]
+    },
+    {
+      "claim": "The hf CLI version 2.4 or later is required to install the hf-s3ream extension from the terminal.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "quote": "# if you don't have the hf CLI yet (version 2.4 or later):"
+        },
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "quote": "# if you don't have the hf CLI yet (version 2.4 or later):\ncurl -LsSf https://hf.co/cli/install.sh | bash\n# add the hf-s3ream extension\nhf extensions install glutamatt/hf-s3ream"
+        }
+      ]
+    },
+    {
+      "claim": "On 10 December 2026, the author copied one million gigabytes (1,017 TiB) of model checkpoints from an S3 bucket into a Hugging Face Bucket in 5 hours and 40 minutes.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "Public sources like the buckets of the AWS Open Data registry do not require any AWS key.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "quote": "A public source needs no AWS key at all, for example the buckets of the AWS Open Data registry."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "hf-s3ream is an open source tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "quote": "Today we introduce hf-s3ream, a tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket."
+        },
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "quote": "It is open source, and it is the tool we suggest to partners who bring large datasets from S3."
+        },
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "quote": "hf-s3ream is built for large datasets: many terabytes, and hundreds of thousands of files. It is open source, and it is the tool we suggest to partners who bring large datasets from S3."
+        }
+      ]
+    },
+    {
+      "claim": "hf-s3ream runs on HF Jobs, which are billed by the minute.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "quote": "The copy itself runs on HF Jobs, billed by the minute."
+        }
+      ]
+    },
+    {
+      "claim": "In the largest test, hf-s3ream copied more than 1,000 TiB across 11.7 million files in less than 6 hours for less than $1 of Jobs per TiB.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "quote": "In our largest test, hf-s3ream copied more than 1,000 TiB across 11.7 million files in less than 6 hours, for less than $1 of Jobs per TiB."
+        }
+      ]
+    },
+    {
+      "claim": "The hf CLI version 2.4 or later is required to install the hf-s3ream extension from the terminal.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "quote": "# if you don't have the hf CLI yet (version 2.4 or later):"
+        },
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "quote": "# if you don't have the hf CLI yet (version 2.4 or later):\ncurl -LsSf https://hf.co/cli/install.sh | bash\n# add the hf-s3ream extension\nhf extensions install glutamatt/hf-s3ream"
+        }
+      ]
+    },
+    {
+      "claim": "On 10 December 2026, the author copied one million gigabytes (1,017 TiB) of model checkpoints from an S3 bucket into a Hugging Face Bucket in 5 hours and 40 minutes.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "Public sources like the buckets of the AWS Open Data registry do not require any AWS key.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "quote": "A public source needs no AWS key at all, for example the buckets of the AWS Open Data registry."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://huggingface.co/blog/hf-s3ream": 21265
+  }
+}
