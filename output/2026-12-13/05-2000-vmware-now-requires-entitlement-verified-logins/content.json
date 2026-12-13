@@ -1,0 +1,127 @@
+{
+  "cover": {
+    "category_label": "YAZILIM DÜNYASI",
+    "title": "Broadcom, VMware Bilgi Bankası Erişimini Sınırladı",
+    "highlight_words": [
+      "VMware",
+      "Erişimini Sınırladı"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "Kullanıcıların teknik belgelere ulaşması için artık aktif aboneliği olması gerekiyor.",
+    "source_tags": [
+      "Ars Technica"
+    ]
+  },
+  "problem": {
+    "heading": "Eski Açık Erişim Dönemi Kapatıldı",
+    "cards": [
+      {
+        "card_title": "Kısıtlama Doğrulandı",
+        "card_body": "Broadcom, VMware Bilgi Bankası (KB) makalelerine erişimin kısıtlandığını resmen doğruladı."
+      },
+      {
+        "card_title": "Abonelik Şartı",
+        "card_body": "Kullanıcılar, makalelere erişebilmek için artık aktif bir abonelikle sisteme giriş yapmak zorunda."
+      }
+    ],
+    "code_block": ""
+  },
+  "steps": [
+    {
+      "heading": "Kısıtlamanın Gerekçesi Nedir?",
+      "cards": [
+        {
+          "card_title": "Platform Güvenliği",
+          "card_body": "Broadcom sözcüsü, hamlenin platform güvenliğini artırmayı amaçladığını belirtti."
+        },
+        {
+          "card_title": "Sınırlı Erişim",
+          "card_body": "Hassas teknik belgelere sınırsız erişimin önüne geçilmesi hedefleniyor."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "Endüstri Standardı Vurgusu",
+      "cards": [
+        {
+          "card_title": "Sektör Uyumu",
+          "card_body": "Açık erişimin kaldırılmasının kurumsal yazılım endüstrisindeki standart uygulamalarla uyumlu olduğu ifade edildi."
+        },
+        {
+          "card_title": "Diğer Şirketler",
+          "card_body": "IBM ve SAP gibi devlerin de bilgi makalelerine erişimi kısıtlayan yazılım şirketlerine örnek oluşturduğu belirtildi."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "Belgelere Nasıl Erişilir?",
+      "cards": [
+        {
+          "card_title": "Aktif Destek",
+          "card_body": "Aktif destek müşterileri, Site ID'lerine bağlı kurumsal kullanıcı profilleriyle belgelere ulaşabilir."
+        },
+        {
+          "card_title": "Destek Portalı",
+          "card_body": "Giriş işlemleri Broadcom Destek Portalı üzerinden gerçekleştiriliyor."
+        }
+      ],
+      "code_block": ""
+    }
+  ],
+  "cta": {
+    "question": "VMware KB makalelerine getirilen bu erişim kısıtlaması iş akışınızı nasıl etkileyecek?",
+    "reminder_line": "Teknoloji dünyasındaki doğrulanmış gelişmeleri takip etmek için Tekno Pusula'yı takipte kalın."
+  },
+  "context": {
+    "heading": "Eski Açık Erişim Dönemi Kapatıldı",
+    "cards": [
+      {
+        "card_title": "Kısıtlama Doğrulandı",
+        "card_body": "Broadcom, VMware Bilgi Bankası (KB) makalelerine erişimin kısıtlandığını resmen doğruladı."
+      },
+      {
+        "card_title": "Abonelik Şartı",
+        "card_body": "Kullanıcılar, makalelere erişebilmek için artık aktif bir abonelikle sisteme giriş yapmak zorunda."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "💡",
+    "stat_caption": "Kısıtlamanın Gerekçesi Nedir?",
+    "stat_quote": ""
+  },
+  "details": {
+    "heading": "Endüstri Standardı Vurgusu",
+    "cards": [
+      {
+        "card_title": "Sektör Uyumu",
+        "card_body": "Açık erişimin kaldırılmasının kurumsal yazılım endüstrisindeki standart uygulamalarla uyumlu olduğu ifade edildi."
+      },
+      {
+        "card_title": "Diğer Şirketler",
+        "card_body": "IBM ve SAP gibi devlerin de bilgi makalelerine erişimi kısıtlayan yazılım şirketlerine örnek oluşturduğu belirtildi."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Belgelere Nasıl Erişilir?",
+    "cards": [
+      {
+        "card_title": "Aktif Destek",
+        "card_body": "Aktif destek müşterileri, Site ID'lerine bağlı kurumsal kullanıcı profilleriyle belgelere ulaşabilir."
+      },
+      {
+        "card_title": "Destek Portalı",
+        "card_body": "Giriş işlemleri Broadcom Destek Portalı üzerinden gerçekleştiriliyor."
+      }
+    ]
+  },
+  "tag_label_2": "NEDEN ÖNEMLİ?",
+  "tag_label_3": "İPUCU",
+  "tag_label_4": "ADIM ADIM",
+  "tag_label_5": "PRATİK",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}

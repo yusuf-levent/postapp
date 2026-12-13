@@ -1,0 +1,199 @@
+{
+  "title": "VMware now requires “entitlement-verified logins” to access support articles",
+  "canonical_url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+  "source_names": [
+    "Ars Technica"
+  ],
+  "checked_at": "2026-12-13T20:03:31+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Broadcom, VMware Bilgi Bankası (KB) makalelerine erişimi kısıtladığını doğruladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+          "quote": "In a statement to Ars Technica, a Broadcom spokesperson confirmed that Broadcom has restricted access to VMware KB articles"
+        }
+      ]
+    },
+    {
+      "claim": "Kullanıcılar, VMware KB makalelerine erişmek için artık aktif abonelikle giriş yapmaları gerektiğini bildirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+          "quote": "This week, some people online reported being unable to access VMware KB articles unless they’re logged in with active subscriptions."
+        }
+      ]
+    },
+    {
+      "claim": "Broadcom sözcüsü, kısıtlamanın platform güvenliğini artırmak ve hassas teknik belgelere sınırsız erişimi önlemek amacıyla yapıldığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+          "quote": "To enhance platform security, especially in the era of AI-accelerated security breaches, and prevent unrestricted access to sensitive technical documentation, Broadcom now requires authenticated, entitlement-verified logins for Knowledge Base articles."
+        }
+      ]
+    },
+    {
+      "claim": "Broadcom sözcüsü, açık erişimin kaldırılmasının kurumsal yazılım endüstrisindeki standart uygulamalarla uyumlu olduğunu iddia etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+          "quote": "Broadcom’s spokesperson claimed that killing open access to KB is “in line with standard practice in the enterprise software industry and protects proprietary product information while ensuring resources are securely delivered to verified users.”"
+        }
+      ]
+    },
+    {
+      "claim": "Broadcom sözcüsü, IBM ve SAP'nin bilgi makalelerine erişimi kısıtlayan yazılım şirketlerine örnek olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+          "quote": "Examples of software companies that restrict access to knowledge articles include IBM and SAP."
+        }
+      ]
+    },
+    {
+      "claim": "Broadcom sözcüsü, aktif destek müşterilerinin Site ID'lerine bağlı bir kurumsal kullanıcı profiliyle Broadcom Destek Portalı'na giriş yaparak belgelere erişebileceklerini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+          "quote": "“Active support customers maintain uninterrupted access to their product documentation by signing into the Broadcom Support Portal with an enterprise user profile (rather than a basic account) linked to their Site ID."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Broadcom, VMware Bilgi Bankası (KB) makalelerine erişimi kısıtladığını doğruladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+          "quote": "In a statement to Ars Technica, a Broadcom spokesperson confirmed that Broadcom has restricted access to VMware KB articles"
+        }
+      ]
+    },
+    {
+      "claim": "Kullanıcılar, VMware KB makalelerine erişmek için artık aktif abonelikle giriş yapmaları gerektiğini bildirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+          "quote": "This week, some people online reported being unable to access VMware KB articles unless they’re logged in with active subscriptions."
+        }
+      ]
+    },
+    {
+      "claim": "Broadcom sözcüsü, kısıtlamanın platform güvenliğini artırmak ve hassas teknik belgelere sınırsız erişimi önlemek amacıyla yapıldığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+          "quote": "To enhance platform security, especially in the era of AI-accelerated security breaches, and prevent unrestricted access to sensitive technical documentation, Broadcom now requires authenticated, entitlement-verified logins for Knowledge Base articles."
+        }
+      ]
+    },
+    {
+      "claim": "Broadcom sözcüsü, açık erişimin kaldırılmasının kurumsal yazılım endüstrisindeki standart uygulamalarla uyumlu olduğunu iddia etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+          "quote": "Broadcom’s spokesperson claimed that killing open access to KB is “in line with standard practice in the enterprise software industry and protects proprietary product information while ensuring resources are securely delivered to verified users.”"
+        }
+      ]
+    },
+    {
+      "claim": "Broadcom sözcüsü, IBM ve SAP'nin bilgi makalelerine erişimi kısıtlayan yazılım şirketlerine örnek olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+          "quote": "Examples of software companies that restrict access to knowledge articles include IBM and SAP."
+        }
+      ]
+    },
+    {
+      "claim": "Broadcom sözcüsü, aktif destek müşterilerinin Site ID'lerine bağlı bir kurumsal kullanıcı profiliyle Broadcom Destek Portalı'na giriş yaparak belgelere erişebileceklerini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+          "quote": "“Active support customers maintain uninterrupted access to their product documentation by signing into the Broadcom Support Portal with an enterprise user profile (rather than a basic account) linked to their Site ID."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Broadcom, VMware Bilgi Bankası (KB) makalelerine erişimi kısıtladığını doğruladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+          "quote": "In a statement to Ars Technica, a Broadcom spokesperson confirmed that Broadcom has restricted access to VMware KB articles"
+        }
+      ]
+    },
+    {
+      "claim": "Kullanıcılar, VMware KB makalelerine erişmek için artık aktif abonelikle giriş yapmaları gerektiğini bildirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+          "quote": "This week, some people online reported being unable to access VMware KB articles unless they’re logged in with active subscriptions."
+        }
+      ]
+    },
+    {
+      "claim": "Broadcom sözcüsü, kısıtlamanın platform güvenliğini artırmak ve hassas teknik belgelere sınırsız erişimi önlemek amacıyla yapıldığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+          "quote": "To enhance platform security, especially in the era of AI-accelerated security breaches, and prevent unrestricted access to sensitive technical documentation, Broadcom now requires authenticated, entitlement-verified logins for Knowledge Base articles."
+        }
+      ]
+    },
+    {
+      "claim": "Broadcom sözcüsü, açık erişimin kaldırılmasının kurumsal yazılım endüstrisindeki standart uygulamalarla uyumlu olduğunu iddia etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+          "quote": "Broadcom’s spokesperson claimed that killing open access to KB is “in line with standard practice in the enterprise software industry and protects proprietary product information while ensuring resources are securely delivered to verified users.”"
+        }
+      ]
+    },
+    {
+      "claim": "Broadcom sözcüsü, IBM ve SAP'nin bilgi makalelerine erişimi kısıtlayan yazılım şirketlerine örnek olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+          "quote": "Examples of software companies that restrict access to knowledge articles include IBM and SAP."
+        }
+      ]
+    },
+    {
+      "claim": "Broadcom sözcüsü, aktif destek müşterilerinin Site ID'lerine bağlı bir kurumsal kullanıcı profiliyle Broadcom Destek Portalı'na giriş yaparak belgelere erişebileceklerini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+          "quote": "“Active support customers maintain uninterrupted access to their product documentation by signing into the Broadcom Support Portal with an enterprise user profile (rather than a basic account) linked to their Site ID."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/": 1734
+  }
+}
