@@ -1,0 +1,33 @@
+{
+  "pipeline_version": 2,
+  "slot": "09:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 96.3,
+  "candidates_tried": 6,
+  "gemini_calls": 26,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 2,
+    "gemini-3.1-flash-lite": 23
+  },
+  "canonical_url": "https://huggingface.co/blog/training-swarms-part-2",
+  "entities": [
+    "Hugging Face",
+    "Agent Swarms"
+  ],
+  "event_type": "research_publication",
+  "topic": "ai",
+  "primary_entity": "Hugging Face",
+  "event_key": "hugging_face_multi_agent_swarms_communication_analysis",
+  "editorial": {
+    "index": 19,
+    "publishable": true,
+    "importance": 6,
+    "education_value": 8,
+    "topic": "ai",
+    "primary_entity": "Hugging Face",
+    "event_key": "hugging_face_multi_agent_swarms_communication_analysis",
+    "reason": "Çoklu yapay zeka ajanlarının (swarms) iletişim kurmasının ne zaman faydalı olduğuna dair teknik bir incelemedir."
+  },
+  "generated_at": "2026-12-13T09:05:13+03:00"
+}
