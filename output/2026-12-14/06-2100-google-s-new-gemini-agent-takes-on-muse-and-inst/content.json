@@ -1,0 +1,73 @@
+{
+  "cover": {
+    "category_label": "YAPAY ZEKA",
+    "title": "Google, Gemini Agent ile yeni bir dönem başlatıyor",
+    "highlight_words": [
+      "Gemini Agent"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "Kesintisiz sohbet deneyimi ve Google uygulamalarıyla tam entegrasyon geliyor.",
+    "source_tags": [
+      "TECHCRUNCH",
+      "GOOGLE BLOG"
+    ]
+  },
+  "context": {
+    "heading": "Gemini Agent nedir?",
+    "cards": [
+      {
+        "card_title": "Kesintisiz Sohbet",
+        "card_body": "Gemini Agent, önceki mesajlardan bağlamı ileri taşıyan tek bir sohbet dizisi sunarak etkileşimi kolaylaştırıyor."
+      },
+      {
+        "card_title": "Evrensel Asistan",
+        "card_body": "Google, Gemini'yi kişisel ve proaktif bir yardımcıya dönüştürme vizyonu doğrultusunda bu yeni ürünü geliştirdi."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "70+",
+    "stat_caption": "Gemini Live, dünya genelinde 70'ten fazla dilde ve lehçede yeni yetenekler kazandı.",
+    "stat_quote": "Gemini Live artık konuşabileceğiniz, gördüklerinizi gösterebileceğiniz ve siz kapattıktan sonra da çalışmaya devam eden tek yer."
+  },
+  "details": {
+    "heading": "Neler yapabiliyor?",
+    "cards": [
+      {
+        "card_title": "Uygulama Entegrasyonu",
+        "card_body": "Gmail, Calendar, Drive ve Photos gibi Google servislerine doğrudan bağlanarak kurulum gerektirmeden çalışıyor."
+      },
+      {
+        "card_title": "Mesajlaşma Desteği",
+        "card_body": "Android'de Google Messages ile entegre olup metinlerden detay çekebiliyor, özet çıkarabiliyor ve yanıt taslakları hazırlıyor."
+      },
+      {
+        "card_title": "Geniş Platform Desteği",
+        "card_body": "ABD, Kanada, Avustralya ve Güney Kore'de Android, iOS, web, macOS ve Windows üzerinden kullanılabiliyor."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Kullanıcıya etkisi",
+    "cards": [
+      {
+        "card_title": "Verimlilik Odaklılık",
+        "card_body": "Google ekosistemindeki verilerin tek bir çatı altında toplanması, kullanıcıların karmaşık kurulumlarla uğraşmasını engelliyor."
+      },
+      {
+        "card_title": "Proaktif Yardım",
+        "card_body": "Gemini Agent, kullanıcıların günlük görevlerini daha hızlı tamamlaması için proaktif bir asistan olarak konumlanıyor."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Gemini Agent'ın Google uygulamalarıyla bu denli iç içe geçmesi, dijital asistan kullanım alışkanlıklarınızı değiştirir mi?",
+    "reminder_line": "Gelecek yıl daha fazla ülkede kullanıma sunulması planlanıyor."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Google</title><path d=\"M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z\"/></svg>"
+}

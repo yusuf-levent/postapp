@@ -1,0 +1,343 @@
+{
+  "title": "Google’s new Gemini agent takes on Muse and Instinct",
+  "canonical_url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+  "source_names": [
+    "TechCrunch",
+    "Wired",
+    "The Verge",
+    "Google Blog"
+  ],
+  "checked_at": "2026-12-14T21:03:47+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Google, Gemini agent adında yeni bir ürün piyasaya sürüyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "quote": "The idea behind the new product, called Gemini agent, is to provide a single conversation thread that can forward context from previous messages."
+        },
+        {
+          "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+          "quote": "Gemini Agent, announced on Monday, now features a continuous conversation thread."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+          "quote": "The updated Gemini agent now lets you chat in one continuous conversation and has a charming icon at the top."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "quote": "Today, we're taking a major step toward our vision of making Gemini a universal AI assistant. Building on Gemini's ability to complete everyday tasks for free in 190+ countries, we're introducing the new Gemini agent"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "quote": "we're introducing the new Gemini agent, a personal, proactive, and powerful way to get things done in one continuous conversation"
+        }
+      ]
+    },
+    {
+      "claim": "Gemini Agent, Calendar, Gmail ve Drive gibi diğer Google uygulamalarına bağlanabiliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "quote": "Gemini Agent will live in a new “Agent” tab and, like Gemini in Chrome, it will connect to other Google apps like Calendar, Gmail, and Drive."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "quote": "Because your Gmail, Calendar, Drive, Photos, saved logins, and more already live securely under one Google roof, there is no complicated setup required."
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, ABD'deki Android kullanıcıları için Google Messages için yeni bir bağlayıcı yayınladığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "quote": "The company said that it is also releasing a new connector for Google Messages on Android in the U.S. that will allow this Gemini agent to pull details from texts, summarize chats, and help users draft and send replies."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "quote": "Rolling out in beta on Android 4 soon, you can also choose to connect Google Messages so that Gemini can pull details from your texts, catch you up on chats, and help draft and send replies."
+        }
+      ]
+    },
+    {
+      "claim": "Gemini Live, iOS ve Android üzerinde 70'ten fazla dilde yeni özellikler kazandı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "quote": "Google also announced it was adding new features to Gemini Live in more than 70 languages across iOS and Android."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "quote": "Starting today, we’re launching new agentic capabilities in Gemini Live on Android and iOS, powered by our new Gemini 4 Live model. Gemini Live is now the only place you can talk things through, show what you see, and hand off tasks that keep working after you hang up, free of charge in 70+ languages and dialects."
+        }
+      ]
+    },
+    {
+      "claim": "Yeni Gemini agent; ABD, Kanada, Avustralya ve Güney Kore'deki tüm kullanıcılara Android, iOS, web, macOS ve Windows üzerinden sunuluyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "quote": "The new Gemini agent is rolling out to all users in the U.S., Canada, Australia, and South Korea across Android, iOS, web, macOS, and Windows"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "quote": "Starting today in the U.S., Canada, Australia, and South Korea, the new Gemini agent brings personal, proactive, and powerful help into one continuous conversation across mobile, web, macOS, and Windows"
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, gelecek yıl daha fazla ülkede kullanıma sunma planlarının olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "quote": "with plans to make it available in more countries next year."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "quote": "expanding to more countries early next year."
+        }
+      ]
+    },
+    {
+      "claim": "Google, bu ayın başlarında e-posta adreslerine sahip avatarlar olan Minis'i başlattı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "quote": "Earlier this month, it launched Minis, which are avatars with email addresses, but still powered by Gemini."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Google, Gemini agent adında yeni bir ürün piyasaya sürüyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "quote": "The idea behind the new product, called Gemini agent, is to provide a single conversation thread that can forward context from previous messages."
+        },
+        {
+          "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+          "quote": "Gemini Agent, announced on Monday, now features a continuous conversation thread."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+          "quote": "The updated Gemini agent now lets you chat in one continuous conversation and has a charming icon at the top."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "quote": "Today, we're taking a major step toward our vision of making Gemini a universal AI assistant. Building on Gemini's ability to complete everyday tasks for free in 190+ countries, we're introducing the new Gemini agent"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "quote": "we're introducing the new Gemini agent, a personal, proactive, and powerful way to get things done in one continuous conversation"
+        }
+      ]
+    },
+    {
+      "claim": "Gemini Agent, Calendar, Gmail ve Drive gibi diğer Google uygulamalarına bağlanabiliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "quote": "Gemini Agent will live in a new “Agent” tab and, like Gemini in Chrome, it will connect to other Google apps like Calendar, Gmail, and Drive."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "quote": "Because your Gmail, Calendar, Drive, Photos, saved logins, and more already live securely under one Google roof, there is no complicated setup required."
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, ABD'deki Android kullanıcıları için Google Messages için yeni bir bağlayıcı yayınladığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "quote": "The company said that it is also releasing a new connector for Google Messages on Android in the U.S. that will allow this Gemini agent to pull details from texts, summarize chats, and help users draft and send replies."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "quote": "Rolling out in beta on Android 4 soon, you can also choose to connect Google Messages so that Gemini can pull details from your texts, catch you up on chats, and help draft and send replies."
+        }
+      ]
+    },
+    {
+      "claim": "Gemini Live, iOS ve Android üzerinde 70'ten fazla dilde yeni özellikler kazandı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "quote": "Google also announced it was adding new features to Gemini Live in more than 70 languages across iOS and Android."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "quote": "Starting today, we’re launching new agentic capabilities in Gemini Live on Android and iOS, powered by our new Gemini 4 Live model. Gemini Live is now the only place you can talk things through, show what you see, and hand off tasks that keep working after you hang up, free of charge in 70+ languages and dialects."
+        }
+      ]
+    },
+    {
+      "claim": "Yeni Gemini agent; ABD, Kanada, Avustralya ve Güney Kore'deki tüm kullanıcılara Android, iOS, web, macOS ve Windows üzerinden sunuluyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "quote": "The new Gemini agent is rolling out to all users in the U.S., Canada, Australia, and South Korea across Android, iOS, web, macOS, and Windows"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "quote": "Starting today in the U.S., Canada, Australia, and South Korea, the new Gemini agent brings personal, proactive, and powerful help into one continuous conversation across mobile, web, macOS, and Windows"
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, gelecek yıl daha fazla ülkede kullanıma sunma planlarının olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "quote": "with plans to make it available in more countries next year."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "quote": "expanding to more countries early next year."
+        }
+      ]
+    },
+    {
+      "claim": "Google, bu ayın başlarında e-posta adreslerine sahip avatarlar olan Minis'i başlattı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "quote": "Earlier this month, it launched Minis, which are avatars with email addresses, but still powered by Gemini."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Google, Gemini agent adında yeni bir ürün piyasaya sürüyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "quote": "The idea behind the new product, called Gemini agent, is to provide a single conversation thread that can forward context from previous messages."
+        },
+        {
+          "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+          "quote": "Gemini Agent, announced on Monday, now features a continuous conversation thread."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+          "quote": "The updated Gemini agent now lets you chat in one continuous conversation and has a charming icon at the top."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "quote": "Today, we're taking a major step toward our vision of making Gemini a universal AI assistant. Building on Gemini's ability to complete everyday tasks for free in 190+ countries, we're introducing the new Gemini agent"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "quote": "we're introducing the new Gemini agent, a personal, proactive, and powerful way to get things done in one continuous conversation"
+        }
+      ]
+    },
+    {
+      "claim": "Gemini Agent, Calendar, Gmail ve Drive gibi diğer Google uygulamalarına bağlanabiliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "quote": "Gemini Agent will live in a new “Agent” tab and, like Gemini in Chrome, it will connect to other Google apps like Calendar, Gmail, and Drive."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "quote": "Because your Gmail, Calendar, Drive, Photos, saved logins, and more already live securely under one Google roof, there is no complicated setup required."
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, ABD'deki Android kullanıcıları için Google Messages için yeni bir bağlayıcı yayınladığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "quote": "The company said that it is also releasing a new connector for Google Messages on Android in the U.S. that will allow this Gemini agent to pull details from texts, summarize chats, and help users draft and send replies."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "quote": "Rolling out in beta on Android 4 soon, you can also choose to connect Google Messages so that Gemini can pull details from your texts, catch you up on chats, and help draft and send replies."
+        }
+      ]
+    },
+    {
+      "claim": "Gemini Live, iOS ve Android üzerinde 70'ten fazla dilde yeni özellikler kazandı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "quote": "Google also announced it was adding new features to Gemini Live in more than 70 languages across iOS and Android."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "quote": "Starting today, we’re launching new agentic capabilities in Gemini Live on Android and iOS, powered by our new Gemini 4 Live model. Gemini Live is now the only place you can talk things through, show what you see, and hand off tasks that keep working after you hang up, free of charge in 70+ languages and dialects."
+        }
+      ]
+    },
+    {
+      "claim": "Yeni Gemini agent; ABD, Kanada, Avustralya ve Güney Kore'deki tüm kullanıcılara Android, iOS, web, macOS ve Windows üzerinden sunuluyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "quote": "The new Gemini agent is rolling out to all users in the U.S., Canada, Australia, and South Korea across Android, iOS, web, macOS, and Windows"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "quote": "Starting today in the U.S., Canada, Australia, and South Korea, the new Gemini agent brings personal, proactive, and powerful help into one continuous conversation across mobile, web, macOS, and Windows"
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, gelecek yıl daha fazla ülkede kullanıma sunma planlarının olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "quote": "with plans to make it available in more countries next year."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "quote": "expanding to more countries early next year."
+        }
+      ]
+    },
+    {
+      "claim": "Google, bu ayın başlarında e-posta adreslerine sahip avatarlar olan Minis'i başlattı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "quote": "Earlier this month, it launched Minis, which are avatars with email addresses, but still powered by Gemini."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/": 2690,
+    "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/": 3755,
+    "https://www.theverge.com/tech/1055733/google-gemini-ai-agent": 2165,
+    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/": 7621
+  }
+}

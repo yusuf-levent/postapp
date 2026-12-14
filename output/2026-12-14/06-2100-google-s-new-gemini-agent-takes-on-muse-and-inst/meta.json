@@ -1,0 +1,42 @@
+{
+  "pipeline_version": 2,
+  "slot": "21:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 96.4,
+  "candidates_tried": 1,
+  "gemini_calls": 19,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 4,
+    "gemini-3.1-flash-lite": 14
+  },
+  "canonical_url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+  "entities": [
+    "Google",
+    "Gemini",
+    "Gemini agent",
+    "Muse",
+    "Instinct",
+    "Gemini Live",
+    "Universal Commerce Protocol",
+    "UCP",
+    "Google Messages",
+    "Android",
+    "iOS"
+  ],
+  "event_type": "product_launch",
+  "topic": "ai",
+  "primary_entity": "Google",
+  "event_key": "google-s-new-gemini-agent-takes-on-muse",
+  "editorial": {
+    "index": 1,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 7,
+    "topic": "ai",
+    "primary_entity": "Google",
+    "event_key": "",
+    "reason": "Google'ın yeni Gemini ajanı lansmanı, yapay zeka pazarında somut bir rekabet hamlesidir."
+  },
+  "generated_at": "2026-12-14T21:04:49+03:00"
+}
