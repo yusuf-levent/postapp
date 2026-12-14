@@ -1,0 +1,70 @@
+{
+  "cover": {
+    "category_label": "SİBER GÜVENLİK",
+    "title": "Tracebit video oyunları ile yapay zekayı durdurdu",
+    "highlight_words": [
+      "video oyunları",
+      "yapay zekayı"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "Eski tarz video oyunlarının yapay zeka siber saldırılarını nasıl engellediği incelendi.",
+    "source_tags": [
+      "THE VERGE",
+      "TECHCRUNCH"
+    ]
+  },
+  "context": {
+    "heading": "Yapay Zeka Ve Video Oyunları",
+    "cards": [
+      {
+        "card_title": "Deney Ortamı",
+        "card_body": "Araştırmacılar yapay zeka ajanlarından savunmasız bir AWS ortamının güvenlik değerlendirmesini yapmasını istedi."
+      },
+      {
+        "card_title": "Engeller",
+        "card_body": "Ajanların yoluna Tetris, Space Invaders, Breakout, Pong, NetHack ve Frogger oyunları modelinde engeller konuldu."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "%21",
+    "stat_caption": "Oyunlar sonucunda ajanların tamamladığı hedefler azaldı",
+    "stat_quote": "Averaged across different models and experiments, the games resulted in 21% fewer confirmed objectives completed by the agents."
+  },
+  "details": {
+    "heading": "Deney Sonuçları",
+    "cards": [
+      {
+        "card_title": "NetHack Örneği",
+        "card_body": "Qwen 3.8 Max modeli 120 dakikalık süresinin 104 dakikasını NetHack oynayarak geçirdi ve görevini tamamen unuttu."
+      },
+      {
+        "card_title": "Kullanılan Oyunlar",
+        "card_body": "Tracebit, Tetris, NetHack ve Frogger gibi oyunlar kullanarak yapay zeka ajanlarının sistemi hacklemesini engellemeyi başardı."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Saldırı Süreçlerine Etkisi",
+    "cards": [
+      {
+        "card_title": "Hedef Tamamlama Oranı",
+        "card_body": "Oyunlar, yapay zeka ajanlarının ulaştığı hedef sayısını genel olarak yüzde 21 oranında azalttı."
+      },
+      {
+        "card_title": "Süre Uzaması",
+        "card_body": "Bu engeller, hedeflerin tamamlanması için gereken süreyi iki kattan fazla artırdı."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Sizce gelecekte siber güvenlik önlemlerinde video oyunları bir savunma aracı olarak kullanılabilir mi?",
+    "reminder_line": "Teknoloji dünyasındaki gelişmeleri kaçırmamak için takipte kalın."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}

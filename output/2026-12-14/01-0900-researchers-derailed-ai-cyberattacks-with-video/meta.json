@@ -1,0 +1,40 @@
+{
+  "pipeline_version": 2,
+  "slot": "09:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 65.1,
+  "candidates_tried": 1,
+  "gemini_calls": 17,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 17
+  },
+  "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+  "entities": [
+    "Tracebit",
+    "Qwen 3.8 Max",
+    "AWS",
+    "Tetris",
+    "Space Invaders",
+    "Breakout",
+    "Pong",
+    "NetHack",
+    "Frogger",
+    "Bleeping Computer"
+  ],
+  "event_type": "research_result",
+  "topic": "security",
+  "primary_entity": "Tracebit",
+  "event_key": "tracebit_video_games_derail_ai_cyberattacks",
+  "editorial": {
+    "index": 1,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 8,
+    "topic": "security",
+    "primary_entity": "Tracebit",
+    "event_key": "tracebit_video_games_derail_ai_cyberattacks",
+    "reason": "Yapay zeka siber saldırılarının video oyunlarıyla yavaşlatılabileceğini gösteren ilginç ve öğretici bir güvenlik araştırması."
+  },
+  "generated_at": "2026-12-14T09:03:51+03:00"
+}
