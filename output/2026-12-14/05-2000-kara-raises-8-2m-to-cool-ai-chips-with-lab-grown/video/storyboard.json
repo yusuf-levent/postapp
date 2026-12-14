@@ -1,0 +1,44 @@
+{
+  "duration": 13.76,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Kara Yapay Zeka Çiplerindeki Isıyı Elmas Kullanarak Uzaklaştırıyor",
+      "body": "Y Combinator girişimi Kara, çip ısı yönetimi için 8,2 milyon dolar yatırım aldı."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Yüksek Isı",
+      "body": "Yapay zeka bilgi işlem çiplerinde aşırı ısı üretilmesi performans sınırlamalarına yol açıyor."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Kimyasal Buhar Biriktirme",
+      "body": "Metan ve hidrojen gibi gazlar plazmaya dönüştürülerek karbon atomlarının tabaka tabaka birikmesi sağlanıyor."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "20°C'den Fazla Düşüş",
+      "body": "Haziran 2026'da yayımlanan çipet çalışmasında, elmas ısı dağıtıcısının sıcaklıkları 20°C'den fazla düşürdüğü gösterildi."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.44,
+    6.88,
+    10.32,
+    13.76
+  ],
+  "probe": {
+    "duration": 13.766667,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2067845
+  },
+  "music": true,
+  "orig_audio": false
+}
