@@ -1,0 +1,73 @@
+{
+  "cover": {
+    "category_label": "YAPAY ZEKA GÜNDEMİ",
+    "title": "Anthropic CEO'su Dario Amodei'den Yapay Zeka Analizi",
+    "highlight_words": [
+      "Dario Amodei",
+      "Yapay Zeka"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "Anthropic CEO'sunun yapay zeka modellerinin işleyişi ve riskleri hakkındaki görüşleri.",
+    "source_tags": [
+      "BBC NEWS"
+    ]
+  },
+  "context": {
+    "heading": "Yapay Zekanın İç Dünyası",
+    "cards": [
+      {
+        "card_title": "Modeller Nasıl Çalışıyor?",
+        "card_body": "Dario Amodei, yapay zeka modellerinin kendi kendine organize olan bir yapıda öğrendiğini ve iç işleyişlerinin tam olarak nasıl çalıştığının henüz çözülemediğini belirtti."
+      },
+      {
+        "card_title": "Üst Düzey Görüşmeler",
+        "card_body": "Amodei; Sam Altman ve Sundar Pichai ile birlikte Florida'daki G20 zirvesinde Avustralya Başbakanı Anthony Albanese ile bir araya geldi."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "%40",
+    "stat_caption": "Anthropic hisse fiyatının halka arz fiyatına göre artış oranı.",
+    "stat_quote": "Amodei, yapay zekanın insanlığı yok etme riskinin %10'dan çok daha düşük olduğunu ifade etti."
+  },
+  "details": {
+    "heading": "Risk ve Değerlendirme",
+    "cards": [
+      {
+        "card_title": "Risk Algısı Değişti",
+        "card_body": "Anthropic, otomatik yapay zeka araştırmalarından kaynaklanan felaket risklerine ilişkin değerlendirmesini 'düşük' seviyesinden 'belirsiz' seviyesine yükseltti."
+      },
+      {
+        "card_title": "Farklı Görüşler",
+        "card_body": "Anthropic araştırmacısı Evan Hubinger, yapay zekanın önümüzdeki on yıl içinde insanlık için %10'dan fazla risk oluşturabileceğini öne sürmüştü."
+      },
+      {
+        "card_title": "Yılın Kişisi",
+        "card_body": "Dario Amodei, Time dergisi tarafından 2026 Yılın Kişisi seçildi."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Piyasa ve Gelecek",
+    "cards": [
+      {
+        "card_title": "Piyasa Değeri",
+        "card_body": "Anthropic, yaklaşık 1,6 trilyon dolar seviyesinde bir borsa değerine ulaştı."
+      },
+      {
+        "card_title": "Sektörel Belirsizlik",
+        "card_body": "Teknoloji devlerinin modellerin iç işleyişini tam olarak çözememiş olması, sektördeki güvenlik ve risk yönetimi tartışmalarını canlı tutuyor."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Yapay zeka modellerinin nasıl çalıştığını tam olarak bilmememiz, sizce güvenlik açısından ne kadar büyük bir risk oluşturuyor?",
+    "reminder_line": "Teknoloji dünyasındaki güncel gelişmeleri takip etmek için bizi izlemeye devam edin."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Anthropic</title><path d=\"M17.3041 3.541h-3.6718l6.696 16.918H24Zm-10.6082 0L0 20.459h3.7442l1.3693-3.5527h7.0052l1.3693 3.5528h3.7442L10.5363 3.5409Zm-.3712 10.2232 2.2914-5.9456 2.2914 5.9456Z\"/></svg>"
+}

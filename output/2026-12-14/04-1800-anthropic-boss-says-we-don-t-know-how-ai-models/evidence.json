@@ -1,0 +1,295 @@
+{
+  "title": "Anthropic boss says 'we don't know how' AI models work",
+  "canonical_url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+  "source_names": [
+    "BBC News – Technology"
+  ],
+  "checked_at": "2026-12-14T18:03:50+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Anthropic CEO'su Dario Amodei, yapay zeka modellerinin iç işleyişinin tam olarak nasıl çalıştığının bilinmediğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic boss Dario Amodei has said the artificial intelligence giant and other technology firms do not know what happens inside AI models."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic boss Dario Amodei has said the artificial intelligence giant and other technology firms do not know what happens inside AI models. \"A lot of data is thrown into these AI models, and they sort of learn in this self-organising way, we don't know how they work, right?\""
+        }
+      ]
+    },
+    {
+      "claim": "Dario Amodei, yapay zekanın insanlığı yok etme riskinin %10'dan çok daha düşük olduğunu ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Amodei, who often speaks out about the potential dangers of AI, also said he felt the risk of AI wiping out humanity is \"much lower\" than 10%"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Amodei, who often speaks out about the potential dangers of AI, also said he felt the risk of AI wiping out humanity is \"much lower\" than 10%, in reference to a figure cited by an Anthropic researcher earlier this year. \"My view is the chance is much lower than that.\""
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic araştırmacısı Evan Hubinger, Eylül ayında yapay zekanın önümüzdeki on yıl içinde tüm insanları öldürme ihtimalinin %10'dan fazla olduğunu öne sürdü.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Evan Hubinger, who is a top researcher at Anthropic, warned in September that AI was advancing so quickly he believed there was a greater than 10% chance it could \"kill all humans\" within the next decade."
+        }
+      ]
+    },
+    {
+      "claim": "Dario Amodei, OpenAI'dan Sam Altman ve Alphabet'ten Sundar Pichai ile birlikte Pazar günü Florida'daki G20 zirvesinde Avustralya Başbakanı Anthony Albanese ile bir araya geldi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Amodei was one of the leading tech executives, alongside OpenAI's Sam Altman and Alphabet's Sundar Pichai, who met Australian Prime Minister Anthony Albanese on the sidelines of the G20 summit in Florida on Sunday."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, geçtiğimiz hafta otomatik yapay zeka araştırmalarından kaynaklanan felaket risklerine ilişkin değerlendirmesini 'düşük' seviyesinden 'belirsiz' seviyesine yükseltti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Also last week, Anthropic raised its assessment of catastrophic risks from automated AI research from \"low\" to \"uncertain\"."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic'in hisse fiyatı, halka arz (IPO) fiyatına göre %40'tan fazla artış gösterdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Despite swinging sharply since then, the company's share price is currently more than 40% higher than at their initial public offering (IPO)"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "the company's share price is currently more than 40% higher than at their initial public offering (IPO)"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic'in borsa değeri yaklaşık 1,6 trilyon dolar seviyesindedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "giving the firm a stock market value of almost $1.6tn (Â£1.24tn)."
+        }
+      ]
+    },
+    {
+      "claim": "Dario Amodei, Time dergisi tarafından 2026 Yılın Kişisi seçildi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Amodei was last week named Time magazine's 2026 Person Of the Year."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Anthropic CEO'su Dario Amodei, yapay zeka modellerinin iç işleyişinin tam olarak nasıl çalıştığının bilinmediğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic boss Dario Amodei has said the artificial intelligence giant and other technology firms do not know what happens inside AI models."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic boss Dario Amodei has said the artificial intelligence giant and other technology firms do not know what happens inside AI models. \"A lot of data is thrown into these AI models, and they sort of learn in this self-organising way, we don't know how they work, right?\""
+        }
+      ]
+    },
+    {
+      "claim": "Dario Amodei, yapay zekanın insanlığı yok etme riskinin %10'dan çok daha düşük olduğunu ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Amodei, who often speaks out about the potential dangers of AI, also said he felt the risk of AI wiping out humanity is \"much lower\" than 10%"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Amodei, who often speaks out about the potential dangers of AI, also said he felt the risk of AI wiping out humanity is \"much lower\" than 10%, in reference to a figure cited by an Anthropic researcher earlier this year. \"My view is the chance is much lower than that.\""
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic araştırmacısı Evan Hubinger, Eylül ayında yapay zekanın önümüzdeki on yıl içinde tüm insanları öldürme ihtimalinin %10'dan fazla olduğunu öne sürdü.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Evan Hubinger, who is a top researcher at Anthropic, warned in September that AI was advancing so quickly he believed there was a greater than 10% chance it could \"kill all humans\" within the next decade."
+        }
+      ]
+    },
+    {
+      "claim": "Dario Amodei, OpenAI'dan Sam Altman ve Alphabet'ten Sundar Pichai ile birlikte Pazar günü Florida'daki G20 zirvesinde Avustralya Başbakanı Anthony Albanese ile bir araya geldi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Amodei was one of the leading tech executives, alongside OpenAI's Sam Altman and Alphabet's Sundar Pichai, who met Australian Prime Minister Anthony Albanese on the sidelines of the G20 summit in Florida on Sunday."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, geçtiğimiz hafta otomatik yapay zeka araştırmalarından kaynaklanan felaket risklerine ilişkin değerlendirmesini 'düşük' seviyesinden 'belirsiz' seviyesine yükseltti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Also last week, Anthropic raised its assessment of catastrophic risks from automated AI research from \"low\" to \"uncertain\"."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic'in hisse fiyatı, halka arz (IPO) fiyatına göre %40'tan fazla artış gösterdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Despite swinging sharply since then, the company's share price is currently more than 40% higher than at their initial public offering (IPO)"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "the company's share price is currently more than 40% higher than at their initial public offering (IPO)"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic'in borsa değeri yaklaşık 1,6 trilyon dolar seviyesindedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "giving the firm a stock market value of almost $1.6tn (Â£1.24tn)."
+        }
+      ]
+    },
+    {
+      "claim": "Dario Amodei, Time dergisi tarafından 2026 Yılın Kişisi seçildi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Amodei was last week named Time magazine's 2026 Person Of the Year."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Anthropic CEO'su Dario Amodei, yapay zeka modellerinin iç işleyişinin tam olarak nasıl çalıştığının bilinmediğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic boss Dario Amodei has said the artificial intelligence giant and other technology firms do not know what happens inside AI models."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic boss Dario Amodei has said the artificial intelligence giant and other technology firms do not know what happens inside AI models. \"A lot of data is thrown into these AI models, and they sort of learn in this self-organising way, we don't know how they work, right?\""
+        }
+      ]
+    },
+    {
+      "claim": "Dario Amodei, yapay zekanın insanlığı yok etme riskinin %10'dan çok daha düşük olduğunu ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Amodei, who often speaks out about the potential dangers of AI, also said he felt the risk of AI wiping out humanity is \"much lower\" than 10%"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Amodei, who often speaks out about the potential dangers of AI, also said he felt the risk of AI wiping out humanity is \"much lower\" than 10%, in reference to a figure cited by an Anthropic researcher earlier this year. \"My view is the chance is much lower than that.\""
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic araştırmacısı Evan Hubinger, Eylül ayında yapay zekanın önümüzdeki on yıl içinde tüm insanları öldürme ihtimalinin %10'dan fazla olduğunu öne sürdü.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Evan Hubinger, who is a top researcher at Anthropic, warned in September that AI was advancing so quickly he believed there was a greater than 10% chance it could \"kill all humans\" within the next decade."
+        }
+      ]
+    },
+    {
+      "claim": "Dario Amodei, OpenAI'dan Sam Altman ve Alphabet'ten Sundar Pichai ile birlikte Pazar günü Florida'daki G20 zirvesinde Avustralya Başbakanı Anthony Albanese ile bir araya geldi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Amodei was one of the leading tech executives, alongside OpenAI's Sam Altman and Alphabet's Sundar Pichai, who met Australian Prime Minister Anthony Albanese on the sidelines of the G20 summit in Florida on Sunday."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, geçtiğimiz hafta otomatik yapay zeka araştırmalarından kaynaklanan felaket risklerine ilişkin değerlendirmesini 'düşük' seviyesinden 'belirsiz' seviyesine yükseltti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Also last week, Anthropic raised its assessment of catastrophic risks from automated AI research from \"low\" to \"uncertain\"."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic'in hisse fiyatı, halka arz (IPO) fiyatına göre %40'tan fazla artış gösterdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Despite swinging sharply since then, the company's share price is currently more than 40% higher than at their initial public offering (IPO)"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "the company's share price is currently more than 40% higher than at their initial public offering (IPO)"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic'in borsa değeri yaklaşık 1,6 trilyon dolar seviyesindedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "giving the firm a stock market value of almost $1.6tn (Â£1.24tn)."
+        }
+      ]
+    },
+    {
+      "claim": "Dario Amodei, Time dergisi tarafından 2026 Yılın Kişisi seçildi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Amodei was last week named Time magazine's 2026 Person Of the Year."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss": 2926
+  }
+}
