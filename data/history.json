@@ -18230,5 +18230,95 @@
     "topic": "security",
     "primary_entity": "Tracebit",
     "event_key": "tracebit_video_games_derail_ai_cyberattacks"
+  },
+  {
+    "id": "2026-12-14-1200",
+    "date": "2026-12-14",
+    "slot": "12:00",
+    "type": "news",
+    "title_tr": "C4ADS kısıtlı Nvidia çiplerinin izini sürüyor",
+    "original_title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg",
+    "entities": [
+      "Megaspeed",
+      "Nvidia",
+      "Jensen Huang",
+      "The New York Times",
+      "C4ADS",
+      "Center for Advanced Defense Studies",
+      "Varun Vira"
+    ],
+    "event_type": "investigative_report",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-14T12:06:10+03:00",
+    "verified_claims_count": 7,
+    "topic": "security",
+    "primary_entity": "Megaspeed",
+    "event_key": "megaspeed_chip_smuggling_investigation_expansion"
   }
 ]

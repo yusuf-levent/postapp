@@ -1,0 +1,37 @@
+{
+  "pipeline_version": 2,
+  "slot": "12:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 176.4,
+  "candidates_tried": 4,
+  "gemini_calls": 31,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 30
+  },
+  "canonical_url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+  "entities": [
+    "Megaspeed",
+    "Nvidia",
+    "Jensen Huang",
+    "The New York Times",
+    "C4ADS",
+    "Center for Advanced Defense Studies",
+    "Varun Vira"
+  ],
+  "event_type": "investigative_report",
+  "topic": "security",
+  "primary_entity": "Megaspeed",
+  "event_key": "megaspeed_chip_smuggling_investigation_expansion",
+  "editorial": {
+    "index": 7,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 5,
+    "topic": "security",
+    "primary_entity": "Megaspeed",
+    "event_key": "megaspeed_chip_smuggling_investigation_expansion",
+    "reason": "Çip kaçakçılığı soruşturmasının kapsamının tahmin edilenden çok daha geniş olduğunun ortaya çıkması, tedarik zinciri güvenliği açısından kritik bir gelişme."
+  },
+  "generated_at": "2026-12-14T12:06:10+03:00"
+}
