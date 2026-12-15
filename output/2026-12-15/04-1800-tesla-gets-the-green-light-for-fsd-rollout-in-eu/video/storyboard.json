@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Tesla, Avrupa'da Destekli Sürüş Onayını Aldı",
+      "body": "Tesla'nın sürüş destek sistemi Avrupa Birliği düzenlemelerine uyum sağladı."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "İsim Değişikliği",
+      "body": "Tesla, Avrupa web sitelerinde Full Self-Driving ifadesini düzenleyici kaygılar nedeniyle Destekli Sürüş olarak güncelledi."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Yayınlanma Beklentisi",
+      "body": "Tesla, Avrupa Komisyonu'nun resmi onayı yayınladığı anda yazılımı kullanıma sunacağını duyurdu."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Şirket Büyümesi",
+      "body": "Elon Musk, bu onayın Avrupa'daki satışları artırmak ve şirketin gelecekteki büyümesi için kritik olduğunu belirtti."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2491809
+  },
+  "music": true,
+  "orig_audio": false
+}
