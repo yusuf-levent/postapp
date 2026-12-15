@@ -1,0 +1,457 @@
+{
+  "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+  "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+  "source_names": [
+    "The Verge",
+    "TechCrunch",
+    "Engadget",
+    "OpenAI News"
+  ],
+  "checked_at": "2026-12-15T09:05:21+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "OpenAI, ChatGPT'nin macOS masaüstü uygulaması için Skydive adını verdiği yeni bir arayüz güncellemesi yayınlıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "OpenAI is rolling out a big upgrade to ChatGPT’s macOS desktop app, saying it can now control your computer to get things done “in a fraction of the time it would take a human.” It’s calling the speedier interface Skydive"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "quote": "Skydive, which launches today, is a feature in the desktop ChatGPT app"
+        },
+        {
+          "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
+          "quote": "OpenAI is starting to roll out a major upgrade to ChatGPT's ability to use computers. The update, which the company has dubbed Skydive"
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster than ChatGPT’s existing computer use capabilities. You can access Skydive through the ChatGPT desktop app for macOS."
+        }
+      ]
+    },
+    {
+      "claim": "Skydive arayüzü, OpenAI'ın GPT-6.1 Terra modelini kullanmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "it operates using OpenAI’s new GPT-6.1 Terra model"
+        },
+        {
+          "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
+          "quote": "The performance uplift was made possible by an entirely new architecture OpenAI designed to stream video and audio to its GPT-6.1 Terra model."
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "While accuracy was similar to that of the same model (GPT‑6.1 Terra) in the existing ChatGPT computer use feature"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "It’s calling the speedier interface Skydive, and it operates using OpenAI’s new GPT-6.1 Terra model"
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "You can find more details in the Skydive appendix of the GPT‑6.1 Terra system card"
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, Skydive'ın önceki yeteneklerine kıyasla 17 kat daha hızlı çalıştığını iddia etmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "quote": "OpenAI says this new feature works 17x faster than its existing Voice offering."
+        },
+        {
+          "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
+          "quote": "By default, Skydive is 17 times faster than ChatGPT's existing computer use tool."
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "We found that Skydive’s response time is 17× faster on our Default tier"
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "We found that Skydive’s response time is 17× faster on our Default tier, or 26× faster on our Fastest tier, compared to using the same model with existing ChatGPT computer use"
+        }
+      ]
+    },
+    {
+      "claim": "OSWorld 2.1 benchmark testlerinde Skydive, bir görevi yaklaşık iki dakikada tamamlarken eski sistem 11 dakikada tamamlamıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "In evaluations on OSWorld 2.1, a benchmark that measures how AI models perform while completing tasks in desktop software, Skydive took about two minutes to complete a task, compared to 11 minutes with the old setup."
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "While accuracy was similar to that of the same model (GPT‑6.1 Terra) in the existing ChatGPT computer use feature, Skydive takes around 2 minutes per task compared to 11 minutes before"
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, Skydive tarafından yakalanan görüntü, video ve seslerin asla saklanmadığını veya tutulmadığını belirtmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "The images, videos, and audio captured by Skydive “are never stored or retained,” according to OpenAI."
+        },
+        {
+          "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
+          "quote": "According to Weinstein, none of the audio or video streamed by Skydive is stored by OpenAI, and the company won't do any training on that data."
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "The images, videos, and audio from the Skydive app are never stored or retained."
+        }
+      ]
+    },
+    {
+      "claim": "Bloomberg'in haberine göre OpenAI, Skydive'ı Windows işletim sistemine de getirmeyi planlamaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "OpenAI plans to bring Skydive to Windows, too, Bloomberg reports."
+        }
+      ]
+    },
+    {
+      "claim": "Skydive, mesaj gönderme veya dosya silme gibi belirli eylemleri gerçekleştirmeden önce kullanıcıdan izin istemektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "Skydive will ask for your permission before taking certain actions, like sending a message or permanently deleting files, as well."
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "It will also ask for your review and pause for a few seconds before taking certain actions, like sending a message or permanently deleting files."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, Skydive'ı Avrupa Ekonomik Alanı, İsviçre ve Birleşik Krallık dışındaki tüm Pro ve iş premium kullanıcılarına sunmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "OpenAI is rolling out Skydive in the ChatGPT desktop app on macOS to all Pro users, except for those located in the European Economic Area, Switzerland, and the UK. It’s also available to all business premium users."
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "OpenAI, ChatGPT'nin macOS masaüstü uygulaması için Skydive adını verdiği yeni bir arayüz güncellemesi yayınlıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "OpenAI is rolling out a big upgrade to ChatGPT’s macOS desktop app, saying it can now control your computer to get things done “in a fraction of the time it would take a human.” It’s calling the speedier interface Skydive"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "quote": "Skydive, which launches today, is a feature in the desktop ChatGPT app"
+        },
+        {
+          "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
+          "quote": "OpenAI is starting to roll out a major upgrade to ChatGPT's ability to use computers. The update, which the company has dubbed Skydive"
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster than ChatGPT’s existing computer use capabilities. You can access Skydive through the ChatGPT desktop app for macOS."
+        }
+      ]
+    },
+    {
+      "claim": "Skydive arayüzü, OpenAI'ın GPT-6.1 Terra modelini kullanmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "it operates using OpenAI’s new GPT-6.1 Terra model"
+        },
+        {
+          "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
+          "quote": "The performance uplift was made possible by an entirely new architecture OpenAI designed to stream video and audio to its GPT-6.1 Terra model."
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "While accuracy was similar to that of the same model (GPT‑6.1 Terra) in the existing ChatGPT computer use feature"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "It’s calling the speedier interface Skydive, and it operates using OpenAI’s new GPT-6.1 Terra model"
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "You can find more details in the Skydive appendix of the GPT‑6.1 Terra system card"
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, Skydive'ın önceki yeteneklerine kıyasla 17 kat daha hızlı çalıştığını iddia etmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "quote": "OpenAI says this new feature works 17x faster than its existing Voice offering."
+        },
+        {
+          "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
+          "quote": "By default, Skydive is 17 times faster than ChatGPT's existing computer use tool."
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "We found that Skydive’s response time is 17× faster on our Default tier"
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "We found that Skydive’s response time is 17× faster on our Default tier, or 26× faster on our Fastest tier, compared to using the same model with existing ChatGPT computer use"
+        }
+      ]
+    },
+    {
+      "claim": "OSWorld 2.1 benchmark testlerinde Skydive, bir görevi yaklaşık iki dakikada tamamlarken eski sistem 11 dakikada tamamlamıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "In evaluations on OSWorld 2.1, a benchmark that measures how AI models perform while completing tasks in desktop software, Skydive took about two minutes to complete a task, compared to 11 minutes with the old setup."
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "While accuracy was similar to that of the same model (GPT‑6.1 Terra) in the existing ChatGPT computer use feature, Skydive takes around 2 minutes per task compared to 11 minutes before"
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, Skydive tarafından yakalanan görüntü, video ve seslerin asla saklanmadığını veya tutulmadığını belirtmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "The images, videos, and audio captured by Skydive “are never stored or retained,” according to OpenAI."
+        },
+        {
+          "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
+          "quote": "According to Weinstein, none of the audio or video streamed by Skydive is stored by OpenAI, and the company won't do any training on that data."
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "The images, videos, and audio from the Skydive app are never stored or retained."
+        }
+      ]
+    },
+    {
+      "claim": "Bloomberg'in haberine göre OpenAI, Skydive'ı Windows işletim sistemine de getirmeyi planlamaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "OpenAI plans to bring Skydive to Windows, too, Bloomberg reports."
+        }
+      ]
+    },
+    {
+      "claim": "Skydive, mesaj gönderme veya dosya silme gibi belirli eylemleri gerçekleştirmeden önce kullanıcıdan izin istemektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "Skydive will ask for your permission before taking certain actions, like sending a message or permanently deleting files, as well."
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "It will also ask for your review and pause for a few seconds before taking certain actions, like sending a message or permanently deleting files."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, Skydive'ı Avrupa Ekonomik Alanı, İsviçre ve Birleşik Krallık dışındaki tüm Pro ve iş premium kullanıcılarına sunmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "OpenAI is rolling out Skydive in the ChatGPT desktop app on macOS to all Pro users, except for those located in the European Economic Area, Switzerland, and the UK. It’s also available to all business premium users."
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "OpenAI, ChatGPT'nin macOS masaüstü uygulaması için Skydive adını verdiği yeni bir arayüz güncellemesi yayınlıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "OpenAI is rolling out a big upgrade to ChatGPT’s macOS desktop app, saying it can now control your computer to get things done “in a fraction of the time it would take a human.” It’s calling the speedier interface Skydive"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "quote": "Skydive, which launches today, is a feature in the desktop ChatGPT app"
+        },
+        {
+          "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
+          "quote": "OpenAI is starting to roll out a major upgrade to ChatGPT's ability to use computers. The update, which the company has dubbed Skydive"
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster than ChatGPT’s existing computer use capabilities. You can access Skydive through the ChatGPT desktop app for macOS."
+        }
+      ]
+    },
+    {
+      "claim": "Skydive arayüzü, OpenAI'ın GPT-6.1 Terra modelini kullanmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "it operates using OpenAI’s new GPT-6.1 Terra model"
+        },
+        {
+          "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
+          "quote": "The performance uplift was made possible by an entirely new architecture OpenAI designed to stream video and audio to its GPT-6.1 Terra model."
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "While accuracy was similar to that of the same model (GPT‑6.1 Terra) in the existing ChatGPT computer use feature"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "It’s calling the speedier interface Skydive, and it operates using OpenAI’s new GPT-6.1 Terra model"
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "You can find more details in the Skydive appendix of the GPT‑6.1 Terra system card"
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, Skydive'ın önceki yeteneklerine kıyasla 17 kat daha hızlı çalıştığını iddia etmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "quote": "OpenAI says this new feature works 17x faster than its existing Voice offering."
+        },
+        {
+          "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
+          "quote": "By default, Skydive is 17 times faster than ChatGPT's existing computer use tool."
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "We found that Skydive’s response time is 17× faster on our Default tier"
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "We found that Skydive’s response time is 17× faster on our Default tier, or 26× faster on our Fastest tier, compared to using the same model with existing ChatGPT computer use"
+        }
+      ]
+    },
+    {
+      "claim": "OSWorld 2.1 benchmark testlerinde Skydive, bir görevi yaklaşık iki dakikada tamamlarken eski sistem 11 dakikada tamamlamıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "In evaluations on OSWorld 2.1, a benchmark that measures how AI models perform while completing tasks in desktop software, Skydive took about two minutes to complete a task, compared to 11 minutes with the old setup."
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "While accuracy was similar to that of the same model (GPT‑6.1 Terra) in the existing ChatGPT computer use feature, Skydive takes around 2 minutes per task compared to 11 minutes before"
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, Skydive tarafından yakalanan görüntü, video ve seslerin asla saklanmadığını veya tutulmadığını belirtmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "The images, videos, and audio captured by Skydive “are never stored or retained,” according to OpenAI."
+        },
+        {
+          "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
+          "quote": "According to Weinstein, none of the audio or video streamed by Skydive is stored by OpenAI, and the company won't do any training on that data."
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "The images, videos, and audio from the Skydive app are never stored or retained."
+        }
+      ]
+    },
+    {
+      "claim": "Bloomberg'in haberine göre OpenAI, Skydive'ı Windows işletim sistemine de getirmeyi planlamaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "OpenAI plans to bring Skydive to Windows, too, Bloomberg reports."
+        }
+      ]
+    },
+    {
+      "claim": "Skydive, mesaj gönderme veya dosya silme gibi belirli eylemleri gerçekleştirmeden önce kullanıcıdan izin istemektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "Skydive will ask for your permission before taking certain actions, like sending a message or permanently deleting files, as well."
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "It will also ask for your review and pause for a few seconds before taking certain actions, like sending a message or permanently deleting files."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, Skydive'ı Avrupa Ekonomik Alanı, İsviçre ve Birleşik Krallık dışındaki tüm Pro ve iş premium kullanıcılarına sunmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "quote": "OpenAI is rolling out Skydive in the ChatGPT desktop app on macOS to all Pro users, except for those located in the European Economic Area, Switzerland, and the UK. It’s also available to all business premium users."
+        },
+        {
+          "url": "https://openai.com/index/meet-skydive",
+          "quote": "We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use": 2797,
+    "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/": 3339,
+    "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/": 4262,
+    "https://openai.com/index/meet-skydive": 8454
+  }
+}

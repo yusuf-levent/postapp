@@ -1,0 +1,40 @@
+{
+  "pipeline_version": 2,
+  "slot": "09:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 123.3,
+  "candidates_tried": 1,
+  "gemini_calls": 18,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 17
+  },
+  "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+  "entities": [
+    "OpenAI",
+    "ChatGPT",
+    "Skydive",
+    "GPT-6.1 Terra",
+    "macOS",
+    "Anthropic",
+    "Perplexity",
+    "Google",
+    "Microsoft",
+    "OSWorld 2.1"
+  ],
+  "event_type": "product_feature_announcement",
+  "topic": "ai",
+  "primary_entity": "OpenAI",
+  "event_key": "openai_chatgpt_skydive_computer_use",
+  "editorial": {
+    "index": 10,
+    "publishable": true,
+    "importance": 9,
+    "education_value": 7,
+    "topic": "ai",
+    "primary_entity": "OpenAI",
+    "event_key": "openai_chatgpt_skydive_computer_use",
+    "reason": "ChatGPT'nin bilgisayar kullanımını devralan yeni arayüzü, AI ajanlarının işletim sistemi seviyesinde yetenek kazandığını gösteren önemli bir gelişme."
+  },
+  "generated_at": "2026-12-15T09:06:32+03:00"
+}
