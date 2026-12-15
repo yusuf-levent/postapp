@@ -3,3 +3,4 @@
 - ⚠️ `09:00` [news] ChatGPT macOS için Skydive arayüzünü yayınladı — 4/6 platform
 - ⚠️ `12:00` [news] Kodiak AI ve Ikea Sürücüsüz Kamyon Seferlerini Başlattı — 4/6 platform
 - ⚠️ `15:00` [news] Google Gemini Agent Duyuruldu — 4/6 platform
+- ⚠️ `18:00` [news] Tesla, Avrupa'da Destekli Sürüş Onayını Aldı — 3/6 platform
