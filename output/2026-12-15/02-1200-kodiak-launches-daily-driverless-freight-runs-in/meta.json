@@ -1,0 +1,40 @@
+{
+  "pipeline_version": 2,
+  "slot": "12:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 136.9,
+  "candidates_tried": 1,
+  "gemini_calls": 25,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 8,
+    "gemini-3.1-flash-lite": 16
+  },
+  "canonical_url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+  "entities": [
+    "Kodiak",
+    "Kodiak AI",
+    "Ikea",
+    "Don Burnette",
+    "Aurora",
+    "Gatik",
+    "Werner",
+    "J.B. Hunt",
+    "Roehl Transport"
+  ],
+  "event_type": "product_launch",
+  "topic": "robotics",
+  "primary_entity": "Kodiak",
+  "event_key": "kodiak_driverless_freight_runs_texas",
+  "editorial": {
+    "index": 14,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 6,
+    "topic": "robotics",
+    "primary_entity": "Kodiak",
+    "event_key": "kodiak_driverless_freight_runs_texas",
+    "reason": "Otonom tırların sürücüsüz ticari taşımacılığa geçmesi robotik ve otonom sistemler için önemli bir kilometre taşı."
+  },
+  "generated_at": "2026-12-15T12:06:01+03:00"
+}
