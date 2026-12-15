@@ -18778,5 +18778,98 @@
     "topic": "robotics",
     "primary_entity": "Kodiak",
     "event_key": "kodiak_driverless_freight_runs_texas"
+  },
+  {
+    "id": "2026-12-15-1500",
+    "date": "2026-12-15",
+    "slot": "15:00",
+    "type": "news",
+    "title_tr": "Google Gemini Agent Duyuruldu",
+    "original_title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
+    "source_urls": [
+      "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/"
+    ],
+    "canonical_url": "https://engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook",
+    "entities": [
+      "Google",
+      "Gemini Agent",
+      "Meta",
+      "Muse",
+      "OpenAI",
+      "Dot",
+      "Calendar",
+      "Gmail",
+      "Drive",
+      "Messages"
+    ],
+    "event_type": "product_launch",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-15T15:06:04+03:00",
+    "verified_claims_count": 8,
+    "topic": "ai",
+    "primary_entity": "Google",
+    "event_key": "google_gemini_agent_launch"
   }
 ]

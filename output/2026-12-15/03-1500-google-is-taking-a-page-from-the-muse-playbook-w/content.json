@@ -1,0 +1,73 @@
+{
+  "cover": {
+    "category_label": "YAPAY ZEKA",
+    "title": "Google Gemini Agent Duyuruldu",
+    "highlight_words": [
+      "Gemini Agent"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "Google, yeni yapay zeka ajanı Gemini Agent'ı kullanıcıların erişimine sundu.",
+    "source_tags": [
+      "ENGADGET",
+      "TECHCRUNCH"
+    ]
+  },
+  "context": {
+    "heading": "Gemini Agent Neler Sunuyor?",
+    "cards": [
+      {
+        "card_title": "Kesintisiz Sohbet İpi",
+        "card_body": "Önceki mesajlardan bağlam aktarabilen tek bir konuşma dizisi sunar."
+      },
+      {
+        "card_title": "Agent Sekmesi",
+        "card_body": "Yeni Agent sekmesi üzerinden erişilerek Google uygulamalarıyla çalışır."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "YENİ",
+    "stat_caption": "Google uygulamaları ve telefon görüşmesi yeteneği ile entegre çalışır.",
+    "stat_quote": "Gemini Agent can call businesses on your behalf to schedule appointments and compare prices."
+  },
+  "details": {
+    "heading": "Uygulama Entegrasyonları ve Erişim",
+    "cards": [
+      {
+        "card_title": "Google Uygulamaları",
+        "card_body": "Takvim, Gmail ve Drive gibi diğer Google uygulamalarıyla birlikte çalışabilir."
+      },
+      {
+        "card_title": "İşletme Görüşmeleri",
+        "card_body": "Stok kontrolü veya randevu almak için kullanıcı adına işletmeleri arayabilir."
+      },
+      {
+        "card_title": "Çoklu Platform Desteği",
+        "card_body": "Android, iOS, web, macOS ve Windows üzerinde çalışmaktadır."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Kapsam ve Kullanım Alanı",
+    "cards": [
+      {
+        "card_title": "Sunulan Ülkeler",
+        "card_body": "Şu anda ABD, Kanada, Avustralya ve Güney Kore'deki kullanıcılara sunulmaktadır."
+      },
+      {
+        "card_title": "Messages Entegrasyonu",
+        "card_body": "Google, Android'deki Messages uygulamasıyla yeni bir entegrasyon eklemektedir."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Sizce yapay zeka ajanlarının telefon görüşmesi yaparak işleri yönetmesi günlük hayatınızı nasıl etkiler?",
+    "reminder_line": "Teknoloji dünyasındaki gelişmeleri kaçırmamak için takipte kalın."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Google</title><path d=\"M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z\"/></svg>"
+}
