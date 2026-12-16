@@ -1,0 +1,280 @@
+{
+  "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+  "canonical_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "source_names": [
+    "Hugging Face Blog"
+  ],
+  "checked_at": "2026-12-16T12:03:42+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Ash-Droid, 8 GB Jetson Orin Nano Super donanımı üzerinde çalışabilen 1,51 milyar parametreli bir modeldir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "Ash-Droid has 1.51B parameters, 58% fewer, and runs there."
+        },
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "Here it is, driving a real arm from a Jetson Orin Nano Super (8 GB), on tasks it learned in simulation."
+        }
+      ]
+    },
+    {
+      "claim": "Ash-Droid modeli, SO-101 adlı açık kaynaklı robot kolu üzerinde kalem toplama ve birine atıştırmalık verme görevlerini gerçekleştirmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "We fine-tuned Ash-Droid for the SO-101, a low-cost open-source robot arm. It picks up a pen and puts it in a mug. It hands a snack bar to a person."
+        }
+      ]
+    },
+    {
+      "claim": "Ash-Droid modeli, TensorRT kullanılarak Jetson Orin Nano Super üzerinde karar başına 230 ms işlem süresine sahiptir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "As we reported in our first post, Ash-Droid on that board takes 230 ms per decision with TensorRT."
+        }
+      ]
+    },
+    {
+      "claim": "Ash-Droid'in çalıştığı Jetson Orin Nano Super kartı, işlem sırasında yaklaşık 21 Watt güç tüketmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "The whole board draws about 21 W while doing it"
+        }
+      ]
+    },
+    {
+      "claim": "Ash-Droid modeli, orijinal π0.5 modeline göre %58 daha az, yani 1,51 milyar parametreye sahiptir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "Ash-Droid has 1.51B parameters, 58% fewer, and runs there."
+        },
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "The original π0.5 has 3.62B parameters and does not fit in the memory of the Jetson Orin Nano Super (8 GB), with stock PyTorch or with TensorRT. Ash-Droid has 1.51B parameters, 58% fewer, and runs there."
+        }
+      ]
+    },
+    {
+      "claim": "Ash-Droid eğitim verileri, MuJoCo fizik motoru kullanılarak oluşturulan simülasyonlar ve NVIDIA Cosmos ile fotogerçekçi hale getirilen videolardan elde edilmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "We built a custom simulation on MuJoCo, an open-source physics engine, that reproduces the arm, the mat, the objects and the front camera."
+        },
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "We re-rendered the episodes into photorealistic video with NVIDIA Cosmos"
+        }
+      ]
+    },
+    {
+      "claim": "NVIDIA RTX 5080 GPU üzerinde yapılan testlerde Ash-Droid, orijinal π0.5 modeline göre 1,7 kat daha hızlı karar süresi sergilemiştir.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "Multiverse Computing, Ash-Droid ve Ash-Libero modellerinin temel sürümlerinin Hugging Face platformunda erişilebilir olduğunu belirtmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "Both base models are on Hugging Face: Ash-Droid and Ash-Libero."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Ash-Droid, 8 GB Jetson Orin Nano Super donanımı üzerinde çalışabilen 1,51 milyar parametreli bir modeldir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "Ash-Droid has 1.51B parameters, 58% fewer, and runs there."
+        },
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "Here it is, driving a real arm from a Jetson Orin Nano Super (8 GB), on tasks it learned in simulation."
+        }
+      ]
+    },
+    {
+      "claim": "Ash-Droid modeli, SO-101 adlı açık kaynaklı robot kolu üzerinde kalem toplama ve birine atıştırmalık verme görevlerini gerçekleştirmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "We fine-tuned Ash-Droid for the SO-101, a low-cost open-source robot arm. It picks up a pen and puts it in a mug. It hands a snack bar to a person."
+        }
+      ]
+    },
+    {
+      "claim": "Ash-Droid modeli, TensorRT kullanılarak Jetson Orin Nano Super üzerinde karar başına 230 ms işlem süresine sahiptir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "As we reported in our first post, Ash-Droid on that board takes 230 ms per decision with TensorRT."
+        }
+      ]
+    },
+    {
+      "claim": "Ash-Droid'in çalıştığı Jetson Orin Nano Super kartı, işlem sırasında yaklaşık 21 Watt güç tüketmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "The whole board draws about 21 W while doing it"
+        }
+      ]
+    },
+    {
+      "claim": "Ash-Droid modeli, orijinal π0.5 modeline göre %58 daha az, yani 1,51 milyar parametreye sahiptir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "Ash-Droid has 1.51B parameters, 58% fewer, and runs there."
+        },
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "The original π0.5 has 3.62B parameters and does not fit in the memory of the Jetson Orin Nano Super (8 GB), with stock PyTorch or with TensorRT. Ash-Droid has 1.51B parameters, 58% fewer, and runs there."
+        }
+      ]
+    },
+    {
+      "claim": "Ash-Droid eğitim verileri, MuJoCo fizik motoru kullanılarak oluşturulan simülasyonlar ve NVIDIA Cosmos ile fotogerçekçi hale getirilen videolardan elde edilmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "We built a custom simulation on MuJoCo, an open-source physics engine, that reproduces the arm, the mat, the objects and the front camera."
+        },
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "We re-rendered the episodes into photorealistic video with NVIDIA Cosmos"
+        }
+      ]
+    },
+    {
+      "claim": "NVIDIA RTX 5080 GPU üzerinde yapılan testlerde Ash-Droid, orijinal π0.5 modeline göre 1,7 kat daha hızlı karar süresi sergilemiştir.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "Multiverse Computing, Ash-Droid ve Ash-Libero modellerinin temel sürümlerinin Hugging Face platformunda erişilebilir olduğunu belirtmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "Both base models are on Hugging Face: Ash-Droid and Ash-Libero."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Ash-Droid, 8 GB Jetson Orin Nano Super donanımı üzerinde çalışabilen 1,51 milyar parametreli bir modeldir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "Ash-Droid has 1.51B parameters, 58% fewer, and runs there."
+        },
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "Here it is, driving a real arm from a Jetson Orin Nano Super (8 GB), on tasks it learned in simulation."
+        }
+      ]
+    },
+    {
+      "claim": "Ash-Droid modeli, SO-101 adlı açık kaynaklı robot kolu üzerinde kalem toplama ve birine atıştırmalık verme görevlerini gerçekleştirmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "We fine-tuned Ash-Droid for the SO-101, a low-cost open-source robot arm. It picks up a pen and puts it in a mug. It hands a snack bar to a person."
+        }
+      ]
+    },
+    {
+      "claim": "Ash-Droid modeli, TensorRT kullanılarak Jetson Orin Nano Super üzerinde karar başına 230 ms işlem süresine sahiptir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "As we reported in our first post, Ash-Droid on that board takes 230 ms per decision with TensorRT."
+        }
+      ]
+    },
+    {
+      "claim": "Ash-Droid'in çalıştığı Jetson Orin Nano Super kartı, işlem sırasında yaklaşık 21 Watt güç tüketmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "The whole board draws about 21 W while doing it"
+        }
+      ]
+    },
+    {
+      "claim": "Ash-Droid modeli, orijinal π0.5 modeline göre %58 daha az, yani 1,51 milyar parametreye sahiptir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "Ash-Droid has 1.51B parameters, 58% fewer, and runs there."
+        },
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "The original π0.5 has 3.62B parameters and does not fit in the memory of the Jetson Orin Nano Super (8 GB), with stock PyTorch or with TensorRT. Ash-Droid has 1.51B parameters, 58% fewer, and runs there."
+        }
+      ]
+    },
+    {
+      "claim": "Ash-Droid eğitim verileri, MuJoCo fizik motoru kullanılarak oluşturulan simülasyonlar ve NVIDIA Cosmos ile fotogerçekçi hale getirilen videolardan elde edilmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "We built a custom simulation on MuJoCo, an open-source physics engine, that reproduces the arm, the mat, the objects and the front camera."
+        },
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "We re-rendered the episodes into photorealistic video with NVIDIA Cosmos"
+        }
+      ]
+    },
+    {
+      "claim": "NVIDIA RTX 5080 GPU üzerinde yapılan testlerde Ash-Droid, orijinal π0.5 modeline göre 1,7 kat daha hızlı karar süresi sergilemiştir.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "Multiverse Computing, Ash-Droid ve Ash-Libero modellerinin temel sürümlerinin Hugging Face platformunda erişilebilir olduğunu belirtmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "quote": "Both base models are on Hugging Face: Ash-Droid and Ash-Libero."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": 5562
+  }
+}

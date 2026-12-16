@@ -1,0 +1,39 @@
+{
+  "pipeline_version": 2,
+  "slot": "12:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 121.9,
+  "candidates_tried": 2,
+  "gemini_calls": 19,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 4,
+    "gemini-3.1-flash-lite": 14
+  },
+  "canonical_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "entities": [
+    "Hugging Face",
+    "Ash-Droid",
+    "Jetson Orin Nano Super",
+    "SO-101",
+    "MuJoCo",
+    "Logitech C920",
+    "PyTorch",
+    "TensorRT"
+  ],
+  "event_type": "research_result",
+  "topic": "robotics",
+  "primary_entity": "Hugging Face",
+  "event_key": "hugging_face_ash_robot_arm_jetson",
+  "editorial": {
+    "index": 4,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 0,
+    "topic": "robotics",
+    "primary_entity": "Hugging Face",
+    "event_key": "hugging_face_ash_robot_arm_jetson",
+    "reason": "Simülasyonda eğitilmiş yeteneklerle 8 GB Jetson üzerinde gerçek bir robot kolunun çalıştırılması somut ve yenilikçi bir robotik gelişmesi."
+  },
+  "generated_at": "2026-12-16T12:05:02+03:00"
+}

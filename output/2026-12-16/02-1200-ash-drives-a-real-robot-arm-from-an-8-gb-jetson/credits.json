@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/B6XIdSgjxasvDx-HgSSHe.png",
+      "local_path": "/home/runner/work/postapp/postapp/output/2026-12-16/02-1200-ash-drives-a-real-robot-arm-from-an-8-gb-jetson/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "width": 1200,
+      "height": 630,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pexels",
+      "url": "https://videos.pexels.com/video-files/8328104/8328104-hd_1080_1920_25fps.mp4",
+      "license": "Pexels License",
+      "author": "Pavel Danilyuk",
+      "credit_url": "https://www.pexels.com/video/a-robot-playing-a-chess-8328104/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Pure Attitude",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Pure%20Attitude.mp3"
+    }
+  ]
+}

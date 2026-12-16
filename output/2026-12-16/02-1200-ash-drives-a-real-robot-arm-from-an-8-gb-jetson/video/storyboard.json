@@ -1,0 +1,44 @@
+{
+  "duration": 12.96,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Ash-Droid, Jetson Orin Nano üzerinde çalışıyor",
+      "body": "1,51 milyar parametreli model, gerçek robot kolunu başarıyla yönetiyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Kompakt Mimari",
+      "body": "Ash-Droid, 1,51 milyar parametre ile orijinal π0.5 modeline göre %58 daha az parametreye sahip, verimli bir modeldir."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Eğitim Süreci",
+      "body": "Model, MuJoCo fizik motoru simülasyonları ve NVIDIA Cosmos ile fotogerçekçi hale getirilen videolarla eğitildi."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Gerçek Dünya Görevleri",
+      "body": "Ash-Droid, SO-101 robot kolu üzerinde kalem toplama ve atıştırmalık verme gibi fiziksel görevleri başarıyla yerine getiriyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.24,
+    6.48,
+    9.72,
+    12.96
+  ],
+  "probe": {
+    "duration": 12.966016,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2127303
+  },
+  "music": true,
+  "orig_audio": false
+}
