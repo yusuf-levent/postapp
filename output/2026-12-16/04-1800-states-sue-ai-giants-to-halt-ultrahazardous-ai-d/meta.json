@@ -1,0 +1,45 @@
+{
+  "pipeline_version": 2,
+  "slot": "18:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 106.4,
+  "candidates_tried": 1,
+  "gemini_calls": 20,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 16,
+    "gemini-3.5-flash-lite": 1
+  },
+  "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+  "entities": [
+    "OpenAI",
+    "Anthropic",
+    "Google",
+    "Meta",
+    "SpaceX",
+    "New Mexico",
+    "Rhode Island",
+    "Kentucky",
+    "New Hampshire",
+    "US District Court for the District of Rhode Island",
+    "The New York Times",
+    "DeepSeek",
+    "Moonshot AI",
+    "Alibaba"
+  ],
+  "event_type": "lawsuit",
+  "topic": "ai",
+  "primary_entity": "OpenAI",
+  "event_key": "states_lawsuit_ai_development_halt",
+  "editorial": {
+    "index": 4,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 5,
+    "topic": "ai",
+    "primary_entity": "OpenAI",
+    "event_key": "states_lawsuit_ai_development_halt",
+    "reason": "ABD'deki dört eyaletin, büyük AI şirketlerine karşı 'ultrahazardous' (aşırı tehlikeli) AI geliştirme faaliyetlerini durdurmak için dava açması, sektörün regülasyon ve güvenlik tartışmalarında önemli bir dönüm noktası."
+  },
+  "generated_at": "2026-12-16T18:05:24+03:00"
+}
