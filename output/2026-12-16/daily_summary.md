@@ -4,4 +4,4 @@
 - ⚠️ `12:00` [news] Ash-Droid, Jetson Orin Nano üzerinde çalışıyor — 4/6 platform
 - ⚠️ `15:00` [news] Nvidia Çin'e Çip Sevkiyatını Durduruyor — 4/6 platform
 - ⚠️ `18:00` [news] ABD'li Eyaletler Yapay Zeka Şirketlerine Dava Açtı — 4/6 platform
-- ⚠️ `20:00` [edu] Avride Teslimat Robotları Jersey City'nin Tamamında Hizmete Başladı — 3/6 platform
+- ⚠️ `20:00` [edu] Avride Teslimat Robotları Jersey City'nin Tamamında Hizmete Başladı — 4/6 platform
