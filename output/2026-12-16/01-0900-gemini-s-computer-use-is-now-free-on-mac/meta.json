@@ -1,0 +1,37 @@
+{
+  "pipeline_version": 2,
+  "slot": "09:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 222.5,
+  "candidates_tried": 1,
+  "gemini_calls": 24,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 15,
+    "gemini-3.1-flash-lite": 7
+  },
+  "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+  "entities": [
+    "Google",
+    "Gemini",
+    "macOS",
+    "OpenAI",
+    "ChatGPT",
+    "Apple"
+  ],
+  "event_type": "product_update",
+  "topic": "ai",
+  "primary_entity": "Google",
+  "event_key": "gemini-s-computer-use-is-now-free-on-mac",
+  "editorial": {
+    "index": 1,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 6,
+    "topic": "ai",
+    "primary_entity": "Google",
+    "event_key": "",
+    "reason": "Google'ın bilgisayar kullanımı (computer use) özelliğini macOS'te ücretsiz yapması, yapay zeka arayüzlerinin masaüstü entegrasyonu için önemli bir adımdır."
+  },
+  "generated_at": "2026-12-16T09:06:47+03:00"
+}

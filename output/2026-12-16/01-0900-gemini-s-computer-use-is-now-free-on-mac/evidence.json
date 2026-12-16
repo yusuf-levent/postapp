@@ -1,0 +1,225 @@
+{
+  "title": "Gemini’s computer use is now free on Mac",
+  "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+  "source_names": [
+    "The Verge",
+    "Engadget"
+  ],
+  "checked_at": "2026-12-16T09:04:00+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Google, macOS Gemini uygulamasında bilgisayar kullanım özelliğinin ücretsiz olarak kullanıma sunulduğunu açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "quote": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app."
+        },
+        {
+          "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+          "quote": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users"
+        }
+      ]
+    },
+    {
+      "claim": "Gemini'ın bilgisayar kullanım özelliği şu an için ABD, Hindistan, Japonya ve Kore'deki 18 yaş üstü kişisel Google hesabı kullanıcıları için İngilizce dilinde erişilebilirdir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "quote": "The feature initially launched last month for AI Plus, Pro, and Ultra subscribers, but now it’s available in English on personal Google accounts for users over 18 in the US, India, Japan, and Korea."
+        },
+        {
+          "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+          "quote": "Now, even free users will be able to use the feature and ask Gemini to do repetitive tasks, as long they're 18 and above in the US, India, Japan and Korea."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, ChatGPT'nin macOS uygulaması için GPT-6.1 destekli Skydive güncellemesini duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "quote": "Yesterday OpenAI announced Skydive, a GPT-6.1-powered update for computer use on ChatGPT’s macOS app"
+        }
+      ]
+    },
+    {
+      "claim": "macOS Gemini uygulamasına sohbet dosyası oluşturma, canlı Google Dokümanlar ve E-Tablolar düzenleme ile oluşturulan dosyaların yan yana önizlemesi gibi özellikler eklendi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "quote": "Other features rolling out now in the macOS Gemini app include “chat file creation, live Google Docs and Sheets editing, and side-by-side previews of generated files.”"
+        }
+      ]
+    },
+    {
+      "claim": "Gemini uygulaması artık Apple'ın Mail, Notlar, Anımsatıcılar, Takvim ve Mesajlar uygulamalarına doğrudan bağlanabiliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "quote": "Tuesday’s Gemini app update also introduces support for directly connecting it to Apple’s Mail, Notes, Reminders, Calendar, and Messages apps."
+        }
+      ]
+    },
+    {
+      "claim": "Windows Gemini uygulaması yerel klasörlere bağlanma, ekran paylaşımı ve Alt + G kısayoluyla açılabilen yüzen mini sohbet penceresi özelliklerini kazandı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "quote": "The Windows Gemini app is getting a few new features today, too: support for connecting local folders, screen sharing with Gemini, and a floating mini chat window you can summon with the “Alt + G” shortcut."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Google, macOS Gemini uygulamasında bilgisayar kullanım özelliğinin ücretsiz olarak kullanıma sunulduğunu açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "quote": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app."
+        },
+        {
+          "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+          "quote": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users"
+        }
+      ]
+    },
+    {
+      "claim": "Gemini'ın bilgisayar kullanım özelliği şu an için ABD, Hindistan, Japonya ve Kore'deki 18 yaş üstü kişisel Google hesabı kullanıcıları için İngilizce dilinde erişilebilirdir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "quote": "The feature initially launched last month for AI Plus, Pro, and Ultra subscribers, but now it’s available in English on personal Google accounts for users over 18 in the US, India, Japan, and Korea."
+        },
+        {
+          "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+          "quote": "Now, even free users will be able to use the feature and ask Gemini to do repetitive tasks, as long they're 18 and above in the US, India, Japan and Korea."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, ChatGPT'nin macOS uygulaması için GPT-6.1 destekli Skydive güncellemesini duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "quote": "Yesterday OpenAI announced Skydive, a GPT-6.1-powered update for computer use on ChatGPT’s macOS app"
+        }
+      ]
+    },
+    {
+      "claim": "macOS Gemini uygulamasına sohbet dosyası oluşturma, canlı Google Dokümanlar ve E-Tablolar düzenleme ile oluşturulan dosyaların yan yana önizlemesi gibi özellikler eklendi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "quote": "Other features rolling out now in the macOS Gemini app include “chat file creation, live Google Docs and Sheets editing, and side-by-side previews of generated files.”"
+        }
+      ]
+    },
+    {
+      "claim": "Gemini uygulaması artık Apple'ın Mail, Notlar, Anımsatıcılar, Takvim ve Mesajlar uygulamalarına doğrudan bağlanabiliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "quote": "Tuesday’s Gemini app update also introduces support for directly connecting it to Apple’s Mail, Notes, Reminders, Calendar, and Messages apps."
+        }
+      ]
+    },
+    {
+      "claim": "Windows Gemini uygulaması yerel klasörlere bağlanma, ekran paylaşımı ve Alt + G kısayoluyla açılabilen yüzen mini sohbet penceresi özelliklerini kazandı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "quote": "The Windows Gemini app is getting a few new features today, too: support for connecting local folders, screen sharing with Gemini, and a floating mini chat window you can summon with the “Alt + G” shortcut."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Google, macOS Gemini uygulamasında bilgisayar kullanım özelliğinin ücretsiz olarak kullanıma sunulduğunu açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "quote": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app."
+        },
+        {
+          "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+          "quote": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users"
+        }
+      ]
+    },
+    {
+      "claim": "Gemini'ın bilgisayar kullanım özelliği şu an için ABD, Hindistan, Japonya ve Kore'deki 18 yaş üstü kişisel Google hesabı kullanıcıları için İngilizce dilinde erişilebilirdir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "quote": "The feature initially launched last month for AI Plus, Pro, and Ultra subscribers, but now it’s available in English on personal Google accounts for users over 18 in the US, India, Japan, and Korea."
+        },
+        {
+          "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+          "quote": "Now, even free users will be able to use the feature and ask Gemini to do repetitive tasks, as long they're 18 and above in the US, India, Japan and Korea."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, ChatGPT'nin macOS uygulaması için GPT-6.1 destekli Skydive güncellemesini duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "quote": "Yesterday OpenAI announced Skydive, a GPT-6.1-powered update for computer use on ChatGPT’s macOS app"
+        }
+      ]
+    },
+    {
+      "claim": "macOS Gemini uygulamasına sohbet dosyası oluşturma, canlı Google Dokümanlar ve E-Tablolar düzenleme ile oluşturulan dosyaların yan yana önizlemesi gibi özellikler eklendi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "quote": "Other features rolling out now in the macOS Gemini app include “chat file creation, live Google Docs and Sheets editing, and side-by-side previews of generated files.”"
+        }
+      ]
+    },
+    {
+      "claim": "Gemini uygulaması artık Apple'ın Mail, Notlar, Anımsatıcılar, Takvim ve Mesajlar uygulamalarına doğrudan bağlanabiliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "quote": "Tuesday’s Gemini app update also introduces support for directly connecting it to Apple’s Mail, Notes, Reminders, Calendar, and Messages apps."
+        }
+      ]
+    },
+    {
+      "claim": "Windows Gemini uygulaması yerel klasörlere bağlanma, ekran paylaşımı ve Alt + G kısayoluyla açılabilen yüzen mini sohbet penceresi özelliklerini kazandı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "quote": "The Windows Gemini app is getting a few new features today, too: support for connecting local folders, screen sharing with Gemini, and a floating mini chat window you can summon with the “Alt + G” shortcut."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free": 1581,
+    "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/": 1628
+  }
+}

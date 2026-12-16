@@ -1,0 +1,73 @@
+{
+  "cover": {
+    "category_label": "YAPAY ZEKA",
+    "title": "Google Gemini macOS'te bilgisayar kullanımı ücretsiz",
+    "highlight_words": [
+      "ücretsiz"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "Gemini artık macOS üzerinde tekrarlayan görevleri sizin yerinize üstleniyor.",
+    "source_tags": [
+      "THE VERGE",
+      "ENGADGET"
+    ]
+  },
+  "context": {
+    "heading": "Gemini macOS'te neler değişti?",
+    "cards": [
+      {
+        "card_title": "Bilgisayar Kullanımı Özelliği",
+        "card_body": "Gemini, macOS üzerinde tekrarlayan ve sıkıcı görevleri sizin yerinize yönetebiliyor."
+      },
+      {
+        "card_title": "Erişim Kısıtlamaları",
+        "card_body": "Özellik şu an ABD, Hindistan, Japonya ve Kore'de, 18 yaş üstü kullanıcılar için İngilizce dilinde aktif."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "18+",
+    "stat_caption": "Özellik, kişisel Google hesabı olan ve belirtilen ülkelerde yaşayan 18 yaş üstü kullanıcılar için kullanıma açıldı.",
+    "stat_quote": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free. (The Verge)"
+  },
+  "details": {
+    "heading": "Yeni Gemini özellikleri",
+    "cards": [
+      {
+        "card_title": "Uygulama Entegrasyonu",
+        "card_body": "Gemini artık Apple Mail, Notlar, Anımsatıcılar, Takvim ve Mesajlar uygulamalarına doğrudan bağlanabiliyor."
+      },
+      {
+        "card_title": "Doküman Düzenleme",
+        "card_body": "Sohbet dosyası oluşturma, canlı Google Dokümanlar ve E-Tablolar düzenleme ile yan yana önizleme desteği geldi."
+      },
+      {
+        "card_title": "Windows Güncellemesi",
+        "card_body": "Windows uygulaması yerel klasörlere bağlanma, ekran paylaşımı ve Alt + G kısayoluyla açılan mini pencere kazandı."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Kullanıcı ve sistem etkisi",
+    "cards": [
+      {
+        "card_title": "İş Akışı Verimliliği",
+        "card_body": "Gemini'ın doğrudan Apple uygulamalarıyla bağlantı kurması, günlük görevlerin otomasyonunu kolaylaştırıyor."
+      },
+      {
+        "card_title": "Platform Farklılıkları",
+        "card_body": "Windows ve macOS kullanıcıları için sunulan özelleşmiş araçlar, işletim sistemi bazlı deneyimi farklılaştırıyor."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Gemini'ın bilgisayarınızdaki dosyalarınıza erişip işlem yapması iş akışınızı nasıl değiştirir?",
+    "reminder_line": "Tekno Pusula ile güncel kalmaya devam edin."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Google</title><path d=\"M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z\"/></svg>"
+}
