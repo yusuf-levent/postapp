@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Meta, gençler için yeni kısıtlamalar getiriyor",
+      "body": "Instagram ve Facebook'ta 15 dakikalık mola hatırlatıcıları başladı."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "15 Dakika Kuralı",
+      "body": "Instagram ve Facebook'ta kesintisiz 15 dakika vakit geçiren gençlere, mola vermelerini öneren hatırlatıcılar gönderilmeye başlandı."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Günlük Süre Sınırı",
+      "body": "Şubat ayından itibaren 13-17 yaş arası kullanıcılar için toplam iki saatlik günlük kullanım sınırı devreye girecek."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Sektör Etkisi",
+      "body": "Meta yönetimi, diğer teknoloji şirketlerinin de benzer güvenlik önlemlerini alması gerektiğini vurguladı."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1924522
+  },
+  "music": true,
+  "orig_audio": false
+}
