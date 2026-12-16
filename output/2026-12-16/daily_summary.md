@@ -3,4 +3,4 @@
 - ⚠️ `09:00` [news] Google Gemini macOS'te bilgisayar kullanımı ücretsiz — 4/6 platform
 - ⚠️ `12:00` [news] Ash-Droid, Jetson Orin Nano üzerinde çalışıyor — 4/6 platform
 - ⚠️ `15:00` [news] Nvidia Çin'e Çip Sevkiyatını Durduruyor — 4/6 platform
-- ⚠️ `18:00` [news] ABD'li Eyaletler Yapay Zeka Şirketlerine Dava Açtı — 3/6 platform
+- ⚠️ `18:00` [news] ABD'li Eyaletler Yapay Zeka Şirketlerine Dava Açtı — 4/6 platform
