@@ -1,0 +1,39 @@
+{
+  "pipeline_version": 2,
+  "slot": "20:00",
+  "type": "edu",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 196.6,
+  "candidates_tried": 1,
+  "gemini_calls": 19,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 8,
+    "gemini-3.1-flash-lite": 9
+  },
+  "canonical_url": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
+  "entities": [
+    "Avride",
+    "Jersey City",
+    "Yandex",
+    "Uber Eats",
+    "Grubhub",
+    "Wonder",
+    "Sergei Kirillov",
+    "The Verge"
+  ],
+  "event_type": "product_launch",
+  "topic": "robotics",
+  "primary_entity": "Avride",
+  "event_key": "avride_delivery_robots_jersey_city_deployment",
+  "editorial": {
+    "index": 21,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 6,
+    "topic": "robotics",
+    "primary_entity": "Avride",
+    "event_key": "avride_delivery_robots_jersey_city_deployment",
+    "reason": "Otonom teslimat robotlarının ilk kez tüm bir Amerikan şehrinde yaygınlaşması robotik alanında somut bir adımdır."
+  },
+  "generated_at": "2026-12-16T20:12:15+03:00"
+}

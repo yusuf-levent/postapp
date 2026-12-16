@@ -19323,5 +19323,96 @@
     "topic": "ai",
     "primary_entity": "OpenAI",
     "event_key": "states_lawsuit_ai_development_halt"
+  },
+  {
+    "id": "2026-12-16-2000",
+    "date": "2026-12-16",
+    "slot": "20:00",
+    "type": "edu",
+    "title_tr": "Avride Teslimat Robotları Jersey City'nin Tamamında Hizmete Başladı",
+    "original_title": "Avride’s delivery robots are taking over Jersey City — your town could be next",
+    "source_urls": [
+      "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion"
+    ],
+    "canonical_url": "https://theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
+    "entities": [
+      "Avride",
+      "Jersey City",
+      "Yandex",
+      "Uber Eats",
+      "Grubhub",
+      "Wonder",
+      "Sergei Kirillov",
+      "The Verge"
+    ],
+    "event_type": "product_launch",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-16T20:12:15+03:00",
+    "verified_claims_count": 8,
+    "topic": "robotics",
+    "primary_entity": "Avride",
+    "event_key": "avride_delivery_robots_jersey_city_deployment"
   }
 ]

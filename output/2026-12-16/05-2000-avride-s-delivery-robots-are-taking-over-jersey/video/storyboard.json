@@ -1,0 +1,44 @@
+{
+  "duration": 9.813333,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Avride Teslimat Robotları Jersey City'nin Tamamında Hizmete Başladı",
+      "body": "Yandex kökenli otonom araç girişimi, ABD'deki operasyonlarını genişletiyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Neden Önemli?",
+      "body": "Otonom teslimat robotlarının yoğun şehir merkezlerinde, karmaşık trafik ve yaya trafiği içinde güvenli çalışması büyük bir mühendislik başarısı gerektiriyor."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Toplam Teslimat",
+      "body": "Avride, bugüne kadar toplamda 1 milyon teslimat barajını geride bıraktığını duyurdu."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Yeni Bölgeler",
+      "body": "Şirket, Jersey City'nin ardından Arlington (Virginia), Philadelphia ve Miami gibi yoğun nüfuslu bölgelere odaklanmayı planlıyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    2.45333325,
+    4.9066665,
+    7.35999975,
+    9.813333
+  ],
+  "probe": {
+    "duration": 9.813,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2667008
+  },
+  "music": true,
+  "orig_audio": false
+}
