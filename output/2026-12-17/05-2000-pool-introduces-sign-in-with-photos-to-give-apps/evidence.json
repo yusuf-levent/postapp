@@ -1,0 +1,271 @@
+{
+  "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+  "canonical_url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+  "source_names": [
+    "TechCrunch"
+  ],
+  "checked_at": "2026-12-17T20:05:05+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Pool startup'ı, geliştiricilerin kullanıcıların film rulolarından yararlanmasını sağlayan Sign in with Photos adlı yeni bir araç kiti piyasaya sürüyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "The company is launching a new toolkit for developers called “Sign in with Photos.” This works similarly to something like “Sign in with Google,” but instead of allowing users to share information from their Google accounts, it allows an app to understand what’s on users’ camera rolls."
+        }
+      ]
+    },
+    {
+      "claim": "Pool kurucu ortağı ve CEO'su Maxime Junique'tir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "“From your photos and screenshots, an app can learn your taste, your trips, the places and products you love, and personalize everything from day one,” Pool co-founder and CEO Maxime Junique tells TechCrunch."
+        }
+      ]
+    },
+    {
+      "claim": "Pool'un kurucuları arasında kurucu mühendis Ertem Biyik ve kurucu ortak Piet Terheyden yer almaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "Others who worked on the product included Pool’s founding engineer Ertem Biyik and co-founder Piet Terheyden."
+        }
+      ]
+    },
+    {
+      "claim": "Pool ekibi, ürünü test etmek için kullanıcının telefonundaki eski sevgilisine ait fotoğrafları silen Breakup adlı eğlenceli bir uygulama geliştirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "To test the product, the team at Pool built a funny app called “Breakup” that would delete all the photos of your ex from your phone."
+        }
+      ]
+    },
+    {
+      "claim": "PoolKit, Swift dilinde yazılmıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "This is made possible by PoolKit, written in Swift, which is the engine behind Pool’s app."
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, SDK'yı ayda 100.000 aktif kullanıcıya kadar geliştiricilere ücretsiz sunmayı, daha büyük uygulamalar için ise ücretlendirme yapmayı planladığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "The plan is to offer the SDK to developers for free up to 100,000 monthly active users of their app, then charge when the app grows larger."
+        }
+      ]
+    },
+    {
+      "claim": "Junique, şirketin tarihlendirme uygulamaları ve moda uygulamaları dahil olmak üzere teknolojiyle ilgilenen uygulama geliştiricilerine ve işletmelere sahip olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "Junique says that the company already has app developers and businesses interested in the technology, including those behind dating apps, fashion apps, and others."
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, teknoloji için geçici patent başvurusunda bulunduğunu açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "It has also filed provisional patents on the technology, given its broader implications, which could see the SDK used as a way to identify someone as human by scanning their camera roll."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "It has also filed provisional patents on the technology, given its broader implications"
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Pool startup'ı, geliştiricilerin kullanıcıların film rulolarından yararlanmasını sağlayan Sign in with Photos adlı yeni bir araç kiti piyasaya sürüyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "The company is launching a new toolkit for developers called “Sign in with Photos.” This works similarly to something like “Sign in with Google,” but instead of allowing users to share information from their Google accounts, it allows an app to understand what’s on users’ camera rolls."
+        }
+      ]
+    },
+    {
+      "claim": "Pool kurucu ortağı ve CEO'su Maxime Junique'tir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "“From your photos and screenshots, an app can learn your taste, your trips, the places and products you love, and personalize everything from day one,” Pool co-founder and CEO Maxime Junique tells TechCrunch."
+        }
+      ]
+    },
+    {
+      "claim": "Pool'un kurucuları arasında kurucu mühendis Ertem Biyik ve kurucu ortak Piet Terheyden yer almaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "Others who worked on the product included Pool’s founding engineer Ertem Biyik and co-founder Piet Terheyden."
+        }
+      ]
+    },
+    {
+      "claim": "Pool ekibi, ürünü test etmek için kullanıcının telefonundaki eski sevgilisine ait fotoğrafları silen Breakup adlı eğlenceli bir uygulama geliştirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "To test the product, the team at Pool built a funny app called “Breakup” that would delete all the photos of your ex from your phone."
+        }
+      ]
+    },
+    {
+      "claim": "PoolKit, Swift dilinde yazılmıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "This is made possible by PoolKit, written in Swift, which is the engine behind Pool’s app."
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, SDK'yı ayda 100.000 aktif kullanıcıya kadar geliştiricilere ücretsiz sunmayı, daha büyük uygulamalar için ise ücretlendirme yapmayı planladığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "The plan is to offer the SDK to developers for free up to 100,000 monthly active users of their app, then charge when the app grows larger."
+        }
+      ]
+    },
+    {
+      "claim": "Junique, şirketin tarihlendirme uygulamaları ve moda uygulamaları dahil olmak üzere teknolojiyle ilgilenen uygulama geliştiricilerine ve işletmelere sahip olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "Junique says that the company already has app developers and businesses interested in the technology, including those behind dating apps, fashion apps, and others."
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, teknoloji için geçici patent başvurusunda bulunduğunu açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "It has also filed provisional patents on the technology, given its broader implications, which could see the SDK used as a way to identify someone as human by scanning their camera roll."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "It has also filed provisional patents on the technology, given its broader implications"
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Pool startup'ı, geliştiricilerin kullanıcıların film rulolarından yararlanmasını sağlayan Sign in with Photos adlı yeni bir araç kiti piyasaya sürüyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "The company is launching a new toolkit for developers called “Sign in with Photos.” This works similarly to something like “Sign in with Google,” but instead of allowing users to share information from their Google accounts, it allows an app to understand what’s on users’ camera rolls."
+        }
+      ]
+    },
+    {
+      "claim": "Pool kurucu ortağı ve CEO'su Maxime Junique'tir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "“From your photos and screenshots, an app can learn your taste, your trips, the places and products you love, and personalize everything from day one,” Pool co-founder and CEO Maxime Junique tells TechCrunch."
+        }
+      ]
+    },
+    {
+      "claim": "Pool'un kurucuları arasında kurucu mühendis Ertem Biyik ve kurucu ortak Piet Terheyden yer almaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "Others who worked on the product included Pool’s founding engineer Ertem Biyik and co-founder Piet Terheyden."
+        }
+      ]
+    },
+    {
+      "claim": "Pool ekibi, ürünü test etmek için kullanıcının telefonundaki eski sevgilisine ait fotoğrafları silen Breakup adlı eğlenceli bir uygulama geliştirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "To test the product, the team at Pool built a funny app called “Breakup” that would delete all the photos of your ex from your phone."
+        }
+      ]
+    },
+    {
+      "claim": "PoolKit, Swift dilinde yazılmıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "This is made possible by PoolKit, written in Swift, which is the engine behind Pool’s app."
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, SDK'yı ayda 100.000 aktif kullanıcıya kadar geliştiricilere ücretsiz sunmayı, daha büyük uygulamalar için ise ücretlendirme yapmayı planladığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "The plan is to offer the SDK to developers for free up to 100,000 monthly active users of their app, then charge when the app grows larger."
+        }
+      ]
+    },
+    {
+      "claim": "Junique, şirketin tarihlendirme uygulamaları ve moda uygulamaları dahil olmak üzere teknolojiyle ilgilenen uygulama geliştiricilerine ve işletmelere sahip olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "Junique says that the company already has app developers and businesses interested in the technology, including those behind dating apps, fashion apps, and others."
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, teknoloji için geçici patent başvurusunda bulunduğunu açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "It has also filed provisional patents on the technology, given its broader implications, which could see the SDK used as a way to identify someone as human by scanning their camera roll."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+          "quote": "It has also filed provisional patents on the technology, given its broader implications"
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/": 4413
+  }
+}

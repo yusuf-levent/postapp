@@ -19867,5 +19867,92 @@
     "topic": "science",
     "primary_entity": "FDA",
     "event_key": "fda_cancer_blood_test_approval"
+  },
+  {
+    "id": "2026-12-17-2000",
+    "date": "2026-12-17",
+    "slot": "20:00",
+    "type": "edu",
+    "title_tr": "Pool, Sign in with Photos araç kitini kullanıma sundu",
+    "original_title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll",
+    "entities": [
+      "Pool",
+      "Sign in with Photos",
+      "Maxime Junique",
+      "TechCrunch"
+    ],
+    "event_type": "product_launch",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-17T20:10:04+03:00",
+    "verified_claims_count": 8,
+    "topic": "security",
+    "primary_entity": "Pool",
+    "event_key": "pool-introduces-sign-in-with-photos-to-g"
   }
 ]

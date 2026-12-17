@@ -1,0 +1,35 @@
+{
+  "pipeline_version": 2,
+  "slot": "20:00",
+  "type": "edu",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 355.4,
+  "candidates_tried": 2,
+  "gemini_calls": 31,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 14,
+    "gemini-3.1-flash-lite": 3
+  },
+  "canonical_url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+  "entities": [
+    "Pool",
+    "Sign in with Photos",
+    "Maxime Junique",
+    "TechCrunch"
+  ],
+  "event_type": "product_launch",
+  "topic": "security",
+  "primary_entity": "Pool",
+  "event_key": "pool-introduces-sign-in-with-photos-to-g",
+  "editorial": {
+    "index": 17,
+    "publishable": true,
+    "importance": 6,
+    "education_value": 7,
+    "topic": "security",
+    "primary_entity": "Pool",
+    "event_key": "",
+    "reason": "Kullanicilarin tum galeri erisimi vermeden secici fotograf paylasmasini saglayan yeni gelistirici araci."
+  },
+  "generated_at": "2026-12-17T20:10:04+03:00"
+}
