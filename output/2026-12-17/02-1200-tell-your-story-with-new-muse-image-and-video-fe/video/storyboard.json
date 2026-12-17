@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Meta, Muse Video 2 ve Muse Image 2 Modellerini Tanıttı",
+      "body": "Meta'nın yeni yapay zeka modelleri görsel ve video üretim süreçlerini güncelliyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Video ve Görsel Üretimi",
+      "body": "Meta, tüketici ajanı Muse için Muse Video 2 ve Muse Image 2 olmak üzere iki yeni model duyurdu."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Senkronize Ses",
+      "body": "Muse Video 2, ekrandaki olaylarla senkronize ses içeren 30 saniyeye kadar bireysel klipler üretebiliyor."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Meta Advantage+",
+      "body": "Modeller, reklamcılar için Meta Advantage+ creative içinde görsel oluşturmayı destekleyecek."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 793937
+  },
+  "music": false,
+  "orig_audio": true
+}
