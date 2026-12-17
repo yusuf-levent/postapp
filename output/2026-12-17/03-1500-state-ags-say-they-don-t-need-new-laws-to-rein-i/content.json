@@ -1,0 +1,74 @@
+{
+  "cover": {
+    "category_label": "YAPAY ZEKA GÜVENLİĞİ",
+    "title": "Dört Eyalet Başsavcısı Yapay Zeka Şirketlerine Dava Açtı",
+    "highlight_words": [
+      "Başsavcısı",
+      "Dava Açtı"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "ABD'li ve Çinli yapay zeka şirketlerine karşı yeni bir hukuki süreç başlatıldı.",
+    "source_tags": [
+      "TECHCRUNCH",
+      "ENGADGET"
+    ]
+  },
+  "context": {
+    "heading": "Davanın Arka Planı",
+    "cards": [
+      {
+        "card_title": "Hangi Şirketler Hedefte?",
+        "card_body": "Alphabet, Anthropic, Google, OpenAI, Meta, SpaceX ile Çinli Alibaba, DeepSeek, Moonshot AI ve Z.ai şirketleri dava edildi."
+      },
+      {
+        "card_title": "Yeni Yasa Değil",
+        "card_body": "New Mexico Başsavcısı Raúl Torrez, yeni bir yasa oluşturmadıklarını, mevcut yasal ilkeleri kullandıklarını belirtti."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "4",
+    "stat_caption": "Davamı Açan Eyalet Başsavcısı Sayısı",
+    "stat_quote": "In the complaint, four state AGs — including Rhode Island, Kentucky, New Mexico, and New Hampshire — asked a federal judge to halt development."
+  },
+  "details": {
+    "heading": "Güvenlik Talepleri",
+    "cards": [
+      {
+        "card_title": "Bağımsız Denetim",
+        "card_body": "Yüksek riskli yapay zeka sistemlerinin güvenliği bağımsız olarak doğrulanana kadar durdurulması istendi."
+      },
+      {
+        "card_title": "Kaynak Ayrılması",
+        "card_body": "Şirketlerin bilgi işlem güçlerinin en az yüzde 10'unu güvenlik araştırmalarına harcaması talep ediliyor."
+      },
+      {
+        "card_title": "Güvenlik Ekipleri",
+        "card_body": "Meta ve SpaceXAI gibi şirketlerin güvenlik ve uyum odaklı çok az sayıda personel çalıştırdığı iddia edildi."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Şirketlerin Tepkileri",
+    "cards": [
+      {
+        "card_title": "Anthropic'in Açıklaması",
+        "card_body": "Anthropic sözcüsü Liz Fusco, güçlü bir devlet denetimine ihtiyacı kabul ettiklerini ancak davadaki iddialara katılmadıklarını belirtti."
+      },
+      {
+        "card_title": "Önceki Davalar",
+        "card_body": "Ekim ayında Arkansas Eyalet Başsavcısı Tim Griffin de OpenAI'a karşı ChatGPT güvenliği konusunda dava açmıştı."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Yapay zeka modellerinin geliştirilmesinde bağımsız denetimler zorunlu hale gelmeli mi?",
+    "reminder_line": "Gelişmeleri takip etmek için Tekno Pusula'yı takipte kalın."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}

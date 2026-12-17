@@ -1,0 +1,305 @@
+{
+  "title": "State AGs say they don’t need new laws to rein in frontier AI",
+  "canonical_url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+  "source_names": [
+    "TechCrunch",
+    "BBC News – Technology",
+    "Engadget"
+  ],
+  "checked_at": "2026-12-17T15:03:41+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Çarşamba günü iki partili bir grup eyalet başsavcısı; Alphabet, Anthropic, Google, OpenAI, Meta, SpaceX ile Çinli şirketler Alibaba, DeepSeek, Moonshot AI ve Z.ai şirketlerine karşı dava açtı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "quote": "A bipartisan group of state attorneys general filed a lawsuit on Wednesday against Alphabet, Anthropic, Google, OpenAI, Meta, and SpaceX, as well as against Chinese companies Alibaba, DeepSeek, Moonshot AI, and Z.ai., arguing that the laws needed to rein in frontier AI already exist."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+          "quote": "The companies named in the complaint are US firms Anthropic, Google parent Alphabet, Meta, OpenAI and SpaceX, as well as the Chinese AI companies Alibaba, DeepSeek, Moonshot AI and Z.ai."
+        },
+        {
+          "url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+          "quote": "OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek and Moonshot AI are named as defendants."
+        },
+        {
+          "url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+          "quote": "A group of four state attorneys general has launched a new legal case against AI companies. The latest lawsuit echoes several recent calls to place restrictions on these businesses, especially in regard to the creation of frontier models, referred to as \"high-risk AI\" in the complaint. OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek and Moonshot AI are named as defendants."
+        }
+      ]
+    },
+    {
+      "claim": "Rhode Island, Kentucky, New Mexico ve New Hampshire başsavcıları, federal bir yargıçtan güvenlikleri bağımsız olarak doğrulanana kadar yeni yüksek riskli yapay zeka sistemlerinin geliştirilmesini ve piyasaya sürülmesini durdurmasını istedi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "quote": "In the complaint, four state AGs — including Rhode Island, Kentucky, New Mexico, and New Hampshire — asked a federal judge to halt the development and release of new high-risk AI systems until their safety can be independently verified."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+          "quote": "Attorneys general from Kentucky, New Hampshire, New Mexico and Rhode Island are asking a court to mandate several safety measures, including independent oversight and for companies to be held liable for harms caused by their models."
+        },
+        {
+          "url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+          "quote": "The attorneys general for New Mexico, Rhode Island, Kentucky and New Hampshire are behind this action, making a case that advanced AI models can cause \"ultrahazardous\" activity that they compare to the potential destructive power of biohazards or nuclear weapons."
+        }
+      ]
+    },
+    {
+      "claim": "New Mexico Başsavcısı Raúl Torrez, çarşamba öğleden sonra düzenlediği basın toplantısında yeni bir yasa oluşturmadıklarını, mevcut yasal ilkeleri kullandıklarını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "quote": "“We are using established legal principles to address a harm that’s presented by new technology, but we are not creating new law,” New Mexico Attorney General Raúl Torrez told reporters in a press briefing Wednesday afternoon."
+        }
+      ]
+    },
+    {
+      "claim": "Dava dilekçesinde Meta'nın güvenlik ve uyum odaklı yalnızca beş ekip üyesi çalıştırdığı, SpaceXAI'ın ise 2025 yılı boyunca yalnızca iki veya üç ekip üyesi istihdam ettiği iddia edildi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "quote": "In the lawsuit, Meta is accused of employing just five team members focused primarily on safety and alignment, and SpaceXAI only employing two or three throughout 2025."
+        }
+      ]
+    },
+    {
+      "claim": "Ekim ayında Arkansas Eyalet Başsavcısı Tim Griffin, OpenAI'a karşı ChatGPT'nin güvenliği konusunda sakinleri yanılttığı iddialarıyla dava açtı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "quote": "In October, Arkansas State AG Tim Griffin sued OpenAI over claims that the AI company misled residents over the safety of ChatGPT."
+        }
+      ]
+    },
+    {
+      "claim": "Dava, AI şirketlerinin bağımsız denetçilere ve kamuya güvenlik olaylarını ve ramak kala olayları bildirmesini, bilgi işlem güçlerinin en az yüzde 10'unu güvenlik araştırmalarına harcamasını talep ediyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "quote": "The AGs are also asking that companies be mandated to disclose safety incidents and near misses to independent auditors and the public, spend at least 10% of their computing power for safety research, and allocate no more than 10% to R&D aimed at advancing model capabilities."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic sözcüsü Liz Fusco, yapay zekanın güçlü bir devlet denetimine ihtiyacı olduğunu kabul ettiklerini ancak bu davadaki iddialara katımadıklarını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "quote": "“We agree with the states that AI needs strong government oversight, and independent evaluation of the most advanced models should be required by law,” Liz Fusco, an Anthropic spokesperson, told TechCrunch. “But we disagree with the claims in this lawsuit."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "quote": "“We agree with the states that AI needs strong government oversight, and independent evaluation of the most advanced models should be required by law,” Liz Fusco, an Anthropic spokesperson, told TechCrunch. “But we disagree with the claims in this lawsuit.”"
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Çarşamba günü iki partili bir grup eyalet başsavcısı; Alphabet, Anthropic, Google, OpenAI, Meta, SpaceX ile Çinli şirketler Alibaba, DeepSeek, Moonshot AI ve Z.ai şirketlerine karşı dava açtı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "quote": "A bipartisan group of state attorneys general filed a lawsuit on Wednesday against Alphabet, Anthropic, Google, OpenAI, Meta, and SpaceX, as well as against Chinese companies Alibaba, DeepSeek, Moonshot AI, and Z.ai., arguing that the laws needed to rein in frontier AI already exist."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+          "quote": "The companies named in the complaint are US firms Anthropic, Google parent Alphabet, Meta, OpenAI and SpaceX, as well as the Chinese AI companies Alibaba, DeepSeek, Moonshot AI and Z.ai."
+        },
+        {
+          "url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+          "quote": "OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek and Moonshot AI are named as defendants."
+        },
+        {
+          "url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+          "quote": "A group of four state attorneys general has launched a new legal case against AI companies. The latest lawsuit echoes several recent calls to place restrictions on these businesses, especially in regard to the creation of frontier models, referred to as \"high-risk AI\" in the complaint. OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek and Moonshot AI are named as defendants."
+        }
+      ]
+    },
+    {
+      "claim": "Rhode Island, Kentucky, New Mexico ve New Hampshire başsavcıları, federal bir yargıçtan güvenlikleri bağımsız olarak doğrulanana kadar yeni yüksek riskli yapay zeka sistemlerinin geliştirilmesini ve piyasaya sürülmesini durdurmasını istedi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "quote": "In the complaint, four state AGs — including Rhode Island, Kentucky, New Mexico, and New Hampshire — asked a federal judge to halt the development and release of new high-risk AI systems until their safety can be independently verified."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+          "quote": "Attorneys general from Kentucky, New Hampshire, New Mexico and Rhode Island are asking a court to mandate several safety measures, including independent oversight and for companies to be held liable for harms caused by their models."
+        },
+        {
+          "url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+          "quote": "The attorneys general for New Mexico, Rhode Island, Kentucky and New Hampshire are behind this action, making a case that advanced AI models can cause \"ultrahazardous\" activity that they compare to the potential destructive power of biohazards or nuclear weapons."
+        }
+      ]
+    },
+    {
+      "claim": "New Mexico Başsavcısı Raúl Torrez, çarşamba öğleden sonra düzenlediği basın toplantısında yeni bir yasa oluşturmadıklarını, mevcut yasal ilkeleri kullandıklarını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "quote": "“We are using established legal principles to address a harm that’s presented by new technology, but we are not creating new law,” New Mexico Attorney General Raúl Torrez told reporters in a press briefing Wednesday afternoon."
+        }
+      ]
+    },
+    {
+      "claim": "Dava dilekçesinde Meta'nın güvenlik ve uyum odaklı yalnızca beş ekip üyesi çalıştırdığı, SpaceXAI'ın ise 2025 yılı boyunca yalnızca iki veya üç ekip üyesi istihdam ettiği iddia edildi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "quote": "In the lawsuit, Meta is accused of employing just five team members focused primarily on safety and alignment, and SpaceXAI only employing two or three throughout 2025."
+        }
+      ]
+    },
+    {
+      "claim": "Ekim ayında Arkansas Eyalet Başsavcısı Tim Griffin, OpenAI'a karşı ChatGPT'nin güvenliği konusunda sakinleri yanılttığı iddialarıyla dava açtı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "quote": "In October, Arkansas State AG Tim Griffin sued OpenAI over claims that the AI company misled residents over the safety of ChatGPT."
+        }
+      ]
+    },
+    {
+      "claim": "Dava, AI şirketlerinin bağımsız denetçilere ve kamuya güvenlik olaylarını ve ramak kala olayları bildirmesini, bilgi işlem güçlerinin en az yüzde 10'unu güvenlik araştırmalarına harcamasını talep ediyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "quote": "The AGs are also asking that companies be mandated to disclose safety incidents and near misses to independent auditors and the public, spend at least 10% of their computing power for safety research, and allocate no more than 10% to R&D aimed at advancing model capabilities."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic sözcüsü Liz Fusco, yapay zekanın güçlü bir devlet denetimine ihtiyacı olduğunu kabul ettiklerini ancak bu davadaki iddialara katımadıklarını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "quote": "“We agree with the states that AI needs strong government oversight, and independent evaluation of the most advanced models should be required by law,” Liz Fusco, an Anthropic spokesperson, told TechCrunch. “But we disagree with the claims in this lawsuit."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "quote": "“We agree with the states that AI needs strong government oversight, and independent evaluation of the most advanced models should be required by law,” Liz Fusco, an Anthropic spokesperson, told TechCrunch. “But we disagree with the claims in this lawsuit.”"
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Çarşamba günü iki partili bir grup eyalet başsavcısı; Alphabet, Anthropic, Google, OpenAI, Meta, SpaceX ile Çinli şirketler Alibaba, DeepSeek, Moonshot AI ve Z.ai şirketlerine karşı dava açtı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "quote": "A bipartisan group of state attorneys general filed a lawsuit on Wednesday against Alphabet, Anthropic, Google, OpenAI, Meta, and SpaceX, as well as against Chinese companies Alibaba, DeepSeek, Moonshot AI, and Z.ai., arguing that the laws needed to rein in frontier AI already exist."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+          "quote": "The companies named in the complaint are US firms Anthropic, Google parent Alphabet, Meta, OpenAI and SpaceX, as well as the Chinese AI companies Alibaba, DeepSeek, Moonshot AI and Z.ai."
+        },
+        {
+          "url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+          "quote": "OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek and Moonshot AI are named as defendants."
+        },
+        {
+          "url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+          "quote": "A group of four state attorneys general has launched a new legal case against AI companies. The latest lawsuit echoes several recent calls to place restrictions on these businesses, especially in regard to the creation of frontier models, referred to as \"high-risk AI\" in the complaint. OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek and Moonshot AI are named as defendants."
+        }
+      ]
+    },
+    {
+      "claim": "Rhode Island, Kentucky, New Mexico ve New Hampshire başsavcıları, federal bir yargıçtan güvenlikleri bağımsız olarak doğrulanana kadar yeni yüksek riskli yapay zeka sistemlerinin geliştirilmesini ve piyasaya sürülmesini durdurmasını istedi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "quote": "In the complaint, four state AGs — including Rhode Island, Kentucky, New Mexico, and New Hampshire — asked a federal judge to halt the development and release of new high-risk AI systems until their safety can be independently verified."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+          "quote": "Attorneys general from Kentucky, New Hampshire, New Mexico and Rhode Island are asking a court to mandate several safety measures, including independent oversight and for companies to be held liable for harms caused by their models."
+        },
+        {
+          "url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+          "quote": "The attorneys general for New Mexico, Rhode Island, Kentucky and New Hampshire are behind this action, making a case that advanced AI models can cause \"ultrahazardous\" activity that they compare to the potential destructive power of biohazards or nuclear weapons."
+        }
+      ]
+    },
+    {
+      "claim": "New Mexico Başsavcısı Raúl Torrez, çarşamba öğleden sonra düzenlediği basın toplantısında yeni bir yasa oluşturmadıklarını, mevcut yasal ilkeleri kullandıklarını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "quote": "“We are using established legal principles to address a harm that’s presented by new technology, but we are not creating new law,” New Mexico Attorney General Raúl Torrez told reporters in a press briefing Wednesday afternoon."
+        }
+      ]
+    },
+    {
+      "claim": "Dava dilekçesinde Meta'nın güvenlik ve uyum odaklı yalnızca beş ekip üyesi çalıştırdığı, SpaceXAI'ın ise 2025 yılı boyunca yalnızca iki veya üç ekip üyesi istihdam ettiği iddia edildi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "quote": "In the lawsuit, Meta is accused of employing just five team members focused primarily on safety and alignment, and SpaceXAI only employing two or three throughout 2025."
+        }
+      ]
+    },
+    {
+      "claim": "Ekim ayında Arkansas Eyalet Başsavcısı Tim Griffin, OpenAI'a karşı ChatGPT'nin güvenliği konusunda sakinleri yanılttığı iddialarıyla dava açtı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "quote": "In October, Arkansas State AG Tim Griffin sued OpenAI over claims that the AI company misled residents over the safety of ChatGPT."
+        }
+      ]
+    },
+    {
+      "claim": "Dava, AI şirketlerinin bağımsız denetçilere ve kamuya güvenlik olaylarını ve ramak kala olayları bildirmesini, bilgi işlem güçlerinin en az yüzde 10'unu güvenlik araştırmalarına harcamasını talep ediyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "quote": "The AGs are also asking that companies be mandated to disclose safety incidents and near misses to independent auditors and the public, spend at least 10% of their computing power for safety research, and allocate no more than 10% to R&D aimed at advancing model capabilities."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic sözcüsü Liz Fusco, yapay zekanın güçlü bir devlet denetimine ihtiyacı olduğunu kabul ettiklerini ancak bu davadaki iddialara katımadıklarını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "quote": "“We agree with the states that AI needs strong government oversight, and independent evaluation of the most advanced models should be required by law,” Liz Fusco, an Anthropic spokesperson, told TechCrunch. “But we disagree with the claims in this lawsuit."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "quote": "“We agree with the states that AI needs strong government oversight, and independent evaluation of the most advanced models should be required by law,” Liz Fusco, an Anthropic spokesperson, told TechCrunch. “But we disagree with the claims in this lawsuit.”"
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/": 6871,
+    "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss": 4301,
+    "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/": 2728
+  }
+}
