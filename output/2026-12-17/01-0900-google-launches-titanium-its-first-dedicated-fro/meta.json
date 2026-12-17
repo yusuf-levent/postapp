@@ -1,0 +1,40 @@
+{
+  "pipeline_version": 2,
+  "slot": "09:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 67.9,
+  "candidates_tried": 1,
+  "gemini_calls": 15,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 15
+  },
+  "canonical_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+  "entities": [
+    "Google",
+    "Titanium",
+    "OpenAI",
+    "GPT Astra",
+    "Anthropic",
+    "Claude Fable",
+    "Gemini 4 Carbon",
+    "WebExploitBench",
+    "SRE Bench",
+    "SEC-bench Pro"
+  ],
+  "event_type": "product_launch",
+  "topic": "security",
+  "primary_entity": "Google",
+  "event_key": "google-launches-titanium-its-first-dedic",
+  "editorial": {
+    "index": 2,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 7,
+    "topic": "security",
+    "primary_entity": "Google",
+    "event_key": "",
+    "reason": "Google'ın siber güvenlik odaklı ilk sınır modelini duyurması ve kritik açıkları bulmada kullanılması."
+  },
+  "generated_at": "2026-12-17T09:04:55+03:00"
+}
