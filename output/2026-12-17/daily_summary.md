@@ -2,3 +2,4 @@
 
 - ⚠️ `09:00` [news] Google İlk Siber Güvenlik Modeli Titanium'u Tanıttı — 4/6 platform
 - ⚠️ `12:00` [news] Meta, Muse Video 2 ve Muse Image 2 Modellerini Tanıttı — 4/6 platform
+- ⚠️ `15:00` [news] Dört Eyalet Başsavcısı Yapay Zeka Şirketlerine Dava Açtı — 3/6 platform
