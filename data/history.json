@@ -19779,5 +19779,93 @@
     "topic": "ai",
     "primary_entity": "TechCrunch",
     "event_key": "state_ags_frontier_ai_negligence_lawsuits"
+  },
+  {
+    "id": "2026-12-17-1800",
+    "date": "2026-12-17",
+    "slot": "18:00",
+    "type": "news",
+    "title_tr": "FDA, Galleri kanser testine onay verdi",
+    "original_title": "FDA approves unproven blood test for multiple cancers; experts wary",
+    "source_urls": [
+      "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
+    ],
+    "canonical_url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary",
+    "entities": [
+      "FDA",
+      "Galleri",
+      "Grail",
+      "Michelle Tarver",
+      "Josh Ofman"
+    ],
+    "event_type": "regulatory_approval",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-17T18:06:54+03:00",
+    "verified_claims_count": 8,
+    "topic": "science",
+    "primary_entity": "FDA",
+    "event_key": "fda_cancer_blood_test_approval"
   }
 ]

@@ -1,0 +1,36 @@
+{
+  "pipeline_version": 2,
+  "slot": "18:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 200.0,
+  "candidates_tried": 2,
+  "gemini_calls": 17,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 11,
+    "gemini-3.5-flash-lite": 4
+  },
+  "canonical_url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+  "entities": [
+    "FDA",
+    "Galleri",
+    "Grail",
+    "Michelle Tarver",
+    "Josh Ofman"
+  ],
+  "event_type": "regulatory_approval",
+  "topic": "science",
+  "primary_entity": "FDA",
+  "event_key": "fda_cancer_blood_test_approval",
+  "editorial": {
+    "index": 20,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 4,
+    "topic": "science",
+    "primary_entity": "FDA",
+    "event_key": "fda_cancer_blood_test_approval",
+    "reason": "Kanser teşhisinde yeni bir biyoteknolojik yöntem, ancak doğruluk payı tartışmalı."
+  },
+  "generated_at": "2026-12-17T18:06:54+03:00"
+}

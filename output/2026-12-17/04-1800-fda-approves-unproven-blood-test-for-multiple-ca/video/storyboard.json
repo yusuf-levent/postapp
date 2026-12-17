@@ -1,0 +1,44 @@
+{
+  "duration": 12.84,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "FDA, Galleri kanser testine onay verdi",
+      "body": "50 yaş ve üzeri için geliştirilen çoklu kanser tarama testi resmileşti."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Çoklu Kanser Tespiti (MCD)",
+      "body": "FDA, bu kategorideki ilk testi onayladı. Test, 50 yaş ve üzeri bireylerde onlarca kanser türünü tespit etmeyi hedefliyor."
+    },
+    {
+      "label": "DETAY",
+      "heading": "2021'den Beri Piyasada",
+      "body": "Galleri, yasal bir boşluk sayesinde FDA onayı olmadan 2021 yılından bu yana piyasada bulunuyordu."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Rutin Taramalar Devam Etmeli",
+      "body": "Test sonucunda 'Kanser Sinyali Tespit Edilmedi' sonucu alan hastalar, doktorlarının önerdiği rutin taramaları bırakmamalı."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.21,
+    6.42,
+    9.629999999999999,
+    12.84
+  ],
+  "probe": {
+    "duration": 12.84,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1816210
+  },
+  "music": true,
+  "orig_audio": false
+}
