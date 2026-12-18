@@ -20018,13 +20018,13 @@
       },
       {
         "platform": "linkedin",
-        "state": "submitted",
+        "state": "published",
         "external_id": "6b24ce5493eccca857b77c9e",
-        "permalink": "",
+        "permalink": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539572867055919104",
         "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797573854
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
       },
       {
         "platform": "facebook",
