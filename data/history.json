@@ -16072,96 +16072,6 @@
     "event_key": "openai_chatgpt_violence_risk_interventions"
   },
   {
-    "id": "2026-12-14-1200",
-    "date": "2026-12-14",
-    "slot": "12:00",
-    "type": "news",
-    "title_tr": "C4ADS kısıtlı Nvidia çiplerinin izini sürüyor",
-    "original_title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
-    ],
-    "canonical_url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg",
-    "entities": [
-      "Megaspeed",
-      "Nvidia",
-      "Jensen Huang",
-      "The New York Times",
-      "C4ADS",
-      "Center for Advanced Defense Studies",
-      "Varun Vira"
-    ],
-    "event_type": "investigative_report",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b1fb18dbee0e9daae3433ca",
-        "permalink": "https://www.instagram.com/p/Dg7F_67Fllt/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "failed",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer LimitReachedError: You have already scheduled the maximum number of image posts TikTok allows in a day (15). Please consider scheduling this post for another day.",
-        "remote_status": "",
-        "retry_at": 1797573853
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b1fb1adcc218f1d97fb9dcd",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2132401935294529601",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "18136330435838833",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg7GCqfEbPe",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "submitted",
-        "external_id": "6b24d2fd081fd37b14a92ab1",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797573853
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b1fb1d9409ff95798c322c5",
-        "permalink": "https://facebook.com/1351036918092059_122129580723484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-14T12:06:10+03:00",
-    "verified_claims_count": 7,
-    "topic": "security",
-    "primary_entity": "Megaspeed",
-    "event_key": "megaspeed_chip_smuggling_investigation_expansion"
-  },
-  {
     "id": "2026-12-14-1800",
     "date": "2026-12-14",
     "slot": "18:00",
@@ -20042,5 +19952,95 @@
     "topic": "security",
     "primary_entity": "Tracebit",
     "event_key": "tracebit_video_games_derail_ai_cyberattacks"
+  },
+  {
+    "id": "2026-12-14-1200",
+    "date": "2026-12-14",
+    "slot": "12:00",
+    "type": "news",
+    "title_tr": "C4ADS kısıtlı Nvidia çiplerinin izini sürüyor",
+    "original_title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg",
+    "entities": [
+      "Megaspeed",
+      "Nvidia",
+      "Jensen Huang",
+      "The New York Times",
+      "C4ADS",
+      "Center for Advanced Defense Studies",
+      "Varun Vira"
+    ],
+    "event_type": "investigative_report",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b1fb18dbee0e9daae3433ca",
+        "permalink": "https://www.instagram.com/p/Dg7F_67Fllt/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "submitted",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 2,
+        "last_error": "Buffer LimitReachedError: You have already scheduled the maximum number of image posts TikTok allows in a day (15). Please consider scheduling this post for another day.",
+        "remote_status": "",
+        "retry_at": 1797573853
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b1fb1adcc218f1d97fb9dcd",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2132401935294529601",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "18136330435838833",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg7GCqfEbPe",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "submitted",
+        "external_id": "6b24d2fd081fd37b14a92ab1",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
+        "remote_status": "sending",
+        "retry_at": 1797573853
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b1fb1d9409ff95798c322c5",
+        "permalink": "https://facebook.com/1351036918092059_122129580723484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-14T12:06:10+03:00",
+    "verified_claims_count": 7,
+    "topic": "security",
+    "primary_entity": "Megaspeed",
+    "event_key": "megaspeed_chip_smuggling_investigation_expansion"
   }
 ]
