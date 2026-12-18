@@ -16072,93 +16072,6 @@
     "event_key": "openai_chatgpt_violence_risk_interventions"
   },
   {
-    "id": "2026-12-10-2000",
-    "date": "2026-12-10",
-    "slot": "20:00",
-    "type": "edu",
-    "title_tr": "Devlet Göçmenlik Portalları Veri Sızıntısı Yaşadı",
-    "original_title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/"
-    ],
-    "canonical_url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data",
-    "entities": [
-      "Immigration Systems",
-      "Eaton Zveare",
-      "Black Hat Europe",
-      "TechCrunch"
-    ],
-    "event_type": "research_result",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b1add0810c53f55dea575d1",
-        "permalink": "https://www.instagram.com/p/Dgxq9PcmnGp/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "pending",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 0,
-        "last_error": "Buffer rate limit (429), bekleme: 651194s",
-        "remote_status": "",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b1add2714adb74f92bd0209",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2131074232100520013",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "18025020269945961",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/DgxqRnGFtdL",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "pending",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 0,
-        "last_error": "Buffer rate limit (429), bekleme: 651147s",
-        "remote_status": "",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b1add5514adb74f92bd0b09",
-        "permalink": "https://facebook.com/1351036918092059_122128908513484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-10T20:10:22+03:00",
-    "verified_claims_count": 8,
-    "topic": "security",
-    "primary_entity": "Immigration Systems",
-    "event_key": "global_border_systems_passport_data_leak"
-  },
-  {
     "id": "2026-12-10-2100",
     "date": "2026-12-10",
     "slot": "21:00",
@@ -20042,5 +19955,92 @@
     "topic": "chips",
     "primary_entity": "Nscale",
     "event_key": "nscale_anthropic_datacenter_halt"
+  },
+  {
+    "id": "2026-12-10-2000",
+    "date": "2026-12-10",
+    "slot": "20:00",
+    "type": "edu",
+    "title_tr": "Devlet Göçmenlik Portalları Veri Sızıntısı Yaşadı",
+    "original_title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data",
+    "entities": [
+      "Immigration Systems",
+      "Eaton Zveare",
+      "Black Hat Europe",
+      "TechCrunch"
+    ],
+    "event_type": "research_result",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b1add0810c53f55dea575d1",
+        "permalink": "https://www.instagram.com/p/Dgxq9PcmnGp/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "submitted",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer rate limit (429), bekleme: 651194s",
+        "remote_status": "",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b1add2714adb74f92bd0209",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2131074232100520013",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "18025020269945961",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/DgxqRnGFtdL",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "Buffer rate limit (429), bekleme: 651147s",
+        "remote_status": "",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b1add5514adb74f92bd0b09",
+        "permalink": "https://facebook.com/1351036918092059_122128908513484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-10T20:10:22+03:00",
+    "verified_claims_count": 8,
+    "topic": "security",
+    "primary_entity": "Immigration Systems",
+    "event_key": "global_border_systems_passport_data_leak"
   }
 ]
