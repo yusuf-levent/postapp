@@ -20018,10 +20018,10 @@
       },
       {
         "platform": "linkedin",
-        "state": "pending",
+        "state": "submitted",
         "external_id": "",
         "permalink": "",
-        "attempts": 0,
+        "attempts": 1,
         "last_error": "Buffer rate limit (429), bekleme: 302287s",
         "remote_status": "",
         "retry_at": 1797573854
