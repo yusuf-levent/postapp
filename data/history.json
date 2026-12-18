@@ -16072,101 +16072,6 @@
     "event_key": "openai_chatgpt_violence_risk_interventions"
   },
   {
-    "id": "2026-12-10-2100",
-    "date": "2026-12-10",
-    "slot": "21:00",
-    "type": "news",
-    "title_tr": "Araştırmacı Zveare Altı Ülkenin Pasaport Açıklarını Açıkladı",
-    "original_title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
-    "source_urls": [
-      "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
-    ],
-    "canonical_url": "https://wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems",
-    "entities": [
-      "Border Systems",
-      "Eaton Zveare",
-      "Black Hat Europe",
-      "Sam Altman",
-      "OpenAI",
-      "Mastercard",
-      "Ethiopia",
-      "Fiji",
-      "Ghana",
-      "Nigeria",
-      "Sri Lanka",
-      "Zambia"
-    ],
-    "event_type": "research_result",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b1aeb3a34b6bb48745d60be",
-        "permalink": "https://www.instagram.com/p/Dgxxj-cCeKG/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "pending",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 0,
-        "last_error": "Buffer rate limit (429), bekleme: 647561s",
-        "remote_status": "",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b1aeb57d837fce5e6920740",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2131089466039194107",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "18101782223559157",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/DgxxNP1GOBW",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "pending",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 0,
-        "last_error": "Buffer rate limit (429), bekleme: 647512s",
-        "remote_status": "",
-        "retry_at": 1797573853
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b1aeb87893872aee38f7ce9",
-        "permalink": "https://facebook.com/1351036918092059_122128918497484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-10T21:10:57+03:00",
-    "verified_claims_count": 8,
-    "topic": "security",
-    "primary_entity": "Border Systems",
-    "event_key": "global_border_systems_passport_data_leak_leaders"
-  },
-  {
     "id": "2026-12-11-0900",
     "date": "2026-12-11",
     "slot": "09:00",
@@ -20042,5 +19947,100 @@
     "topic": "security",
     "primary_entity": "Immigration Systems",
     "event_key": "global_border_systems_passport_data_leak"
+  },
+  {
+    "id": "2026-12-10-2100",
+    "date": "2026-12-10",
+    "slot": "21:00",
+    "type": "news",
+    "title_tr": "Araştırmacı Zveare Altı Ülkenin Pasaport Açıklarını Açıkladı",
+    "original_title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+    "source_urls": [
+      "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
+    ],
+    "canonical_url": "https://wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems",
+    "entities": [
+      "Border Systems",
+      "Eaton Zveare",
+      "Black Hat Europe",
+      "Sam Altman",
+      "OpenAI",
+      "Mastercard",
+      "Ethiopia",
+      "Fiji",
+      "Ghana",
+      "Nigeria",
+      "Sri Lanka",
+      "Zambia"
+    ],
+    "event_type": "research_result",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b1aeb3a34b6bb48745d60be",
+        "permalink": "https://www.instagram.com/p/Dgxxj-cCeKG/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "submitted",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer rate limit (429), bekleme: 647561s",
+        "remote_status": "",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b1aeb57d837fce5e6920740",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2131089466039194107",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "18101782223559157",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/DgxxNP1GOBW",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "Buffer rate limit (429), bekleme: 647512s",
+        "remote_status": "",
+        "retry_at": 1797573853
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b1aeb87893872aee38f7ce9",
+        "permalink": "https://facebook.com/1351036918092059_122128918497484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-10T21:10:57+03:00",
+    "verified_claims_count": 8,
+    "topic": "security",
+    "primary_entity": "Border Systems",
+    "event_key": "global_border_systems_passport_data_leak_leaders"
   }
 ]
