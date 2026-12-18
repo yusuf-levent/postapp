@@ -18587,99 +18587,6 @@
     "event_key": "tesla-gets-the-green-light-for-fsd-rollo"
   },
   {
-    "id": "2026-12-17-0900",
-    "date": "2026-12-17",
-    "slot": "09:00",
-    "type": "news",
-    "title_tr": "Google İlk Siber Güvenlik Modeli Titanium'u Tanıttı",
-    "original_title": "Google launches Titanium, its first dedicated frontier cyber model",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
-    ],
-    "canonical_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
-    "entities": [
-      "Google",
-      "Titanium",
-      "OpenAI",
-      "GPT Astra",
-      "Anthropic",
-      "Claude Fable",
-      "Gemini 4 Carbon",
-      "WebExploitBench",
-      "SRE Bench",
-      "SEC-bench Pro"
-    ],
-    "event_type": "product_launch",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b237b8eb22d0a9fb24eb32e",
-        "permalink": "https://www.instagram.com/p/DhCfn2pkar2/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "failed",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 4,
-        "last_error": "Buffer LimitReachedError: You have already scheduled the maximum number of image posts TikTok allows in a day (15). Please consider scheduling this post for another day.",
-        "remote_status": "",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b237baa9e2b71323a1bcbdd",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2133443454801711210",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "17949779079085298",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/DhCfrCwlLMs",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "failed",
-        "external_id": "6b24d4d5081fd37b14a9adad",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "This post is hitting some limits with LinkedIn at the moment. Check back later and try it again.",
-        "remote_status": "error",
-        "retry_at": 0
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b237bd64de1011d29ff3972",
-        "permalink": "https://facebook.com/1351036918092059_122130119559484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-17T09:04:55+03:00",
-    "verified_claims_count": 6,
-    "topic": "security",
-    "primary_entity": "Google",
-    "event_key": "google-launches-titanium-its-first-dedic"
-  },
-  {
     "id": "2026-12-17-1500",
     "date": "2026-12-17",
     "slot": "15:00",
@@ -20042,5 +19949,98 @@
     "topic": "ai",
     "primary_entity": "OpenAI",
     "event_key": "states_lawsuit_ai_development_halt"
+  },
+  {
+    "id": "2026-12-17-0900",
+    "date": "2026-12-17",
+    "slot": "09:00",
+    "type": "news",
+    "title_tr": "Google İlk Siber Güvenlik Modeli Titanium'u Tanıttı",
+    "original_title": "Google launches Titanium, its first dedicated frontier cyber model",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+    "entities": [
+      "Google",
+      "Titanium",
+      "OpenAI",
+      "GPT Astra",
+      "Anthropic",
+      "Claude Fable",
+      "Gemini 4 Carbon",
+      "WebExploitBench",
+      "SRE Bench",
+      "SEC-bench Pro"
+    ],
+    "event_type": "product_launch",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b237b8eb22d0a9fb24eb32e",
+        "permalink": "https://www.instagram.com/p/DhCfn2pkar2/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "submitted",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 5,
+        "last_error": "Buffer LimitReachedError: You have already scheduled the maximum number of image posts TikTok allows in a day (15). Please consider scheduling this post for another day.",
+        "remote_status": "",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b237baa9e2b71323a1bcbdd",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2133443454801711210",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "17949779079085298",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/DhCfrCwlLMs",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "failed",
+        "external_id": "6b24d4d5081fd37b14a9adad",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "This post is hitting some limits with LinkedIn at the moment. Check back later and try it again.",
+        "remote_status": "error",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b237bd64de1011d29ff3972",
+        "permalink": "https://facebook.com/1351036918092059_122130119559484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-17T09:04:55+03:00",
+    "verified_claims_count": 6,
+    "topic": "security",
+    "primary_entity": "Google",
+    "event_key": "google-launches-titanium-its-first-dedic"
   }
 ]
