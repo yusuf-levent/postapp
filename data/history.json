@@ -16072,97 +16072,6 @@
     "event_key": "openai_chatgpt_violence_risk_interventions"
   },
   {
-    "id": "2026-12-12-1500",
-    "date": "2026-12-12",
-    "slot": "15:00",
-    "type": "news",
-    "title_tr": "Jensen Huang Kongre'de Yeni Modeli Açıkladı",
-    "original_title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
-    ],
-    "canonical_url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion",
-    "entities": [
-      "Nvidia",
-      "NVIDIA",
-      "Jensen Huang",
-      "House Intelligence Committee",
-      "U.S. Department of Commerce",
-      "Fleet",
-      "Megaspeed",
-      "Alice H"
-    ],
-    "event_type": "policy_change",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b1d386dbc9ba00e3263b7d0",
-        "permalink": "https://www.instagram.com/reel/Dg2Q6eZNOCx/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "submitted",
-        "external_id": "6b24d0e187fe2d6a44706bac",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b1d388abc9ba00e3263c157",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2131722112326922368",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "17984957187151038",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg2Q5Icm7ii",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "submitted",
-        "external_id": "6b24d0fc4242b7afb6302c22",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b1d38b46424bceeb214cb01",
-        "permalink": "https://facebook.com/1351036918092059_122129272485484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-12T15:04:52+03:00",
-    "verified_claims_count": 8,
-    "topic": "chips",
-    "primary_entity": "Nvidia",
-    "event_key": "nvidia_jensen_huang_congress_chip_diversion_plan"
-  },
-  {
     "id": "2026-12-12-1800",
     "date": "2026-12-12",
     "slot": "18:00",
@@ -20042,5 +19951,96 @@
     "topic": "ai",
     "primary_entity": "OpenAI",
     "event_key": "openai_gpt_6_3_astra_native_audio_video"
+  },
+  {
+    "id": "2026-12-12-1500",
+    "date": "2026-12-12",
+    "slot": "15:00",
+    "type": "news",
+    "title_tr": "Jensen Huang Kongre'de Yeni Modeli Açıkladı",
+    "original_title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion",
+    "entities": [
+      "Nvidia",
+      "NVIDIA",
+      "Jensen Huang",
+      "House Intelligence Committee",
+      "U.S. Department of Commerce",
+      "Fleet",
+      "Megaspeed",
+      "Alice H"
+    ],
+    "event_type": "policy_change",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b1d386dbc9ba00e3263b7d0",
+        "permalink": "https://www.instagram.com/reel/Dg2Q6eZNOCx/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "published",
+        "external_id": "6b24d0e187fe2d6a44706bac",
+        "permalink": "https://tiktok.com/@tekno_pusula/video/7720525306104220929",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b1d388abc9ba00e3263c157",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2131722112326922368",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "17984957187151038",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg2Q5Icm7ii",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "submitted",
+        "external_id": "6b24d0fc4242b7afb6302c22",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
+        "remote_status": "sending",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b1d38b46424bceeb214cb01",
+        "permalink": "https://facebook.com/1351036918092059_122129272485484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-12T15:04:52+03:00",
+    "verified_claims_count": 8,
+    "topic": "chips",
+    "primary_entity": "Nvidia",
+    "event_key": "nvidia_jensen_huang_congress_chip_diversion_plan"
   }
 ]
