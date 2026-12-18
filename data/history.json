@@ -18054,103 +18054,6 @@
     "event_key": "hugging_face_ash_robot_arm_jetson"
   },
   {
-    "id": "2026-12-16-1800",
-    "date": "2026-12-16",
-    "slot": "18:00",
-    "type": "news",
-    "title_tr": "ABD'li Eyaletler Yapay Zeka Şirketlerine Dava Açtı",
-    "original_title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-    "source_urls": [
-      "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
-    ],
-    "canonical_url": "https://theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-    "entities": [
-      "OpenAI",
-      "Anthropic",
-      "Google",
-      "Meta",
-      "SpaceX",
-      "New Mexico",
-      "Rhode Island",
-      "Kentucky",
-      "New Hampshire",
-      "US District Court for the District of Rhode Island",
-      "The New York Times",
-      "DeepSeek",
-      "Moonshot AI",
-      "Alibaba"
-    ],
-    "event_type": "lawsuit",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b22a8bb744d71b5eb87947a",
-        "permalink": "https://www.instagram.com/p/DhA48HnmysW/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "failed",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 2,
-        "last_error": "Buffer LimitReachedError: You have already scheduled the maximum number of image posts TikTok allows in a day (15). Please consider scheduling this post for another day.",
-        "remote_status": "",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b22a8d96ec9b5e19db22682",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2133217090509091083",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "18105953093454113",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/DhA4uwIlNpt",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "failed",
-        "external_id": "6b24d44087fe2d6a447158bb",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "This post is hitting some limits with LinkedIn at the moment. Check back later and try it again.",
-        "remote_status": "error",
-        "retry_at": 0
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b22a90572cf7f0e376b6f2c",
-        "permalink": "https://facebook.com/1351036918092059_122130007839484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-16T18:05:24+03:00",
-    "verified_claims_count": 7,
-    "topic": "ai",
-    "primary_entity": "OpenAI",
-    "event_key": "states_lawsuit_ai_development_halt"
-  },
-  {
     "id": "2026-12-16-2000",
     "date": "2026-12-16",
     "slot": "20:00",
@@ -20042,5 +19945,102 @@
     "topic": "chips",
     "primary_entity": "Nvidia",
     "event_key": "nvidia_china_chip_shipment_pause"
+  },
+  {
+    "id": "2026-12-16-1800",
+    "date": "2026-12-16",
+    "slot": "18:00",
+    "type": "news",
+    "title_tr": "ABD'li Eyaletler Yapay Zeka Şirketlerine Dava Açtı",
+    "original_title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+    "source_urls": [
+      "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+    ],
+    "canonical_url": "https://theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "entities": [
+      "OpenAI",
+      "Anthropic",
+      "Google",
+      "Meta",
+      "SpaceX",
+      "New Mexico",
+      "Rhode Island",
+      "Kentucky",
+      "New Hampshire",
+      "US District Court for the District of Rhode Island",
+      "The New York Times",
+      "DeepSeek",
+      "Moonshot AI",
+      "Alibaba"
+    ],
+    "event_type": "lawsuit",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b22a8bb744d71b5eb87947a",
+        "permalink": "https://www.instagram.com/p/DhA48HnmysW/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "submitted",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 3,
+        "last_error": "Buffer LimitReachedError: You have already scheduled the maximum number of image posts TikTok allows in a day (15). Please consider scheduling this post for another day.",
+        "remote_status": "",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b22a8d96ec9b5e19db22682",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2133217090509091083",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "18105953093454113",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/DhA4uwIlNpt",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "failed",
+        "external_id": "6b24d44087fe2d6a447158bb",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "This post is hitting some limits with LinkedIn at the moment. Check back later and try it again.",
+        "remote_status": "error",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b22a90572cf7f0e376b6f2c",
+        "permalink": "https://facebook.com/1351036918092059_122130007839484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-16T18:05:24+03:00",
+    "verified_claims_count": 7,
+    "topic": "ai",
+    "primary_entity": "OpenAI",
+    "event_key": "states_lawsuit_ai_development_halt"
   }
 ]
