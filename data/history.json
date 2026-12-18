@@ -18587,101 +18587,6 @@
     "event_key": "tesla-gets-the-green-light-for-fsd-rollo"
   },
   {
-    "id": "2026-12-17-1500",
-    "date": "2026-12-17",
-    "slot": "15:00",
-    "type": "news",
-    "title_tr": "Dört Eyalet Başsavcısı Yapay Zeka Şirketlerine Dava Açtı",
-    "original_title": "State AGs say they don’t need new laws to rein in frontier AI",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
-    ],
-    "canonical_url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
-    "entities": [
-      "TechCrunch",
-      "Alphabet",
-      "Anthropic",
-      "Google",
-      "OpenAI",
-      "Meta",
-      "SpaceX",
-      "Alibaba",
-      "DeepSeek",
-      "Moonshot AI",
-      "Z.ai",
-      "Raúl Torrez"
-    ],
-    "event_type": "lawsuit",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b23cfd1abd4cc9b030961ab",
-        "permalink": "https://www.instagram.com/p/DhDJEojlVCi/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "failed",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 3,
-        "last_error": "Buffer LimitReachedError: You have already scheduled the maximum number of image posts TikTok allows in a day (15). Please consider scheduling this post for another day.",
-        "remote_status": "",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b23cff0894c5f9a36ac4b07",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2133533940170260966",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "17876942355646540",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/DhDI0UqG_Bt",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "failed",
-        "external_id": "6b24d53453ff05cb2908d10a",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "This post is hitting some limits with LinkedIn at the moment. Check back later and try it again.",
-        "remote_status": "error",
-        "retry_at": 0
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b23d01b3831f3399ed68c5f",
-        "permalink": "https://facebook.com/1351036918092059_122130167553484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-17T15:04:25+03:00",
-    "verified_claims_count": 7,
-    "topic": "ai",
-    "primary_entity": "TechCrunch",
-    "event_key": "state_ags_frontier_ai_negligence_lawsuits"
-  },
-  {
     "id": "2026-12-17-2000",
     "date": "2026-12-17",
     "slot": "20:00",
@@ -20042,5 +19947,100 @@
     "topic": "security",
     "primary_entity": "Google",
     "event_key": "google-launches-titanium-its-first-dedic"
+  },
+  {
+    "id": "2026-12-17-1500",
+    "date": "2026-12-17",
+    "slot": "15:00",
+    "type": "news",
+    "title_tr": "Dört Eyalet Başsavcısı Yapay Zeka Şirketlerine Dava Açtı",
+    "original_title": "State AGs say they don’t need new laws to rein in frontier AI",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+    "entities": [
+      "TechCrunch",
+      "Alphabet",
+      "Anthropic",
+      "Google",
+      "OpenAI",
+      "Meta",
+      "SpaceX",
+      "Alibaba",
+      "DeepSeek",
+      "Moonshot AI",
+      "Z.ai",
+      "Raúl Torrez"
+    ],
+    "event_type": "lawsuit",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b23cfd1abd4cc9b030961ab",
+        "permalink": "https://www.instagram.com/p/DhDJEojlVCi/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "submitted",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 4,
+        "last_error": "Buffer LimitReachedError: You have already scheduled the maximum number of image posts TikTok allows in a day (15). Please consider scheduling this post for another day.",
+        "remote_status": "",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b23cff0894c5f9a36ac4b07",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2133533940170260966",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "17876942355646540",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/DhDI0UqG_Bt",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "failed",
+        "external_id": "6b24d53453ff05cb2908d10a",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "This post is hitting some limits with LinkedIn at the moment. Check back later and try it again.",
+        "remote_status": "error",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b23d01b3831f3399ed68c5f",
+        "permalink": "https://facebook.com/1351036918092059_122130167553484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-17T15:04:25+03:00",
+    "verified_claims_count": 7,
+    "topic": "ai",
+    "primary_entity": "TechCrunch",
+    "event_key": "state_ags_frontier_ai_negligence_lawsuits"
   }
 ]
