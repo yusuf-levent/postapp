@@ -17963,100 +17963,6 @@
     "event_key": "kara_lab_grown_diamonds_datacenter_cooling"
   },
   {
-    "id": "2026-12-14-2100",
-    "date": "2026-12-14",
-    "slot": "21:00",
-    "type": "news",
-    "title_tr": "Google, Gemini Agent ile yeni bir dönem başlatıyor",
-    "original_title": "Google’s new Gemini agent takes on Muse and Instinct",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
-    ],
-    "canonical_url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
-    "entities": [
-      "Google",
-      "Gemini",
-      "Gemini agent",
-      "Muse",
-      "Instinct",
-      "Gemini Live",
-      "Universal Commerce Protocol",
-      "UCP",
-      "Google Messages",
-      "Android",
-      "iOS"
-    ],
-    "event_type": "product_launch",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b202fc8eade056de1701838",
-        "permalink": "https://www.instagram.com/p/Dg8D0cGo9lT/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "failed",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 2,
-        "last_error": "Buffer LimitReachedError: You have already scheduled the maximum number of image posts TikTok allows in a day (15). Please consider scheduling this post for another day.",
-        "remote_status": "",
-        "retry_at": 1797573853
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b202fe7092222675d43a7f2",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2132537470575149467",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "18033487892693224",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg8DrqoHd-K",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "failed",
-        "external_id": "6b24d37a081fd37b14a9521e",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "This post is hitting some limits with LinkedIn at the moment. Check back later and try it again.",
-        "remote_status": "error",
-        "retry_at": 0
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b203010cf79e041259a3017",
-        "permalink": "https://facebook.com/1351036918092059_122129658063484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-14T21:04:49+03:00",
-    "verified_claims_count": 7,
-    "topic": "ai",
-    "primary_entity": "Google",
-    "event_key": "google-s-new-gemini-agent-takes-on-muse"
-  },
-  {
     "id": "2026-12-15-0900",
     "date": "2026-12-15",
     "slot": "09:00",
@@ -20042,5 +19948,99 @@
     "topic": "ai",
     "primary_entity": "Anthropic",
     "event_key": "anthropic_amodei_ai_interpretability_challenge"
+  },
+  {
+    "id": "2026-12-14-2100",
+    "date": "2026-12-14",
+    "slot": "21:00",
+    "type": "news",
+    "title_tr": "Google, Gemini Agent ile yeni bir dönem başlatıyor",
+    "original_title": "Google’s new Gemini agent takes on Muse and Instinct",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
+    "entities": [
+      "Google",
+      "Gemini",
+      "Gemini agent",
+      "Muse",
+      "Instinct",
+      "Gemini Live",
+      "Universal Commerce Protocol",
+      "UCP",
+      "Google Messages",
+      "Android",
+      "iOS"
+    ],
+    "event_type": "product_launch",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b202fc8eade056de1701838",
+        "permalink": "https://www.instagram.com/p/Dg8D0cGo9lT/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "submitted",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 3,
+        "last_error": "Buffer LimitReachedError: You have already scheduled the maximum number of image posts TikTok allows in a day (15). Please consider scheduling this post for another day.",
+        "remote_status": "",
+        "retry_at": 1797573853
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b202fe7092222675d43a7f2",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2132537470575149467",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "18033487892693224",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg8DrqoHd-K",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "failed",
+        "external_id": "6b24d37a081fd37b14a9521e",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "This post is hitting some limits with LinkedIn at the moment. Check back later and try it again.",
+        "remote_status": "error",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b203010cf79e041259a3017",
+        "permalink": "https://facebook.com/1351036918092059_122129658063484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-14T21:04:49+03:00",
+    "verified_claims_count": 7,
+    "topic": "ai",
+    "primary_entity": "Google",
+    "event_key": "google-s-new-gemini-agent-takes-on-muse"
   }
 ]
