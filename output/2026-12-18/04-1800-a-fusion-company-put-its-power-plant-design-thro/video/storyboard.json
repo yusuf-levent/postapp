@@ -1,0 +1,44 @@
+{
+  "duration": 17.066667,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Xcimer Energy füzyon santrali için planını açıkladı",
+      "body": "Denver merkezli girişim, 2030'ların ortasında çalışacak prototip tasarımını duyurdu."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Hakemli Makaleler Yayınlandı",
+      "body": "Xcimer Energy, füzyon teknolojisi üzerine hazırladığı bir düzine hakemli makaleyi kamuoyuyla paylaştı."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Athena Santral Tasarımı",
+      "body": "Athena, her birkaç saniyede bir lazer ateşleyerek 144 megawatt net elektrik gücü üretmeyi hedefliyor."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Küresel Yatırım Hacmi",
+      "body": "Fusion Industry Association raporuna göre, füzyon alanında çalışan 58 şirket bu yıl toplam 4,5 milyar dolar yatırım aldı."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    8.022222333333332,
+    12.544444666666665,
+    17.066667
+  ],
+  "probe": {
+    "duration": 17.1,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1977547
+  },
+  "music": true,
+  "orig_audio": false
+}

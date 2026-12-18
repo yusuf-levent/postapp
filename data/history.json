@@ -20219,5 +20219,93 @@
     "topic": "ai",
     "primary_entity": "Anthropic",
     "event_key": "anthropic_claude_genomics_discovery_grants"
+  },
+  {
+    "id": "2026-12-18-1800",
+    "date": "2026-12-18",
+    "slot": "18:00",
+    "type": "news",
+    "title_tr": "Xcimer Energy füzyon santrali için planını açıkladı",
+    "original_title": "A Fusion Company Put Its Power Plant Design Through Peer Review",
+    "source_urls": [
+      "https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/"
+    ],
+    "canonical_url": "https://wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power",
+    "entities": [
+      "Xcimer Energy",
+      "Alexander Valys",
+      "Lawrence Livermore National Lab",
+      "Fusion Science and Technology",
+      "WIRED"
+    ],
+    "event_type": "research_publication",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-18T18:06:52+03:00",
+    "verified_claims_count": 8,
+    "topic": "science",
+    "primary_entity": "Xcimer Energy",
+    "event_key": "xcimer_fusion_power_plant_peer_review"
   }
 ]

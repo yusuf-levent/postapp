@@ -1,0 +1,36 @@
+{
+  "pipeline_version": 2,
+  "slot": "18:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 231.4,
+  "candidates_tried": 4,
+  "gemini_calls": 39,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 31,
+    "gemini-3.5-flash-lite": 4
+  },
+  "canonical_url": "https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/",
+  "entities": [
+    "Xcimer Energy",
+    "Alexander Valys",
+    "Lawrence Livermore National Lab",
+    "Fusion Science and Technology",
+    "WIRED"
+  ],
+  "event_type": "research_publication",
+  "topic": "science",
+  "primary_entity": "Xcimer Energy",
+  "event_key": "xcimer_fusion_power_plant_peer_review",
+  "editorial": {
+    "index": 19,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 8,
+    "topic": "science",
+    "primary_entity": "Xcimer Energy",
+    "event_key": "xcimer_fusion_power_plant_peer_review",
+    "reason": "Füzyon enerjisi alanında bir girişimin, ticari reaktör tasarımını hakemli akademik süreçten geçirmesi, bilimsel şeffaflık ve enerji teknolojileri gelişimi açısından kayda değer bir örnek."
+  },
+  "generated_at": "2026-12-18T18:06:52+03:00"
+}

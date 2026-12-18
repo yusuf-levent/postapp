@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://media.wired.com/photos/6b2401b9a24b2adfd642360e/191:100/w_1280,c_limit/20260515-xcimer-006-scaled.jpg",
+      "local_path": "/home/runner/work/postapp/postapp/output/2026-12-18/04-1800-a-fusion-company-put-its-power-plant-design-thro/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/",
+      "width": 1280,
+      "height": 670,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pexels",
+      "url": "https://videos.pexels.com/video-files/31234282/13340971_1080_1920_30fps.mp4",
+      "license": "Pexels License",
+      "author": "Kleison  Leopoldino",
+      "credit_url": "https://www.pexels.com/video/laboratory-experiment-with-blue-solution-31234282/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Long Time Coming",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Time%20Coming.mp3"
+    }
+  ]
+}
