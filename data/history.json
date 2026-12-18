@@ -16072,98 +16072,6 @@
     "event_key": "openai_chatgpt_violence_risk_interventions"
   },
   {
-    "id": "2026-12-15-1200",
-    "date": "2026-12-15",
-    "slot": "12:00",
-    "type": "news",
-    "title_tr": "Kodiak AI ve Ikea Sürücüsüz Kamyon Seferlerini Başlattı",
-    "original_title": "Kodiak launches daily driverless freight runs in Texas",
-    "source_urls": [
-      "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
-    ],
-    "canonical_url": "https://theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
-    "entities": [
-      "Kodiak",
-      "Kodiak AI",
-      "Ikea",
-      "Don Burnette",
-      "Aurora",
-      "Gatik",
-      "Werner",
-      "J.B. Hunt",
-      "Roehl Transport"
-    ],
-    "event_type": "product_launch",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b21030086ed1d82475896c3",
-        "permalink": "https://www.instagram.com/p/Dg9q0zXFmCO/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "pending",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 0,
-        "last_error": "Buffer rate limit (429), bekleme: 248259s",
-        "remote_status": "",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b21031d86ed1d824758a6cf",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2132764255967379689",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "18136632760918809",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg9qzjTlUrI",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "pending",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 0,
-        "last_error": "Buffer rate limit (429), bekleme: 248216s",
-        "remote_status": "",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b210348e8a49a7f8b85d773",
-        "permalink": "https://facebook.com/1351036918092059_122129768649484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-15T12:06:01+03:00",
-    "verified_claims_count": 8,
-    "topic": "robotics",
-    "primary_entity": "Kodiak",
-    "event_key": "kodiak_driverless_freight_runs_texas"
-  },
-  {
     "id": "2026-12-15-1500",
     "date": "2026-12-15",
     "slot": "15:00",
@@ -20042,5 +19950,97 @@
     "topic": "ai",
     "primary_entity": "OpenAI",
     "event_key": "openai_chatgpt_skydive_computer_use"
+  },
+  {
+    "id": "2026-12-15-1200",
+    "date": "2026-12-15",
+    "slot": "12:00",
+    "type": "news",
+    "title_tr": "Kodiak AI ve Ikea Sürücüsüz Kamyon Seferlerini Başlattı",
+    "original_title": "Kodiak launches daily driverless freight runs in Texas",
+    "source_urls": [
+      "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+    ],
+    "canonical_url": "https://theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+    "entities": [
+      "Kodiak",
+      "Kodiak AI",
+      "Ikea",
+      "Don Burnette",
+      "Aurora",
+      "Gatik",
+      "Werner",
+      "J.B. Hunt",
+      "Roehl Transport"
+    ],
+    "event_type": "product_launch",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b21030086ed1d82475896c3",
+        "permalink": "https://www.instagram.com/p/Dg9q0zXFmCO/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "submitted",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer rate limit (429), bekleme: 248259s",
+        "remote_status": "",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b21031d86ed1d824758a6cf",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2132764255967379689",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "18136632760918809",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg9qzjTlUrI",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "Buffer rate limit (429), bekleme: 248216s",
+        "remote_status": "",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b210348e8a49a7f8b85d773",
+        "permalink": "https://facebook.com/1351036918092059_122129768649484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-15T12:06:01+03:00",
+    "verified_claims_count": 8,
+    "topic": "robotics",
+    "primary_entity": "Kodiak",
+    "event_key": "kodiak_driverless_freight_runs_texas"
   }
 ]
