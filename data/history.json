@@ -18587,99 +18587,6 @@
     "event_key": "tesla-gets-the-green-light-for-fsd-rollo"
   },
   {
-    "id": "2026-12-15-0900",
-    "date": "2026-12-15",
-    "slot": "09:00",
-    "type": "news",
-    "title_tr": "ChatGPT macOS için Skydive arayüzünü yayınladı",
-    "original_title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-    "source_urls": [
-      "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
-    ],
-    "canonical_url": "https://theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-    "entities": [
-      "OpenAI",
-      "ChatGPT",
-      "Skydive",
-      "GPT-6.1 Terra",
-      "macOS",
-      "Anthropic",
-      "Perplexity",
-      "Google",
-      "Microsoft",
-      "OSWorld 2.1"
-    ],
-    "event_type": "product_feature_announcement",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b20d8efef0a7640d3d0c62f",
-        "permalink": "https://www.instagram.com/p/Dg9WN_tnL5W/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "failed",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 4,
-        "last_error": "Buffer LimitReachedError: You have already scheduled the maximum number of image posts TikTok allows in a day (15). Please consider scheduling this post for another day.",
-        "remote_status": "",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b20d90b74ffe4dab45cbe83",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2132719084504592458",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "18083395973743438",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg9WRBoEZ14",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "failed",
-        "external_id": "6b24d39c081fd37b14a96295",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "This post is hitting some limits with LinkedIn at the moment. Check back later and try it again.",
-        "remote_status": "error",
-        "retry_at": 0
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b20d93880293ebbbd3b28ef",
-        "permalink": "https://facebook.com/1351036918092059_122129748993484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-15T09:06:32+03:00",
-    "verified_claims_count": 8,
-    "topic": "ai",
-    "primary_entity": "OpenAI",
-    "event_key": "openai_chatgpt_skydive_computer_use"
-  },
-  {
     "id": "2026-12-15-1200",
     "date": "2026-12-15",
     "slot": "12:00",
@@ -20042,5 +19949,98 @@
     "topic": "ai",
     "primary_entity": "Google",
     "event_key": "google-s-new-gemini-agent-takes-on-muse"
+  },
+  {
+    "id": "2026-12-15-0900",
+    "date": "2026-12-15",
+    "slot": "09:00",
+    "type": "news",
+    "title_tr": "ChatGPT macOS için Skydive arayüzünü yayınladı",
+    "original_title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+    "source_urls": [
+      "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    ],
+    "canonical_url": "https://theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+    "entities": [
+      "OpenAI",
+      "ChatGPT",
+      "Skydive",
+      "GPT-6.1 Terra",
+      "macOS",
+      "Anthropic",
+      "Perplexity",
+      "Google",
+      "Microsoft",
+      "OSWorld 2.1"
+    ],
+    "event_type": "product_feature_announcement",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b20d8efef0a7640d3d0c62f",
+        "permalink": "https://www.instagram.com/p/Dg9WN_tnL5W/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "submitted",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 5,
+        "last_error": "Buffer LimitReachedError: You have already scheduled the maximum number of image posts TikTok allows in a day (15). Please consider scheduling this post for another day.",
+        "remote_status": "",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b20d90b74ffe4dab45cbe83",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2132719084504592458",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "18083395973743438",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg9WRBoEZ14",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "failed",
+        "external_id": "6b24d39c081fd37b14a96295",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "This post is hitting some limits with LinkedIn at the moment. Check back later and try it again.",
+        "remote_status": "error",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b20d93880293ebbbd3b28ef",
+        "permalink": "https://facebook.com/1351036918092059_122129748993484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-15T09:06:32+03:00",
+    "verified_claims_count": 8,
+    "topic": "ai",
+    "primary_entity": "OpenAI",
+    "event_key": "openai_chatgpt_skydive_computer_use"
   }
 ]
