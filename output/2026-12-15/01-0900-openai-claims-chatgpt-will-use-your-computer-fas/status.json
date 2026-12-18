@@ -43,13 +43,13 @@
     },
     "linkedin": {
       "platform": "linkedin",
-      "state": "submitted",
+      "state": "failed",
       "external_id": "6b24d39c081fd37b14a96295",
       "permalink": "",
       "attempts": 1,
-      "last_error": "Buffer rate limit (429), bekleme: 50s",
-      "remote_status": "sending",
-      "retry_at": 1797575648
+      "last_error": "This post is hitting some limits with LinkedIn at the moment. Check back later and try it again.",
+      "remote_status": "error",
+      "retry_at": 0
     },
     "facebook": {
       "platform": "facebook",
