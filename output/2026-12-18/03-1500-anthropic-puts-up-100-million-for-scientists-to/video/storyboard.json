@@ -1,0 +1,44 @@
+{
+  "duration": 10.986667,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Anthropic yapay zeka biyoloji keşifleri için kaynak ayırdı",
+      "body": "Şirket bilim insanlarının yapay zeka bulgularını test etmesi için 100 milyon dolar ayırdı."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Potansiyel Keşifler",
+      "body": "Anthropic, Claude Conjectures adını verdiği potansiyel keşiflerden oluşan açık bir katalog yayımladı."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Hibe Destekleri",
+      "body": "Başarılı hibe başvurusunda bulunan araştırmacılar 20.000 dolar maliyet ve 100.000 dolarlık Claude kredisi alacak."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Akademik İnceleme",
+      "body": "Akademik araştırmacılar, Claude tarafından üretilen teorileri incelemek için başvuru yapabiliyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    2.74666675,
+    5.4933335,
+    8.240000250000001,
+    10.986667
+  ],
+  "probe": {
+    "duration": 11.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 3289440
+  },
+  "music": true,
+  "orig_audio": false
+}

@@ -1,0 +1,33 @@
+{
+  "pipeline_version": 2,
+  "slot": "15:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 109.9,
+  "candidates_tried": 1,
+  "gemini_calls": 19,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 19
+  },
+  "canonical_url": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/",
+  "entities": [
+    "Anthropic",
+    "Claude",
+    "Claude Conjectures"
+  ],
+  "event_type": "funding",
+  "topic": "ai",
+  "primary_entity": "Anthropic",
+  "event_key": "anthropic_claude_genomics_discovery_grants",
+  "editorial": {
+    "index": 7,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 7,
+    "topic": "ai",
+    "primary_entity": "Anthropic",
+    "event_key": "anthropic_claude_genomics_discovery_grants",
+    "reason": "Anthropic, Claude modeli ile genomik verilerde binlerce potansiyel biyolojik keşif yaptığını duyurdu ve bilim insanlarına fon sağlıyor."
+  },
+  "generated_at": "2026-12-18T15:04:45+03:00"
+}
