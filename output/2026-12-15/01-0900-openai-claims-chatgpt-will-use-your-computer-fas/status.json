@@ -44,12 +44,12 @@
     "linkedin": {
       "platform": "linkedin",
       "state": "submitted",
-      "external_id": "",
+      "external_id": "6b24d39c081fd37b14a96295",
       "permalink": "",
       "attempts": 1,
-      "last_error": "Buffer rate limit (429), bekleme: 258984s",
-      "remote_status": "",
-      "retry_at": 1797573854
+      "last_error": "Buffer rate limit (429), bekleme: 50s",
+      "remote_status": "sending",
+      "retry_at": 1797575648
     },
     "facebook": {
       "platform": "facebook",
