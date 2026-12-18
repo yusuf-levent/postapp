@@ -16072,91 +16072,6 @@
     "event_key": "openai_chatgpt_violence_risk_interventions"
   },
   {
-    "id": "2026-12-13-0900",
-    "date": "2026-12-13",
-    "slot": "09:00",
-    "type": "news",
-    "title_tr": "Yapay zeka ajanları 'fact-forwarding' ile İLETİŞİM kuruyor",
-    "original_title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-    "source_urls": [
-      "https://huggingface.co/blog/training-swarms-part-2"
-    ],
-    "canonical_url": "https://huggingface.co/blog/training-swarms-part-2",
-    "entities": [
-      "Hugging Face",
-      "Agent Swarms"
-    ],
-    "event_type": "research_publication",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b1e359fbee0e9daaec1c2c7",
-        "permalink": "https://www.instagram.com/p/Dg4Mee_Fq-G/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "submitted",
-        "external_id": "6b24d1c44242b7afb630768d",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797573853
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b1e35bbbee0e9daaec1c69b",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2131993973207998655",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "18102585083661216",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg4MhPMlOyh",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "submitted",
-        "external_id": "6b24d1de4242b7afb6307ef0",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b1e35e24e5641fbcca4443d",
-        "permalink": "https://facebook.com/1351036918092059_122129398797484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-13T09:05:13+03:00",
-    "verified_claims_count": 4,
-    "topic": "ai",
-    "primary_entity": "Hugging Face",
-    "event_key": "hugging_face_multi_agent_swarms_communication_analysis"
-  },
-  {
     "id": "2026-12-13-1200",
     "date": "2026-12-13",
     "slot": "12:00",
@@ -20042,5 +19957,90 @@
     "topic": "security",
     "primary_entity": "Eaton Zveare",
     "event_key": "flaws-exposed-by-an-ethical-hacker-highl"
+  },
+  {
+    "id": "2026-12-13-0900",
+    "date": "2026-12-13",
+    "slot": "09:00",
+    "type": "news",
+    "title_tr": "Yapay zeka ajanları 'fact-forwarding' ile İLETİŞİM kuruyor",
+    "original_title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "source_urls": [
+      "https://huggingface.co/blog/training-swarms-part-2"
+    ],
+    "canonical_url": "https://huggingface.co/blog/training-swarms-part-2",
+    "entities": [
+      "Hugging Face",
+      "Agent Swarms"
+    ],
+    "event_type": "research_publication",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b1e359fbee0e9daaec1c2c7",
+        "permalink": "https://www.instagram.com/p/Dg4Mee_Fq-G/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "published",
+        "external_id": "6b24d1c44242b7afb630768d",
+        "permalink": "https://tiktok.com/@tekno_pusula/video/7720526179144453397",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b1e35bbbee0e9daaec1c69b",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2131993973207998655",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "18102585083661216",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg4MhPMlOyh",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "submitted",
+        "external_id": "6b24d1de4242b7afb6307ef0",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
+        "remote_status": "sending",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b1e35e24e5641fbcca4443d",
+        "permalink": "https://facebook.com/1351036918092059_122129398797484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-13T09:05:13+03:00",
+    "verified_claims_count": 4,
+    "topic": "ai",
+    "primary_entity": "Hugging Face",
+    "event_key": "hugging_face_multi_agent_swarms_communication_analysis"
   }
 ]
