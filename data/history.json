@@ -20341,10 +20341,10 @@
       },
       {
         "platform": "tiktok",
-        "state": "failed",
+        "state": "submitted",
         "external_id": "",
         "permalink": "",
-        "attempts": 1,
+        "attempts": 2,
         "last_error": "Buffer LimitReachedError: You have already scheduled the maximum number of posts TikTok allows in a day (30). Please consider scheduling this post for another day.",
         "remote_status": "",
         "retry_at": 0
