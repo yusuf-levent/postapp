@@ -16072,100 +16072,6 @@
     "event_key": "openai_chatgpt_violence_risk_interventions"
   },
   {
-    "id": "2026-12-11-1200",
-    "date": "2026-12-11",
-    "slot": "12:00",
-    "type": "news",
-    "title_tr": "Google AI Ultra Aboneleri Kodlama Araçlarına Erişiyor",
-    "original_title": "Try your Google AI Ultra plan in eligible coding agents",
-    "source_urls": [
-      "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
-    ],
-    "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-    "entities": [
-      "Google",
-      "Google AI Ultra",
-      "Gemini 4",
-      "Amp",
-      "Vercel",
-      "Hermes Agent",
-      "OpenClaw",
-      "OpenCode",
-      "Pi",
-      "Google Antigravity",
-      "Google AI Studio"
-    ],
-    "event_type": "product_launch",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b1bbcbcc1057e0cdfebc43a",
-        "permalink": "https://www.instagram.com/reel/DgzXnippFVB/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "submitted",
-        "external_id": "6b24cf55081fd37b14a7a731",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b1bbcda4e88544f85967e53",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2131314423931281629",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "17958969879311750",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/DgzXfdSlUfo",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "submitted",
-        "external_id": "6b24cf6fb91efb2317193aa4",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797573853
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b1bbd01fed779e3434858ce",
-        "permalink": "https://facebook.com/1351036918092059_122129020323484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-11T12:04:51+03:00",
-    "verified_claims_count": 8,
-    "topic": "ai",
-    "primary_entity": "Google",
-    "event_key": "google_ai_ultra_coding_agents_integration"
-  },
-  {
     "id": "2026-12-11-1500",
     "date": "2026-12-11",
     "slot": "15:00",
@@ -20042,5 +19948,99 @@
     "topic": "chips",
     "primary_entity": "Nvidia",
     "event_key": "nvidia_business_model_shift_chip_ownership"
+  },
+  {
+    "id": "2026-12-11-1200",
+    "date": "2026-12-11",
+    "slot": "12:00",
+    "type": "news",
+    "title_tr": "Google AI Ultra Aboneleri Kodlama Araçlarına Erişiyor",
+    "original_title": "Try your Google AI Ultra plan in eligible coding agents",
+    "source_urls": [
+      "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    ],
+    "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+    "entities": [
+      "Google",
+      "Google AI Ultra",
+      "Gemini 4",
+      "Amp",
+      "Vercel",
+      "Hermes Agent",
+      "OpenClaw",
+      "OpenCode",
+      "Pi",
+      "Google Antigravity",
+      "Google AI Studio"
+    ],
+    "event_type": "product_launch",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b1bbcbcc1057e0cdfebc43a",
+        "permalink": "https://www.instagram.com/reel/DgzXnippFVB/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "published",
+        "external_id": "6b24cf55081fd37b14a7a731",
+        "permalink": "https://tiktok.com/@tekno_pusula/video/7720523592739376405",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b1bbcda4e88544f85967e53",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2131314423931281629",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "17958969879311750",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/DgzXfdSlUfo",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "submitted",
+        "external_id": "6b24cf6fb91efb2317193aa4",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
+        "remote_status": "sending",
+        "retry_at": 1797573853
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b1bbd01fed779e3434858ce",
+        "permalink": "https://facebook.com/1351036918092059_122129020323484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-11T12:04:51+03:00",
+    "verified_claims_count": 8,
+    "topic": "ai",
+    "primary_entity": "Google",
+    "event_key": "google_ai_ultra_coding_agents_integration"
   }
 ]
