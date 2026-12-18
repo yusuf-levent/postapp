@@ -1,0 +1,44 @@
+{
+  "duration": 13.96,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Google, çocuk verileri için 1 milyar dolar ceza ödeyecek",
+      "body": "FTC, Google'ın çocukları yapay zeka araçlarına zorladığı gerekçesiyle rekor ceza kesti."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Zorunlu Yapay Zeka",
+      "body": "FTC, Google'ın yapay zeka araçlarını çocuklara zorla dayattığını ve ebeveynlerin bunları devre dışı bırakmasını imkansız kıldığını belirtti."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Okullara Seçme Hakkı",
+      "body": "Google, okulların yapay zeka özellikleri içermeyen bir arama motoru sürümünü kullanmasına izin vereceğini açıkladı."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Eğitimde Kontrol Arayışı",
+      "body": "Google Eğitim Genel Müdürü Chris Phillips, ailelerin ve okulların öğrenciler için yapay zeka ürünleri üzerinde daha fazla kontrol istediğini kabul etti."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.49,
+    6.98,
+    10.47,
+    13.96
+  ],
+  "probe": {
+    "duration": 13.966016,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2016378
+  },
+  "music": true,
+  "orig_audio": false
+}

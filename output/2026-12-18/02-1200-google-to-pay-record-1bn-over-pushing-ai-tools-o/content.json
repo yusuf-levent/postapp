@@ -1,0 +1,74 @@
+{
+  "cover": {
+    "category_label": "TEKNOLOJİ VE HUKUK",
+    "title": "Google, çocuk verileri için 1 milyar dolar ceza ödeyecek",
+    "highlight_words": [
+      "1 milyar dolar",
+      "ceza"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "FTC, Google'ın çocukları yapay zeka araçlarına zorladığı gerekçesiyle rekor ceza kesti.",
+    "source_tags": [
+      "BBC NEWS",
+      "ARS TECHNICA"
+    ]
+  },
+  "context": {
+    "heading": "Davanın Arka Planı",
+    "cards": [
+      {
+        "card_title": "Zorunlu Yapay Zeka",
+        "card_body": "FTC, Google'ın yapay zeka araçlarını çocuklara zorla dayattığını ve ebeveynlerin bunları devre dışı bırakmasını imkansız kıldığını belirtti."
+      },
+      {
+        "card_title": "Veri Toplama İddiası",
+        "card_body": "Google, 13 yaş altı kullanıcılara Gemini'ı yanıltıcı şekilde sunduğu ve çocukların verilerini uygunsuz şekilde topladığı gerekçesiyle suçlandı."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "1 MİLYAR $",
+    "stat_caption": "COPPA kapsamında FTC tarafından bugüne kadar uygulanan en büyük ceza.",
+    "stat_quote": "Bu ceza, 1998 yılında yürürlüğe giren Çocukların Çevrimiçi Gizliliğini Koruma Yasası (COPPA) kapsamında FTC tarafından uygulanan en büyük ceza olma özelliğini taşıyor."
+  },
+  "details": {
+    "heading": "Neler Değişiyor?",
+    "cards": [
+      {
+        "card_title": "Okullara Seçme Hakkı",
+        "card_body": "Google, okulların yapay zeka özellikleri içermeyen bir arama motoru sürümünü kullanmasına izin vereceğini açıkladı."
+      },
+      {
+        "card_title": "Ebeveyn Kontrolü",
+        "card_body": "Ebeveynler, evdeki çocuk hesaplarında yapay zeka özelliklerini artık kapatabilecek."
+      },
+      {
+        "card_title": "Çalışanların Tepkisi",
+        "card_body": "Google bünyesinde yaklaşık 1.000 çalışan, okullara yapay zeka zorunluluğu getirilmemesi için dilekçe imzalamıştı."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Sektörel ve Kullanıcı Etkisi",
+    "cards": [
+      {
+        "card_title": "Eğitimde Kontrol Arayışı",
+        "card_body": "Google Eğitim Genel Müdürü Chris Phillips, ailelerin ve okulların öğrenciler için yapay zeka ürünleri üzerinde daha fazla kontrol istediğini kabul etti."
+      },
+      {
+        "card_title": "Sektörel Yarış",
+        "card_body": "OpenAI'ın ChatGPT'yi 2022 sonunda piyasaya sürmesiyle başlayan yapay zeka yarışı, teknoloji şirketlerini yeni modeller geliştirmeye zorluyor."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Sizce teknoloji şirketleri, çocukların dijital güvenliği konusunda yeterli önlemi alıyor mu?",
+    "reminder_line": "Tekno Pusula ile güncel gelişmelerden haberdar kalın."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Google</title><path d=\"M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z\"/></svg>"
+}

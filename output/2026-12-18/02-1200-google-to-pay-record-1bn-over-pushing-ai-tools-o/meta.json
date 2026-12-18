@@ -1,0 +1,38 @@
+{
+  "pipeline_version": 2,
+  "slot": "12:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 160.9,
+  "candidates_tried": 1,
+  "gemini_calls": 26,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 25
+  },
+  "canonical_url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+  "entities": [
+    "Google",
+    "Federal Trade Commission",
+    "FTC",
+    "Children's Online Privacy Protection Act",
+    "COPPA",
+    "TikTok",
+    "Christopher Mufarrige",
+    "Los Angeles Unified School District"
+  ],
+  "event_type": "legal_settlement",
+  "topic": "ai",
+  "primary_entity": "Google",
+  "event_key": "google_ai_kids_regulatory_fine",
+  "editorial": {
+    "index": 11,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 4,
+    "topic": "ai",
+    "primary_entity": "Google",
+    "event_key": "google_ai_kids_regulatory_fine",
+    "reason": "Google'ın yapay zeka araçlarını çocuklara ve okullara zorla dayatması nedeniyle aldığı rekor ceza, AI etiği ve regülasyonları açısından önemli bir emsal."
+  },
+  "generated_at": "2026-12-18T12:04:52+03:00"
+}

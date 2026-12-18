@@ -1,0 +1,309 @@
+{
+  "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+  "canonical_url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+  "source_names": [
+    "BBC News – Technology",
+    "Ars Technica"
+  ],
+  "checked_at": "2026-12-18T12:02:44+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Google, çocukları ebeveyn izni olmadan yapay zeka araçlarını kullanmaya zorladığı iddiasıyla ilgili davayı çözmek için ABD Federal Ticaret Komisyonu'na (FTC) 1 milyar dolar (784 milyon sterlin) ödeyecek.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "Google will pay a record $1bn (Â£784m) to the US Federal Trade Commission (FTC) to settle a case alleging it forced children to use its artificial intelligence tools without parental consent."
+        },
+        {
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "quote": "On Wednesday, Google agreed to pay $1 billion to resolve Federal Trade Commission claims that it deceptively rolled out Gemini to users under the age of 13 and improperly collected children’s data."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "Google will pay a record $1bn (£784m) to the US Federal Trade Commission (FTC) to settle a case alleging it forced children to use its artificial intelligence tools without parental consent."
+        }
+      ]
+    },
+    {
+      "claim": "Bu ceza, 1998 yılında yürürlüğe giren Çocukların Çevrimiçi Gizliliğini Koruma Yasası (COPPA) kapsamında FTC tarafından uygulanan en büyük ceza olma özelliğini taşıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "The penalty is the largest ever imposed by the FTC under the Children's Online Privacy Protection Act (COPPA), enacted in 1998."
+        },
+        {
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "quote": "In a press release, the FTC confirmed “penalty is the largest amount ever obtained for a violation of the Children’s Online Privacy Protection Rule” (COPPA)."
+        }
+      ]
+    },
+    {
+      "claim": "Google, okulların yapay zeka özellikleri içermeyen bir arama motoru sürümünü kullanmasına izin vereceğini ve ebeveynlerin evdeki çocuk hesaplarında bu özellikleri kapatabileceğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "Google also said it would allow schools to use a version of its search engine that does not have AI features and parents would be able to turn off those features in their children's accounts at home."
+        },
+        {
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "quote": "Google will now “let parents and schools use its online search engine without AI mode,” Reuters reported."
+        }
+      ]
+    },
+    {
+      "claim": "FTC Tüketiciyi Koruma Bürosu Direktörü Christopher Mufarrige, Google'ın yapay zeka araçlarını çocuklara zorla dayattığını ve ebeveynlerin bunları devre dışı bırakmasını imkansız hale getirdiğini iddia etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "Mufarrige said Google \"had pushed\" its AI tools and features onto children. He accused the company of embedding those tools so completely into its widely used search engine that they became impossible for parents to disable."
+        }
+      ]
+    },
+    {
+      "claim": "Google, geçen ay yaptığı duyuruda yapay zekayı yasaklayan okulların arama motorunu artık kullanamayacağını belirtmişti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "When Google announced changes to its AI tools for schools last month, it said schools that banned AI would no longer be able to use its search engine."
+        }
+      ]
+    },
+    {
+      "claim": "Google bünyesinde çalışan yaklaşık 1.000 kişi, geçen ay şirketin okullara yapay zeka özelliklerini kabul etmek zorunda kalmadan arama araçlarını kullanma imkanı vermesini talep eden bir dilekçe imzaladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "Inside Google, roughly 1,000 workers last month signed a petition urging the company to give schools the ability to use its search tools without having to accept AI features."
+        }
+      ]
+    },
+    {
+      "claim": "Google Başkan Yardımcısı ve Eğitim Genel Müdürü Chris Phillips, okulların ve ailelerin öğrenciler için yapay zeka ürünleri üzerinde daha fazla kontrole sahip olmak istediklerini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "\"We've heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students,\" Chris Phillips, Google's vice-president and general manager for education, said on Wednesday."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, yapay zeka sohbet robotu ChatGPT'yi 2022 yılının sonunda piyasaya sürdü.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "Since OpenAI released its AI chatbot ChatGPT at the end of 2022, major tech companies have been in an industry-wide race to develop new AI tools and models."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Google, çocukları ebeveyn izni olmadan yapay zeka araçlarını kullanmaya zorladığı iddiasıyla ilgili davayı çözmek için ABD Federal Ticaret Komisyonu'na (FTC) 1 milyar dolar (784 milyon sterlin) ödeyecek.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "Google will pay a record $1bn (Â£784m) to the US Federal Trade Commission (FTC) to settle a case alleging it forced children to use its artificial intelligence tools without parental consent."
+        },
+        {
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "quote": "On Wednesday, Google agreed to pay $1 billion to resolve Federal Trade Commission claims that it deceptively rolled out Gemini to users under the age of 13 and improperly collected children’s data."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "Google will pay a record $1bn (£784m) to the US Federal Trade Commission (FTC) to settle a case alleging it forced children to use its artificial intelligence tools without parental consent."
+        }
+      ]
+    },
+    {
+      "claim": "Bu ceza, 1998 yılında yürürlüğe giren Çocukların Çevrimiçi Gizliliğini Koruma Yasası (COPPA) kapsamında FTC tarafından uygulanan en büyük ceza olma özelliğini taşıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "The penalty is the largest ever imposed by the FTC under the Children's Online Privacy Protection Act (COPPA), enacted in 1998."
+        },
+        {
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "quote": "In a press release, the FTC confirmed “penalty is the largest amount ever obtained for a violation of the Children’s Online Privacy Protection Rule” (COPPA)."
+        }
+      ]
+    },
+    {
+      "claim": "Google, okulların yapay zeka özellikleri içermeyen bir arama motoru sürümünü kullanmasına izin vereceğini ve ebeveynlerin evdeki çocuk hesaplarında bu özellikleri kapatabileceğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "Google also said it would allow schools to use a version of its search engine that does not have AI features and parents would be able to turn off those features in their children's accounts at home."
+        },
+        {
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "quote": "Google will now “let parents and schools use its online search engine without AI mode,” Reuters reported."
+        }
+      ]
+    },
+    {
+      "claim": "FTC Tüketiciyi Koruma Bürosu Direktörü Christopher Mufarrige, Google'ın yapay zeka araçlarını çocuklara zorla dayattığını ve ebeveynlerin bunları devre dışı bırakmasını imkansız hale getirdiğini iddia etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "Mufarrige said Google \"had pushed\" its AI tools and features onto children. He accused the company of embedding those tools so completely into its widely used search engine that they became impossible for parents to disable."
+        }
+      ]
+    },
+    {
+      "claim": "Google, geçen ay yaptığı duyuruda yapay zekayı yasaklayan okulların arama motorunu artık kullanamayacağını belirtmişti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "When Google announced changes to its AI tools for schools last month, it said schools that banned AI would no longer be able to use its search engine."
+        }
+      ]
+    },
+    {
+      "claim": "Google bünyesinde çalışan yaklaşık 1.000 kişi, geçen ay şirketin okullara yapay zeka özelliklerini kabul etmek zorunda kalmadan arama araçlarını kullanma imkanı vermesini talep eden bir dilekçe imzaladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "Inside Google, roughly 1,000 workers last month signed a petition urging the company to give schools the ability to use its search tools without having to accept AI features."
+        }
+      ]
+    },
+    {
+      "claim": "Google Başkan Yardımcısı ve Eğitim Genel Müdürü Chris Phillips, okulların ve ailelerin öğrenciler için yapay zeka ürünleri üzerinde daha fazla kontrole sahip olmak istediklerini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "\"We've heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students,\" Chris Phillips, Google's vice-president and general manager for education, said on Wednesday."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, yapay zeka sohbet robotu ChatGPT'yi 2022 yılının sonunda piyasaya sürdü.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "Since OpenAI released its AI chatbot ChatGPT at the end of 2022, major tech companies have been in an industry-wide race to develop new AI tools and models."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Google, çocukları ebeveyn izni olmadan yapay zeka araçlarını kullanmaya zorladığı iddiasıyla ilgili davayı çözmek için ABD Federal Ticaret Komisyonu'na (FTC) 1 milyar dolar (784 milyon sterlin) ödeyecek.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "Google will pay a record $1bn (Â£784m) to the US Federal Trade Commission (FTC) to settle a case alleging it forced children to use its artificial intelligence tools without parental consent."
+        },
+        {
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "quote": "On Wednesday, Google agreed to pay $1 billion to resolve Federal Trade Commission claims that it deceptively rolled out Gemini to users under the age of 13 and improperly collected children’s data."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "Google will pay a record $1bn (£784m) to the US Federal Trade Commission (FTC) to settle a case alleging it forced children to use its artificial intelligence tools without parental consent."
+        }
+      ]
+    },
+    {
+      "claim": "Bu ceza, 1998 yılında yürürlüğe giren Çocukların Çevrimiçi Gizliliğini Koruma Yasası (COPPA) kapsamında FTC tarafından uygulanan en büyük ceza olma özelliğini taşıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "The penalty is the largest ever imposed by the FTC under the Children's Online Privacy Protection Act (COPPA), enacted in 1998."
+        },
+        {
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "quote": "In a press release, the FTC confirmed “penalty is the largest amount ever obtained for a violation of the Children’s Online Privacy Protection Rule” (COPPA)."
+        }
+      ]
+    },
+    {
+      "claim": "Google, okulların yapay zeka özellikleri içermeyen bir arama motoru sürümünü kullanmasına izin vereceğini ve ebeveynlerin evdeki çocuk hesaplarında bu özellikleri kapatabileceğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "Google also said it would allow schools to use a version of its search engine that does not have AI features and parents would be able to turn off those features in their children's accounts at home."
+        },
+        {
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "quote": "Google will now “let parents and schools use its online search engine without AI mode,” Reuters reported."
+        }
+      ]
+    },
+    {
+      "claim": "FTC Tüketiciyi Koruma Bürosu Direktörü Christopher Mufarrige, Google'ın yapay zeka araçlarını çocuklara zorla dayattığını ve ebeveynlerin bunları devre dışı bırakmasını imkansız hale getirdiğini iddia etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "Mufarrige said Google \"had pushed\" its AI tools and features onto children. He accused the company of embedding those tools so completely into its widely used search engine that they became impossible for parents to disable."
+        }
+      ]
+    },
+    {
+      "claim": "Google, geçen ay yaptığı duyuruda yapay zekayı yasaklayan okulların arama motorunu artık kullanamayacağını belirtmişti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "When Google announced changes to its AI tools for schools last month, it said schools that banned AI would no longer be able to use its search engine."
+        }
+      ]
+    },
+    {
+      "claim": "Google bünyesinde çalışan yaklaşık 1.000 kişi, geçen ay şirketin okullara yapay zeka özelliklerini kabul etmek zorunda kalmadan arama araçlarını kullanma imkanı vermesini talep eden bir dilekçe imzaladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "Inside Google, roughly 1,000 workers last month signed a petition urging the company to give schools the ability to use its search tools without having to accept AI features."
+        }
+      ]
+    },
+    {
+      "claim": "Google Başkan Yardımcısı ve Eğitim Genel Müdürü Chris Phillips, okulların ve ailelerin öğrenciler için yapay zeka ürünleri üzerinde daha fazla kontrole sahip olmak istediklerini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "\"We've heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students,\" Chris Phillips, Google's vice-president and general manager for education, said on Wednesday."
+        }
+      ]
+    },
+    {
+      "claim": "OpenAI, yapay zeka sohbet robotu ChatGPT'yi 2022 yılının sonunda piyasaya sürdü.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+          "quote": "Since OpenAI released its AI chatbot ChatGPT at the end of 2022, major tech companies have been in an industry-wide race to develop new AI tools and models."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss": 3573,
+    "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/": 2097
+  }
+}
