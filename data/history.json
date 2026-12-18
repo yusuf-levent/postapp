@@ -16072,97 +16072,6 @@
     "event_key": "openai_chatgpt_violence_risk_interventions"
   },
   {
-    "id": "2026-12-11-0900",
-    "date": "2026-12-11",
-    "slot": "09:00",
-    "type": "news",
-    "title_tr": "Nvidia çip mülkiyetini elinde tutacak",
-    "original_title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-    "source_urls": [
-      "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
-    ],
-    "canonical_url": "https://wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model",
-    "entities": [
-      "Nvidia",
-      "NVIDIA",
-      "Jensen Huang",
-      "Vera Rubin",
-      "House Intelligence Committee",
-      "John Rizzo",
-      "Tim Teter",
-      "WIRED"
-    ],
-    "event_type": "business_model_change",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b1b92e5623bb285404ddc84",
-        "permalink": "https://www.instagram.com/reel/DgzC-Ims2Q-/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "submitted",
-        "external_id": "6b24cf1c87fe2d6a446f9b60",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797573853
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b1b9303623bb285404de7f6",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2131269499361902768",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "17878197759639128",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/DgzDESplYe0",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "submitted",
-        "external_id": "6b24cf364242b7afb62f58fc",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b1b932cf8a960ad80ef6ce7",
-        "permalink": "https://facebook.com/1351036918092059_122129000487484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-11T09:06:20+03:00",
-    "verified_claims_count": 8,
-    "topic": "chips",
-    "primary_entity": "Nvidia",
-    "event_key": "nvidia_business_model_shift_chip_ownership"
-  },
-  {
     "id": "2026-12-11-1200",
     "date": "2026-12-11",
     "slot": "12:00",
@@ -20042,5 +19951,96 @@
     "topic": "security",
     "primary_entity": "Border Systems",
     "event_key": "global_border_systems_passport_data_leak_leaders"
+  },
+  {
+    "id": "2026-12-11-0900",
+    "date": "2026-12-11",
+    "slot": "09:00",
+    "type": "news",
+    "title_tr": "Nvidia çip mülkiyetini elinde tutacak",
+    "original_title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+    "source_urls": [
+      "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
+    ],
+    "canonical_url": "https://wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model",
+    "entities": [
+      "Nvidia",
+      "NVIDIA",
+      "Jensen Huang",
+      "Vera Rubin",
+      "House Intelligence Committee",
+      "John Rizzo",
+      "Tim Teter",
+      "WIRED"
+    ],
+    "event_type": "business_model_change",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b1b92e5623bb285404ddc84",
+        "permalink": "https://www.instagram.com/reel/DgzC-Ims2Q-/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "published",
+        "external_id": "6b24cf1c87fe2d6a446f9b60",
+        "permalink": "https://tiktok.com/@tekno_pusula/video/7720523379261852935",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b1b9303623bb285404de7f6",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2131269499361902768",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "17878197759639128",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/DgzDESplYe0",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "submitted",
+        "external_id": "6b24cf364242b7afb62f58fc",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
+        "remote_status": "sending",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b1b932cf8a960ad80ef6ce7",
+        "permalink": "https://facebook.com/1351036918092059_122129000487484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-11T09:06:20+03:00",
+    "verified_claims_count": 8,
+    "topic": "chips",
+    "primary_entity": "Nvidia",
+    "event_key": "nvidia_business_model_shift_chip_ownership"
   }
 ]
