@@ -16072,99 +16072,6 @@
     "event_key": "openai_chatgpt_violence_risk_interventions"
   },
   {
-    "id": "2026-12-14-0900",
-    "date": "2026-12-14",
-    "slot": "09:00",
-    "type": "news",
-    "title_tr": "Tracebit video oyunları ile yapay zekayı durdurdu",
-    "original_title": "Researchers derailed AI cyberattacks with video games",
-    "source_urls": [
-      "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
-    ],
-    "canonical_url": "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-    "entities": [
-      "Tracebit",
-      "Qwen 3.8 Max",
-      "AWS",
-      "Tetris",
-      "Space Invaders",
-      "Breakout",
-      "Pong",
-      "NetHack",
-      "Frogger",
-      "Bleeping Computer"
-    ],
-    "event_type": "research_result",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "failed",
-        "external_id": "6b1f86d1bee0e9daae25ae9a",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer gönderimi hata ile tamamlandı.",
-        "remote_status": "error",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "failed",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer LimitReachedError: You have already scheduled the maximum number of image posts TikTok allows in a day (15). Please consider scheduling this post for another day.",
-        "remote_status": "",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b1f86dc5f81751efe4fd580",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2132355960031138010",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "submitted",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "belirsiz sonuç (post gönderilmiş olabilir): HTTPSConnectionPool(host='graph.threads.net', port=443): Read timed out. (read timeout=30)",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "submitted",
-        "external_id": "6b24d2d94242b7afb630c3a4",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b1f87055f81751efe4fde88",
-        "permalink": "https://facebook.com/1351036918092059_122129561139484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-14T09:03:51+03:00",
-    "verified_claims_count": 6,
-    "topic": "security",
-    "primary_entity": "Tracebit",
-    "event_key": "tracebit_video_games_derail_ai_cyberattacks"
-  },
-  {
     "id": "2026-12-14-1200",
     "date": "2026-12-14",
     "slot": "12:00",
@@ -20042,5 +19949,98 @@
     "topic": "software",
     "primary_entity": "Amazon",
     "event_key": "amazon_s3_to_hugging_face_petabyte_streaming"
+  },
+  {
+    "id": "2026-12-14-0900",
+    "date": "2026-12-14",
+    "slot": "09:00",
+    "type": "news",
+    "title_tr": "Tracebit video oyunları ile yapay zekayı durdurdu",
+    "original_title": "Researchers derailed AI cyberattacks with video games",
+    "source_urls": [
+      "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+    ],
+    "canonical_url": "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "entities": [
+      "Tracebit",
+      "Qwen 3.8 Max",
+      "AWS",
+      "Tetris",
+      "Space Invaders",
+      "Breakout",
+      "Pong",
+      "NetHack",
+      "Frogger",
+      "Bleeping Computer"
+    ],
+    "event_type": "research_result",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "failed",
+        "external_id": "6b1f86d1bee0e9daae25ae9a",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer gönderimi hata ile tamamlandı.",
+        "remote_status": "error",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "submitted",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 2,
+        "last_error": "Buffer LimitReachedError: You have already scheduled the maximum number of image posts TikTok allows in a day (15). Please consider scheduling this post for another day.",
+        "remote_status": "",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b1f86dc5f81751efe4fd580",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2132355960031138010",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "submitted",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "belirsiz sonuç (post gönderilmiş olabilir): HTTPSConnectionPool(host='graph.threads.net', port=443): Read timed out. (read timeout=30)",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "submitted",
+        "external_id": "6b24d2d94242b7afb630c3a4",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
+        "remote_status": "sending",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b1f87055f81751efe4fde88",
+        "permalink": "https://facebook.com/1351036918092059_122129561139484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-14T09:03:51+03:00",
+    "verified_claims_count": 6,
+    "topic": "security",
+    "primary_entity": "Tracebit",
+    "event_key": "tracebit_video_games_derail_ai_cyberattacks"
   }
 ]
