@@ -5,4 +5,3 @@
 - ⚠️ `15:00` [news] Dört Eyalet Başsavcısı Yapay Zeka Şirketlerine Dava Açtı — 4/6 platform
 - ⚠️ `18:00` [news] FDA, Galleri kanser testine onay verdi — 4/6 platform
 - ⚠️ `20:00` [edu] Pool, Sign in with Photos araç kitini kullanıma sundu — 4/6 platform
-- ⏭️ `21:00` slotu atlandı — editöryal ve doğrulama kurallarını geçen aday yok
