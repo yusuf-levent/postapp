@@ -19988,11 +19988,11 @@
       },
       {
         "platform": "tiktok",
-        "state": "submitted",
+        "state": "failed",
         "external_id": "",
         "permalink": "",
         "attempts": 1,
-        "last_error": "Buffer rate limit (429), bekleme: 388764s",
+        "last_error": "Buffer LimitReachedError: You have already scheduled the maximum number of image posts TikTok allows in a day (15). Please consider scheduling this post for another day.",
         "remote_status": "",
         "retry_at": 1797573854
       },
