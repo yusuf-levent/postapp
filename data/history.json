@@ -16072,93 +16072,6 @@
     "event_key": "openai_chatgpt_violence_risk_interventions"
   },
   {
-    "id": "2026-12-10-1200",
-    "date": "2026-12-10",
-    "slot": "12:00",
-    "type": "news",
-    "title_tr": "ABD'de Yapay Zeka Veri Merkezlerine Bir Yıl Durdurma Tedbiri",
-    "original_title": "Missouri senator proposes a one-year moratorium on AI data center construction",
-    "source_urls": [
-      "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/"
-    ],
-    "canonical_url": "https://engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction",
-    "entities": [
-      "US Senate",
-      "Josh Hawley",
-      "Alexandria Ocasio-Cortez",
-      "Bernie Sanders"
-    ],
-    "event_type": "legislative_proposal",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b1a6b72f8bdb4a1b1c5641c",
-        "permalink": "https://www.instagram.com/reel/Dgwy0NgB8FE/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "published",
-        "external_id": "6b1a6b8c9e60d6d5f692bb1d",
-        "permalink": "https://www.tiktok.com/@tekno_pusula/video/7717599181711625493?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b1a6b9d65cd15da03536b47",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2130952320028455017",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "18156505228547783",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/Dgwy1ZAFshK",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "submitted",
-        "external_id": "6b24ce1a4242b7afb62f0ff6",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b1a6bc95249862a5492a018",
-        "permalink": "https://facebook.com/1351036918092059_122128830531484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-10T12:05:46+03:00",
-    "verified_claims_count": 6,
-    "topic": "software",
-    "primary_entity": "US Senate",
-    "event_key": "missouri_senator_ai_data_center_moratorium"
-  },
-  {
     "id": "2026-12-10-1500",
     "date": "2026-12-10",
     "slot": "15:00",
@@ -20042,5 +19955,92 @@
     "topic": "software",
     "primary_entity": "TikTok",
     "event_key": "tiktok_eu_addictive_design_fine"
+  },
+  {
+    "id": "2026-12-10-1200",
+    "date": "2026-12-10",
+    "slot": "12:00",
+    "type": "news",
+    "title_tr": "ABD'de Yapay Zeka Veri Merkezlerine Bir Yıl Durdurma Tedbiri",
+    "original_title": "Missouri senator proposes a one-year moratorium on AI data center construction",
+    "source_urls": [
+      "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/"
+    ],
+    "canonical_url": "https://engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction",
+    "entities": [
+      "US Senate",
+      "Josh Hawley",
+      "Alexandria Ocasio-Cortez",
+      "Bernie Sanders"
+    ],
+    "event_type": "legislative_proposal",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b1a6b72f8bdb4a1b1c5641c",
+        "permalink": "https://www.instagram.com/reel/Dgwy0NgB8FE/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "published",
+        "external_id": "6b1a6b8c9e60d6d5f692bb1d",
+        "permalink": "https://www.tiktok.com/@tekno_pusula/video/7717599181711625493?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b1a6b9d65cd15da03536b47",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2130952320028455017",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "18156505228547783",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/Dgwy1ZAFshK",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "published",
+        "external_id": "6b24ce1a4242b7afb62f0ff6",
+        "permalink": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539572623408549888",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b1a6bc95249862a5492a018",
+        "permalink": "https://facebook.com/1351036918092059_122128830531484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-10T12:05:46+03:00",
+    "verified_claims_count": 6,
+    "topic": "software",
+    "primary_entity": "US Senate",
+    "event_key": "missouri_senator_ai_data_center_moratorium"
   }
 ]
