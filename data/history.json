@@ -16072,95 +16072,6 @@
     "event_key": "openai_chatgpt_violence_risk_interventions"
   },
   {
-    "id": "2026-12-10-1500",
-    "date": "2026-12-10",
-    "slot": "15:00",
-    "type": "news",
-    "title_tr": "Dharma-AI, Lenovo ve NVIDIA Hackathonuna Seçildi",
-    "original_title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-    "source_urls": [
-      "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
-    ],
-    "canonical_url": "https://huggingface.co/blog/dharma-ai/lenovo-nvidia-hackathon-thinkstation-pgx",
-    "entities": [
-      "Hugging Face",
-      "NVIDIA",
-      "Dharma-AI",
-      "Lenovo",
-      "ThinkStation PGX",
-      "GB10 Grace Blackwell"
-    ],
-    "event_type": "hackathon_project",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b1a957a83233f9e2de8796f",
-        "permalink": "https://www.instagram.com/p/DgxHcNzoJ9a/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "submitted",
-        "external_id": "6b24ce3a081fd37b14a750bb",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b1a959940383e059bf6bbae",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2130997396955881956",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "18132304147890170",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/DgxHVaBmy2I",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "submitted",
-        "external_id": "6b24ce5493eccca857b77c9e",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b1a95c73481740cea62745b",
-        "permalink": "https://facebook.com/1351036918092059_122128856313484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-10T15:05:04+03:00",
-    "verified_claims_count": 3,
-    "topic": "ai",
-    "primary_entity": "Hugging Face",
-    "event_key": "huggingface_lenovo_thinkstation_slm_guide"
-  },
-  {
     "id": "2026-12-10-1800",
     "date": "2026-12-10",
     "slot": "18:00",
@@ -20042,5 +19953,94 @@
     "topic": "software",
     "primary_entity": "US Senate",
     "event_key": "missouri_senator_ai_data_center_moratorium"
+  },
+  {
+    "id": "2026-12-10-1500",
+    "date": "2026-12-10",
+    "slot": "15:00",
+    "type": "news",
+    "title_tr": "Dharma-AI, Lenovo ve NVIDIA Hackathonuna Seçildi",
+    "original_title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "source_urls": [
+      "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
+    ],
+    "canonical_url": "https://huggingface.co/blog/dharma-ai/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "entities": [
+      "Hugging Face",
+      "NVIDIA",
+      "Dharma-AI",
+      "Lenovo",
+      "ThinkStation PGX",
+      "GB10 Grace Blackwell"
+    ],
+    "event_type": "hackathon_project",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b1a957a83233f9e2de8796f",
+        "permalink": "https://www.instagram.com/p/DgxHcNzoJ9a/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "published",
+        "external_id": "6b24ce3a081fd37b14a750bb",
+        "permalink": "https://tiktok.com/@tekno_pusula/video/7720522322129587508",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b1a959940383e059bf6bbae",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2130997396955881956",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "18132304147890170",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/DgxHVaBmy2I",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "submitted",
+        "external_id": "6b24ce5493eccca857b77c9e",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
+        "remote_status": "sending",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b1a95c73481740cea62745b",
+        "permalink": "https://facebook.com/1351036918092059_122128856313484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-10T15:05:04+03:00",
+    "verified_claims_count": 3,
+    "topic": "ai",
+    "primary_entity": "Hugging Face",
+    "event_key": "huggingface_lenovo_thinkstation_slm_guide"
   }
 ]
