@@ -19989,11 +19989,11 @@
       {
         "platform": "tiktok",
         "state": "submitted",
-        "external_id": "",
+        "external_id": "6b24cee44242b7afb62f4be2",
         "permalink": "",
         "attempts": 1,
-        "last_error": "Buffer rate limit (429), bekleme: 647561s",
-        "remote_status": "",
+        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
+        "remote_status": "sending",
         "retry_at": 1797573854
       },
       {
