@@ -16072,95 +16072,6 @@
     "event_key": "openai_chatgpt_violence_risk_interventions"
   },
   {
-    "id": "2026-12-12-1200",
-    "date": "2026-12-12",
-    "slot": "12:00",
-    "type": "news",
-    "title_tr": "OpenAI, GPT-6.3 Astra modelini kullanıma sunuyor",
-    "original_title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-    "source_urls": [
-      "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
-    ],
-    "canonical_url": "https://theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-    "entities": [
-      "OpenAI",
-      "GPT-6.3 Astra",
-      "Mia Glaese",
-      "Gemini 4 Neon",
-      "Claude Fable 5.2",
-      "Terminal-Bench 4.1"
-    ],
-    "event_type": "product_launch",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b1d0df56424bceeb20916d0",
-        "permalink": "https://www.instagram.com/p/Dg18P-0FpRr/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "pending",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 0,
-        "last_error": "Buffer rate limit (429), bekleme: 507598s",
-        "remote_status": "",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b1d0e12eb81417f37fc2cac",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2131676509320417712",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "18003097907827402",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg18JoAlnA0",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "pending",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 0,
-        "last_error": "Buffer rate limit (429), bekleme: 507559s",
-        "remote_status": "",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b1d0e39669944ad5fc3c196",
-        "permalink": "https://facebook.com/1351036918092059_122129248275484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-12T12:03:41+03:00",
-    "verified_claims_count": 8,
-    "topic": "ai",
-    "primary_entity": "OpenAI",
-    "event_key": "openai_gpt_6_3_astra_native_audio_video"
-  },
-  {
     "id": "2026-12-12-1500",
     "date": "2026-12-12",
     "slot": "15:00",
@@ -20042,5 +19953,94 @@
     "topic": "security",
     "primary_entity": "Google",
     "event_key": "google_synthid_c2pa_support"
+  },
+  {
+    "id": "2026-12-12-1200",
+    "date": "2026-12-12",
+    "slot": "12:00",
+    "type": "news",
+    "title_tr": "OpenAI, GPT-6.3 Astra modelini kullanıma sunuyor",
+    "original_title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "source_urls": [
+      "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    ],
+    "canonical_url": "https://theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "entities": [
+      "OpenAI",
+      "GPT-6.3 Astra",
+      "Mia Glaese",
+      "Gemini 4 Neon",
+      "Claude Fable 5.2",
+      "Terminal-Bench 4.1"
+    ],
+    "event_type": "product_launch",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b1d0df56424bceeb20916d0",
+        "permalink": "https://www.instagram.com/p/Dg18P-0FpRr/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "submitted",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer rate limit (429), bekleme: 507598s",
+        "remote_status": "",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b1d0e12eb81417f37fc2cac",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2131676509320417712",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "18003097907827402",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg18JoAlnA0",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "Buffer rate limit (429), bekleme: 507559s",
+        "remote_status": "",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b1d0e39669944ad5fc3c196",
+        "permalink": "https://facebook.com/1351036918092059_122129248275484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-12T12:03:41+03:00",
+    "verified_claims_count": 8,
+    "topic": "ai",
+    "primary_entity": "OpenAI",
+    "event_key": "openai_gpt_6_3_astra_native_audio_video"
   }
 ]
