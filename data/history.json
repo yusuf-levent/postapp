@@ -16072,97 +16072,6 @@
     "event_key": "openai_chatgpt_violence_risk_interventions"
   },
   {
-    "id": "2026-12-16-2000",
-    "date": "2026-12-16",
-    "slot": "20:00",
-    "type": "edu",
-    "title_tr": "Avride Teslimat Robotları Jersey City'nin Tamamında Hizmete Başladı",
-    "original_title": "Avride’s delivery robots are taking over Jersey City — your town could be next",
-    "source_urls": [
-      "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion"
-    ],
-    "canonical_url": "https://theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
-    "entities": [
-      "Avride",
-      "Jersey City",
-      "Yandex",
-      "Uber Eats",
-      "Grubhub",
-      "Wonder",
-      "Sergei Kirillov",
-      "The Verge"
-    ],
-    "event_type": "product_launch",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b22c679fc129efdca53598e",
-        "permalink": "https://www.instagram.com/reel/DhBHiNPwvAb/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "pending",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 0,
-        "last_error": "Buffer rate limit (429), bekleme: 132681s",
-        "remote_status": "",
-        "retry_at": 1797573853
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b22c6973fd99e01e59cbc17",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2133249026514403731",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "18111726434198020",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/DhBHQS_lJhN",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "pending",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 0,
-        "last_error": "Buffer rate limit (429), bekleme: 132638s",
-        "remote_status": "",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b22c6c23fd99e01e59cc5e4",
-        "permalink": "https://facebook.com/1351036918092059_122130030435484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-16T20:12:15+03:00",
-    "verified_claims_count": 8,
-    "topic": "robotics",
-    "primary_entity": "Avride",
-    "event_key": "avride_delivery_robots_jersey_city_deployment"
-  },
-  {
     "id": "2026-12-16-2100",
     "date": "2026-12-16",
     "slot": "21:00",
@@ -20042,5 +19951,96 @@
     "topic": "ai",
     "primary_entity": "OpenAI",
     "event_key": "states_lawsuit_ai_development_halt"
+  },
+  {
+    "id": "2026-12-16-2000",
+    "date": "2026-12-16",
+    "slot": "20:00",
+    "type": "edu",
+    "title_tr": "Avride Teslimat Robotları Jersey City'nin Tamamında Hizmete Başladı",
+    "original_title": "Avride’s delivery robots are taking over Jersey City — your town could be next",
+    "source_urls": [
+      "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion"
+    ],
+    "canonical_url": "https://theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
+    "entities": [
+      "Avride",
+      "Jersey City",
+      "Yandex",
+      "Uber Eats",
+      "Grubhub",
+      "Wonder",
+      "Sergei Kirillov",
+      "The Verge"
+    ],
+    "event_type": "product_launch",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b22c679fc129efdca53598e",
+        "permalink": "https://www.instagram.com/reel/DhBHiNPwvAb/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "submitted",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer rate limit (429), bekleme: 132681s",
+        "remote_status": "",
+        "retry_at": 1797573853
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b22c6973fd99e01e59cbc17",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2133249026514403731",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "18111726434198020",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/DhBHQS_lJhN",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "Buffer rate limit (429), bekleme: 132638s",
+        "remote_status": "",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b22c6c23fd99e01e59cc5e4",
+        "permalink": "https://facebook.com/1351036918092059_122130030435484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-16T20:12:15+03:00",
+    "verified_claims_count": 8,
+    "topic": "robotics",
+    "primary_entity": "Avride",
+    "event_key": "avride_delivery_robots_jersey_city_deployment"
   }
 ]
