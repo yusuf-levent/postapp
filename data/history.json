@@ -20019,11 +20019,11 @@
       {
         "platform": "linkedin",
         "state": "submitted",
-        "external_id": "",
+        "external_id": "6b24d0c1081fd37b14a86490",
         "permalink": "",
         "attempts": 1,
-        "last_error": "Buffer rate limit (429), bekleme: 507559s",
-        "remote_status": "",
+        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
+        "remote_status": "sending",
         "retry_at": 1797573854
       },
       {
