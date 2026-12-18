@@ -1,0 +1,44 @@
+{
+  "duration": 21.066667,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "AdvancedMD sistemleri güvenlik endişesiyle çevrimdışı",
+      "body": "ABD genelinde binlerce sağlık kuruluşunu etkileyen kesinti süreci devam ediyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "İlk Sinyaller (16 Aralık)",
+      "body": "Kullanıcılar rapor oluştururken hata almaya başladı. Şirket, bu hataları incelemek için süreci başlattı."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Beklenen Süre",
+      "body": "Şirket, sistemlerin en az 18 Aralık Cuma günü mesai bitimine kadar kapalı kalacağını duyurdu."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Sağlık Sektörü Örnekleri",
+      "body": "Ascension 2024'te altı hafta, Aprima 2021'de üç hafta, Allscripts ise 2018'de sekiz gün kesinti yaşamıştı."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.355555666666667,
+    15.211111333333333,
+    21.066667
+  ],
+  "probe": {
+    "duration": 21.1,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 5299765
+  },
+  "music": true,
+  "orig_audio": false
+}

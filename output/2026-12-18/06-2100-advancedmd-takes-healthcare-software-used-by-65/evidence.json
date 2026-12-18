@@ -1,0 +1,271 @@
+{
+  "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+  "canonical_url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+  "source_names": [
+    "TechCrunch"
+  ],
+  "checked_at": "2026-12-18T21:04:02+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "AdvancedMD, ABD'de 14.000'den fazla tıbbi uygulamada yaklaşık 65.000 pratisyen hekim tarafından kullanılan elektronik sağlık kayıtları yazılımına sahiptir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "The outage has taken offline the company’s EHR (electronic health records) software, which is used by about 65,000 practitioners across more than 14,000 medical practices in the U.S., according to figures published on its website."
+        }
+      ]
+    },
+    {
+      "claim": "AdvancedMD, 16 Aralık Çarşamba günü kullanıcıların rapor oluştururken yaşadığı hataları araştırmaya başladığını duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "Per AdvancedMD’s status page, the company began investigating errors that occurred when its users were running reports on Wednesday, December 16."
+        }
+      ]
+    },
+    {
+      "claim": "AdvancedMD, 17 Aralık Perşembe günü sistemlerinin bir güvenlik endişesi nedeniyle geçici olarak çevrimdışı olduğunu açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "The following day, AdvancedMD said its systems were “temporarily offline” while the team investigated a “security concern.”"
+        }
+      ]
+    },
+    {
+      "claim": "AdvancedMD, sistemlerinin en az 18 Aralık Cuma günü mesai bitimine kadar çevrimdışı kalmasını beklediğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "However, when Friday morning rolled around, the company updated its status page to say that it expected its systems to remain offline until at least the end of the business day on December 18."
+        }
+      ]
+    },
+    {
+      "claim": "Allstate, Kasım ayı sonlarında başlayan ve bazı iç hizmetlerini etkileyen bir siber saldırıya uğradığını bu hafta kabul etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "That was how Allstate handled its outage, which began in late November and continues to impact some of its internal services. (Allstate finally admitted this week that its systems were hit by a cyberattack, after which it took its tech infrastructure offline.)"
+        }
+      ]
+    },
+    {
+      "claim": "Sağlık verisi entegrasyon platformu Redox, bir önlem olarak AdvancedMD ile olan bağlantılarını devre dışı bıraktı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "Redox, a healthcare data integration platform, has also disabled its connections to AdvancedMD as a precaution."
+        }
+      ]
+    },
+    {
+      "claim": "Ascension 2024 yılında altı haftalık bir kesinti yaşadı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "Ascension suffered a six-week outage in 2024"
+        }
+      ]
+    },
+    {
+      "claim": "Aprima'nın sistemleri 2021 yılında yaklaşık üç hafta, Allscripts'in sistemleri ise 2018 yılında yaklaşık sekiz gün boyunca çevrimdışı kaldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "Aprima’s systems were down for nearly three weeks in 2021, and Allscripts’ systems were taken offline for about eight days in 2018, to name a few."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "Aprima’s systems were down for nearly three weeks in 2021, and Allscripts’ systems were taken offline for about eight days in 2018"
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "AdvancedMD, ABD'de 14.000'den fazla tıbbi uygulamada yaklaşık 65.000 pratisyen hekim tarafından kullanılan elektronik sağlık kayıtları yazılımına sahiptir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "The outage has taken offline the company’s EHR (electronic health records) software, which is used by about 65,000 practitioners across more than 14,000 medical practices in the U.S., according to figures published on its website."
+        }
+      ]
+    },
+    {
+      "claim": "AdvancedMD, 16 Aralık Çarşamba günü kullanıcıların rapor oluştururken yaşadığı hataları araştırmaya başladığını duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "Per AdvancedMD’s status page, the company began investigating errors that occurred when its users were running reports on Wednesday, December 16."
+        }
+      ]
+    },
+    {
+      "claim": "AdvancedMD, 17 Aralık Perşembe günü sistemlerinin bir güvenlik endişesi nedeniyle geçici olarak çevrimdışı olduğunu açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "The following day, AdvancedMD said its systems were “temporarily offline” while the team investigated a “security concern.”"
+        }
+      ]
+    },
+    {
+      "claim": "AdvancedMD, sistemlerinin en az 18 Aralık Cuma günü mesai bitimine kadar çevrimdışı kalmasını beklediğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "However, when Friday morning rolled around, the company updated its status page to say that it expected its systems to remain offline until at least the end of the business day on December 18."
+        }
+      ]
+    },
+    {
+      "claim": "Allstate, Kasım ayı sonlarında başlayan ve bazı iç hizmetlerini etkileyen bir siber saldırıya uğradığını bu hafta kabul etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "That was how Allstate handled its outage, which began in late November and continues to impact some of its internal services. (Allstate finally admitted this week that its systems were hit by a cyberattack, after which it took its tech infrastructure offline.)"
+        }
+      ]
+    },
+    {
+      "claim": "Sağlık verisi entegrasyon platformu Redox, bir önlem olarak AdvancedMD ile olan bağlantılarını devre dışı bıraktı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "Redox, a healthcare data integration platform, has also disabled its connections to AdvancedMD as a precaution."
+        }
+      ]
+    },
+    {
+      "claim": "Ascension 2024 yılında altı haftalık bir kesinti yaşadı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "Ascension suffered a six-week outage in 2024"
+        }
+      ]
+    },
+    {
+      "claim": "Aprima'nın sistemleri 2021 yılında yaklaşık üç hafta, Allscripts'in sistemleri ise 2018 yılında yaklaşık sekiz gün boyunca çevrimdışı kaldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "Aprima’s systems were down for nearly three weeks in 2021, and Allscripts’ systems were taken offline for about eight days in 2018, to name a few."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "Aprima’s systems were down for nearly three weeks in 2021, and Allscripts’ systems were taken offline for about eight days in 2018"
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "AdvancedMD, ABD'de 14.000'den fazla tıbbi uygulamada yaklaşık 65.000 pratisyen hekim tarafından kullanılan elektronik sağlık kayıtları yazılımına sahiptir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "The outage has taken offline the company’s EHR (electronic health records) software, which is used by about 65,000 practitioners across more than 14,000 medical practices in the U.S., according to figures published on its website."
+        }
+      ]
+    },
+    {
+      "claim": "AdvancedMD, 16 Aralık Çarşamba günü kullanıcıların rapor oluştururken yaşadığı hataları araştırmaya başladığını duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "Per AdvancedMD’s status page, the company began investigating errors that occurred when its users were running reports on Wednesday, December 16."
+        }
+      ]
+    },
+    {
+      "claim": "AdvancedMD, 17 Aralık Perşembe günü sistemlerinin bir güvenlik endişesi nedeniyle geçici olarak çevrimdışı olduğunu açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "The following day, AdvancedMD said its systems were “temporarily offline” while the team investigated a “security concern.”"
+        }
+      ]
+    },
+    {
+      "claim": "AdvancedMD, sistemlerinin en az 18 Aralık Cuma günü mesai bitimine kadar çevrimdışı kalmasını beklediğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "However, when Friday morning rolled around, the company updated its status page to say that it expected its systems to remain offline until at least the end of the business day on December 18."
+        }
+      ]
+    },
+    {
+      "claim": "Allstate, Kasım ayı sonlarında başlayan ve bazı iç hizmetlerini etkileyen bir siber saldırıya uğradığını bu hafta kabul etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "That was how Allstate handled its outage, which began in late November and continues to impact some of its internal services. (Allstate finally admitted this week that its systems were hit by a cyberattack, after which it took its tech infrastructure offline.)"
+        }
+      ]
+    },
+    {
+      "claim": "Sağlık verisi entegrasyon platformu Redox, bir önlem olarak AdvancedMD ile olan bağlantılarını devre dışı bıraktı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "Redox, a healthcare data integration platform, has also disabled its connections to AdvancedMD as a precaution."
+        }
+      ]
+    },
+    {
+      "claim": "Ascension 2024 yılında altı haftalık bir kesinti yaşadı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "Ascension suffered a six-week outage in 2024"
+        }
+      ]
+    },
+    {
+      "claim": "Aprima'nın sistemleri 2021 yılında yaklaşık üç hafta, Allscripts'in sistemleri ise 2018 yılında yaklaşık sekiz gün boyunca çevrimdışı kaldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "Aprima’s systems were down for nearly three weeks in 2021, and Allscripts’ systems were taken offline for about eight days in 2018, to name a few."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+          "quote": "Aprima’s systems were down for nearly three weeks in 2021, and Allscripts’ systems were taken offline for about eight days in 2018"
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/": 3256
+  }
+}

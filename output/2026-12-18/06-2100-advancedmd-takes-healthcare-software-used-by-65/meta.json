@@ -1,0 +1,33 @@
+{
+  "pipeline_version": 2,
+  "slot": "21:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 175.5,
+  "candidates_tried": 5,
+  "gemini_calls": 28,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 3,
+    "gemini-3.1-flash-lite": 24
+  },
+  "canonical_url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+  "entities": [
+    "AdvancedMD",
+    "Allstate"
+  ],
+  "event_type": "technical_outage",
+  "topic": "security",
+  "primary_entity": "AdvancedMD",
+  "event_key": "advancedmd_healthcare_software_offline_security_incident",
+  "editorial": {
+    "index": 21,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 0,
+    "topic": "security",
+    "primary_entity": "AdvancedMD",
+    "event_key": "advancedmd_healthcare_software_offline_security_incident",
+    "reason": "Binlerce sağlık sağlayıcısının kullandığı yazılımın güvenlik gerekçesiyle kapatılması ve kritik sistem kesintisi."
+  },
+  "generated_at": "2026-12-18T21:05:26+03:00"
+}

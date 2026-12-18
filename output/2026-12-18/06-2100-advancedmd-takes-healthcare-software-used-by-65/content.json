@@ -1,0 +1,69 @@
+{
+  "cover": {
+    "category_label": "SİBER GÜVENLİK",
+    "title": "AdvancedMD sistemleri güvenlik endişesiyle çevrimdışı",
+    "highlight_words": [
+      "AdvancedMD",
+      "çevrimdışı"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "ABD genelinde binlerce sağlık kuruluşunu etkileyen kesinti süreci devam ediyor.",
+    "source_tags": [
+      "TECHCRUNCH"
+    ]
+  },
+  "context": {
+    "heading": "Kesinti Nasıl Başladı?",
+    "cards": [
+      {
+        "card_title": "İlk Sinyaller (16 Aralık)",
+        "card_body": "Kullanıcılar rapor oluştururken hata almaya başladı. Şirket, bu hataları incelemek için süreci başlattı."
+      },
+      {
+        "card_title": "Güvenlik Adımı (17 Aralık)",
+        "card_body": "Bir güvenlik endişesi nedeniyle sistemler geçici olarak çevrimdışı konuma getirildi."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "65.000",
+    "stat_caption": "Etkilenen pratisyen hekim sayısı",
+    "stat_quote": "AdvancedMD, 14.000'den fazla tıbbi uygulamada kullanılan elektronik sağlık kayıtları yazılımına sahip."
+  },
+  "details": {
+    "heading": "Süreç ve Önlemler",
+    "cards": [
+      {
+        "card_title": "Beklenen Süre",
+        "card_body": "Şirket, sistemlerin en az 18 Aralık Cuma günü mesai bitimine kadar kapalı kalacağını duyurdu."
+      },
+      {
+        "card_title": "Entegrasyon Kısıtlaması",
+        "card_body": "Sağlık verisi entegrasyon platformu Redox, bir önlem olarak AdvancedMD ile olan bağlantılarını devre dışı bıraktı."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Sektörel Geçmiş",
+    "cards": [
+      {
+        "card_title": "Sağlık Sektörü Örnekleri",
+        "card_body": "Ascension 2024'te altı hafta, Aprima 2021'de üç hafta, Allscripts ise 2018'de sekiz gün kesinti yaşamıştı."
+      },
+      {
+        "card_title": "Diğer Sektörler",
+        "card_body": "Allstate, Kasım ayı sonlarında başlayan ve iç hizmetlerini etkileyen bir siber saldırıya uğradığını bu hafta doğruladı."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Sağlık verilerinin dijitalleştiği bir dünyada, bu tür kesintilere karşı ne kadar hazırlıklıyız?",
+    "reminder_line": "Tekno Pusula ile güncel kalmaya devam edin."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}
