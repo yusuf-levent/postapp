@@ -17963,95 +17963,6 @@
     "event_key": "kara_lab_grown_diamonds_datacenter_cooling"
   },
   {
-    "id": "2026-12-15-1800",
-    "date": "2026-12-15",
-    "slot": "18:00",
-    "type": "news",
-    "title_tr": "Tesla, Avrupa'da Destekli Sürüş Onayını Aldı",
-    "original_title": "Tesla gets the green light for FSD rollout in Europe",
-    "source_urls": [
-      "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout"
-    ],
-    "canonical_url": "https://theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout",
-    "entities": [
-      "Tesla",
-      "European Union",
-      "European Commission",
-      "Elon Musk",
-      "Full Self-Driving (FSD) Supervised",
-      "Technical Committee on Motor Vehicles"
-    ],
-    "event_type": "regulatory_approval",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b21588a4f485d112ab3fd18",
-        "permalink": "https://www.instagram.com/reel/Dg-UuGqMKNd/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "submitted",
-        "external_id": "6b24d78853ff05cb29098fc6",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797575648
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b2158a8844a1085c3b237e9",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2132856109522104776",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "17915210136668531",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg-Uk9blka8",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "submitted",
-        "external_id": "6b24d7a393eccca857ba6a76",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797575648
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b2158d4dd573595eddd0f89",
-        "permalink": "https://facebook.com/1351036918092059_122129825049484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-15T18:10:55+03:00",
-    "verified_claims_count": 8,
-    "topic": "robotics",
-    "primary_entity": "Tesla",
-    "event_key": "tesla-gets-the-green-light-for-fsd-rollo"
-  },
-  {
     "id": "2026-12-16-0900",
     "date": "2026-12-16",
     "slot": "09:00",
@@ -20042,5 +19953,94 @@
     "topic": "ai",
     "primary_entity": "Google",
     "event_key": "google_gemini_agent_launch"
+  },
+  {
+    "id": "2026-12-15-1800",
+    "date": "2026-12-15",
+    "slot": "18:00",
+    "type": "news",
+    "title_tr": "Tesla, Avrupa'da Destekli Sürüş Onayını Aldı",
+    "original_title": "Tesla gets the green light for FSD rollout in Europe",
+    "source_urls": [
+      "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout"
+    ],
+    "canonical_url": "https://theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout",
+    "entities": [
+      "Tesla",
+      "European Union",
+      "European Commission",
+      "Elon Musk",
+      "Full Self-Driving (FSD) Supervised",
+      "Technical Committee on Motor Vehicles"
+    ],
+    "event_type": "regulatory_approval",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b21588a4f485d112ab3fd18",
+        "permalink": "https://www.instagram.com/reel/Dg-UuGqMKNd/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "published",
+        "external_id": "6b24d78853ff05cb29098fc6",
+        "permalink": "https://tiktok.com/@tekno_pusula/video/7720532628444597556",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b2158a8844a1085c3b237e9",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2132856109522104776",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "17915210136668531",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg-Uk9blka8",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "submitted",
+        "external_id": "6b24d7a393eccca857ba6a76",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
+        "remote_status": "sending",
+        "retry_at": 1797575648
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b2158d4dd573595eddd0f89",
+        "permalink": "https://facebook.com/1351036918092059_122129825049484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-15T18:10:55+03:00",
+    "verified_claims_count": 8,
+    "topic": "robotics",
+    "primary_entity": "Tesla",
+    "event_key": "tesla-gets-the-green-light-for-fsd-rollo"
   }
 ]
