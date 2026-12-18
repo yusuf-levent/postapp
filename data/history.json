@@ -16072,93 +16072,6 @@
     "event_key": "openai_chatgpt_violence_risk_interventions"
   },
   {
-    "id": "2026-12-17-1200",
-    "date": "2026-12-17",
-    "slot": "12:00",
-    "type": "news",
-    "title_tr": "Meta, Muse Video 2 ve Muse Image 2 Modellerini Tanıttı",
-    "original_title": "Tell Your Story With New Muse Image and Video Features",
-    "source_urls": [
-      "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
-    ],
-    "canonical_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features",
-    "entities": [
-      "Meta",
-      "Muse",
-      "Muse Video 2",
-      "Muse Image 2"
-    ],
-    "event_type": "product_launch",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b23a5ed55f1532d230ad53e",
-        "permalink": "https://www.instagram.com/reel/DhC0a8iP55P/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "pending",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 0,
-        "last_error": "Buffer rate limit (429), bekleme: 75478s",
-        "remote_status": "",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b23a60a39c237793f9e6bf5",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2133488953189634419",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "17877727614601812",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/DhC0XUSIGBd",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "pending",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 0,
-        "last_error": "Buffer rate limit (429), bekleme: 75432s",
-        "remote_status": "",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b23a63839e4a5cb3fddbbd2",
-        "permalink": "https://facebook.com/1351036918092059_122130141375484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-17T12:05:40+03:00",
-    "verified_claims_count": 7,
-    "topic": "ai",
-    "primary_entity": "Meta",
-    "event_key": "meta_muse_image_video_features_launch"
-  },
-  {
     "id": "2026-12-17-1500",
     "date": "2026-12-17",
     "slot": "15:00",
@@ -20042,5 +19955,92 @@
     "topic": "security",
     "primary_entity": "Google",
     "event_key": "google-launches-titanium-its-first-dedic"
+  },
+  {
+    "id": "2026-12-17-1200",
+    "date": "2026-12-17",
+    "slot": "12:00",
+    "type": "news",
+    "title_tr": "Meta, Muse Video 2 ve Muse Image 2 Modellerini Tanıttı",
+    "original_title": "Tell Your Story With New Muse Image and Video Features",
+    "source_urls": [
+      "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+    ],
+    "canonical_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features",
+    "entities": [
+      "Meta",
+      "Muse",
+      "Muse Video 2",
+      "Muse Image 2"
+    ],
+    "event_type": "product_launch",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b23a5ed55f1532d230ad53e",
+        "permalink": "https://www.instagram.com/reel/DhC0a8iP55P/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "submitted",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer rate limit (429), bekleme: 75478s",
+        "remote_status": "",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b23a60a39c237793f9e6bf5",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2133488953189634419",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "17877727614601812",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/DhC0XUSIGBd",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "Buffer rate limit (429), bekleme: 75432s",
+        "remote_status": "",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b23a63839e4a5cb3fddbbd2",
+        "permalink": "https://facebook.com/1351036918092059_122130141375484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-17T12:05:40+03:00",
+    "verified_claims_count": 7,
+    "topic": "ai",
+    "primary_entity": "Meta",
+    "event_key": "meta_muse_image_video_features_launch"
   }
 ]
