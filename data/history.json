@@ -16072,92 +16072,6 @@
     "event_key": "openai_chatgpt_violence_risk_interventions"
   },
   {
-    "id": "2026-12-11-2000",
-    "date": "2026-12-11",
-    "slot": "20:00",
-    "type": "edu",
-    "title_tr": "Karman Industries 320 Milyon Dolar Yatırım Aldı",
-    "original_title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
-    ],
-    "canonical_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
-    "entities": [
-      "Karman Industries",
-      "Nvidia",
-      "Rubin Ultra"
-    ],
-    "event_type": "funding",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b1c2da1493a6639d48592a6",
-        "permalink": "https://www.instagram.com/reel/Dg0O7zcz17v/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "pending",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 0,
-        "last_error": "Buffer rate limit (429), bekleme: 565025s",
-        "remote_status": "",
-        "retry_at": 1797573853
-      },
-      {
-        "platform": "x",
-        "state": "failed",
-        "external_id": "6b1c2dc0493a6639d4859b1b",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer gönderimi hata ile tamamlandı.",
-        "remote_status": "error",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "18587883577077960",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg0Oo6ficgK",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "pending",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 0,
-        "last_error": "Buffer rate limit (429), bekleme: 564971s",
-        "remote_status": "",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b1c2df62db604a50890a720",
-        "permalink": "https://facebook.com/1351036918092059_122129120577484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-11T20:06:27+03:00",
-    "verified_claims_count": 8,
-    "topic": "science",
-    "primary_entity": "Karman Industries",
-    "event_key": "karman_industries_heat_pump_datacenter_cooling_funding"
-  },
-  {
     "id": "2026-12-11-2100",
     "date": "2026-12-11",
     "slot": "21:00",
@@ -20042,5 +19956,91 @@
     "topic": "security",
     "primary_entity": "FBI",
     "event_key": "fbi_data_breach_2026"
+  },
+  {
+    "id": "2026-12-11-2000",
+    "date": "2026-12-11",
+    "slot": "20:00",
+    "type": "edu",
+    "title_tr": "Karman Industries 320 Milyon Dolar Yatırım Aldı",
+    "original_title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
+    "entities": [
+      "Karman Industries",
+      "Nvidia",
+      "Rubin Ultra"
+    ],
+    "event_type": "funding",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b1c2da1493a6639d48592a6",
+        "permalink": "https://www.instagram.com/reel/Dg0O7zcz17v/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "submitted",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer rate limit (429), bekleme: 565025s",
+        "remote_status": "",
+        "retry_at": 1797573853
+      },
+      {
+        "platform": "x",
+        "state": "failed",
+        "external_id": "6b1c2dc0493a6639d4859b1b",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer gönderimi hata ile tamamlandı.",
+        "remote_status": "error",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "18587883577077960",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg0Oo6ficgK",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "Buffer rate limit (429), bekleme: 564971s",
+        "remote_status": "",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b1c2df62db604a50890a720",
+        "permalink": "https://facebook.com/1351036918092059_122129120577484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-11T20:06:27+03:00",
+    "verified_claims_count": 8,
+    "topic": "science",
+    "primary_entity": "Karman Industries",
+    "event_key": "karman_industries_heat_pump_datacenter_cooling_funding"
   }
 ]
