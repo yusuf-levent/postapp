@@ -16072,96 +16072,6 @@
     "event_key": "openai_chatgpt_violence_risk_interventions"
   },
   {
-    "id": "2026-12-13-1800",
-    "date": "2026-12-13",
-    "slot": "18:00",
-    "type": "news",
-    "title_tr": "Boox Picco e-kitap okuyucuyu duyurdu",
-    "original_title": "Boox’s Picco takes the tiny e-reader crown",
-    "source_urls": [
-      "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on"
-    ],
-    "canonical_url": "https://theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
-    "entities": [
-      "Boox",
-      "Picco",
-      "Xteink",
-      "X4 Pro",
-      "Kindle",
-      "Kobo",
-      "Palma"
-    ],
-    "event_type": "product_launch",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b1eb41574fb1334095bdf21",
-        "permalink": "https://www.instagram.com/p/Dg5KoqflBDs/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "pending",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 0,
-        "last_error": "Buffer rate limit (429), bekleme: 399534s",
-        "remote_status": "",
-        "retry_at": 1797573853
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b1eb431bee0e9daaee9cf7a",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2132129761379901480",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "18046132262646623",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg5KRYeG19l",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "pending",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 0,
-        "last_error": "Buffer rate limit (429), bekleme: 399491s",
-        "remote_status": "",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b1eb45e576400542885b3a7",
-        "permalink": "https://facebook.com/1351036918092059_122129466375484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-13T18:04:47+03:00",
-    "verified_claims_count": 8,
-    "topic": "consumer",
-    "primary_entity": "Boox",
-    "event_key": "boox_picco_mini_ereader_launch"
-  },
-  {
     "id": "2026-12-13-2000",
     "date": "2026-12-13",
     "slot": "20:00",
@@ -20042,5 +19952,95 @@
     "topic": "science",
     "primary_entity": "Wired",
     "event_key": "origins_of_life_scientific_debate_breakthrough"
+  },
+  {
+    "id": "2026-12-13-1800",
+    "date": "2026-12-13",
+    "slot": "18:00",
+    "type": "news",
+    "title_tr": "Boox Picco e-kitap okuyucuyu duyurdu",
+    "original_title": "Boox’s Picco takes the tiny e-reader crown",
+    "source_urls": [
+      "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on"
+    ],
+    "canonical_url": "https://theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+    "entities": [
+      "Boox",
+      "Picco",
+      "Xteink",
+      "X4 Pro",
+      "Kindle",
+      "Kobo",
+      "Palma"
+    ],
+    "event_type": "product_launch",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b1eb41574fb1334095bdf21",
+        "permalink": "https://www.instagram.com/p/Dg5KoqflBDs/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "submitted",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer rate limit (429), bekleme: 399534s",
+        "remote_status": "",
+        "retry_at": 1797573853
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b1eb431bee0e9daaee9cf7a",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2132129761379901480",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "18046132262646623",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg5KRYeG19l",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "Buffer rate limit (429), bekleme: 399491s",
+        "remote_status": "",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b1eb45e576400542885b3a7",
+        "permalink": "https://facebook.com/1351036918092059_122129466375484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-13T18:04:47+03:00",
+    "verified_claims_count": 8,
+    "topic": "consumer",
+    "primary_entity": "Boox",
+    "event_key": "boox_picco_mini_ereader_launch"
   }
 ]
