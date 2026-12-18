@@ -16072,94 +16072,6 @@
     "event_key": "openai_chatgpt_violence_risk_interventions"
   },
   {
-    "id": "2026-12-18-0900",
-    "date": "2026-12-18",
-    "slot": "09:00",
-    "type": "news",
-    "title_tr": "TikTok'a Avrupa'dan Rekor Ceza",
-    "original_title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
-    "source_urls": [
-      "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/"
-    ],
-    "canonical_url": "https://wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design",
-    "entities": [
-      "TikTok",
-      "European Commission",
-      "Henna Virkkunen",
-      "Alibaba",
-      "Digital Services Act"
-    ],
-    "event_type": "regulatory_fine",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b24ccd5081fd37b14a6afb0",
-        "permalink": "https://www.instagram.com/p/DhFEbOOFg9G/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "submitted",
-        "external_id": "6b24ccef53ff05cb2905dd5d",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 0
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b24cd09081fd37b14a6bd47",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2133805700954325137",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "18104877887420300",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/DhFEZtIFinn",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "submitted",
-        "external_id": "6b24cd32b91efb23171877e4",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 0
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b24cd4b93eccca857b6d1a0",
-        "permalink": "https://facebook.com/1351036918092059_122130311235484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-18T09:03:58+03:00",
-    "verified_claims_count": 8,
-    "topic": "software",
-    "primary_entity": "TikTok",
-    "event_key": "tiktok_eu_addictive_design_fine"
-  },
-  {
     "id": "2026-12-10-1200",
     "date": "2026-12-10",
     "slot": "12:00",
@@ -20042,5 +19954,93 @@
     "topic": "security",
     "primary_entity": "Pool",
     "event_key": "pool-introduces-sign-in-with-photos-to-g"
+  },
+  {
+    "id": "2026-12-18-0900",
+    "date": "2026-12-18",
+    "slot": "09:00",
+    "type": "news",
+    "title_tr": "TikTok'a Avrupa'dan Rekor Ceza",
+    "original_title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
+    "source_urls": [
+      "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/"
+    ],
+    "canonical_url": "https://wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design",
+    "entities": [
+      "TikTok",
+      "European Commission",
+      "Henna Virkkunen",
+      "Alibaba",
+      "Digital Services Act"
+    ],
+    "event_type": "regulatory_fine",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b24ccd5081fd37b14a6afb0",
+        "permalink": "https://www.instagram.com/p/DhFEbOOFg9G/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "published",
+        "external_id": "6b24ccef53ff05cb2905dd5d",
+        "permalink": "https://tiktok.com/@tekno_pusula/video/7720520925246000405",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b24cd09081fd37b14a6bd47",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2133805700954325137",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "18104877887420300",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/DhFEZtIFinn",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "submitted",
+        "external_id": "6b24cd32b91efb23171877e4",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
+        "remote_status": "sending",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b24cd4b93eccca857b6d1a0",
+        "permalink": "https://facebook.com/1351036918092059_122130311235484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-18T09:03:58+03:00",
+    "verified_claims_count": 8,
+    "topic": "software",
+    "primary_entity": "TikTok",
+    "event_key": "tiktok_eu_addictive_design_fine"
   }
 ]
