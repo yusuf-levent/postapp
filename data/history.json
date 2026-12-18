@@ -16072,96 +16072,6 @@
     "event_key": "openai_chatgpt_violence_risk_interventions"
   },
   {
-    "id": "2026-12-16-2100",
-    "date": "2026-12-16",
-    "slot": "21:00",
-    "type": "news",
-    "title_tr": "Meta, gençler için yeni kısıtlamalar getiriyor",
-    "original_title": "Meta launches changes for teens in US following $18bn settlement",
-    "source_urls": [
-      "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss"
-    ],
-    "canonical_url": "https://bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=rss&at_campaign=rss",
-    "entities": [
-      "Meta",
-      "Instagram",
-      "Facebook",
-      "TikTok",
-      "YouTube",
-      "Snapchat",
-      "Ethan Davis"
-    ],
-    "event_type": "product_launch",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b22d37983c7d51021083bbe",
-        "permalink": "https://www.instagram.com/reel/DhBNzIoCYVo/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "submitted",
-        "external_id": "6b24d49953ff05cb29089e27",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b22d39889f031c42ebe36d5",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2133262989545406861",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "18103394636104759",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/DhBNmuGlgJg",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "submitted",
-        "external_id": "6b24d4b3081fd37b14a9a3e6",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797573853
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b22d3c9d623bbf5ffa25ae8",
-        "permalink": "https://facebook.com/1351036918092059_122130045483484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-16T21:07:42+03:00",
-    "verified_claims_count": 7,
-    "topic": "science",
-    "primary_entity": "Meta",
-    "event_key": "meta_teen_safety_policy_update"
-  },
-  {
     "id": "2026-12-17-0900",
     "date": "2026-12-17",
     "slot": "09:00",
@@ -20042,5 +19952,95 @@
     "topic": "robotics",
     "primary_entity": "Avride",
     "event_key": "avride_delivery_robots_jersey_city_deployment"
+  },
+  {
+    "id": "2026-12-16-2100",
+    "date": "2026-12-16",
+    "slot": "21:00",
+    "type": "news",
+    "title_tr": "Meta, gençler için yeni kısıtlamalar getiriyor",
+    "original_title": "Meta launches changes for teens in US following $18bn settlement",
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss"
+    ],
+    "canonical_url": "https://bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=rss&at_campaign=rss",
+    "entities": [
+      "Meta",
+      "Instagram",
+      "Facebook",
+      "TikTok",
+      "YouTube",
+      "Snapchat",
+      "Ethan Davis"
+    ],
+    "event_type": "product_launch",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b22d37983c7d51021083bbe",
+        "permalink": "https://www.instagram.com/reel/DhBNzIoCYVo/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "published",
+        "external_id": "6b24d49953ff05cb29089e27",
+        "permalink": "https://tiktok.com/@tekno_pusula/video/7720529395181489414",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b22d39889f031c42ebe36d5",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2133262989545406861",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "18103394636104759",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/DhBNmuGlgJg",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "submitted",
+        "external_id": "6b24d4b3081fd37b14a9a3e6",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
+        "remote_status": "sending",
+        "retry_at": 1797573853
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b22d3c9d623bbf5ffa25ae8",
+        "permalink": "https://facebook.com/1351036918092059_122130045483484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-16T21:07:42+03:00",
+    "verified_claims_count": 7,
+    "topic": "science",
+    "primary_entity": "Meta",
+    "event_key": "meta_teen_safety_policy_update"
   }
 ]
