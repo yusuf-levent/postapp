@@ -16072,101 +16072,6 @@
     "event_key": "openai_chatgpt_violence_risk_interventions"
   },
   {
-    "id": "2026-12-11-1500",
-    "date": "2026-12-11",
-    "slot": "15:00",
-    "type": "news",
-    "title_tr": "Adobe, Meta Muse Ajanı ile Entegrasyon Başlattı",
-    "original_title": "Adobe announces integration with Meta's Muse AI agent",
-    "source_urls": [
-      "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/"
-    ],
-    "canonical_url": "https://engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent",
-    "entities": [
-      "Adobe",
-      "Meta",
-      "Muse AI agent",
-      "Photoshop",
-      "Express",
-      "Lightroom",
-      "Acrobat",
-      "Microsoft",
-      "Copilot Cowork",
-      "Firefly",
-      "ChatGPT",
-      "Claude"
-    ],
-    "event_type": "product_launch",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b1be6eac4113a5b3592fa87",
-        "permalink": "https://www.instagram.com/p/DgzspPOlecn/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "submitted",
-        "external_id": "6b24cf8d93eccca857b7ed16",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797573853
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b1be706640e74ab1bc54e61",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2131359708455809399",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "18239607721322707",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/DgzsF6im1Pe",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "submitted",
-        "external_id": "6b24cfa7b91efb2317196395",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797573853
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b1be733c4113a5b359346c5",
-        "permalink": "https://facebook.com/1351036918092059_122129069565484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-11T15:04:51+03:00",
-    "verified_claims_count": 7,
-    "topic": "ai",
-    "primary_entity": "Adobe",
-    "event_key": "adobe_meta_muse_ai_agent_integration"
-  },
-  {
     "id": "2026-12-11-1800",
     "date": "2026-12-11",
     "slot": "18:00",
@@ -20042,5 +19947,100 @@
     "topic": "ai",
     "primary_entity": "Google",
     "event_key": "google_ai_ultra_coding_agents_integration"
+  },
+  {
+    "id": "2026-12-11-1500",
+    "date": "2026-12-11",
+    "slot": "15:00",
+    "type": "news",
+    "title_tr": "Adobe, Meta Muse Ajanı ile Entegrasyon Başlattı",
+    "original_title": "Adobe announces integration with Meta's Muse AI agent",
+    "source_urls": [
+      "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/"
+    ],
+    "canonical_url": "https://engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent",
+    "entities": [
+      "Adobe",
+      "Meta",
+      "Muse AI agent",
+      "Photoshop",
+      "Express",
+      "Lightroom",
+      "Acrobat",
+      "Microsoft",
+      "Copilot Cowork",
+      "Firefly",
+      "ChatGPT",
+      "Claude"
+    ],
+    "event_type": "product_launch",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b1be6eac4113a5b3592fa87",
+        "permalink": "https://www.instagram.com/p/DgzspPOlecn/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "published",
+        "external_id": "6b24cf8d93eccca857b7ed16",
+        "permalink": "https://tiktok.com/@tekno_pusula/video/7720523817298169094",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b1be706640e74ab1bc54e61",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2131359708455809399",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "18239607721322707",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/DgzsF6im1Pe",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "submitted",
+        "external_id": "6b24cfa7b91efb2317196395",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
+        "remote_status": "sending",
+        "retry_at": 1797573853
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b1be733c4113a5b359346c5",
+        "permalink": "https://facebook.com/1351036918092059_122129069565484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-11T15:04:51+03:00",
+    "verified_claims_count": 7,
+    "topic": "ai",
+    "primary_entity": "Adobe",
+    "event_key": "adobe_meta_muse_ai_agent_integration"
   }
 ]
