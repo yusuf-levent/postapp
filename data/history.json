@@ -18587,95 +18587,6 @@
     "event_key": "tesla-gets-the-green-light-for-fsd-rollo"
   },
   {
-    "id": "2026-12-13-2100",
-    "date": "2026-12-13",
-    "slot": "21:00",
-    "type": "news",
-    "title_tr": "Hugging Face hf-s3ream Aracı Veri Aktarımı Sağlıyor",
-    "original_title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-    "source_urls": [
-      "https://huggingface.co/blog/hf-s3ream"
-    ],
-    "canonical_url": "https://huggingface.co/blog/hf-s3ream",
-    "entities": [
-      "Amazon",
-      "Amazon S3",
-      "Hugging Face",
-      "hf-s3ream",
-      "HF Jobs",
-      "AWS"
-    ],
-    "event_type": "product_launch",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b1ede27bee0e9daaef6b4cb",
-        "permalink": "https://www.instagram.com/p/Dg5fMhtFib4/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "failed",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 4,
-        "last_error": "Buffer LimitReachedError: You have already scheduled the maximum number of image posts TikTok allows in a day (15). Please consider scheduling this post for another day.",
-        "remote_status": "",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b1ede44576400542891ea7b",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2132174935237746816",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "18126359398740188",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg5e0SVCUaV",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "failed",
-        "external_id": "6b24d2b7b91efb23171a4368",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "This post is hitting some limits with LinkedIn at the moment. Check back later and try it again.",
-        "remote_status": "error",
-        "retry_at": 0
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b1ede71bee0e9daaef6d9bb",
-        "permalink": "https://www.facebook.com/122097523605484840/posts/122129488179484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-13T21:04:16+03:00",
-    "verified_claims_count": 5,
-    "topic": "software",
-    "primary_entity": "Amazon",
-    "event_key": "amazon_s3_to_hugging_face_petabyte_streaming"
-  },
-  {
     "id": "2026-12-14-0900",
     "date": "2026-12-14",
     "slot": "09:00",
@@ -20042,5 +19953,94 @@
     "topic": "software",
     "primary_entity": "VMware",
     "event_key": "vmware_entitlement_verified_logins_support_articles"
+  },
+  {
+    "id": "2026-12-13-2100",
+    "date": "2026-12-13",
+    "slot": "21:00",
+    "type": "news",
+    "title_tr": "Hugging Face hf-s3ream Aracı Veri Aktarımı Sağlıyor",
+    "original_title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "source_urls": [
+      "https://huggingface.co/blog/hf-s3ream"
+    ],
+    "canonical_url": "https://huggingface.co/blog/hf-s3ream",
+    "entities": [
+      "Amazon",
+      "Amazon S3",
+      "Hugging Face",
+      "hf-s3ream",
+      "HF Jobs",
+      "AWS"
+    ],
+    "event_type": "product_launch",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b1ede27bee0e9daaef6b4cb",
+        "permalink": "https://www.instagram.com/p/Dg5fMhtFib4/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "submitted",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 5,
+        "last_error": "Buffer LimitReachedError: You have already scheduled the maximum number of image posts TikTok allows in a day (15). Please consider scheduling this post for another day.",
+        "remote_status": "",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b1ede44576400542891ea7b",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2132174935237746816",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "18126359398740188",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg5e0SVCUaV",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "failed",
+        "external_id": "6b24d2b7b91efb23171a4368",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "This post is hitting some limits with LinkedIn at the moment. Check back later and try it again.",
+        "remote_status": "error",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b1ede71bee0e9daaef6d9bb",
+        "permalink": "https://www.facebook.com/122097523605484840/posts/122129488179484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-13T21:04:16+03:00",
+    "verified_claims_count": 5,
+    "topic": "software",
+    "primary_entity": "Amazon",
+    "event_key": "amazon_s3_to_hugging_face_petabyte_streaming"
   }
 ]
