@@ -5,4 +5,4 @@
 - ⚠️ `15:00` [news] Jensen Huang Kongre'de Yeni Modeli Açıkladı — 5/6 platform
 - ⚠️ `18:00` [news] Arktik Bölgesi'nde Isınma Hızı Üç Katına Çıktı — 5/6 platform
 - ⚠️ `20:00` [edu] Matic, 'Droid' adlı yeni ev yardımcısını duyurdu — 5/6 platform
-- ⚠️ `21:00` [news] Göçmenlik sistemlerinde büyük veri açığı tespit edildi — 4/6 platform
+- ⚠️ `21:00` [news] Göçmenlik sistemlerinde büyük veri açığı tespit edildi — 5/6 platform
