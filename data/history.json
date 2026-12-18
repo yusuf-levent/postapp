@@ -16072,94 +16072,6 @@
     "event_key": "openai_chatgpt_violence_risk_interventions"
   },
   {
-    "id": "2026-12-12-1800",
-    "date": "2026-12-12",
-    "slot": "18:00",
-    "type": "news",
-    "title_tr": "Arktik Bölgesi'nde Isınma Hızı Üç Katına Çıktı",
-    "original_title": "The Arctic Gets a Failing Report Card for 2026",
-    "source_urls": [
-      "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/"
-    ],
-    "canonical_url": "https://wired.com/story/the-arctic-gets-a-failing-report-card-for-2026",
-    "entities": [
-      "Arctic Monitoring",
-      "Arctic Report Card",
-      "Bering Sea",
-      "Chukchi Sea",
-      "Beaufort Sea"
-    ],
-    "event_type": "research_result",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b1d627be4127730e16a2d3e",
-        "permalink": "https://www.instagram.com/p/Dg2mBHXoITf/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "submitted",
-        "external_id": "6b24d11a53ff05cb29076bb5",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b1d6299bc9ba00e3271d0be",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2131767269558538445",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "17987784233899650",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg2lblXEdZn",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "submitted",
-        "external_id": "6b24d134081fd37b14a8847b",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b1d62c66424bceeb2230e99",
-        "permalink": "https://facebook.com/1351036918092059_122129297217484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-12T18:04:18+03:00",
-    "verified_claims_count": 8,
-    "topic": "science",
-    "primary_entity": "Arctic Monitoring",
-    "event_key": "arctic_2026_environmental_report_card"
-  },
-  {
     "id": "2026-12-12-2000",
     "date": "2026-12-12",
     "slot": "20:00",
@@ -20042,5 +19954,93 @@
     "topic": "chips",
     "primary_entity": "Nvidia",
     "event_key": "nvidia_jensen_huang_congress_chip_diversion_plan"
+  },
+  {
+    "id": "2026-12-12-1800",
+    "date": "2026-12-12",
+    "slot": "18:00",
+    "type": "news",
+    "title_tr": "Arktik Bölgesi'nde Isınma Hızı Üç Katına Çıktı",
+    "original_title": "The Arctic Gets a Failing Report Card for 2026",
+    "source_urls": [
+      "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/"
+    ],
+    "canonical_url": "https://wired.com/story/the-arctic-gets-a-failing-report-card-for-2026",
+    "entities": [
+      "Arctic Monitoring",
+      "Arctic Report Card",
+      "Bering Sea",
+      "Chukchi Sea",
+      "Beaufort Sea"
+    ],
+    "event_type": "research_result",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b1d627be4127730e16a2d3e",
+        "permalink": "https://www.instagram.com/p/Dg2mBHXoITf/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "published",
+        "external_id": "6b24d11a53ff05cb29076bb5",
+        "permalink": "https://tiktok.com/@tekno_pusula/video/7720525491853200658",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b1d6299bc9ba00e3271d0be",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2131767269558538445",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "17987784233899650",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg2lblXEdZn",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "submitted",
+        "external_id": "6b24d134081fd37b14a8847b",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
+        "remote_status": "sending",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b1d62c66424bceeb2230e99",
+        "permalink": "https://facebook.com/1351036918092059_122129297217484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-12T18:04:18+03:00",
+    "verified_claims_count": 8,
+    "topic": "science",
+    "primary_entity": "Arctic Monitoring",
+    "event_key": "arctic_2026_environmental_report_card"
   }
 ]
