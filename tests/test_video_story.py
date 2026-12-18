@@ -283,3 +283,130 @@ def test_pexels_fetches_page2_when_page1_exhausted_and_accepts_up_to_90s(monkeyp
     results = video_collector._search_pexels_candidates("server rack")
     assert http_mock.call_count == 2
     assert [r["video_url"] for r in results] == ["https://v/99.mp4"]
+
+
+def test_find_article_videos_supports_hls_after_mp4_priority(monkeypatch):
+    from unittest.mock import Mock
+    from app.media import video_collector
+
+    html = (
+        '<video><source src="https://cdn.example.com/stream.m3u8"></video>'
+        '<meta property="og:video" content="https://cdn.example.com/hero.mp4">'
+    )
+    monkeypatch.setattr(video_collector, "http_get", lambda *a, **kw: Mock(status_code=200, text=html))
+    urls = video_collector._find_article_videos("https://example.com/story")
+    assert urls == ["https://cdn.example.com/hero.mp4", "https://cdn.example.com/stream.m3u8"]
+
+
+def test_slug_ban_allows_slow_motion_real_footage_while_blocking_abstract():
+    from app.media.video_collector import _slug_is_banned
+
+    assert not _slug_is_banned("https://pexels.com/video/slow-motion-microchip-123")
+    assert _slug_is_banned("https://www.pexels.com/video/abstract-data-visualization-in-motion-36252897/")
+
+
+def test_load_used_video_urls_expires_old_stock_and_tracks_montage_clips(tmp_path, monkeypatch):
+    import json
+    from datetime import date, timedelta
+    from app.media import video_collector
+
+    out_dir = tmp_path / "output"
+    old_day = (date.today() - timedelta(days=75)).isoformat()
+    recent_day = (date.today() - timedelta(days=10)).isoformat()
+
+    old_meta = out_dir / old_day / "01-0900-old" / "video" / "video_meta.json"
+    old_meta.parent.mkdir(parents=True)
+    old_meta.write_text(json.dumps({
+        "source": "pexels",
+        "video_url": "https://videos.pexels.com/video-files/111/111-hd.mp4",
+    }))
+
+    recent_meta = out_dir / recent_day / "01-0900-new" / "video" / "video_meta.json"
+    recent_meta.parent.mkdir(parents=True)
+    recent_meta.write_text(json.dumps({
+        "source": "pexels",
+        "video_url": "https://videos.pexels.com/video-files/222/222-hd.mp4",
+        "extra_video_urls": ["https://videos.pexels.com/video-files/333/333-hd.mp4"],
+    }))
+
+    monkeypatch.setattr(video_collector, "OUTPUT_DIR", out_dir)
+    used = video_collector._load_used_video_urls(max_age_days=60)
+    assert "pexels_id:111" not in used
+    assert "pexels_id:222" in used
+    assert "pexels_id:333" in used
+
+
+def test_pixabay_fetches_page2_when_exhausted_and_accepts_short_hd_clips(monkeypatch):
+    from types import SimpleNamespace
+    from unittest.mock import Mock
+    from app.media import video_collector
+
+    page1_hits = [
+        {
+            "id": i, "duration": 15, "pageURL": f"https://pixabay.com/videos/used-{i}/",
+            "tags": "chip", "user": "A",
+            "videos": {"large": {"url": f"https://cdn.pixabay.com/vid_{i}.mp4", "width": 1920, "height": 1080, "thumbnail": f"https://img/{i}.jpg"}},
+        }
+        for i in range(1, 21)
+    ]
+    page2_hits = [
+        {
+            "id": 777, "duration": 5, "pageURL": "https://pixabay.com/videos/microchip-777/",
+            "tags": "microchip", "user": "B",
+            "videos": {"large": {"url": "https://cdn.pixabay.com/vid_777.mp4", "width": 1920, "height": 1080, "thumbnail": "https://img/777.jpg"}},
+        }
+    ]
+    resp1 = Mock(status_code=200)
+    resp1.json.return_value = {"hits": page1_hits}
+    resp2 = Mock(status_code=200)
+    resp2.json.return_value = {"hits": page2_hits}
+
+    used = {f"pixabay_id:{i}" for i in range(1, 21)}
+    monkeypatch.setattr(video_collector, "settings", lambda: SimpleNamespace(pixabay_api_key="k"))
+    monkeypatch.setattr(video_collector, "_load_used_video_urls", lambda: used)
+    http_mock = Mock(side_effect=[resp1, resp2])
+    monkeypatch.setattr(video_collector, "http_get", http_mock)
+
+    results = video_collector._search_pixabay_candidates("microchip")
+    assert http_mock.call_count == 2
+    assert [r["video_url"] for r in results] == ["https://cdn.pixabay.com/vid_777.mp4"]
+
+
+def test_collect_video_assembles_montage_from_two_verified_short_hd_clips(tmp_path, monkeypatch):
+    import json
+    from unittest.mock import Mock
+    from app.media import video_collector, video_probe
+    from app.models import Candidate
+
+    post_dir = tmp_path / "post"
+    post_dir.mkdir()
+    cand = Candidate(title="Nvidia unveils new chip", url="https://example.com/news", topic="chips")
+
+    monkeypatch.setattr(video_collector, "_load_used_video_urls", lambda: set())
+    monkeypatch.setattr(video_collector, "_find_article_videos", lambda u: [])
+    monkeypatch.setattr(video_collector, "_strict_video_queries", lambda *a: [])
+    monkeypatch.setattr(video_collector, "_broll_video_queries", lambda *a: ["microchip close up"])
+    monkeypatch.setattr(video_collector, "_search_pixabay_candidates", lambda q: [])
+    monkeypatch.setattr(video_collector, "_search_pexels_candidates", lambda q: [
+        {"video_url": "https://videos.pexels.com/video-files/10/10-hd.mp4", "thumb_url": "https://img/10.jpg", "slug": "microchip-10", "license": "Pexels License", "author": "A", "page_url": "https://pexels.com/10"},
+        {"video_url": "https://videos.pexels.com/video-files/20/20-hd.mp4", "thumb_url": "https://img/20.jpg", "slug": "microchip-20", "license": "Pexels License", "author": "B", "page_url": "https://pexels.com/20"},
+    ])
+    monkeypatch.setattr(video_collector, "_verify_video_relevance", lambda *a, **kw: True)
+    monkeypatch.setattr(video_collector, "_download_video", lambda url, p: p.write_bytes(b"mp4") or True)
+    monkeypatch.setattr(video_probe, "probe_video", lambda p: {"duration": 5.5, "width": 1080, "height": 1920, "fps": 30.0})
+    monkeypatch.setattr(video_collector, "_verify_downloaded_video", lambda *a, **kw: True)
+
+    def fake_concat(clips, dest):
+        assert len(clips) == 2
+        dest.write_bytes(b"merged-mp4")
+        return True
+
+    monkeypatch.setattr(video_collector, "_concat_verified_clips", fake_concat)
+
+    out = video_collector.collect_video(Mock(), cand, ["Nvidia"], post_dir)
+    assert out is not None and out.exists()
+    meta = json.loads((post_dir / "video" / "video_meta.json").read_text(encoding="utf-8"))
+    assert meta["montage_clips"] == 2
+    assert meta["video_url"] == "https://videos.pexels.com/video-files/10/10-hd.mp4"
+    assert meta["extra_video_urls"] == ["https://videos.pexels.com/video-files/20/20-hd.mp4"]
+    assert not list((post_dir / "video").glob("cand_*.mp4"))

@@ -17,9 +17,12 @@ Kalite ve alaka garantileri:
 """
 from __future__ import annotations
 
+from datetime import date, timedelta
 import json
 import logging
 import re
+import shutil
+import subprocess
 from pathlib import Path
 from urllib.parse import urlencode, urljoin
 
@@ -40,6 +43,9 @@ MAX_VIDEO_BYTES = 50 * 1024 * 1024  # 50 MB üst sınır (1080p klipler için)
 MIN_VIDEO_SHORT_SIDE = 720          # Minimum 720p HD (360p/480p bulanık videolar elenir)
 MIN_VIDEO_FPS = 23.0                # Akıcı kare hızı eşiği
 MIN_VIDEO_DURATION = 7.5            # Saniye
+MIN_SHORT_CLIP_DURATION = 4.0       # Kısa HD klip alt sınırı (montaj için)
+MIN_MONTAGE_DURATION = 10.0         # Montaj toplam süre alt sınırı
+STOCK_DEDUP_DAYS = 60               # Pexels/Pixabay stok video tekrar yasağı (gün)
 MAX_DOWNLOAD_ATTEMPTS = 8           # Toplam indirme bütçesi
 MAX_THUMB_CHECKS = 14               # Toplam thumbnail Vision ön eleme bütçesi
 
@@ -53,7 +59,7 @@ BANNED_SLUG_WORDS = {
     "party", "fashion", "fitness", "yoga", "couple", "family", "baby", "child",
     "handshake", "meeting", "smiling", "interview", "cartoon", "gaming",
     # Soyut / klişe CGI / neon animasyon yasağı
-    "abstract", "visualization", "particles", "particle", "neon", "motion",
+    "abstract", "visualization", "particles", "particle", "neon",
     "animation", "animated", "plexus", "matrix", "binary", "background",
     "wallpaper", "futuristic", "cyber", "cyberpunk", "glow", "glowing",
     "lines", "waves", "loop", "hologram", "fractal", "geometric", "tunnel",
@@ -94,14 +100,22 @@ def collect_video(
     """Bounded, HD-only, Vision-verified video collection (article -> strict -> B-roll)."""
     if not candidate:
         return None
+    from app.media.video_probe import probe_video
+
     used = _load_used_video_urls()
     video_dir = post_dir / "video"
     video_dir.mkdir(parents=True, exist_ok=True)
     dest = video_dir / "source_video.mp4"
     attempted_downloads: set[str] = set()
     seen_thumbs: set[str] = set()
+    short_clips: list[tuple[Path, dict[str, str], str, float]] = []
     all_entities = list(dict.fromkeys([*(entities or []), *(candidate.entities or [])]))
     space_topic = _is_space_topic(candidate.title, all_entities)
+
+    def _cleanup_short_clips() -> None:
+        for clip_path, _, _, _ in short_clips:
+            clip_path.unlink(missing_ok=True)
+        short_clips.clear()
 
     def accept(item: dict[str, str], source: str, *, mode: str) -> bool:
         url = item.get("video_url", "")
@@ -119,11 +133,44 @@ def collect_video(
                 log.info("Video thumbnail elendi (%s/%s): %s", source, mode, item.get("slug", "")[:70])
                 return False
         attempted_downloads.add(url)
-        if not _download_video(url, dest):
+        candidate_path = video_dir / f"cand_{len(attempted_downloads)}.mp4"
+        if not _download_video(url, candidate_path):
+            candidate_path.unlink(missing_ok=True)
             return False
-        if not _verify_downloaded_video(llm, candidate.title, all_entities, dest, mode=mode):
-            dest.unlink(missing_ok=True)
+
+        dur = float((probe_video(candidate_path) or {}).get("duration") or 0)
+        if source != "article" and MIN_SHORT_CLIP_DURATION <= dur < MIN_VIDEO_DURATION:
+            if not _verify_downloaded_video(
+                llm, candidate.title, all_entities, candidate_path,
+                mode=mode, min_duration=MIN_SHORT_CLIP_DURATION,
+            ):
+                candidate_path.unlink(missing_ok=True)
+                return False
+            short_clips.append((candidate_path, item, source, dur))
+            if len(short_clips) >= 2 and sum(c[3] for c in short_clips) >= MIN_MONTAGE_DURATION:
+                clips_snapshot = list(short_clips)
+                ok = _concat_verified_clips([c[0] for c in clips_snapshot], dest)
+                _cleanup_short_clips()
+                if not ok:
+                    return False
+                first_item, first_source = clips_snapshot[0][1], clips_snapshot[0][2]
+                extra_video_urls = [c[1].get("video_url", "") for c in clips_snapshot[1:] if c[1].get("video_url")]
+                meta = _save_video_meta(video_dir, first_item["video_url"], first_source)
+                meta.update({key: first_item.get(key, "") for key in ("license", "author", "page_url")})
+                meta["illustrative"] = True
+                meta["mode"] = mode
+                meta["montage_clips"] = len(clips_snapshot)
+                meta["extra_video_urls"] = extra_video_urls
+                (video_dir / "video_meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
+                log.info("Video montajı onaylandı (%s/%s, %d klip): %s", first_source, mode, len(clips_snapshot), first_item["video_url"][:90])
+                return True
             return False
+
+        if not _verify_downloaded_video(llm, candidate.title, all_entities, candidate_path, mode=mode):
+            candidate_path.unlink(missing_ok=True)
+            return False
+        _cleanup_short_clips()
+        candidate_path.replace(dest)
         meta = _save_video_meta(video_dir, url, source)
         meta.update({key: item.get(key, "") for key in ("license", "author", "page_url")})
         meta["illustrative"] = source != "article"
@@ -132,68 +179,82 @@ def collect_video(
         log.info("Video onaylandı (%s/%s): %s", source, mode, url[:90])
         return True
 
-    # 1) Makale ve çapraz doğrulama kaynaklarındaki gömülü gerçek videolar (tüm MP4/WebM adayları)
-    article_urls = list(dict.fromkeys(u for u in [candidate.url, *(extra_urls or [])] if u))
-    for page_url in article_urls[:3]:
-        for article_video in _find_article_videos(page_url)[:3]:
-            if accept({"video_url": article_video, "slug": candidate.title}, "article", mode="strict"):
-                return dest
-            if len(attempted_downloads) >= MAX_DOWNLOAD_ATTEMPTS:
-                return None
-
-    # 2) Aşama 1: Spesifik ürün / araştırma araması (HD kaynaklar önce, Wikimedia en sonda)
-    strict_queries = _strict_video_queries(llm, candidate, all_entities)
-    strict_providers = [
-        ("pexels", _search_pexels_candidates),
-        ("pixabay", _search_pixabay_candidates),
-    ]
-    if space_topic:
-        strict_providers.insert(0, ("nasa", _search_nasa_candidates))
-    strict_providers.append(("wikimedia", lambda q: _search_wikimedia_video_candidates(q, limit=2)))
-
-    for query in strict_queries[:2]:
-        for provider, search in strict_providers:
-            for item in search(query)[:2]:
-                if accept(item, provider, mode="strict"):
+    try:
+        # 1) Makale ve çapraz doğrulama kaynaklarındaki gömülü gerçek videolar (MP4/WebM/HLS)
+        article_urls = list(dict.fromkeys(u for u in [candidate.url, *(extra_urls or [])] if u))
+        for page_url in article_urls[:3]:
+            for article_video in _find_article_videos(page_url)[:3]:
+                if accept({"video_url": article_video, "slug": candidate.title}, "article", mode="strict"):
                     return dest
                 if len(attempted_downloads) >= MAX_DOWNLOAD_ATTEMPTS:
                     return None
 
-    # 3) Aşama 2: Konuya doğrudan uyan yüksek kaliteli temsili teknoloji B-roll
-    broll_queries = _broll_video_queries(llm, candidate, all_entities)
-    if len(broll_queries) < 2:
-        for fq in _fallback_broll_queries(candidate, all_entities):
-            if fq.lower() not in {q.lower() for q in broll_queries}:
-                broll_queries.append(fq)
-        broll_queries = broll_queries[:3]
-    broll_providers = [
-        ("pexels", _search_pexels_candidates),
-        ("pixabay", _search_pixabay_candidates),
-    ]
-    if space_topic:
-        broll_providers.insert(0, ("nasa", _search_nasa_candidates))
+        # 2) Aşama 1: Spesifik ürün / araştırma araması (HD kaynaklar önce, Wikimedia en sonda)
+        strict_queries = _strict_video_queries(llm, candidate, all_entities)
+        strict_providers = [
+            ("pexels", _search_pexels_candidates),
+            ("pixabay", _search_pixabay_candidates),
+        ]
+        if space_topic:
+            strict_providers.insert(0, ("nasa", _search_nasa_candidates))
+        strict_providers.append(("wikimedia", lambda q: _search_wikimedia_video_candidates(q, limit=2)))
 
-    for query in broll_queries[:3]:
-        for provider, search in broll_providers:
-            for item in search(query)[:5]:
-                if accept(item, provider, mode="broll"):
-                    return dest
-                if len(attempted_downloads) >= MAX_DOWNLOAD_ATTEMPTS:
-                    return None
+        for query in strict_queries[:2]:
+            for provider, search in strict_providers:
+                for item in search(query)[:2]:
+                    if accept(item, provider, mode="strict"):
+                        return dest
+                    if len(attempted_downloads) >= MAX_DOWNLOAD_ATTEMPTS:
+                        return None
 
-    return None
+        # 3) Aşama 2: Konuya doğrudan uyan yüksek kaliteli temsili teknoloji B-roll
+        broll_queries = _broll_video_queries(llm, candidate, all_entities)
+        if len(broll_queries) < 2:
+            for fq in _fallback_broll_queries(candidate, all_entities):
+                if fq.lower() not in {q.lower() for q in broll_queries}:
+                    broll_queries.append(fq)
+            broll_queries = broll_queries[:3]
+        broll_providers = [
+            ("pexels", _search_pexels_candidates),
+            ("pixabay", _search_pixabay_candidates),
+        ]
+        if space_topic:
+            broll_providers.insert(0, ("nasa", _search_nasa_candidates))
+
+        for query in broll_queries[:3]:
+            for provider, search in broll_providers:
+                for item in search(query)[:5]:
+                    if accept(item, provider, mode="broll"):
+                        return dest
+                    if len(attempted_downloads) >= MAX_DOWNLOAD_ATTEMPTS:
+                        return None
+
+        return None
+    finally:
+        _cleanup_short_clips()
 
 
-def _load_used_video_urls() -> set[str]:
-    """Daha önceki postlarda kullanılmış tüm video URL'lerini döndürür (aynı video tekrarlanmaz)."""
+def _load_used_video_urls(max_age_days: int = STOCK_DEDUP_DAYS) -> set[str]:
+    """Daha önceki postlarda kullanılmış video URL'lerini döndürür (stok için 60 gün penceresi)."""
     used: set[str] = set()
     if not OUTPUT_DIR.exists():
         return used
+    cutoff = date.today() - timedelta(days=max_age_days) if max_age_days > 0 else None
     for meta_file in OUTPUT_DIR.glob("*/*/video/video_meta.json"):
         try:
             data = json.loads(meta_file.read_text(encoding="utf-8"))
-            u = data.get("video_url", "").strip()
-            if u:
+            if cutoff is not None and data.get("source") in ("pexels", "pixabay"):
+                try:
+                    post_date = date.fromisoformat(meta_file.parents[2].name)
+                except ValueError:
+                    post_date = None
+                if post_date is not None and post_date < cutoff:
+                    continue
+            urls = [data.get("video_url", "").strip()]
+            urls.extend(str(x).strip() for x in (data.get("extra_video_urls") or []))
+            for u in urls:
+                if not u:
+                    continue
                 used.add(u)
                 m = re.search(r"/video-files/(\d+)/", u)
                 if m:
@@ -312,7 +373,7 @@ def _search_wikimedia_video_candidates(query: str, *, limit: int = 4) -> list[di
 
 
 def _find_article_videos(article_url: str) -> list[str]:
-    """Haber sayfasındaki gömülü gerçek .mp4/.webm videolarını bulur.
+    """Haber sayfasındaki gömülü gerçek .mp4/.webm/.m3u8 videolarını bulur.
 
     og:video, <video>/<source>, JSON-LD VideoObject, custom HTML öznitelikleri
     (ör. or-mp4-video-url, data-video-url) ve gömülü JSON içindeki doğrudan
@@ -331,6 +392,12 @@ def _find_article_videos(article_url: str) -> list[str]:
         r'<video[^>]+src=["\']([^"\']+\.(?:mp4|webm)[^"\']*)["\']',
         r'"(?:contentUrl|videoUrl|mp4Url|src)"\s*:\s*"(https?:\\/\\/[^"]+\.(?:mp4|webm)[^"]*|https?://[^"]+\.(?:mp4|webm)[^"]*)"',
         r'(https?://[^\s"\'<>\\]+\.(?:mp4|webm)(?:\?[^\s"\'<>\\]*)?)',
+        # HLS (.m3u8) akışları MP4/WebM yedeği olarak en sonda denenir
+        r'<meta[^>]+property=["\'](?:og:video|og:video:secure_url|og:video:url)["\'][^>]+content=["\']([^"\']+\.m3u8[^"\']*)["\']',
+        r'<meta[^>]+content=["\']([^"\']+\.m3u8[^"\']*)["\'][^>]+property=["\'](?:og:video|og:video:secure_url|og:video:url)["\']',
+        r'<source[^>]+src=["\']([^"\']+\.m3u8[^"\']*)["\']',
+        r'"(?:contentUrl|hlsUrl|videoUrl|src)"\s*:\s*"(https?:\\/\\/[^"]+\.m3u8[^"]*|https?://[^"]+\.m3u8[^"]*)"',
+        r'(https?://[^\s"\'<>\\]+\.m3u8(?:\?[^\s"\'<>\\]*)?)',
     ]
 
     found: list[str] = []
@@ -390,7 +457,7 @@ def _search_pexels_candidates(query: str, *, per_page: int = 20) -> list[dict[st
                 continue
             seen_ids.add(vid_id)
             dur = int(vid.get("duration") or 0)
-            if dur < 8 or dur > 90:
+            if dur < 4 or dur > 90:
                 continue
             page_url = str(vid.get("url") or "")
             thumb_url = str(vid.get("image") or "")
@@ -408,8 +475,8 @@ def _search_pexels_candidates(query: str, *, per_page: int = 20) -> list[dict[st
             hd_files.sort(key=lambda f: abs(min(int(f.get("width") or 0), int(f.get("height") or 0)) - 1080))
             chosen = hd_files[0]
             w, h = int(chosen.get("width") or 0), int(chosen.get("height") or 0)
-            # Dikey (9:16) 1080p videolara hafif sıralama önceliği ver
-            priority = (2 if h > w else 1) * 1000 + min(w, h)
+            # Dikey (9:16) ve tek parça (≥8s) kliplere sıralama önceliği ver
+            priority = (2 if h > w else 1) * 1000 + (200 if dur >= 8 else 0) + min(w, h)
             ranked.append((priority, {
                 "video_url": chosen["link"],
                 "thumb_url": thumb_url,
@@ -433,59 +500,70 @@ def _search_pixabay_candidates(query: str, *, per_page: int = 20) -> list[dict[s
     if not api_key:
         return []
     used = _load_used_video_urls()
-    params = {
-        "key": api_key,
-        "q": query,
-        "video_type": "all",
-        "per_page": per_page,
-    }
-    resp = http_get(
-        f"{PIXABAY_VIDEOS_URL}?{urlencode(params)}",
-        retries=2,
-        timeout=20,
-    )
-    if resp is None or resp.status_code != 200:
-        return []
-    try:
-        hits = resp.json().get("hits", []) or []
-    except ValueError:
-        return []
-
     out: list[dict[str, str]] = []
-    for vid in hits:
-        vid_id = str(vid.get("id") or "")
-        if f"pixabay_id:{vid_id}" in used:
-            continue
-        dur = int(vid.get("duration") or 0)
-        if dur < 8 or dur > 90:
-            continue
-        page_url = str(vid.get("pageURL") or "")
-        tags = str(vid.get("tags") or "")
-        vids = vid.get("videos") or {}
-        thumb = ""
-        for size in ("large", "medium", "small"):
-            t = (vids.get(size) or {}).get("thumbnail") or ""
-            if t:
-                thumb = t
-                break
-        mp4_url = ""
-        # Yalnızca HD (≥720p) sürümleri al: large → medium
-        for size in ("large", "medium"):
-            v = vids.get(size) or {}
-            link = v.get("url") or ""
-            w, h = int(v.get("width") or 0), int(v.get("height") or 0)
-            if link and min(w, h) >= MIN_VIDEO_SHORT_SIDE and max(w, h) <= 2560:
-                mp4_url = link
-                break
-        if mp4_url and thumb:
-            out.append({
-                "video_url": mp4_url,
-                "thumb_url": thumb,
-                "slug": f"{page_url} {tags}".strip(),
-                "license": "Pixabay License",
-                "author": str(vid.get("user") or ""),
-                "page_url": page_url,
-            })
+    seen_ids: set[str] = set()
+
+    def _fetch_page(page: int) -> list[dict]:
+        params = {
+            "key": api_key,
+            "q": query,
+            "video_type": "all",
+            "per_page": per_page,
+            "page": page,
+        }
+        resp = http_get(
+            f"{PIXABAY_VIDEOS_URL}?{urlencode(params)}",
+            retries=2,
+            timeout=20,
+        )
+        if resp is None or resp.status_code != 200:
+            return []
+        try:
+            return resp.json().get("hits", []) or []
+        except ValueError:
+            return []
+
+    def _collect_from(hits: list[dict]) -> None:
+        for vid in hits:
+            vid_id = str(vid.get("id") or "")
+            if not vid_id or vid_id in seen_ids or f"pixabay_id:{vid_id}" in used:
+                continue
+            seen_ids.add(vid_id)
+            dur = int(vid.get("duration") or 0)
+            if dur < 4 or dur > 90:
+                continue
+            page_url = str(vid.get("pageURL") or "")
+            tags = str(vid.get("tags") or "")
+            vids = vid.get("videos") or {}
+            thumb = ""
+            for size in ("large", "medium", "small"):
+                t = (vids.get(size) or {}).get("thumbnail") or ""
+                if t:
+                    thumb = t
+                    break
+            mp4_url = ""
+            # Yalnızca HD (≥720p) sürümleri al: large → medium
+            for size in ("large", "medium"):
+                v = vids.get(size) or {}
+                link = v.get("url") or ""
+                w, h = int(v.get("width") or 0), int(v.get("height") or 0)
+                if link and min(w, h) >= MIN_VIDEO_SHORT_SIDE and max(w, h) <= 2560:
+                    mp4_url = link
+                    break
+            if mp4_url and thumb:
+                out.append({
+                    "video_url": mp4_url,
+                    "thumb_url": thumb,
+                    "slug": f"{page_url} {tags}".strip(),
+                    "license": "Pixabay License",
+                    "author": str(vid.get("user") or ""),
+                    "page_url": page_url,
+                })
+
+    page1 = _fetch_page(1)
+    _collect_from(page1)
+    if len(page1) >= per_page and len(out) < 3:
+        _collect_from(_fetch_page(2))
     return out
 
 
@@ -562,15 +640,15 @@ def _verify_downloaded_video(
     path: Path,
     *,
     mode: str = "strict",
+    min_duration: float = MIN_VIDEO_DURATION,
 ) -> bool:
-    import subprocess
     from app.media.video_probe import probe_video
 
     info = probe_video(path)
     duration = float(info.get("duration") or 0)
     short_side = min(int(info.get("width") or 0), int(info.get("height") or 0))
     fps = float(info.get("fps") or 0)
-    if duration < MIN_VIDEO_DURATION or short_side < MIN_VIDEO_SHORT_SIDE:
+    if duration < min_duration or short_side < MIN_VIDEO_SHORT_SIDE:
         log.info("Video kalite filtresini geçemedi (süre=%.1fs, min_kenar=%dpx)", duration, short_side)
         return False
     if fps and fps < MIN_VIDEO_FPS:
@@ -769,8 +847,90 @@ def _verify_video_relevance(
             os.unlink(tmp_path)
 
 
+def _concat_verified_clips(clip_paths: list[Path], dest: Path) -> bool:
+    """Doğrulanmış 2-3 kısa gerçek HD klibi 1080x1920 30fps tek kaynak videoda birleştirir."""
+    if len(clip_paths) < 2 or not shutil.which("ffmpeg"):
+        return False
+    from app.media.video_probe import probe_video
+
+    inputs: list[str] = []
+    filters: list[str] = []
+    for idx, clip in enumerate(clip_paths):
+        info = probe_video(clip)
+        w, h = int(info.get("width") or 0), int(info.get("height") or 0)
+        inputs += ["-t", "7.5", "-i", str(clip.resolve())]
+        if h > w > 0:
+            filters.append(
+                f"[{idx}:v]scale=1080:1920:force_original_aspect_ratio=increase,"
+                f"crop=1080:1920,setsar=1,fps=30[v{idx}]"
+            )
+        else:
+            filters.append(f"[{idx}:v]split=2[bgsrc{idx}][fgsrc{idx}]")
+            filters.append(
+                f"[bgsrc{idx}]scale=1080:1920:force_original_aspect_ratio=increase,"
+                f"crop=1080:1920,boxblur=20:2,eq=brightness=-0.4[bg{idx}]"
+            )
+            filters.append(
+                f"[fgsrc{idx}]scale=1320:1180:force_original_aspect_ratio=decrease,"
+                f"crop=w='min(iw,1080)':h=ih[fg{idx}]"
+            )
+            filters.append(
+                f"[bg{idx}][fg{idx}]overlay=x=(W-w)/2:y=150+(1180-h)/2,setsar=1,fps=30[v{idx}]"
+            )
+
+    concat_inputs = "".join(f"[v{idx}]" for idx in range(len(clip_paths)))
+    filters.append(f"{concat_inputs}concat=n={len(clip_paths)}:v=1:a=0[outv]")
+
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    cmd = [
+        "ffmpeg", "-y", "-filter_complex_threads", "2",
+        *inputs,
+        "-filter_complex", ";".join(filters),
+        "-map", "[outv]",
+        "-c:v", "libx264", "-threads", "2", "-preset", "fast", "-crf", "19",
+        "-pix_fmt", "yuv420p", "-r", "30", "-movflags", "+faststart",
+        str(dest.resolve()),
+    ]
+    try:
+        proc = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
+    except Exception:
+        dest.unlink(missing_ok=True)
+        return False
+    if proc.returncode != 0 or not dest.exists():
+        dest.unlink(missing_ok=True)
+        return False
+    merged = probe_video(dest)
+    if (merged.get("width"), merged.get("height")) != (1080, 1920) or float(merged.get("duration") or 0) < MIN_VIDEO_DURATION:
+        dest.unlink(missing_ok=True)
+        return False
+    return True
+
+
 def _download_video(url: str, dest: Path) -> bool:
-    """Video dosyasını indirir ve boyutunu doğrular."""
+    """Video dosyasını (doğrudan MP4/WebM veya HLS .m3u8) indirir ve boyutunu doğrular."""
+    if ".m3u8" in url.split("?", 1)[0].lower():
+        if not shutil.which("ffmpeg"):
+            return False
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        cmd = [
+            "ffmpeg", "-y", "-i", url, "-t", "25",
+            "-c:v", "libx264", "-preset", "fast", "-crf", "20",
+            "-c:a", "aac", "-movflags", "+faststart", str(dest),
+        ]
+        try:
+            proc = subprocess.run(cmd, capture_output=True, timeout=45)
+        except Exception:
+            dest.unlink(missing_ok=True)
+            return False
+        if proc.returncode != 0 or not dest.exists():
+            dest.unlink(missing_ok=True)
+            return False
+        size = dest.stat().st_size
+        if size < 80_000 or size > MAX_VIDEO_BYTES:
+            dest.unlink(missing_ok=True)
+            return False
+        return True
+
     resp = http_get(url, retries=2, timeout=40)
     if resp is None or resp.status_code != 200:
         return False
