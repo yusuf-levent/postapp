@@ -13,13 +13,13 @@
     },
     "tiktok": {
       "platform": "tiktok",
-      "state": "submitted",
+      "state": "published",
       "external_id": "6b1a6b8c9e60d6d5f692bb1d",
-      "permalink": "",
+      "permalink": "https://www.tiktok.com/@tekno_pusula/video/7717599181711625493?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "attempts": 1,
-      "last_error": "Buffer rate limit (429), bekleme: 680259s",
-      "remote_status": "sending",
-      "retry_at": 1797573854
+      "last_error": "",
+      "remote_status": "sent",
+      "retry_at": 0
     },
     "x": {
       "platform": "x",
