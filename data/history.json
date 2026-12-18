@@ -16072,95 +16072,6 @@
     "event_key": "openai_chatgpt_violence_risk_interventions"
   },
   {
-    "id": "2026-12-16-0900",
-    "date": "2026-12-16",
-    "slot": "09:00",
-    "type": "news",
-    "title_tr": "Google Gemini macOS'te bilgisayar kullanımı ücretsiz",
-    "original_title": "Gemini’s computer use is now free on Mac",
-    "source_urls": [
-      "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
-    ],
-    "canonical_url": "https://theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-    "entities": [
-      "Google",
-      "Gemini",
-      "macOS",
-      "OpenAI",
-      "ChatGPT",
-      "Apple"
-    ],
-    "event_type": "product_update",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b222a7e1052e0dcc41ec9fc",
-        "permalink": "https://www.instagram.com/p/Dg_7Ch8HCcF/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "pending",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 0,
-        "last_error": "Buffer rate limit (429), bekleme: 8s",
-        "remote_status": "",
-        "retry_at": 1797575648
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b222a9b15fab30c3c5d2e3c",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2133081540141719778",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "17966827167000272",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg_7FVTll5I",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "pending",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 0,
-        "last_error": "Buffer rate limit (429), bekleme: 6s",
-        "remote_status": "",
-        "retry_at": 1797575649
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b222ac13bd148c2c9b15c98",
-        "permalink": "https://facebook.com/1351036918092059_122129939181484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-16T09:06:47+03:00",
-    "verified_claims_count": 6,
-    "topic": "ai",
-    "primary_entity": "Google",
-    "event_key": "gemini-s-computer-use-is-now-free-on-mac"
-  },
-  {
     "id": "2026-12-16-1200",
     "date": "2026-12-16",
     "slot": "12:00",
@@ -20042,5 +19953,94 @@
     "topic": "robotics",
     "primary_entity": "Tesla",
     "event_key": "tesla-gets-the-green-light-for-fsd-rollo"
+  },
+  {
+    "id": "2026-12-16-0900",
+    "date": "2026-12-16",
+    "slot": "09:00",
+    "type": "news",
+    "title_tr": "Google Gemini macOS'te bilgisayar kullanımı ücretsiz",
+    "original_title": "Gemini’s computer use is now free on Mac",
+    "source_urls": [
+      "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+    ],
+    "canonical_url": "https://theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+    "entities": [
+      "Google",
+      "Gemini",
+      "macOS",
+      "OpenAI",
+      "ChatGPT",
+      "Apple"
+    ],
+    "event_type": "product_update",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b222a7e1052e0dcc41ec9fc",
+        "permalink": "https://www.instagram.com/p/Dg_7Ch8HCcF/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "submitted",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer rate limit (429), bekleme: 8s",
+        "remote_status": "",
+        "retry_at": 1797575648
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b222a9b15fab30c3c5d2e3c",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2133081540141719778",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "17966827167000272",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg_7FVTll5I",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "Buffer rate limit (429), bekleme: 6s",
+        "remote_status": "",
+        "retry_at": 1797575649
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b222ac13bd148c2c9b15c98",
+        "permalink": "https://facebook.com/1351036918092059_122129939181484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-16T09:06:47+03:00",
+    "verified_claims_count": 6,
+    "topic": "ai",
+    "primary_entity": "Google",
+    "event_key": "gemini-s-computer-use-is-now-free-on-mac"
   }
 ]
