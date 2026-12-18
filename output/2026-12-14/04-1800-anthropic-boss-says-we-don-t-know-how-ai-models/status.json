@@ -13,10 +13,10 @@
     },
     "tiktok": {
       "platform": "tiktok",
-      "state": "failed",
+      "state": "submitted",
       "external_id": "",
       "permalink": "",
-      "attempts": 3,
+      "attempts": 4,
       "last_error": "Buffer LimitReachedError: You have already scheduled the maximum number of image posts TikTok allows in a day (15). Please consider scheduling this post for another day.",
       "remote_status": "",
       "retry_at": 1797573853
