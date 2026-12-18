@@ -43,7 +43,12 @@ from app.select.dedup import is_duplicate, normalize_url
 from app.select.scoring import build_source_index, score_candidates
 from app.select.editorial import annotate, rejection_reason, shortlist
 from app.scheduling import due_slots as find_due_slots
-from app.scheduling import needs_recovery, within_recovery_window
+from app.scheduling import (
+    RETRY_HARD_CEILING_DAYS,
+    needs_recovery,
+    platform_recovery_due,
+    within_recovery_window,
+)
 from app.store import history as history_store
 from app.store.git_ops import commit_and_push
 from app.store.issues import close_resolved_issues, open_issue
@@ -62,6 +67,7 @@ log = logging.getLogger("tekno-pusula")
 
 MAX_CANDIDATES = 4
 MAX_SOURCES_FOR_VERIFICATION = 3
+MAX_RECOVERY_SUBMISSIONS_PER_RUN = 2
 
 
 class SlotSkipped(Exception):
@@ -872,9 +878,28 @@ def _recovery_pass(*, dry_run: bool) -> None:
         return
     now = now_istanbul()
     channel_map = None
-    for entry in history_store.load_history():
-        if not needs_recovery([entry.model_dump()], now):
+    submissions_done = 0
+    blocked_platforms: set[str] = set()
+    all_platforms = set(platforms_config().platforms)
+
+    for entry in reversed(history_store.load_history()):
+        hard_ok = within_recovery_window(entry.created_at, now, max_days=RETRY_HARD_CEILING_DAYS)
+        recent = within_recovery_window(entry.created_at, now)
+        due_statuses = [
+            st for st in entry.status_per_platform
+            if platform_recovery_due(
+                st.model_dump(),
+                now,
+                recent=recent,
+                within_hard_limit=hard_ok,
+            )
+        ]
+        if not due_statuses:
             continue
+        effective_skip = all_platforms if submissions_done >= MAX_RECOVERY_SUBMISSIONS_PER_RUN else set(blocked_platforms)
+        if not any(st.external_id for st in due_statuses) and all(st.platform in effective_skip for st in due_statuses):
+            continue
+
         post_dir = _find_post_dir(entry)
         if not post_dir or not (post_dir / "captions.json").exists():
             continue
@@ -906,13 +931,17 @@ def _recovery_pass(*, dry_run: bool) -> None:
             if channel_map is None:
                 channel_map = _channel_map()
             prev_states = {st.platform: st.state for st in entry.status_per_platform}
+            prev_attempts = {st.platform: st.attempts for st in entry.status_per_platform}
             status_file = post_dir / "status.json"
             if status_file.exists():
                 try:
                     saved_platforms = json.loads(status_file.read_text(encoding="utf-8")).get("platforms", {})
                     for plat_name, plat_data in saved_platforms.items():
-                        if isinstance(plat_data, dict) and plat_data.get("state"):
-                            prev_states[plat_name] = plat_data["state"]
+                        if isinstance(plat_data, dict):
+                            if plat_data.get("state"):
+                                prev_states[plat_name] = plat_data["state"]
+                            if "attempts" in plat_data:
+                                prev_attempts[plat_name] = int(plat_data.get("attempts") or 0)
                 except Exception:
                     pass
             recovered = recover_failed(
@@ -924,10 +953,18 @@ def _recovery_pass(*, dry_run: bool) -> None:
                 channel_map=channel_map,
                 history_statuses=entry.status_per_platform,
                 thread_replies=[] if entry.type == "weetis" else _thread_replies(captions.get("x", ""), image_urls),
-                recent=within_recovery_window(entry.created_at, now),
+                recent=recent,
+                within_hard_limit=hard_ok,
+                skip_platforms=effective_skip,
                 checkpoint=lambda: _checkpoint_post(post_dir, entry),
             )
             if recovered:
+                if any(st.attempts > prev_attempts.get(st.platform, 0) for st in recovered.values()):
+                    submissions_done += 1
+                now_ts = now.timestamp()
+                for st in recovered.values():
+                    if st.retry_at > now_ts or "LimitReachedError" in (st.last_error or ""):
+                        blocked_platforms.add(st.platform)
                 entry.status_per_platform = list(recovered.values())
                 history_store.append_entry(entry)
                 for st in recovered.values():

@@ -250,3 +250,86 @@ def test_facebook_recovery_uses_video_when_available(tmp_path, monkeypatch):
         platform="facebook",
         fallback_image_urls=["https://example.com/s1.png"],
     )
+
+
+def test_permanent_failure_clears_stale_retry_at(monkeypatch):
+    from app.publish.retry import PermanentError
+
+    api = Mock()
+    api.create_post.side_effect = PermanentError("LimitReachedError: daily limit")
+    monkeypatch.setattr(publisher, "client_for_account", lambda account: api)
+
+    st = PlatformStatus(platform="tiktok", state="pending", retry_at=1, attempts=1)
+    result = publisher.publish_platform("tiktok", caption="text", image_urls=["u"], channel_id="ch", status=st)
+    assert result.state == "failed"
+    assert result.retry_at == 0
+
+
+def test_stale_entry_beyond_hard_ceiling_is_not_recovered(monkeypatch):
+    from app.scheduling import RETRY_HARD_CEILING_DAYS, platform_recovery_due
+
+    now = datetime.now(timezone.utc)
+    stale_created = (now - timedelta(days=RETRY_HARD_CEILING_DAYS + 1)).isoformat()
+    entry = {
+        "created_at": stale_created,
+        "status_per_platform": [
+            {"platform": "tiktok", "state": "failed", "attempts": 2, "retry_at": int(now.timestamp()) - 60},
+        ],
+    }
+    assert not needs_recovery([entry], now)
+    assert not platform_recovery_due(entry["status_per_platform"][0], now, recent=False, within_hard_limit=False)
+
+
+def test_recovery_pass_caps_submissions_and_stops_after_limit_reached(tmp_path, monkeypatch):
+    from app.publish.retry import PermanentError
+
+    now = datetime.now(timezone.utc)
+    entries = []
+    for idx in range(4):
+        d = f"2026-12-1{idx}"
+        post_dir = tmp_path / d / f"01-0900-post-{idx}"
+        post_dir.mkdir(parents=True)
+        (post_dir / "captions.json").write_text(json.dumps({"captions": {"tiktok": "text", "linkedin": "text"}}))
+        entries.append(
+            HistoryEntry(
+                id=f"{d}-0900",
+                date=d,
+                slot="09:00",
+                type="news",
+                created_at=(now - timedelta(hours=idx + 1)).isoformat(),
+                status_per_platform=[
+                    PlatformStatus(platform="tiktok", state="failed", attempts=1),
+                    PlatformStatus(platform="linkedin", state="failed", attempts=1),
+                ],
+            )
+        )
+
+    monkeypatch.setattr(main.history_store, "HISTORY_FILE", tmp_path / "history.json")
+    monkeypatch.setattr(main, "OUTPUT_DIR", tmp_path)
+    monkeypatch.setattr(main, "_repo_root", lambda: tmp_path)
+    monkeypatch.setattr(main, "_channel_map", lambda: {"tiktok": ("B", "tt-ch"), "linkedin": ("B", "li-ch")})
+    monkeypatch.setattr(main, "commit_and_push", Mock(return_value=True))
+    monkeypatch.setattr(main, "open_issue", Mock())
+    monkeypatch.setattr(main, "close_resolved_issues", Mock())
+    monkeypatch.setattr(publisher, "wait_for_public_urls", lambda urls: True)
+
+    tt_calls = []
+    li_calls = []
+
+    api = Mock()
+    def _create_post(**kwargs):
+        if kwargs["platform"] == "tiktok":
+            tt_calls.append(kwargs["text"])
+            raise PermanentError("Buffer LimitReachedError: You have already scheduled the maximum number of image posts")
+        li_calls.append(kwargs["text"])
+        return {"id": f"li-{len(li_calls)}", "status": "sent"}
+
+    api.create_post.side_effect = _create_post
+    monkeypatch.setattr(publisher, "client_for_account", lambda account: api)
+
+    main.history_store.save_history(entries)
+    main._recovery_pass(dry_run=False)
+
+    # Newest entry hits TikTok LimitReachedError -> blocked for rest of run; LinkedIn capped at MAX_RECOVERY_SUBMISSIONS_PER_RUN (2).
+    assert len(tt_calls) == 1
+    assert len(li_calls) == main.MAX_RECOVERY_SUBMISSIONS_PER_RUN

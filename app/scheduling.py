@@ -5,6 +5,8 @@ from datetime import datetime, timedelta
 
 from app.publish.retry import RECOVERY_MAX_ATTEMPTS
 
+RETRY_HARD_CEILING_DAYS = 5
+
 
 def due_slots(schedule: dict, history: list[dict], now: datetime) -> list[str]:
     """One fresh slot per run; never publish a burst of stale catch-up posts."""
@@ -20,9 +22,9 @@ def due_slots(schedule: dict, history: list[dict], now: datetime) -> list[str]:
     return sorted(eligible, reverse=True)[:1]
 
 
-def within_recovery_window(created_at: str, now: datetime) -> bool:
+def within_recovery_window(created_at: str, now: datetime, *, max_days: int = 2) -> bool:
     try:
-        return datetime.fromisoformat(created_at) >= now - timedelta(days=2)
+        return datetime.fromisoformat(created_at) >= now - timedelta(days=max_days)
     except (ValueError, TypeError):
         return False
 
@@ -32,8 +34,11 @@ def platform_recovery_due(
     now: datetime,
     *,
     recent: bool,
+    within_hard_limit: bool = True,
     max_attempts: int = RECOVERY_MAX_ATTEMPTS,
 ) -> bool:
+    if not within_hard_limit:
+        return False
     retry_at = status.get("retry_at", 0)
     if retry_at:
         if retry_at > now.timestamp():
@@ -48,7 +53,8 @@ def platform_recovery_due(
 def needs_recovery(history: list[dict], now: datetime) -> bool:
     for entry in history:
         recent = within_recovery_window(entry.get("created_at", ""), now)
-        if any(platform_recovery_due(status, now, recent=recent)
+        hard_ok = within_recovery_window(entry.get("created_at", ""), now, max_days=RETRY_HARD_CEILING_DAYS)
+        if any(platform_recovery_due(status, now, recent=recent, within_hard_limit=hard_ok)
                for status in entry.get("status_per_platform", [])):
             return True
     return False

@@ -40,7 +40,8 @@ MAX_VIDEO_BYTES = 50 * 1024 * 1024  # 50 MB üst sınır (1080p klipler için)
 MIN_VIDEO_SHORT_SIDE = 720          # Minimum 720p HD (360p/480p bulanık videolar elenir)
 MIN_VIDEO_FPS = 23.0                # Akıcı kare hızı eşiği
 MIN_VIDEO_DURATION = 7.5            # Saniye
-MAX_DOWNLOAD_ATTEMPTS = 6           # Toplam indirme bütçesi
+MAX_DOWNLOAD_ATTEMPTS = 8           # Toplam indirme bütçesi
+MAX_THUMB_CHECKS = 14               # Toplam thumbnail Vision ön eleme bütçesi
 
 # Alakasız / yanlış anlamaya yol açan veya soyut klişe stok kelimeleri
 BANNED_SLUG_WORDS = {
@@ -111,6 +112,8 @@ def collect_video(
         # Stok kaynaklarında indirmeden önce ucuz thumbnail ön elemesi
         thumb_url = item.get("thumb_url", "")
         if source != "article" and thumb_url and thumb_url not in seen_thumbs:
+            if len(seen_thumbs) >= MAX_THUMB_CHECKS:
+                return False
             seen_thumbs.add(thumb_url)
             if not _verify_video_relevance(llm, candidate.title, all_entities, item.get("slug", ""), thumb_url, mode=mode):
                 log.info("Video thumbnail elendi (%s/%s): %s", source, mode, item.get("slug", "")[:70])
@@ -158,6 +161,11 @@ def collect_video(
 
     # 3) Aşama 2: Konuya doğrudan uyan yüksek kaliteli temsili teknoloji B-roll
     broll_queries = _broll_video_queries(llm, candidate, all_entities)
+    if len(broll_queries) < 2:
+        for fq in _fallback_broll_queries(candidate, all_entities):
+            if fq.lower() not in {q.lower() for q in broll_queries}:
+                broll_queries.append(fq)
+        broll_queries = broll_queries[:3]
     broll_providers = [
         ("pexels", _search_pexels_candidates),
         ("pixabay", _search_pixabay_candidates),
@@ -165,9 +173,9 @@ def collect_video(
     if space_topic:
         broll_providers.insert(0, ("nasa", _search_nasa_candidates))
 
-    for query in broll_queries[:2]:
+    for query in broll_queries[:3]:
         for provider, search in broll_providers:
-            for item in search(query)[:3]:
+            for item in search(query)[:5]:
                 if accept(item, provider, mode="broll"):
                     return dest
                 if len(attempted_downloads) >= MAX_DOWNLOAD_ATTEMPTS:
@@ -347,68 +355,79 @@ def _find_article_video(article_url: str) -> str | None:
     return videos[0] if videos else None
 
 
-def _search_pexels_candidates(query: str, *, per_page: int = 8) -> list[dict[str, str]]:
+def _search_pexels_candidates(query: str, *, per_page: int = 20) -> list[dict[str, str]]:
     """Pexels Videos API'den HD (≥720p, dikey+yatay) aday videoları döndürür."""
     api_key = settings().pexels_api_key
     if not api_key:
         return []
     used = _load_used_video_urls()
-    params = {
-        "query": query,
-        "per_page": per_page,
-    }
-    resp = http_get(
-        f"{PEXELS_VIDEOS_URL}?{urlencode(params)}",
-        headers={"Authorization": api_key},
-        retries=2,
-        timeout=20,
-    )
-    if resp is None or resp.status_code != 200:
-        return []
-    try:
-        videos = resp.json().get("videos", []) or []
-    except ValueError:
-        return []
-
     ranked: list[tuple[int, dict[str, str]]] = []
-    for vid in videos:
-        vid_id = str(vid.get("id") or "")
-        if f"pexels_id:{vid_id}" in used:
-            continue
-        dur = int(vid.get("duration") or 0)
-        if dur < 8 or dur > 60:
-            continue
-        page_url = str(vid.get("url") or "")
-        thumb_url = str(vid.get("image") or "")
-        files = vid.get("video_files", []) or []
-        hd_files = [
-            f for f in files
-            if "mp4" in (f.get("file_type") or "").lower()
-            and f.get("link")
-            and min(int(f.get("width") or 0), int(f.get("height") or 0)) >= MIN_VIDEO_SHORT_SIDE
-            and max(int(f.get("width") or 0), int(f.get("height") or 0)) <= 2560
-        ]
-        if not hd_files or not thumb_url:
-            continue
-        # 1080p HD en öncelikli, çok ağır 4K yerine ideal 1080p seç
-        hd_files.sort(key=lambda f: abs(min(int(f.get("width") or 0), int(f.get("height") or 0)) - 1080))
-        chosen = hd_files[0]
-        w, h = int(chosen.get("width") or 0), int(chosen.get("height") or 0)
-        # Dikey (9:16) 1080p videolara hafif sıralama önceliği ver
-        priority = (2 if h > w else 1) * 1000 + min(w, h)
-        ranked.append((priority, {
-            "video_url": chosen["link"],
-            "thumb_url": thumb_url,
-            "slug": page_url,
-            "license": "Pexels License",
-            "author": str((vid.get("user") or {}).get("name") or ""),
-            "page_url": page_url,
-        }))
+    seen_ids: set[str] = set()
+
+    def _fetch_page(page: int) -> list[dict]:
+        params = {
+            "query": query,
+            "per_page": per_page,
+            "page": page,
+        }
+        resp = http_get(
+            f"{PEXELS_VIDEOS_URL}?{urlencode(params)}",
+            headers={"Authorization": api_key},
+            retries=2,
+            timeout=20,
+        )
+        if resp is None or resp.status_code != 200:
+            return []
+        try:
+            return resp.json().get("videos", []) or []
+        except ValueError:
+            return []
+
+    def _collect_from(videos: list[dict]) -> None:
+        for vid in videos:
+            vid_id = str(vid.get("id") or "")
+            if not vid_id or vid_id in seen_ids or f"pexels_id:{vid_id}" in used:
+                continue
+            seen_ids.add(vid_id)
+            dur = int(vid.get("duration") or 0)
+            if dur < 8 or dur > 90:
+                continue
+            page_url = str(vid.get("url") or "")
+            thumb_url = str(vid.get("image") or "")
+            files = vid.get("video_files", []) or []
+            hd_files = [
+                f for f in files
+                if "mp4" in (f.get("file_type") or "").lower()
+                and f.get("link")
+                and min(int(f.get("width") or 0), int(f.get("height") or 0)) >= MIN_VIDEO_SHORT_SIDE
+                and max(int(f.get("width") or 0), int(f.get("height") or 0)) <= 2560
+            ]
+            if not hd_files or not thumb_url:
+                continue
+            # 1080p HD en öncelikli, çok ağır 4K yerine ideal 1080p seç
+            hd_files.sort(key=lambda f: abs(min(int(f.get("width") or 0), int(f.get("height") or 0)) - 1080))
+            chosen = hd_files[0]
+            w, h = int(chosen.get("width") or 0), int(chosen.get("height") or 0)
+            # Dikey (9:16) 1080p videolara hafif sıralama önceliği ver
+            priority = (2 if h > w else 1) * 1000 + min(w, h)
+            ranked.append((priority, {
+                "video_url": chosen["link"],
+                "thumb_url": thumb_url,
+                "slug": page_url,
+                "license": "Pexels License",
+                "author": str((vid.get("user") or {}).get("name") or ""),
+                "page_url": page_url,
+            }))
+
+    page1 = _fetch_page(1)
+    _collect_from(page1)
+    if len(page1) >= per_page and len(ranked) < 3:
+        _collect_from(_fetch_page(2))
     ranked.sort(key=lambda pair: pair[0], reverse=True)
     return [item for _, item in ranked]
 
 
-def _search_pixabay_candidates(query: str, *, per_page: int = 8) -> list[dict[str, str]]:
+def _search_pixabay_candidates(query: str, *, per_page: int = 20) -> list[dict[str, str]]:
     """Pixabay Videos API'den HD (≥720p) aday videoları döndürür."""
     api_key = settings().pixabay_api_key
     if not api_key:
@@ -438,7 +457,7 @@ def _search_pixabay_candidates(query: str, *, per_page: int = 8) -> list[dict[st
         if f"pixabay_id:{vid_id}" in used:
             continue
         dur = int(vid.get("duration") or 0)
-        if dur < 8 or dur > 60:
+        if dur < 8 or dur > 90:
             continue
         page_url = str(vid.get("pageURL") or "")
         tags = str(vid.get("tags") or "")
@@ -574,17 +593,15 @@ def _verify_downloaded_video(
         if mode == "broll":
             prompt = (
                 f"Headline: {headline}\nEntities: {', '.join(entities)}\n"
-                "These are three frames from ONE candidate illustrative B-roll video for a Turkish tech news Reel. "
-                "Inspect ALL three frames strictly.\n"
-                "APPROVE (YES) ONLY IF all three frames are REAL-WORLD CAMERA FOOTAGE (physically filmed, NOT CGI) "
-                "of sharp, clear physical technology/science/hardware/space environments that DIRECTLY match the "
-                "concrete subject of the headline (e.g. real semiconductor chip/wafer for chip news, real server room "
-                "hardware for data center/cloud news, real robotic arm or lab equipment for robotics/biotech news, "
-                "real rocket/satellite for space news).\n"
+                "These are three frames from ONE candidate illustrative B-roll video for a Turkish tech news Reel "
+                "(clearly labeled 'Temsili görüntü'). Inspect ALL three frames.\n"
+                "APPROVE (YES) IF all three frames are REAL-WORLD CAMERA FOOTAGE (physically filmed, NOT CGI) "
+                "of sharp, clear technology, computing, coding/developer screens, smartphones, servers/data centers, "
+                "microchips/hardware, robotics, laboratories, or space scenes that thematically fit this tech news category.\n"
                 "STRICT REJECT (NO) IF ANY frame shows:\n"
                 "- Abstract animations, glowing dots/lines/particles, data visualizations, 3D CGI/neon graphics, "
                 "matrix/binary/cyberpunk/hologram loops, futuristic HUD overlays\n"
-                "- Unrelated nature/scenery/animals/food, generic smiling people, office meetings, handshakes\n"
+                "- Unrelated nature/scenery/animals/food/beach, generic smiling people, office meetings, handshakes\n"
                 "- Video games/cartoons, wrong brand logo or wrong product, text/watermarks, blurry/dark footage.\n"
                 "Respond with ONE word only: YES or NO."
             )
@@ -629,22 +646,22 @@ def _strict_video_queries(llm: GeminiClient, candidate: Candidate, entities: lis
 
 
 def _broll_video_queries(llm: GeminiClient, candidate: Candidate, entities: list[str]) -> list[str]:
-    """Yalnızca gerçek dünyada filme alınabilecek fiziksel B-roll sorguları üretir (soyut haberlerde boş)."""
+    """Gerçek dünyada filme alınabilecek fiziksel teknoloji B-roll sorguları üretir."""
     prompt = (
         f"News headline: {candidate.title}\n"
         f"Summary: {(candidate.summary or '')[:400]}\n"
         f"Entities: {', '.join(entities or candidate.entities or [])}\n\n"
-        "Task: Produce at most 2 concrete, PHYSICAL real-world camera footage search queries (2-4 words each) "
-        "for Pexels/Pixabay ONLY IF this story has a clear real-world physical hardware, lab, or industrial scene.\n"
+        "Task: Produce 2 to 3 concrete, PHYSICAL real-world camera footage search queries (2-4 words each) "
+        "for Pexels/Pixabay that visually represent this technology/science story.\n"
         "Good examples:\n"
-        "- Chips / GPU manufacturing / export -> 'microchip processor close up', 'silicon wafer cleanroom'\n"
-        "- Data center / cloud infrastructure -> 'data center server rack'\n"
-        "- Robotics / autonomous car -> 'robotic arm laboratory', 'self driving car lidar'\n"
+        "- AI models / agents / cloud / LLM -> 'data center server rack', 'developer coding laptop screen'\n"
+        "- Software / apps / OS / mobile -> 'programmer typing laptop code', 'smartphone screen close up'\n"
+        "- Cybersecurity / breach / privacy -> 'server room cables lights', 'computer code monitor dark'\n"
+        "- Chips / GPU / hardware -> 'microchip processor close up', 'circuit board soldering macro'\n"
+        "- Robotics / autonomous / drones -> 'robotic arm laboratory', 'industrial robot factory'\n"
         "- Space / rocket / satellite -> 'rocket launch pad', 'satellite earth orbit'\n"
-        "- Biotech / medical / physical sensor -> 'chemistry laboratory equipment', 'microscope lab scientist'\n"
-        "STRICT REJECT — return EMPTY list {queries: []} IF:\n"
-        "- The news is about a software/API/AI model launch with no specific physical hardware (do NOT use cliché stock!),\n"
-        "- The news is about lawsuits, politics, IPO stock prices, executive drama, or corporate finance.\n"
+        "- Biotech / medical / science -> 'science laboratory microscope', 'researcher laboratory equipment'\n"
+        "Return EMPTY list {queries: []} ONLY IF the story is pure politics, court gossip, or stock-price finance with no tech angle.\n"
         "NEVER use brand names and NEVER output words like 'abstract', 'visualization', 'futuristic', 'neon', "
         "'digital', 'network', 'animation', 'cyber', 'office', or 'people'."
     )
@@ -659,9 +676,31 @@ def _broll_video_queries(llm: GeminiClient, candidate: Candidate, entities: list
             qs = q.strip()
             if 3 < len(qs) < 45 and qs.upper() != "NONE" and not _slug_is_banned(qs):
                 cleaned.append(qs)
-        return cleaned[:2]
+        return cleaned[:3]
     except Exception:
         return []
+
+
+def _fallback_broll_queries(candidate: Candidate, entities: list[str]) -> list[str]:
+    """Konu ve anahtar kelimelere göre deterministik gerçek kamera B-roll yedek sorguları."""
+    haystack = f"{candidate.title} {candidate.summary or ''} {' '.join(entities)}".lower()
+    topic = (candidate.topic or "").lower()
+
+    if topic == "space" or _is_space_topic(candidate.title, entities):
+        return ["rocket launch pad", "satellite earth orbit"]
+    if topic == "chips" or any(k in haystack for k in ("chip", "gpu", "semiconductor", "wafer", "silicon", "nvidia", "intel", "amd", "tsmc", "processor")):
+        return ["microchip processor close up", "circuit board soldering macro"]
+    if topic == "robotics" or any(k in haystack for k in ("robot", "humanoid", "autonomous", "drone", "lidar", "self-driving")):
+        return ["robotic arm laboratory", "industrial robot factory"]
+    if topic == "security" or any(k in haystack for k in ("cyber", "hack", "breach", "vulnerability", "malware", "encryption", "privacy", "security", "fbi")):
+        return ["server room cables lights", "computer code monitor dark"]
+    if topic == "ai" or any(k in haystack for k in ("ai", "llm", "agent", "model", "openai", "anthropic", "gemini", "claude", "meta", "apple", "google", "microsoft")):
+        return ["data center server rack", "developer coding laptop screen"]
+    if topic == "software" or any(k in haystack for k in ("software", "app", "macos", "ios", "android", "browser", "cloud", "api", "developer")):
+        return ["programmer typing laptop code", "smartphone screen close up"]
+    if topic == "science" or any(k in haystack for k in ("biotech", "medical", "fda", "cancer", "quantum", "lab", "battery", "energy", "climate")):
+        return ["science laboratory microscope", "researcher laboratory equipment"]
+    return ["developer typing laptop screen", "server room hardware rack"]
 
 
 def _verify_video_relevance(
@@ -695,8 +734,10 @@ def _verify_video_relevance(
             f"News headline: {headline}\n"
             f"Entities: {', '.join(entities)}\n"
             f"Video metadata: {slug}\n\n"
-            "TASK: Look at this video thumbnail. Is it REAL-WORLD CAMERA FOOTAGE (NOT CGI, NOT abstract animation) "
-            "of physical technology/hardware/science/space equipment that DIRECTLY matches the headline above?\n"
+            "TASK: Look at this video thumbnail for an illustrative B-roll clip (labeled 'Temsili görüntü'). "
+            "Is it REAL-WORLD CAMERA FOOTAGE (NOT CGI, NOT abstract animation) of real technology, computing, "
+            "coding/screens, smartphones, servers/data centers, chips/hardware, robotics, laboratories, or space "
+            "that thematically fits this tech news story?\n"
             "Answer NO if it shows: abstract glowing lines/dots/particles/data visualizations/neon CGI/matrix graphics, "
             "nature/forest/animals/food/beach, smiling people/office meetings/handshakes, cartoons/games, watermarks, "
             "blurry footage, wrong brand logos, or anything off-topic.\n"

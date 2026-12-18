@@ -231,3 +231,55 @@ def test_banned_slug_words_block_irrelevant_and_abstract_stock():
     assert _slug_is_banned("https://pexels.com/video/amazon-rainforest-river-456")
     assert _slug_is_banned("https://www.pexels.com/video/abstract-data-visualization-in-motion-36252897/")
     assert not _slug_is_banned("https://pexels.com/video/microchip-silicon-wafer-789")
+
+
+def test_fallback_broll_queries_cover_tech_topics_without_banned_words():
+    from app.media.video_collector import _fallback_broll_queries, _slug_is_banned
+    from app.models import Candidate
+
+    for topic, title in [
+        ("ai", "OpenAI releases new coding agent"),
+        ("software", "macOS adds new developer tools"),
+        ("security", "FBI warns of cloud encryption breach"),
+        ("chips", "Nvidia unveils next-gen GPU silicon"),
+        ("space", "NASA prepares lunar satellite launch"),
+    ]:
+        queries = _fallback_broll_queries(Candidate(title=title, url="https://example.com", topic=topic), [])
+        assert len(queries) >= 2
+        assert all(not _slug_is_banned(q) for q in queries)
+
+
+def test_pexels_fetches_page2_when_page1_exhausted_and_accepts_up_to_90s(monkeypatch):
+    from types import SimpleNamespace
+    from unittest.mock import Mock
+    from app.media import video_collector
+
+    page1_videos = [
+        {
+            "id": i, "duration": 20, "url": f"https://pexels.com/video/used-{i}",
+            "image": f"https://img/{i}.jpg", "user": {"name": "A"},
+            "video_files": [{"file_type": "video/mp4", "width": 1920, "height": 1080, "link": f"https://v/used-{i}.mp4"}],
+        }
+        for i in range(1, 21)
+    ]
+    page2_videos = [
+        {
+            "id": 99, "duration": 75, "url": "https://pexels.com/video/server-rack-99",
+            "image": "https://img/99.jpg", "user": {"name": "B"},
+            "video_files": [{"file_type": "video/mp4", "width": 1080, "height": 1920, "link": "https://v/99.mp4"}],
+        }
+    ]
+    resp1 = Mock(status_code=200)
+    resp1.json.return_value = {"videos": page1_videos}
+    resp2 = Mock(status_code=200)
+    resp2.json.return_value = {"videos": page2_videos}
+
+    used = {f"pexels_id:{i}" for i in range(1, 21)}
+    monkeypatch.setattr(video_collector, "settings", lambda: SimpleNamespace(pexels_api_key="k"))
+    monkeypatch.setattr(video_collector, "_load_used_video_urls", lambda: used)
+    http_mock = Mock(side_effect=[resp1, resp2])
+    monkeypatch.setattr(video_collector, "http_get", http_mock)
+
+    results = video_collector._search_pexels_candidates("server rack")
+    assert http_mock.call_count == 2
+    assert [r["video_url"] for r in results] == ["https://v/99.mp4"]

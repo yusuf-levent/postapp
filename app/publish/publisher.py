@@ -162,6 +162,7 @@ def publish_platform(
         )
     else:
         st.state = "failed"
+        st.retry_at = 0
         st.last_error = result.error
         log.error("%s paylaşımı başarısız: %s", platform, result.error)
     return st
@@ -298,6 +299,8 @@ def recover_failed(
     thread_replies: list[dict] | None = None,
     max_total_attempts: int = RECOVERY_MAX_ATTEMPTS,
     recent: bool = True,
+    within_hard_limit: bool = True,
+    skip_platforms: set[str] | None = None,
     dry_run: bool = False,
     checkpoint: Callable[[], None] | None = None,
 ) -> dict[str, PlatformStatus]:
@@ -313,8 +316,14 @@ def recover_failed(
     now = datetime.now(timezone.utc)
     due = [
         st for st in latest.values()
-        if st.platform in captions and platform_recovery_due(
-            st.model_dump(), now, recent=recent, max_attempts=max_total_attempts,
+        if st.platform in captions
+        and not (skip_platforms and st.platform in skip_platforms and not st.external_id)
+        and platform_recovery_due(
+            st.model_dump(),
+            now,
+            recent=recent,
+            within_hard_limit=within_hard_limit,
+            max_attempts=max_total_attempts,
         )
     ]
     if any(not st.external_id for st in due):
