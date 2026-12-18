@@ -16072,97 +16072,6 @@
     "event_key": "openai_chatgpt_violence_risk_interventions"
   },
   {
-    "id": "2026-12-12-2100",
-    "date": "2026-12-12",
-    "slot": "21:00",
-    "type": "news",
-    "title_tr": "Göçmenlik sistemlerinde büyük veri açığı tespit edildi",
-    "original_title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
-    "source_urls": [
-      "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss"
-    ],
-    "canonical_url": "https://bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=rss&at_campaign=rss",
-    "entities": [
-      "Eaton Zveare",
-      "Electronic Arts",
-      "Sri Lanka",
-      "Ghana",
-      "Zambia",
-      "Nigeria",
-      "Fiji",
-      "Ethiopia"
-    ],
-    "event_type": "cybersecurity_vulnerability_disclosure",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b1d8cce466ad54a07824c58",
-        "permalink": "https://www.instagram.com/p/Dg26cZBiTwj/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "submitted",
-        "external_id": "6b24d18b081fd37b14a8a95e",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b1d8cedf30f22d706de8189",
-        "permalink": "https://x.com/2100857034526642176/status/2131812743531352543",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "18092406077290847",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg26HZuCTrO",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "submitted",
-        "external_id": "6b24d1a54242b7afb6306d94",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797573853
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b1d8d22669944ad5feaf2fa",
-        "permalink": "https://facebook.com/1351036918092059_122129326011484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-12T21:04:51+03:00",
-    "verified_claims_count": 8,
-    "topic": "security",
-    "primary_entity": "Eaton Zveare",
-    "event_key": "flaws-exposed-by-an-ethical-hacker-highl"
-  },
-  {
     "id": "2026-12-13-0900",
     "date": "2026-12-13",
     "slot": "09:00",
@@ -20042,5 +19951,96 @@
     "topic": "robotics",
     "primary_entity": "Matic",
     "event_key": "matic_robot_housekeeper_arms_launch"
+  },
+  {
+    "id": "2026-12-12-2100",
+    "date": "2026-12-12",
+    "slot": "21:00",
+    "type": "news",
+    "title_tr": "Göçmenlik sistemlerinde büyük veri açığı tespit edildi",
+    "original_title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss"
+    ],
+    "canonical_url": "https://bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=rss&at_campaign=rss",
+    "entities": [
+      "Eaton Zveare",
+      "Electronic Arts",
+      "Sri Lanka",
+      "Ghana",
+      "Zambia",
+      "Nigeria",
+      "Fiji",
+      "Ethiopia"
+    ],
+    "event_type": "cybersecurity_vulnerability_disclosure",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b1d8cce466ad54a07824c58",
+        "permalink": "https://www.instagram.com/p/Dg26cZBiTwj/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "published",
+        "external_id": "6b24d18b081fd37b14a8a95e",
+        "permalink": "https://tiktok.com/@tekno_pusula/video/7720525991910657300",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b1d8cedf30f22d706de8189",
+        "permalink": "https://x.com/2100857034526642176/status/2131812743531352543",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "18092406077290847",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg26HZuCTrO",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "submitted",
+        "external_id": "6b24d1a54242b7afb6306d94",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
+        "remote_status": "sending",
+        "retry_at": 1797573853
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b1d8d22669944ad5feaf2fa",
+        "permalink": "https://facebook.com/1351036918092059_122129326011484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-12T21:04:51+03:00",
+    "verified_claims_count": 8,
+    "topic": "security",
+    "primary_entity": "Eaton Zveare",
+    "event_key": "flaws-exposed-by-an-ethical-hacker-highl"
   }
 ]
