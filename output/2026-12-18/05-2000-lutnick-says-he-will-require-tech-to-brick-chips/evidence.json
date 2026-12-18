@@ -1,0 +1,287 @@
+{
+  "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+  "canonical_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+  "source_names": [
+    "TechCrunch",
+    "Engadget",
+    "Wired"
+  ],
+  "checked_at": "2026-12-18T20:03:46+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Ticaret Bakanı Howard Lutnick, Perşembe günü Senato Bankacılık, Konut ve Kentsel İşler Komitesi'nde düzenlenen bir oturumda ifade verdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "quote": "During a contentious Senate hearing on Thursday in which members of the Committee on Banking, Housing, and Urban Affairs grilled Commerce Secretary Howard Lutnick"
+        },
+        {
+          "url": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/",
+          "quote": "Commerce Secretary Howard Lutnick spent more than three hours testifying before the Senate Banking Committee"
+        },
+        {
+          "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
+          "quote": "Commerce Secretary Howard Lutnick came in for an intense, bipartisan grilling by the Senate Banking Committee on Thursday morning"
+        }
+      ]
+    },
+    {
+      "claim": "Howard Lutnick, Ticaret Bakanlığı'nın çip üreticilerinin ihracat kısıtlamalı çiplerin fiziksel konumlarını takip etmesini zorunlu kılacak bir kural üzerinde çalıştığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "quote": "He said his department would soon require all chip makers to track the physical locations of export-restricted chips."
+        }
+      ]
+    },
+    {
+      "claim": "Howard Lutnick, söz konusu kuralın önümüzdeki ay içinde görülebileceğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "quote": "That’s a rule we’re working on. I think you’ll see that over the next month,” Lutnick testified."
+        }
+      ]
+    },
+    {
+      "claim": "Howard Lutnick, Nvidia'nın GPU'larını devre dışı bırakacak teknolojiyi sunması gereken şirketlerden biri olduğunu ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "quote": "A couple of hours later, Lutnick returned to the idea, specifically naming Nvidia as one of the chip companies he thinks should deliver the GPU-bricking tech."
+        }
+      ]
+    },
+    {
+      "claim": "Nvidia, geçen ay ABD dışındaki bulut sağlayıcılarının 2025 yılında piyasaya sürülen Fleet Intelligence yazılımını kullanmasını zorunlu tutacağını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "quote": "Last month, Nvidia said it would require non-US neocloud providers to include its Fleet Intelligence software, released in 2025 as an optional tool for cloud providers."
+        }
+      ]
+    },
+    {
+      "claim": "Intel ve AMD gibi şirketler de ihracat kısıtlamalı çipler satmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "quote": "Companies such as Intel and AMD also sell export restricted chips"
+        }
+      ]
+    },
+    {
+      "claim": "Çin, Nvidia'nın satmasına izin verilen tüm H200 çiplerini satın almayı reddetti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "quote": "The country wouldn’t let its companies buy all the Nvidia H200s that the GPU maker was allowed to sell."
+        }
+      ]
+    },
+    {
+      "claim": "ABD, Nvidia'nın H200 çipleri için Çin'e yönelik ihracat onayını iptal etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "quote": "The U.S. has since revoked export approval to China for those chips."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Ticaret Bakanı Howard Lutnick, Perşembe günü Senato Bankacılık, Konut ve Kentsel İşler Komitesi'nde düzenlenen bir oturumda ifade verdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "quote": "During a contentious Senate hearing on Thursday in which members of the Committee on Banking, Housing, and Urban Affairs grilled Commerce Secretary Howard Lutnick"
+        },
+        {
+          "url": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/",
+          "quote": "Commerce Secretary Howard Lutnick spent more than three hours testifying before the Senate Banking Committee"
+        },
+        {
+          "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
+          "quote": "Commerce Secretary Howard Lutnick came in for an intense, bipartisan grilling by the Senate Banking Committee on Thursday morning"
+        }
+      ]
+    },
+    {
+      "claim": "Howard Lutnick, Ticaret Bakanlığı'nın çip üreticilerinin ihracat kısıtlamalı çiplerin fiziksel konumlarını takip etmesini zorunlu kılacak bir kural üzerinde çalıştığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "quote": "He said his department would soon require all chip makers to track the physical locations of export-restricted chips."
+        }
+      ]
+    },
+    {
+      "claim": "Howard Lutnick, söz konusu kuralın önümüzdeki ay içinde görülebileceğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "quote": "That’s a rule we’re working on. I think you’ll see that over the next month,” Lutnick testified."
+        }
+      ]
+    },
+    {
+      "claim": "Howard Lutnick, Nvidia'nın GPU'larını devre dışı bırakacak teknolojiyi sunması gereken şirketlerden biri olduğunu ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "quote": "A couple of hours later, Lutnick returned to the idea, specifically naming Nvidia as one of the chip companies he thinks should deliver the GPU-bricking tech."
+        }
+      ]
+    },
+    {
+      "claim": "Nvidia, geçen ay ABD dışındaki bulut sağlayıcılarının 2025 yılında piyasaya sürülen Fleet Intelligence yazılımını kullanmasını zorunlu tutacağını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "quote": "Last month, Nvidia said it would require non-US neocloud providers to include its Fleet Intelligence software, released in 2025 as an optional tool for cloud providers."
+        }
+      ]
+    },
+    {
+      "claim": "Intel ve AMD gibi şirketler de ihracat kısıtlamalı çipler satmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "quote": "Companies such as Intel and AMD also sell export restricted chips"
+        }
+      ]
+    },
+    {
+      "claim": "Çin, Nvidia'nın satmasına izin verilen tüm H200 çiplerini satın almayı reddetti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "quote": "The country wouldn’t let its companies buy all the Nvidia H200s that the GPU maker was allowed to sell."
+        }
+      ]
+    },
+    {
+      "claim": "ABD, Nvidia'nın H200 çipleri için Çin'e yönelik ihracat onayını iptal etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "quote": "The U.S. has since revoked export approval to China for those chips."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Ticaret Bakanı Howard Lutnick, Perşembe günü Senato Bankacılık, Konut ve Kentsel İşler Komitesi'nde düzenlenen bir oturumda ifade verdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "quote": "During a contentious Senate hearing on Thursday in which members of the Committee on Banking, Housing, and Urban Affairs grilled Commerce Secretary Howard Lutnick"
+        },
+        {
+          "url": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/",
+          "quote": "Commerce Secretary Howard Lutnick spent more than three hours testifying before the Senate Banking Committee"
+        },
+        {
+          "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
+          "quote": "Commerce Secretary Howard Lutnick came in for an intense, bipartisan grilling by the Senate Banking Committee on Thursday morning"
+        }
+      ]
+    },
+    {
+      "claim": "Howard Lutnick, Ticaret Bakanlığı'nın çip üreticilerinin ihracat kısıtlamalı çiplerin fiziksel konumlarını takip etmesini zorunlu kılacak bir kural üzerinde çalıştığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "quote": "He said his department would soon require all chip makers to track the physical locations of export-restricted chips."
+        }
+      ]
+    },
+    {
+      "claim": "Howard Lutnick, söz konusu kuralın önümüzdeki ay içinde görülebileceğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "quote": "That’s a rule we’re working on. I think you’ll see that over the next month,” Lutnick testified."
+        }
+      ]
+    },
+    {
+      "claim": "Howard Lutnick, Nvidia'nın GPU'larını devre dışı bırakacak teknolojiyi sunması gereken şirketlerden biri olduğunu ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "quote": "A couple of hours later, Lutnick returned to the idea, specifically naming Nvidia as one of the chip companies he thinks should deliver the GPU-bricking tech."
+        }
+      ]
+    },
+    {
+      "claim": "Nvidia, geçen ay ABD dışındaki bulut sağlayıcılarının 2025 yılında piyasaya sürülen Fleet Intelligence yazılımını kullanmasını zorunlu tutacağını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "quote": "Last month, Nvidia said it would require non-US neocloud providers to include its Fleet Intelligence software, released in 2025 as an optional tool for cloud providers."
+        }
+      ]
+    },
+    {
+      "claim": "Intel ve AMD gibi şirketler de ihracat kısıtlamalı çipler satmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "quote": "Companies such as Intel and AMD also sell export restricted chips"
+        }
+      ]
+    },
+    {
+      "claim": "Çin, Nvidia'nın satmasına izin verilen tüm H200 çiplerini satın almayı reddetti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "quote": "The country wouldn’t let its companies buy all the Nvidia H200s that the GPU maker was allowed to sell."
+        }
+      ]
+    },
+    {
+      "claim": "ABD, Nvidia'nın H200 çipleri için Çin'e yönelik ihracat onayını iptal etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "quote": "The U.S. has since revoked export approval to China for those chips."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/": 3530,
+    "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/": 7938,
+    "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/": 4820
+  }
+}

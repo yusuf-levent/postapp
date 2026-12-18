@@ -1,0 +1,130 @@
+{
+  "cover": {
+    "category_label": "Teknoloji Politikası",
+    "title": "Ticaret Bakanlığı, İhracat Kısıtlamalı Çipler İçin Uzaktan Kilitleme Planlıyor",
+    "highlight_words": [
+      "Ticaret Bakanlığı",
+      "Uzaktan Kilitleme",
+      "Çip İhracatı"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "Bakan Howard Lutnick, Senato oturumunda çip takibi ve devre dışı bırakma teknolojileri üzerine yeni düzenlemeleri açıkladı.",
+    "source_tags": [
+      "TechCrunch",
+      "Engadget",
+      "Wired"
+    ]
+  },
+  "problem": {
+    "heading": "İhracat Kısıtlamaları ve Kaçak Çip Sorunu",
+    "cards": [
+      {
+        "card_title": "Denetim Zorlukları",
+        "card_body": "ABD, belirli yüksek performanslı çiplerin Çin'e ihracatını kısıtlıyor. Ancak bu çiplerin fiziksel olarak nereye gittiğini ve nasıl kullanıldığını takip etmek büyük bir lojistik ve güvenlik sorunu oluşturuyor."
+      },
+      {
+        "card_title": "Senato'da Gergin Oturum",
+        "card_body": "Ticaret Bakanı Howard Lutnick, Senato Bankacılık Komitesi'nde üç saatten fazla süren yoğun bir oturumda, ihracat kısıtlamalarının uygulanması konusundaki eleştirileri yanıtladı."
+      }
+    ],
+    "code_block": ""
+  },
+  "steps": [
+    {
+      "heading": "Yeni Kural: Fiziksel Konum Takibi",
+      "cards": [
+        {
+          "card_title": "Konum Takibi Zorunluluğu",
+          "card_body": "Lutnick, Ticaret Bakanlığı'nın çip üreticilerini, ihracat kısıtlamasına tabi olan tüm çiplerin fiziksel konumlarını takip etmeye zorlayacak bir kural üzerinde çalıştığını belirtti."
+        },
+        {
+          "card_title": "Zaman Çizelgesi",
+          "card_body": "Bakan, bu yeni düzenlemenin önümüzdeki ay içerisinde kamuoyuna açıklanabileceğini ifade etti."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "GPU'ları Devre Dışı Bırakma Teknolojisi",
+      "cards": [
+        {
+          "card_title": "Uzaktan Kilitleme (Bricking)",
+          "card_body": "Bakanlık, kısıtlamaları ihlal eden veya kaçak yollarla Çin'e giren GPU'ların uzaktan devre dışı bırakılmasını (bricking) sağlayacak teknolojilerin geliştirilmesini talep ediyor."
+        },
+        {
+          "card_title": "Nvidia'nın Rolü",
+          "card_body": "Lutnick, Nvidia'yı bu 'devre dışı bırakma' teknolojisini sunması gereken şirketler arasında özel olarak işaret etti. Intel ve AMD gibi diğer üreticiler de benzer kısıtlamalara tabi."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "Mevcut Durum ve Nvidia Yazılımı",
+      "cards": [
+        {
+          "card_title": "H200 İhracat İptali",
+          "card_body": "ABD, Nvidia'nın H200 çipleri için Çin'e yönelik ihracat onayını iptal etti. Çin tarafı ise izin verilen H200 çiplerinin tamamını satın almayı reddetti."
+        },
+        {
+          "card_title": "Fleet Intelligence Yazılımı",
+          "card_body": "Nvidia, 2025 yılında bulut sağlayıcıları için isteğe bağlı bir araç olarak piyasaya sürülen Fleet Intelligence yazılımını, ABD dışındaki bulut sağlayıcılarının kullanmasını zorunlu tutacağını duyurdu."
+        }
+      ],
+      "code_block": ""
+    }
+  ],
+  "cta": {
+    "question": "Sizce donanım seviyesinde uzaktan kilitleme teknolojisi, ihracat kısıtlamalarını denetlemek için yeterli bir çözüm mü?",
+    "reminder_line": "Teknoloji dünyasındaki güncel gelişmeleri takip etmek için bizi izlemeye devam edin."
+  },
+  "context": {
+    "heading": "İhracat Kısıtlamaları ve Kaçak Çip Sorunu",
+    "cards": [
+      {
+        "card_title": "Denetim Zorlukları",
+        "card_body": "ABD, belirli yüksek performanslı çiplerin Çin'e ihracatını kısıtlıyor. Ancak bu çiplerin fiziksel olarak nereye gittiğini ve nasıl kullanıldığını takip etmek büyük bir lojistik ve güvenlik sorunu oluşturuyor."
+      },
+      {
+        "card_title": "Senato'da Gergin Oturum",
+        "card_body": "Ticaret Bakanı Howard Lutnick, Senato Bankacılık Komitesi'nde üç saatten fazla süren yoğun bir oturumda, ihracat kısıtlamalarının uygulanması konusundaki eleştirileri yanıtladı."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "💡",
+    "stat_caption": "Yeni Kural: Fiziksel Konum Takibi",
+    "stat_quote": ""
+  },
+  "details": {
+    "heading": "GPU'ları Devre Dışı Bırakma Teknolojisi",
+    "cards": [
+      {
+        "card_title": "Uzaktan Kilitleme (Bricking)",
+        "card_body": "Bakanlık, kısıtlamaları ihlal eden veya kaçak yollarla Çin'e giren GPU'ların uzaktan devre dışı bırakılmasını (bricking) sağlayacak teknolojilerin geliştirilmesini talep ediyor."
+      },
+      {
+        "card_title": "Nvidia'nın Rolü",
+        "card_body": "Lutnick, Nvidia'yı bu 'devre dışı bırakma' teknolojisini sunması gereken şirketler arasında özel olarak işaret etti. Intel ve AMD gibi diğer üreticiler de benzer kısıtlamalara tabi."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Mevcut Durum ve Nvidia Yazılımı",
+    "cards": [
+      {
+        "card_title": "H200 İhracat İptali",
+        "card_body": "ABD, Nvidia'nın H200 çipleri için Çin'e yönelik ihracat onayını iptal etti. Çin tarafı ise izin verilen H200 çiplerinin tamamını satın almayı reddetti."
+      },
+      {
+        "card_title": "Fleet Intelligence Yazılımı",
+        "card_body": "Nvidia, 2025 yılında bulut sağlayıcıları için isteğe bağlı bir araç olarak piyasaya sürülen Fleet Intelligence yazılımını, ABD dışındaki bulut sağlayıcılarının kullanmasını zorunlu tutacağını duyurdu."
+      }
+    ]
+  },
+  "tag_label_2": "NEDEN ÖNEMLİ?",
+  "tag_label_3": "İPUCU",
+  "tag_label_4": "ADIM ADIM",
+  "tag_label_5": "PRATİK",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}

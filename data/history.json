@@ -20307,5 +20307,93 @@
     "topic": "science",
     "primary_entity": "Xcimer Energy",
     "event_key": "xcimer_fusion_power_plant_peer_review"
+  },
+  {
+    "id": "2026-12-18-2000",
+    "date": "2026-12-18",
+    "slot": "20:00",
+    "type": "edu",
+    "title_tr": "Ticaret Bakanlığı, İhracat Kısıtlamalı Çipler İçin Uzaktan Kilitleme Planlıyor",
+    "original_title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+    "entities": [
+      "US Department of Commerce",
+      "Howard Lutnick",
+      "Nvidia",
+      "Committee on Banking, Housing, and Urban Affairs",
+      "Commerce Department"
+    ],
+    "event_type": "policy_proposal",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-18T20:10:11+03:00",
+    "verified_claims_count": 8,
+    "topic": "chips",
+    "primary_entity": "US Department of Commerce",
+    "event_key": "lutnick_chip_bricking_software_proposal"
   }
 ]

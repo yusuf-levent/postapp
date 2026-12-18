@@ -1,0 +1,35 @@
+{
+  "pipeline_version": 2,
+  "slot": "20:00",
+  "type": "edu",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 413.1,
+  "candidates_tried": 1,
+  "gemini_calls": 26,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 25
+  },
+  "canonical_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+  "entities": [
+    "US Department of Commerce",
+    "Howard Lutnick",
+    "Nvidia",
+    "Committee on Banking, Housing, and Urban Affairs",
+    "Commerce Department"
+  ],
+  "event_type": "policy_proposal",
+  "topic": "chips",
+  "primary_entity": "US Department of Commerce",
+  "event_key": "lutnick_chip_bricking_software_proposal",
+  "editorial": {
+    "index": 9,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 7,
+    "topic": "chips",
+    "primary_entity": "US Department of Commerce",
+    "event_key": "lutnick_chip_bricking_software_proposal",
+    "reason": "Ticaret Bakanı Lutnick'in, ihraç edilen çiplere uzaktan devre dışı bırakma (bricking) yazılımı zorunluluğu getirme önerisi, çip güvenliği ve jeopolitik kontrol mekanizmalarında önemli bir teknik/politik kırılma."
+  },
+  "generated_at": "2026-12-18T20:10:11+03:00"
+}
