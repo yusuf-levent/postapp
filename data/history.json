@@ -18587,99 +18587,6 @@
     "event_key": "tesla-gets-the-green-light-for-fsd-rollo"
   },
   {
-    "id": "2026-12-15-1500",
-    "date": "2026-12-15",
-    "slot": "15:00",
-    "type": "news",
-    "title_tr": "Google Gemini Agent Duyuruldu",
-    "original_title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
-    "source_urls": [
-      "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/"
-    ],
-    "canonical_url": "https://engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook",
-    "entities": [
-      "Google",
-      "Gemini Agent",
-      "Meta",
-      "Muse",
-      "OpenAI",
-      "Dot",
-      "Calendar",
-      "Gmail",
-      "Drive",
-      "Messages"
-    ],
-    "event_type": "product_launch",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b212d32f070017933bdf51b",
-        "permalink": "https://www.instagram.com/p/Dg9_5jaIDCP/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "failed",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 3,
-        "last_error": "Buffer LimitReachedError: You have already scheduled the maximum number of image posts TikTok allows in a day (15). Please consider scheduling this post for another day.",
-        "remote_status": "",
-        "retry_at": 1797575648
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b212d4f1900d488d19dbe68",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2132809561455075521",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "18095997830215426",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg9_aZCkYlF",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "failed",
-        "external_id": "6b24d767b91efb23171be42c",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "This post is hitting some limits with LinkedIn at the moment. Check back later and try it again.",
-        "remote_status": "error",
-        "retry_at": 0
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b212d7b189bd94cb910302c",
-        "permalink": "https://facebook.com/1351036918092059_122129791155484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-15T15:06:04+03:00",
-    "verified_claims_count": 8,
-    "topic": "ai",
-    "primary_entity": "Google",
-    "event_key": "google_gemini_agent_launch"
-  },
-  {
     "id": "2026-12-16-0900",
     "date": "2026-12-16",
     "slot": "09:00",
@@ -20042,5 +19949,98 @@
     "topic": "robotics",
     "primary_entity": "Kodiak",
     "event_key": "kodiak_driverless_freight_runs_texas"
+  },
+  {
+    "id": "2026-12-15-1500",
+    "date": "2026-12-15",
+    "slot": "15:00",
+    "type": "news",
+    "title_tr": "Google Gemini Agent Duyuruldu",
+    "original_title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
+    "source_urls": [
+      "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/"
+    ],
+    "canonical_url": "https://engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook",
+    "entities": [
+      "Google",
+      "Gemini Agent",
+      "Meta",
+      "Muse",
+      "OpenAI",
+      "Dot",
+      "Calendar",
+      "Gmail",
+      "Drive",
+      "Messages"
+    ],
+    "event_type": "product_launch",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b212d32f070017933bdf51b",
+        "permalink": "https://www.instagram.com/p/Dg9_5jaIDCP/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "submitted",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 4,
+        "last_error": "Buffer LimitReachedError: You have already scheduled the maximum number of image posts TikTok allows in a day (15). Please consider scheduling this post for another day.",
+        "remote_status": "",
+        "retry_at": 1797575648
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b212d4f1900d488d19dbe68",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2132809561455075521",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "18095997830215426",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/Dg9_aZCkYlF",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "failed",
+        "external_id": "6b24d767b91efb23171be42c",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "This post is hitting some limits with LinkedIn at the moment. Check back later and try it again.",
+        "remote_status": "error",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b212d7b189bd94cb910302c",
+        "permalink": "https://facebook.com/1351036918092059_122129791155484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-15T15:06:04+03:00",
+    "verified_claims_count": 8,
+    "topic": "ai",
+    "primary_entity": "Google",
+    "event_key": "google_gemini_agent_launch"
   }
 ]
