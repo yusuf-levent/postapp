@@ -20436,12 +20436,12 @@
       },
       {
         "platform": "x",
-        "state": "submitted",
-        "external_id": "",
+        "state": "failed",
+        "external_id": "6b25760fe7c97fdf6b2708b5",
         "permalink": "",
         "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
+        "last_error": "Buffer gönderimi hata ile tamamlandı.",
+        "remote_status": "error",
         "retry_at": 0
       },
       {
