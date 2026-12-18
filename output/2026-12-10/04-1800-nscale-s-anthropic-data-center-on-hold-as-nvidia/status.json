@@ -13,13 +13,13 @@
     },
     "tiktok": {
       "platform": "tiktok",
-      "state": "submitted",
+      "state": "published",
       "external_id": "6b24ce7387fe2d6a446f70bb",
-      "permalink": "",
+      "permalink": "https://tiktok.com/@tekno_pusula/video/7720522598911675668",
       "attempts": 1,
-      "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-      "remote_status": "sending",
-      "retry_at": 1797573854
+      "last_error": "",
+      "remote_status": "sent",
+      "retry_at": 0
     },
     "x": {
       "platform": "x",

@@ -16072,95 +16072,6 @@
     "event_key": "openai_chatgpt_violence_risk_interventions"
   },
   {
-    "id": "2026-12-10-1800",
-    "date": "2026-12-10",
-    "slot": "18:00",
-    "type": "news",
-    "title_tr": "Nscale Batı Virginia Projesini Askıya Aldı",
-    "original_title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
-    ],
-    "canonical_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites",
-    "entities": [
-      "Nscale",
-      "NVIDIA",
-      "Anthropic",
-      "Nvidia",
-      "Monarch Compute Campus",
-      "West Virginia MetroNews"
-    ],
-    "event_type": "project_pause",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b1ac21da40cefe7b8d58dbe",
-        "permalink": "https://www.instagram.com/p/DgxdIzYkdGU/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "submitted",
-        "external_id": "6b24ce7387fe2d6a446f70bb",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "x",
-        "state": "published",
-        "external_id": "6b1ac23ae968c730bc5c9d48",
-        "permalink": "https://twitter.com/tekno_pusulatr/status/2131045316749090944",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "18139780402671715",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/DgxdHo_m7qI",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "submitted",
-        "external_id": "6b24ce8db91efb231718f55a",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-        "remote_status": "sending",
-        "retry_at": 1797573854
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b1ac267e968c730bc5caed4",
-        "permalink": "https://facebook.com/1351036918092059_122128890291484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-10T18:15:30+03:00",
-    "verified_claims_count": 8,
-    "topic": "chips",
-    "primary_entity": "Nscale",
-    "event_key": "nscale_anthropic_datacenter_halt"
-  },
-  {
     "id": "2026-12-10-2000",
     "date": "2026-12-10",
     "slot": "20:00",
@@ -20042,5 +19953,94 @@
     "topic": "ai",
     "primary_entity": "Hugging Face",
     "event_key": "huggingface_lenovo_thinkstation_slm_guide"
+  },
+  {
+    "id": "2026-12-10-1800",
+    "date": "2026-12-10",
+    "slot": "18:00",
+    "type": "news",
+    "title_tr": "Nscale Batı Virginia Projesini Askıya Aldı",
+    "original_title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites",
+    "entities": [
+      "Nscale",
+      "NVIDIA",
+      "Anthropic",
+      "Nvidia",
+      "Monarch Compute Campus",
+      "West Virginia MetroNews"
+    ],
+    "event_type": "project_pause",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b1ac21da40cefe7b8d58dbe",
+        "permalink": "https://www.instagram.com/p/DgxdIzYkdGU/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "published",
+        "external_id": "6b24ce7387fe2d6a446f70bb",
+        "permalink": "https://tiktok.com/@tekno_pusula/video/7720522598911675668",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "published",
+        "external_id": "6b1ac23ae968c730bc5c9d48",
+        "permalink": "https://twitter.com/tekno_pusulatr/status/2131045316749090944",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "18139780402671715",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/DgxdHo_m7qI",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "submitted",
+        "external_id": "6b24ce8db91efb231718f55a",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
+        "remote_status": "sending",
+        "retry_at": 1797573854
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b1ac267e968c730bc5caed4",
+        "permalink": "https://facebook.com/1351036918092059_122128890291484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-10T18:15:30+03:00",
+    "verified_claims_count": 8,
+    "topic": "chips",
+    "primary_entity": "Nscale",
+    "event_key": "nscale_anthropic_datacenter_halt"
   }
 ]
