@@ -1,0 +1,44 @@
+{
+  "duration": 10.88,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Mistral İki Yeni Açık Ağırlıklı Model Çıkardı",
+      "body": "Fransız yapay zeka girişimi Mistral Nano ve Mistral Flash 5 modellerini duyurdu."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "İki Yeni Model",
+      "body": "Fransız yapay zeka girişimi Mistral, Perşembe günü Mistral Nano ve Mistral Flash 5 adında iki yeni açık ağırlıklı model çıkardı."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Flash 5 Modeli",
+      "body": "Bilim Başkan Yardımcısı Pierre Stock, Mistral Flash 5 modelinin bu hafta başında çıkarılan DeepSeek'in en son modeliyle eşit düzeyde olduğunu belirtti."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Veri Merkezi Yatırımı",
+      "body": "Şirket, Fransa'da veri merkezlerini genişletmek için bu hafta başında 229 milyon euro borç finansmanı açıkladı."
+    }
+  ],
+  "bounds": [
+    0.0,
+    2.72,
+    5.44,
+    8.16,
+    10.88
+  ],
+  "probe": {
+    "duration": 10.9,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1368759
+  },
+  "music": true,
+  "orig_audio": false
+}

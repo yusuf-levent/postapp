@@ -1,0 +1,74 @@
+{
+  "cover": {
+    "category_label": "YAPAY ZEKA",
+    "title": "Mistral İki Yeni Açık Ağırlıklı Model Çıkardı",
+    "highlight_words": [
+      "Mistral",
+      "Açık Ağırlıklı",
+      "Model"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "Fransız yapay zeka girişimi Mistral Nano ve Mistral Flash 5 modellerini duyurdu.",
+    "source_tags": [
+      "TECHCRUNCH"
+    ]
+  },
+  "context": {
+    "heading": "Mistral'den Yeni Modeller",
+    "cards": [
+      {
+        "card_title": "İki Yeni Model",
+        "card_body": "Fransız yapay zeka girişimi Mistral, Perşembe günü Mistral Nano ve Mistral Flash 5 adında iki yeni açık ağırlıklı model çıkardı."
+      },
+      {
+        "card_title": "Hızlı Geliştirme",
+        "card_body": "Mistral Flash 5, en son amiral gemisi modelinin piyasaya sürülmesinden sadece dört ay sonra yayınlandı."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "422B",
+    "stat_caption": "Mistral'in en son modelinin parametre sayısı",
+    "stat_quote": "Mistral’s latest model is seven times smaller than Kimi, which might give businesses a reason to switch, said Stock."
+  },
+  "details": {
+    "heading": "Performans ve Karşılaştırmalar",
+    "cards": [
+      {
+        "card_title": "Flash 5 Modeli",
+        "card_body": "Bilim Başkan Yardımcısı Pierre Stock, Mistral Flash 5 modelinin bu hafta başında çıkarılan DeepSeek'in en son modeliyle eşit düzeyde olduğunu belirtti."
+      },
+      {
+        "card_title": "Nano Modeli",
+        "card_body": "Pierre Stock, Mistral Nano'nun Anthropic'in Claude Haiku 5.5 modeliyle performans olarak eşit olduğunu ifade etti."
+      },
+      {
+        "card_title": "Zeka Endeksi",
+        "card_body": "Artificial Analysis değerlendirmesine göre Flash 5, Amazon'un Ergo modelini zeka endeksinde geride bıraktı."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Altyapı ve Hedefler",
+    "cards": [
+      {
+        "card_title": "Veri Merkezi Yatırımı",
+        "card_body": "Şirket, Fransa'da veri merkezlerini genişletmek için bu hafta başında 229 milyon euro borç finansmanı açıkladı."
+      },
+      {
+        "card_title": "2027 Hedefi",
+        "card_body": "Pierre Stock, Mistral'in amacının 2027 yılına kadar sınırın pacesini kendi şartlarında dikte etmek olduğunu söyledi."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Sizce açık ağırlıklı yapay zeka modellerinin bu kadar hızlı gelişmesi sektörü nasıl etkileyecek?",
+    "reminder_line": "Teknoloji dünyasındaki gelişmeleri kaçırmamak için takipte kalın."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Mistral AI</title><path d=\"M17.143 3.429v3.428h-3.429v3.429h-3.428V6.857H6.857V3.43H3.43v13.714H0v3.428h10.286v-3.428H6.857v-3.429h3.429v3.429h3.429v-3.429h3.428v3.429h-3.428v3.428H24v-3.428h-3.43V3.429z\"/></svg>"
+}

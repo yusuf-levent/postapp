@@ -1,0 +1,47 @@
+{
+  "pipeline_version": 2,
+  "slot": "15:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 171.9,
+  "candidates_tried": 7,
+  "gemini_calls": 42,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 15,
+    "gemini-3.1-flash-lite": 23
+  },
+  "canonical_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+  "entities": [
+    "Mistral",
+    "Mistral Nano",
+    "Mistral Flash 5",
+    "Pierre Stock",
+    "DeepSeek",
+    "Thinking Machines",
+    "Inkling 2 Small",
+    "Anthropic",
+    "Claude Haiku 5.5",
+    "Artificial Analysis",
+    "Amazon",
+    "Ergo",
+    "V4.1 Flash",
+    "Moonshot",
+    "Kimi K3.1",
+    "Nvidia"
+  ],
+  "event_type": "product_launch",
+  "topic": "ai",
+  "primary_entity": "Mistral",
+  "event_key": "mistral_open_weight_models_launch_2026",
+  "editorial": {
+    "index": 6,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 7,
+    "topic": "ai",
+    "primary_entity": "Mistral",
+    "event_key": "mistral_open_weight_models_launch_2026",
+    "reason": "Mistral'ın verimli ve açık ağırlıklı yeni yapay zeka modellerini duyurması."
+  },
+  "generated_at": "2026-12-19T15:05:41+03:00"
+}
