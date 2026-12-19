@@ -2,3 +2,4 @@
 
 - ⚠️ `09:00` [news] OpenAI ve Etched, Çıkarım Yazılımını Otomatize Ediyor — 5/6 platform
 - ✅ `12:00` [news] Google, Gemini Helium modelini duyurdu — 6/6 platform
+- ⚠️ `15:00` [news] Mistral İki Yeni Açık Ağırlıklı Model Çıkardı — 3/6 platform
