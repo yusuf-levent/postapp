@@ -5,3 +5,4 @@
 - ✅ `15:00` [news] Mistral İki Yeni Açık Ağırlıklı Model Çıkardı — 6/6 platform
 - ✅ `18:00` [news] Greyshark Drone Sürüleri Yunus Gibi İletişim Kuruyor — 6/6 platform
 - ✅ `20:00` [edu] PIN Kodunuzu Güçlendirmenin Yolları — 6/6 platform
+- ⚠️ `21:00` [news] Tesla Cybercab Austin'de bariyerlere çarptı — 3/6 platform
