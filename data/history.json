@@ -20966,12 +20966,12 @@
       },
       {
         "platform": "tiktok",
-        "state": "submitted",
-        "external_id": "",
+        "state": "failed",
+        "external_id": "6b26c749cdca2b4c2a2c54e3",
         "permalink": "",
         "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
+        "last_error": "TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue",
+        "remote_status": "error",
         "retry_at": 0
       },
       {
