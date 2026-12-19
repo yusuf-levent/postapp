@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg",
+      "local_path": "/home/runner/work/postapp/postapp/output/2026-12-19/04-1800-drone-swarm-talks-like-dolphins-to-hide-military/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "width": 1152,
+      "height": 648,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pexels",
+      "url": "https://videos.pexels.com/video-files/39288305/16717371_1080_1920_120fps.mp4",
+      "license": "Pexels License",
+      "author": "Kubilay  Öztürk",
+      "credit_url": "https://www.pexels.com/video/submarine-with-turkish-flag-on-turkish-coastline-39288305/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Desert of Lost Souls",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Desert%20of%20Lost%20Souls.mp3"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+  "canonical_url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+  "source_names": [
+    "Ars Technica"
+  ],
+  "checked_at": "2026-12-19T18:02:57+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Yunus iletişimini taklit edebilen su altı drone sürüleri, 2027 yılında Avrupa yakınlarındaki deniz altı kablolarını devriye gezmeye başlayabilir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "quote": "Underwater drone swarms capable of mimicking dolphin communication could begin patrolling subsea cables near Europe in 2027 while keeping an eye out for lurking military submarines and explosive naval mines."
+        }
+      ]
+    },
+    {
+      "claim": "Greyshark otonom su altı aracı, Almanya'nın Bremen merkezli savunma teknolojisi şirketi Euroatlas tarafından Berlin merkezli EvoLogics ortaklığıyla geliştirilmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "quote": "The Greyshark autonomous underwater vehicle, designed for stealthy surveillance missions, was developed by Euroatlas, a Bremen-based defense technology company in Germany, in partnership with the Berlin-based company EvoLogics."
+        }
+      ]
+    },
+    {
+      "claim": "İki isimsiz Avrupa hükümeti, ilk Greyshark teslimatlarını 2026 yılının sonundan önce beklemektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "quote": "First customers include two unnamed European governments, which are expecting their first Greyshark deliveries before the end of 2026."
+        }
+      ]
+    },
+    {
+      "claim": "Euroatlas baş strateji ve ortaklıklar sorumlusu Verineia Codrean, drone'ların kendi aralarında iletişim kurarken konumlarını ifşa etmediğini belirtmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "quote": "“When they communicate between themselves, they don’t reveal their position, and that’s very important if you perform an anti-submarine warfare operation,” Verineia Codrean, chief strategy and partnerships officer at Euroatlas, told Ars."
+        }
+      ]
+    },
+    {
+      "claim": "Greyshark drone'ları, düşman bir denizaltı tespit edildiğinde diğer drone'ları gizlice uyarmak için yunus benzeri akustik sinyaller kullanabilmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "quote": "A Greyshark drone that discovers a potentially hostile submarine nearby could use the dolphin-like acoustic signals to secretly alert other Greyshark drones, Codrean explained."
+        }
+      ]
+    },
+    {
+      "claim": "Sürüden en uzaktaki Greyshark drone'u, üsse rapor vermek üzere yüzeye çıkmadan önce düşman denizaltısından güvenli bir mesafeye ulaşmak için saatte 14 knot azami hızla hareket edebilmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "quote": "While most of the drone swarm continues its mission, the drone farthest away could travel at its fastest speed of 14 knots to reach a safe distance from the enemy submarine before surfacing to report back to base."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Yunus iletişimini taklit edebilen su altı drone sürüleri, 2027 yılında Avrupa yakınlarındaki deniz altı kablolarını devriye gezmeye başlayabilir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "quote": "Underwater drone swarms capable of mimicking dolphin communication could begin patrolling subsea cables near Europe in 2027 while keeping an eye out for lurking military submarines and explosive naval mines."
+        }
+      ]
+    },
+    {
+      "claim": "Greyshark otonom su altı aracı, Almanya'nın Bremen merkezli savunma teknolojisi şirketi Euroatlas tarafından Berlin merkezli EvoLogics ortaklığıyla geliştirilmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "quote": "The Greyshark autonomous underwater vehicle, designed for stealthy surveillance missions, was developed by Euroatlas, a Bremen-based defense technology company in Germany, in partnership with the Berlin-based company EvoLogics."
+        }
+      ]
+    },
+    {
+      "claim": "İki isimsiz Avrupa hükümeti, ilk Greyshark teslimatlarını 2026 yılının sonundan önce beklemektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "quote": "First customers include two unnamed European governments, which are expecting their first Greyshark deliveries before the end of 2026."
+        }
+      ]
+    },
+    {
+      "claim": "Euroatlas baş strateji ve ortaklıklar sorumlusu Verineia Codrean, drone'ların kendi aralarında iletişim kurarken konumlarını ifşa etmediğini belirtmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "quote": "“When they communicate between themselves, they don’t reveal their position, and that’s very important if you perform an anti-submarine warfare operation,” Verineia Codrean, chief strategy and partnerships officer at Euroatlas, told Ars."
+        }
+      ]
+    },
+    {
+      "claim": "Greyshark drone'ları, düşman bir denizaltı tespit edildiğinde diğer drone'ları gizlice uyarmak için yunus benzeri akustik sinyaller kullanabilmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "quote": "A Greyshark drone that discovers a potentially hostile submarine nearby could use the dolphin-like acoustic signals to secretly alert other Greyshark drones, Codrean explained."
+        }
+      ]
+    },
+    {
+      "claim": "Sürüden en uzaktaki Greyshark drone'u, üsse rapor vermek üzere yüzeye çıkmadan önce düşman denizaltısından güvenli bir mesafeye ulaşmak için saatte 14 knot azami hızla hareket edebilmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "quote": "While most of the drone swarm continues its mission, the drone farthest away could travel at its fastest speed of 14 knots to reach a safe distance from the enemy submarine before surfacing to report back to base."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Yunus iletişimini taklit edebilen su altı drone sürüleri, 2027 yılında Avrupa yakınlarındaki deniz altı kablolarını devriye gezmeye başlayabilir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "quote": "Underwater drone swarms capable of mimicking dolphin communication could begin patrolling subsea cables near Europe in 2027 while keeping an eye out for lurking military submarines and explosive naval mines."
+        }
+      ]
+    },
+    {
+      "claim": "Greyshark otonom su altı aracı, Almanya'nın Bremen merkezli savunma teknolojisi şirketi Euroatlas tarafından Berlin merkezli EvoLogics ortaklığıyla geliştirilmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "quote": "The Greyshark autonomous underwater vehicle, designed for stealthy surveillance missions, was developed by Euroatlas, a Bremen-based defense technology company in Germany, in partnership with the Berlin-based company EvoLogics."
+        }
+      ]
+    },
+    {
+      "claim": "İki isimsiz Avrupa hükümeti, ilk Greyshark teslimatlarını 2026 yılının sonundan önce beklemektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "quote": "First customers include two unnamed European governments, which are expecting their first Greyshark deliveries before the end of 2026."
+        }
+      ]
+    },
+    {
+      "claim": "Euroatlas baş strateji ve ortaklıklar sorumlusu Verineia Codrean, drone'ların kendi aralarında iletişim kurarken konumlarını ifşa etmediğini belirtmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "quote": "“When they communicate between themselves, they don’t reveal their position, and that’s very important if you perform an anti-submarine warfare operation,” Verineia Codrean, chief strategy and partnerships officer at Euroatlas, told Ars."
+        }
+      ]
+    },
+    {
+      "claim": "Greyshark drone'ları, düşman bir denizaltı tespit edildiğinde diğer drone'ları gizlice uyarmak için yunus benzeri akustik sinyaller kullanabilmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "quote": "A Greyshark drone that discovers a potentially hostile submarine nearby could use the dolphin-like acoustic signals to secretly alert other Greyshark drones, Codrean explained."
+        }
+      ]
+    },
+    {
+      "claim": "Sürüden en uzaktaki Greyshark drone'u, üsse rapor vermek üzere yüzeye çıkmadan önce düşman denizaltısından güvenli bir mesafeye ulaşmak için saatte 14 knot azami hızla hareket edebilmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "quote": "While most of the drone swarm continues its mission, the drone farthest away could travel at its fastest speed of 14 knots to reach a safe distance from the enemy submarine before surfacing to report back to base."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/": 1769
+  }
+}

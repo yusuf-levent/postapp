@@ -1,0 +1,35 @@
+{
+  "pipeline_version": 2,
+  "slot": "18:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 140.2,
+  "candidates_tried": 3,
+  "gemini_calls": 20,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 10,
+    "gemini-3.1-flash-lite": 9
+  },
+  "canonical_url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+  "entities": [
+    "Greyshark",
+    "Euroatlas",
+    "EvoLogics",
+    "Verineia Codrean"
+  ],
+  "event_type": "product_development",
+  "topic": "robotics",
+  "primary_entity": "Greyshark",
+  "event_key": "greyshark_drone_swarm_dolphin_communication",
+  "editorial": {
+    "index": 14,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 7,
+    "topic": "robotics",
+    "primary_entity": "Greyshark",
+    "event_key": "greyshark_drone_swarm_dolphin_communication",
+    "reason": "Askeri drone sürülerinin yunuslar gibi iletişim kurarak deniz altı kablolarını koruması önemli bir teknik yenilik."
+  },
+  "generated_at": "2026-12-19T18:04:51+03:00"
+}

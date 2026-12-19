@@ -1,0 +1,44 @@
+{
+  "duration": 12.525,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Greyshark Drone Sürüleri Yunus Gibi İletişim Kuruyor",
+      "body": "Avrupa'nın yeni otonom su altı araçları deniz altı kablolarını devriye geziyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Alman ve Berlin Ortaklığı",
+      "body": "Greyshark otonom su altı aracı, Almanya merkezli Euroatlas ile Berlin merkezli EvoLogics ortaklığıyla geliştirildi."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Gizli Akustik Sinyaller",
+      "body": "Drone'lar kendi aralarında iletişim kurarken konumlarını ifşa etmeyen yunus benzeri sinyaller kullanıyor."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Askeri Denizaltı Tespiti",
+      "body": "Sistem, deniz altı kablolarını korurken aynı zamanda askeri denizaltıları ve patlayıcı deniz mayınlarını tespit edebiliyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.13125,
+    6.2625,
+    9.39375,
+    12.525
+  ],
+  "probe": {
+    "duration": 12.533333,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 8219460
+  },
+  "music": true,
+  "orig_audio": false
+}

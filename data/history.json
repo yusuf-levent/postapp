@@ -20756,5 +20756,92 @@
     "topic": "ai",
     "primary_entity": "Mistral",
     "event_key": "mistral_open_weight_models_launch_2026"
+  },
+  {
+    "id": "2026-12-19-1800",
+    "date": "2026-12-19",
+    "slot": "18:00",
+    "type": "news",
+    "title_tr": "Greyshark Drone Sürüleri Yunus Gibi İletişim Kuruyor",
+    "original_title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+    "source_urls": [
+      "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/"
+    ],
+    "canonical_url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs",
+    "entities": [
+      "Greyshark",
+      "Euroatlas",
+      "EvoLogics",
+      "Verineia Codrean"
+    ],
+    "event_type": "product_development",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-19T18:04:51+03:00",
+    "verified_claims_count": 6,
+    "topic": "robotics",
+    "primary_entity": "Greyshark",
+    "event_key": "greyshark_drone_swarm_dolphin_communication"
   }
 ]
