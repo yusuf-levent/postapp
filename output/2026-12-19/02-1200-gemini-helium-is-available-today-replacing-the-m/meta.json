@@ -1,0 +1,36 @@
+{
+  "pipeline_version": 2,
+  "slot": "12:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 213.9,
+  "candidates_tried": 3,
+  "gemini_calls": 31,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 30
+  },
+  "canonical_url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+  "entities": [
+    "Google",
+    "Gemini Helium",
+    "Gemini 4 Hydrogen",
+    "Artificial Analysis Intelligence Index",
+    "Zapier AutomationBench v1.5",
+    "HLE-Diamond"
+  ],
+  "event_type": "product_launch",
+  "topic": "ai",
+  "primary_entity": "Google",
+  "event_key": "google_gemini_helium_model_launch",
+  "editorial": {
+    "index": 17,
+    "publishable": true,
+    "importance": 6,
+    "education_value": 4,
+    "topic": "ai",
+    "primary_entity": "Google",
+    "event_key": "google_gemini_helium_model_launch",
+    "reason": "Gemini Helium modelinin daha az token kullanımıyla performans artışı sağlaması, LLM verimliliği açısından kayda değer bir güncelleme."
+  },
+  "generated_at": "2026-12-19T12:06:59+03:00"
+}

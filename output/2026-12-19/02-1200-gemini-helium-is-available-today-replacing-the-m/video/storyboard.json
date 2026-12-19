@@ -1,0 +1,44 @@
+{
+  "duration": 10.93,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Google, Gemini Helium modelini duyurdu",
+      "body": "Hafif yapay zeka modeli, Gemini 4 Hydrogen'in yerini alıyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Hafif ve Verimli Yapı",
+      "body": "Gemini Helium, yüksek hacimli iş yükleri ve karmaşık günlük görevler için optimize edilmiş yeni bir seçenek olarak sunuldu."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Kodlama Hızı",
+      "body": "Gemini Helium, xhigh seviyesinde kodlama görevlerini Hydrogen modeline kıyasla iki kata kadar daha hızlı tamamlıyor."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "İş Süreçleri",
+      "body": "Çok adımlı iş akışlarında sağladığı verimlilikle, karmaşık görevlerin daha hızlı tamamlanmasına olanak tanıyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    2.7325,
+    5.465,
+    8.1975,
+    10.93
+  ],
+  "probe": {
+    "duration": 10.933333,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1809884
+  },
+  "music": true,
+  "orig_audio": false
+}

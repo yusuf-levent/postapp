@@ -1,0 +1,73 @@
+{
+  "cover": {
+    "category_label": "YAPAY ZEKA",
+    "title": "Google, Gemini Helium modelini duyurdu",
+    "highlight_words": [
+      "Gemini Helium"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "Hafif yapay zeka modeli, Gemini 4 Hydrogen'in yerini alıyor.",
+    "source_tags": [
+      "ARS TECHNICA",
+      "GOOGLE BLOG"
+    ]
+  },
+  "context": {
+    "heading": "Yeni Modelin Özellikleri",
+    "cards": [
+      {
+        "card_title": "Hafif ve Verimli Yapı",
+        "card_body": "Gemini Helium, yüksek hacimli iş yükleri ve karmaşık günlük görevler için optimize edilmiş yeni bir seçenek olarak sunuldu."
+      },
+      {
+        "card_title": "Düşünme Seviyeleri",
+        "card_body": "Model; minimal, düşük, orta, yüksek ve xhigh olmak üzere beş farklı düşünme seviyesini destekliyor."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "55",
+    "stat_caption": "Artificial Analysis Intelligence Index puanı (xhigh seviyesinde).",
+    "stat_quote": "Helium, Artificial Analysis Intelligence Index v5.1'de xhigh düşünme seviyesinde 55 puan alarak sınıfının lideri oldu."
+  },
+  "details": {
+    "heading": "Performans Verileri",
+    "cards": [
+      {
+        "card_title": "Kodlama Hızı",
+        "card_body": "Gemini Helium, xhigh seviyesinde kodlama görevlerini Hydrogen modeline kıyasla iki kata kadar daha hızlı tamamlıyor."
+      },
+      {
+        "card_title": "İş Akışı Başarısı",
+        "card_body": "Zapier AutomationBench v1.5 testinde Helium yüzde 52 başarı oranına ulaşarak Hydrogen'in yüzde 44'lük skorunu geçti."
+      },
+      {
+        "card_title": "Akıl Yürütme Kapasitesi",
+        "card_body": "HLE-Diamond testinde xhigh modunda yüzde 64,7 başarı oranı yakalayarak kendi ağırlık sınıfındaki modelleri geride bıraktı."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Kullanım Alanları",
+    "cards": [
+      {
+        "card_title": "İş Süreçleri",
+        "card_body": "Çok adımlı iş akışlarında sağladığı verimlilikle, karmaşık görevlerin daha hızlı tamamlanmasına olanak tanıyor."
+      },
+      {
+        "card_title": "Maliyet Avantajı",
+        "card_body": "Orta seviye düşünme modunda, canlı kodlama testlerinde maliyetleri yüzde 20 ila 30 oranında düşürüyor."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Yapay zeka modellerinde hız mı yoksa akıl yürütme kapasitesi mi sizin için daha öncelikli?",
+    "reminder_line": "Tekno Pusula ile güncel kalmaya devam edin."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Google</title><path d=\"M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z\"/></svg>"
+}
