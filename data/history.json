@@ -20397,91 +20397,6 @@
     "event_key": "lutnick_chip_bricking_software_proposal"
   },
   {
-    "id": "2026-12-18-2100",
-    "date": "2026-12-18",
-    "slot": "21:00",
-    "type": "news",
-    "title_tr": "AdvancedMD sistemleri güvenlik endişesiyle çevrimdışı",
-    "original_title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-    "source_urls": [
-      "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
-    ],
-    "canonical_url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern",
-    "entities": [
-      "AdvancedMD",
-      "Allstate"
-    ],
-    "event_type": "technical_outage",
-    "embedding": [],
-    "status_per_platform": [
-      {
-        "platform": "instagram",
-        "state": "published",
-        "external_id": "6b2575f0582f23ac1bfa0c6d",
-        "permalink": "https://www.instagram.com/reel/DhGXA_NhILL/",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      },
-      {
-        "platform": "tiktok",
-        "state": "pending",
-        "external_id": "",
-        "permalink": "",
-        "attempts": 2,
-        "last_error": "Buffer rate limit (429), bekleme: 42961s",
-        "remote_status": "",
-        "retry_at": 1797660564
-      },
-      {
-        "platform": "x",
-        "state": "failed",
-        "external_id": "6b25760fe7c97fdf6b2708b5",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "Buffer gönderimi hata ile tamamlandı.",
-        "remote_status": "error",
-        "retry_at": 0
-      },
-      {
-        "platform": "threads",
-        "state": "published",
-        "external_id": "18118211456607528",
-        "permalink": "https://www.threads.com/@tekno_pusula/post/DhGW8G9oGfy",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "",
-        "retry_at": 0
-      },
-      {
-        "platform": "linkedin",
-        "state": "failed",
-        "external_id": "6b2576376fd6c774bcbe00d4",
-        "permalink": "",
-        "attempts": 1,
-        "last_error": "This post is hitting some limits with LinkedIn at the moment. Check back later and try it again.",
-        "remote_status": "error",
-        "retry_at": 0
-      },
-      {
-        "platform": "facebook",
-        "state": "published",
-        "external_id": "6b2576522b182f5020ba639a",
-        "permalink": "https://facebook.com/1351036918092059_122130422235484840",
-        "attempts": 1,
-        "last_error": "",
-        "remote_status": "sent",
-        "retry_at": 0
-      }
-    ],
-    "created_at": "2026-12-18T21:05:26+03:00",
-    "verified_claims_count": 8,
-    "topic": "security",
-    "primary_entity": "AdvancedMD",
-    "event_key": "advancedmd_healthcare_software_offline_security_incident"
-  },
-  {
     "id": "2026-12-19-0900",
     "date": "2026-12-19",
     "slot": "09:00",
@@ -20568,5 +20483,90 @@
     "topic": "chips",
     "primary_entity": "OpenAI",
     "event_key": "openai_etched_chips_inference_optimization"
+  },
+  {
+    "id": "2026-12-18-2100",
+    "date": "2026-12-18",
+    "slot": "21:00",
+    "type": "news",
+    "title_tr": "AdvancedMD sistemleri güvenlik endişesiyle çevrimdışı",
+    "original_title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern",
+    "entities": [
+      "AdvancedMD",
+      "Allstate"
+    ],
+    "event_type": "technical_outage",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "published",
+        "external_id": "6b2575f0582f23ac1bfa0c6d",
+        "permalink": "https://www.instagram.com/reel/DhGXA_NhILL/",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "submitted",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 3,
+        "last_error": "Buffer rate limit (429), bekleme: 42961s",
+        "remote_status": "",
+        "retry_at": 1797660564
+      },
+      {
+        "platform": "x",
+        "state": "failed",
+        "external_id": "6b25760fe7c97fdf6b2708b5",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "Buffer gönderimi hata ile tamamlandı.",
+        "remote_status": "error",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "published",
+        "external_id": "18118211456607528",
+        "permalink": "https://www.threads.com/@tekno_pusula/post/DhGW8G9oGfy",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "failed",
+        "external_id": "6b2576376fd6c774bcbe00d4",
+        "permalink": "",
+        "attempts": 1,
+        "last_error": "This post is hitting some limits with LinkedIn at the moment. Check back later and try it again.",
+        "remote_status": "error",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "published",
+        "external_id": "6b2576522b182f5020ba639a",
+        "permalink": "https://facebook.com/1351036918092059_122130422235484840",
+        "attempts": 1,
+        "last_error": "",
+        "remote_status": "sent",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-18T21:05:26+03:00",
+    "verified_claims_count": 8,
+    "topic": "security",
+    "primary_entity": "AdvancedMD",
+    "event_key": "advancedmd_healthcare_software_offline_security_incident"
   }
 ]
