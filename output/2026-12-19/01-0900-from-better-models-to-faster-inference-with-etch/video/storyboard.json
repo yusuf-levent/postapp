@@ -1,0 +1,44 @@
+{
+  "duration": 18.2,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "OpenAI ve Etched, Çıkarım Yazılımını Otomatize Ediyor",
+      "body": "OpenAI modelleri, Etched donanımı için yazılım geliştirme sürecini hızlandırıyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Otomatik Yazılım Geliştirme",
+      "body": "OpenAI modelleri, Etched donanımının mimari dokümantasyonunu kullanarak çıkarım yazılımını saatler içinde optimize edebiliyor."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Kimi-K3 Optimizasyonu",
+      "body": "Modeller, Kimi-K3 Gated MLA çekirdeğini 28 saatte oluşturup roofline performansının %97'sine ulaştırdı."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Seri Üretim Hedefi",
+      "body": "İş birliği, Etched'in seri üretime geçiş sürecinde ilk nesil sistemlerinden en yüksek performansı almayı hedefliyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    8.399999999999999,
+    13.299999999999999,
+    18.2
+  ],
+  "probe": {
+    "duration": 18.2,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1415438
+  },
+  "music": true,
+  "orig_audio": false
+}

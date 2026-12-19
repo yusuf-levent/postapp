@@ -1,0 +1,36 @@
+{
+  "pipeline_version": 2,
+  "slot": "09:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 84.6,
+  "candidates_tried": 1,
+  "gemini_calls": 15,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 2,
+    "gemini-3.1-flash-lite": 12
+  },
+  "canonical_url": "https://openai.com/index/faster-inference-with-etched",
+  "entities": [
+    "OpenAI",
+    "Etched",
+    "Kimi-K3 Gated MLA",
+    "Kimi-K3-2.8T",
+    "DeepSeek-V3.1"
+  ],
+  "event_type": "research_result",
+  "topic": "chips",
+  "primary_entity": "OpenAI",
+  "event_key": "openai_etched_chips_inference_optimization",
+  "editorial": {
+    "index": 0,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 7,
+    "topic": "chips",
+    "primary_entity": "OpenAI",
+    "event_key": "openai_etched_chips_inference_optimization",
+    "reason": "OpenAI, Etched çiplerinde model çıkarımını hızlandıran yeni bir çekirdek optimizasyonu geliştirdi."
+  },
+  "generated_at": "2026-12-19T09:03:55+03:00"
+}
