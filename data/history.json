@@ -20545,11 +20545,11 @@
       {
         "platform": "linkedin",
         "state": "submitted",
-        "external_id": "",
+        "external_id": "6b2620574d1fecd24a8d6cb1",
         "permalink": "",
         "attempts": 1,
-        "last_error": "Buffer rate limit (429), bekleme: 253s",
-        "remote_status": "",
+        "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
+        "remote_status": "sending",
         "retry_at": 1797660565
       },
       {
