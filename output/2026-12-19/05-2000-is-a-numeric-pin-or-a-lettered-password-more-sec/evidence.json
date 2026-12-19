@@ -1,0 +1,259 @@
+{
+  "title": "Is a numeric PIN or a lettered password more secure for your phone's lock screen?",
+  "canonical_url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+  "source_names": [
+    "Engadget"
+  ],
+  "checked_at": "2026-12-19T20:03:57+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Dört haneli bir PIN kodu 10.000 olası kombinasyona sahipken, altı haneli bir PIN kodu 1 milyon olası kombinasyona sahiptir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "quote": "A four-digit PIN has 10,000 possible combinations, while a six-digit one has 1 million."
+        }
+      ]
+    },
+    {
+      "claim": "Apple, kullanıcıların yeni iPhone cihazlarını en az altı haneli bir kodla kurmalarını teşvik etmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "quote": "which is why Apple encourages users to set up their new iPhone with at least a six-digit code."
+        }
+      ]
+    },
+    {
+      "claim": "Büyük ve küçük harfler ile rakamlar içeren sekiz karakterli bir alfanümerik parolanın kombinasyon sayısı 200 trilyondan fazladır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "quote": "Using an alphanumeric passcode increases the number of possible combinations even further, reaching more than 200 trillion for an eight-character code with uppercase and lowercase letters and numbers."
+        }
+      ]
+    },
+    {
+      "claim": "Hem iOS hem de Android işletim sistemleri, hatalı giriş denemelerinden sonra geçici kilitleme yaparak kaba kuvvet saldırılarını engellemektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "quote": "Not only that, but both iOS and Android block brute-force attacks with temporary lockouts, like the iPhone Unavailable message that appears after a few incorrect attempts."
+        }
+      ]
+    },
+    {
+      "claim": "Apple, iPhone cihazının 48 saat boyunca kilidi açılmadığında parola girilmesini zorunlu tutmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "quote": "Apple requires your passcode if an iPhone hasn't been unlocked for 48 hours"
+        }
+      ]
+    },
+    {
+      "claim": "Modern Android telefonlar, 72 saatlik hareketsizlikten sonra yeniden başlatılmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "quote": "modern Android handsets reboot after 72 hours of inactivity."
+        }
+      ]
+    },
+    {
+      "claim": "iPhone kullanıcıları, parola ayarlarını Ayarlar uygulaması içerisindeki Face ID ve Parola menüsünden değiştirebilmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "quote": "For iPhone users, changing your passcode settings is as easy as opening the Settings app and going to the Face ID & Passcode menu."
+        }
+      ]
+    },
+    {
+      "claim": "Android cihazlarda parola ayarları genellikle Ayarlar uygulaması içerisindeki Güvenlik ve Gizlilik menüsünde bulunmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "quote": "To make sure your Android phone is secure, look for passcode settings in the Security & Privacy menu within the Settings app"
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Dört haneli bir PIN kodu 10.000 olası kombinasyona sahipken, altı haneli bir PIN kodu 1 milyon olası kombinasyona sahiptir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "quote": "A four-digit PIN has 10,000 possible combinations, while a six-digit one has 1 million."
+        }
+      ]
+    },
+    {
+      "claim": "Apple, kullanıcıların yeni iPhone cihazlarını en az altı haneli bir kodla kurmalarını teşvik etmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "quote": "which is why Apple encourages users to set up their new iPhone with at least a six-digit code."
+        }
+      ]
+    },
+    {
+      "claim": "Büyük ve küçük harfler ile rakamlar içeren sekiz karakterli bir alfanümerik parolanın kombinasyon sayısı 200 trilyondan fazladır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "quote": "Using an alphanumeric passcode increases the number of possible combinations even further, reaching more than 200 trillion for an eight-character code with uppercase and lowercase letters and numbers."
+        }
+      ]
+    },
+    {
+      "claim": "Hem iOS hem de Android işletim sistemleri, hatalı giriş denemelerinden sonra geçici kilitleme yaparak kaba kuvvet saldırılarını engellemektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "quote": "Not only that, but both iOS and Android block brute-force attacks with temporary lockouts, like the iPhone Unavailable message that appears after a few incorrect attempts."
+        }
+      ]
+    },
+    {
+      "claim": "Apple, iPhone cihazının 48 saat boyunca kilidi açılmadığında parola girilmesini zorunlu tutmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "quote": "Apple requires your passcode if an iPhone hasn't been unlocked for 48 hours"
+        }
+      ]
+    },
+    {
+      "claim": "Modern Android telefonlar, 72 saatlik hareketsizlikten sonra yeniden başlatılmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "quote": "modern Android handsets reboot after 72 hours of inactivity."
+        }
+      ]
+    },
+    {
+      "claim": "iPhone kullanıcıları, parola ayarlarını Ayarlar uygulaması içerisindeki Face ID ve Parola menüsünden değiştirebilmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "quote": "For iPhone users, changing your passcode settings is as easy as opening the Settings app and going to the Face ID & Passcode menu."
+        }
+      ]
+    },
+    {
+      "claim": "Android cihazlarda parola ayarları genellikle Ayarlar uygulaması içerisindeki Güvenlik ve Gizlilik menüsünde bulunmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "quote": "To make sure your Android phone is secure, look for passcode settings in the Security & Privacy menu within the Settings app"
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Dört haneli bir PIN kodu 10.000 olası kombinasyona sahipken, altı haneli bir PIN kodu 1 milyon olası kombinasyona sahiptir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "quote": "A four-digit PIN has 10,000 possible combinations, while a six-digit one has 1 million."
+        }
+      ]
+    },
+    {
+      "claim": "Apple, kullanıcıların yeni iPhone cihazlarını en az altı haneli bir kodla kurmalarını teşvik etmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "quote": "which is why Apple encourages users to set up their new iPhone with at least a six-digit code."
+        }
+      ]
+    },
+    {
+      "claim": "Büyük ve küçük harfler ile rakamlar içeren sekiz karakterli bir alfanümerik parolanın kombinasyon sayısı 200 trilyondan fazladır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "quote": "Using an alphanumeric passcode increases the number of possible combinations even further, reaching more than 200 trillion for an eight-character code with uppercase and lowercase letters and numbers."
+        }
+      ]
+    },
+    {
+      "claim": "Hem iOS hem de Android işletim sistemleri, hatalı giriş denemelerinden sonra geçici kilitleme yaparak kaba kuvvet saldırılarını engellemektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "quote": "Not only that, but both iOS and Android block brute-force attacks with temporary lockouts, like the iPhone Unavailable message that appears after a few incorrect attempts."
+        }
+      ]
+    },
+    {
+      "claim": "Apple, iPhone cihazının 48 saat boyunca kilidi açılmadığında parola girilmesini zorunlu tutmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "quote": "Apple requires your passcode if an iPhone hasn't been unlocked for 48 hours"
+        }
+      ]
+    },
+    {
+      "claim": "Modern Android telefonlar, 72 saatlik hareketsizlikten sonra yeniden başlatılmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "quote": "modern Android handsets reboot after 72 hours of inactivity."
+        }
+      ]
+    },
+    {
+      "claim": "iPhone kullanıcıları, parola ayarlarını Ayarlar uygulaması içerisindeki Face ID ve Parola menüsünden değiştirebilmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "quote": "For iPhone users, changing your passcode settings is as easy as opening the Settings app and going to the Face ID & Passcode menu."
+        }
+      ]
+    },
+    {
+      "claim": "Android cihazlarda parola ayarları genellikle Ayarlar uygulaması içerisindeki Güvenlik ve Gizlilik menüsünde bulunmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+          "quote": "To make sure your Android phone is secure, look for passcode settings in the Security & Privacy menu within the Settings app"
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/": 4438
+  }
+}

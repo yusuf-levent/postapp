@@ -1,0 +1,44 @@
+{
+  "duration": 12.116667,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "PIN Kodunuzu Güçlendirmenin Yolları",
+      "body": "Cihaz güvenliğinizi artırmak için basit ama etkili yöntemler."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Matematiksel Gerçek",
+      "body": "Dört haneli bir PIN kodu sadece 10.000 olası kombinasyona sahiptir. Bu, tahmin edilmesini oldukça kolaylaştırır."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Kaba Kuvvet Koruması",
+      "body": "Hem iOS hem de Android, hatalı giriş denemelerinden sonra geçici kilitleme yaparak saldırıları engeller."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "iPhone İçin",
+      "body": "Ayarlar > Face ID ve Parola menüsünden parolanızı değiştirebilirsiniz."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.02916675,
+    6.0583335,
+    9.08750025,
+    12.116667
+  ],
+  "probe": {
+    "duration": 12.133333,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 4654796
+  },
+  "music": true,
+  "orig_audio": false
+}

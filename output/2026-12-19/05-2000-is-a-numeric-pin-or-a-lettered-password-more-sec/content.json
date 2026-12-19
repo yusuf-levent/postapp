@@ -1,0 +1,129 @@
+{
+  "cover": {
+    "category_label": "Güvenlik Rehberi",
+    "title": "PIN Kodunuzu Güçlendirmenin Yolları",
+    "highlight_words": [
+      "PIN",
+      "Güvenlik",
+      "iPhone",
+      "Android"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "Cihaz güvenliğinizi artırmak için basit ama etkili yöntemler.",
+    "source_tags": [
+      "Engadget"
+    ]
+  },
+  "problem": {
+    "heading": "Neden 4 Haneli PIN Yetersiz?",
+    "cards": [
+      {
+        "card_title": "Matematiksel Gerçek",
+        "card_body": "Dört haneli bir PIN kodu sadece 10.000 olası kombinasyona sahiptir. Bu, tahmin edilmesini oldukça kolaylaştırır."
+      },
+      {
+        "card_title": "Güvenlik Farkı",
+        "card_body": "Altı haneli bir PIN kodu ise 1 milyon olası kombinasyon sunarak güvenliği katbekat artırır."
+      }
+    ],
+    "code_block": ""
+  },
+  "steps": [
+    {
+      "heading": "Parola Gücünü Artırın",
+      "cards": [
+        {
+          "card_title": "Alfanümerik Seçeneği",
+          "card_body": "Büyük/küçük harf ve rakam içeren 8 karakterli bir parola, 200 trilyondan fazla kombinasyon oluşturur."
+        },
+        {
+          "card_title": "Apple Önerisi",
+          "card_body": "Apple, yeni iPhone kurulumlarında kullanıcıları en az altı haneli kod kullanmaya teşvik etmektedir."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "Sistem Korumaları",
+      "cards": [
+        {
+          "card_title": "Kaba Kuvvet Koruması",
+          "card_body": "Hem iOS hem de Android, hatalı giriş denemelerinden sonra geçici kilitleme yaparak saldırıları engeller."
+        },
+        {
+          "card_title": "Zaman Aşımı Kilitleri",
+          "card_body": "iPhone 48 saat, Android cihazlar ise 72 saat hareketsizlikten sonra parola girilmesini zorunlu kılar."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "Ayarları Güncelleyin",
+      "cards": [
+        {
+          "card_title": "iPhone İçin",
+          "card_body": "Ayarlar > Face ID ve Parola menüsünden parolanızı değiştirebilirsiniz."
+        },
+        {
+          "card_title": "Android İçin",
+          "card_body": "Ayarlar > Güvenlik ve Gizlilik menüsü üzerinden parola ayarlarınızı düzenleyebilirsiniz."
+        }
+      ],
+      "code_block": "Ayarlar > Güvenlik > Ekran Kilidi"
+    }
+  ],
+  "cta": {
+    "question": "Cihazınızda şu an kaç haneli bir PIN kodu kullanıyorsunuz?",
+    "reminder_line": "Güvenliğiniz için bugün 6 haneli veya alfanümerik bir parolaya geçiş yapın."
+  },
+  "context": {
+    "heading": "Neden 4 Haneli PIN Yetersiz?",
+    "cards": [
+      {
+        "card_title": "Matematiksel Gerçek",
+        "card_body": "Dört haneli bir PIN kodu sadece 10.000 olası kombinasyona sahiptir. Bu, tahmin edilmesini oldukça kolaylaştırır."
+      },
+      {
+        "card_title": "Güvenlik Farkı",
+        "card_body": "Altı haneli bir PIN kodu ise 1 milyon olası kombinasyon sunarak güvenliği katbekat artırır."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "💡",
+    "stat_caption": "Parola Gücünü Artırın",
+    "stat_quote": ""
+  },
+  "details": {
+    "heading": "Sistem Korumaları",
+    "cards": [
+      {
+        "card_title": "Kaba Kuvvet Koruması",
+        "card_body": "Hem iOS hem de Android, hatalı giriş denemelerinden sonra geçici kilitleme yaparak saldırıları engeller."
+      },
+      {
+        "card_title": "Zaman Aşımı Kilitleri",
+        "card_body": "iPhone 48 saat, Android cihazlar ise 72 saat hareketsizlikten sonra parola girilmesini zorunlu kılar."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Ayarları Güncelleyin",
+    "cards": [
+      {
+        "card_title": "iPhone İçin",
+        "card_body": "Ayarlar > Face ID ve Parola menüsünden parolanızı değiştirebilirsiniz."
+      },
+      {
+        "card_title": "Android İçin",
+        "card_body": "Ayarlar > Güvenlik ve Gizlilik menüsü üzerinden parola ayarlarınızı düzenleyebilirsiniz."
+      }
+    ]
+  },
+  "tag_label_2": "NEDEN ÖNEMLİ?",
+  "tag_label_3": "İPUCU",
+  "tag_label_4": "ADIM ADIM",
+  "tag_label_5": "PRATİK",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Apple</title><path d=\"M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701\"/></svg>"
+}

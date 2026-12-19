@@ -1,0 +1,34 @@
+{
+  "pipeline_version": 2,
+  "slot": "20:00",
+  "type": "edu",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 121.9,
+  "candidates_tried": 1,
+  "gemini_calls": 20,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 14,
+    "gemini-3.5-flash-lite": 4
+  },
+  "canonical_url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+  "entities": [
+    "Apple",
+    "iPhone",
+    "Android"
+  ],
+  "event_type": "security_analysis",
+  "topic": "security",
+  "primary_entity": "Apple",
+  "event_key": "mobile_security_pin_vs_password_analysis",
+  "editorial": {
+    "index": 13,
+    "publishable": true,
+    "importance": 6,
+    "education_value": 8,
+    "topic": "security",
+    "primary_entity": "Apple",
+    "event_key": "mobile_security_pin_vs_password_analysis",
+    "reason": "Mobil güvenlikte PIN ve parola kullanımı arasındaki farkları açıklayan eğitici bir analiz."
+  },
+  "generated_at": "2026-12-19T20:05:30+03:00"
+}
