@@ -1,3 +1,3 @@
 # Günlük Özet — 2026-12-19
 
-- ⚠️ `09:00` [news] OpenAI ve Etched, Çıkarım Yazılımını Otomatize Ediyor — 3/6 platform
+- ⚠️ `09:00` [news] OpenAI ve Etched, Çıkarım Yazılımını Otomatize Ediyor — 4/6 platform
