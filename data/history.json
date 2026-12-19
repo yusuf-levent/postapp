@@ -20514,13 +20514,13 @@
       },
       {
         "platform": "tiktok",
-        "state": "submitted",
-        "external_id": "",
+        "state": "failed",
+        "external_id": "6b26205387352906be03fc3e",
         "permalink": "",
         "attempts": 1,
-        "last_error": "Buffer rate limit (429), bekleme: 292s",
-        "remote_status": "",
-        "retry_at": 1797660564
+        "last_error": "Buffer gönderimi hata ile tamamlandı.",
+        "remote_status": "error",
+        "retry_at": 0
       },
       {
         "platform": "x",
