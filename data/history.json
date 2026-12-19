@@ -20929,5 +20929,96 @@
     "topic": "security",
     "primary_entity": "Apple",
     "event_key": "mobile_security_pin_vs_password_analysis"
+  },
+  {
+    "id": "2026-12-19-2100",
+    "date": "2026-12-19",
+    "slot": "21:00",
+    "type": "news",
+    "title_tr": "Tesla Cybercab Austin'de bariyerlere çarptı",
+    "original_title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion",
+    "entities": [
+      "Tesla",
+      "Cybercab",
+      "Round Rock Police Department",
+      "National Highway Traffic Safety Administration",
+      "TechCrunch",
+      "Robotaxi Tracker",
+      "Waymo",
+      "Zoox"
+    ],
+    "event_type": "vehicle_accident",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-19T21:04:24+03:00",
+    "verified_claims_count": 8,
+    "topic": "robotics",
+    "primary_entity": "Tesla",
+    "event_key": "tesla_cybercab_crash_texas"
   }
 ]
