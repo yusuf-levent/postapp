@@ -1,0 +1,36 @@
+{
+  "pipeline_version": 2,
+  "slot": "20:00",
+  "type": "edu",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 163.9,
+  "candidates_tried": 2,
+  "gemini_calls": 25,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 12,
+    "gemini-3.1-flash-lite": 12
+  },
+  "canonical_url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+  "entities": [
+    "Apple",
+    "iOS",
+    "Android",
+    "Vehicle Motion Cues",
+    "Motion Assist"
+  ],
+  "event_type": "product_launch",
+  "topic": "software",
+  "primary_entity": "Apple",
+  "event_key": "mobile_os_motion_sickness_relief_feature",
+  "editorial": {
+    "index": 13,
+    "publishable": true,
+    "importance": 6,
+    "education_value": 7,
+    "topic": "software",
+    "primary_entity": "Apple",
+    "event_key": "mobile_os_motion_sickness_relief_feature",
+    "reason": "Mobil işletim sistemlerinin hareket hastalığını azaltan yeni yerleşik özellikler sunması."
+  },
+  "generated_at": "2026-12-20T20:05:43+03:00"
+}

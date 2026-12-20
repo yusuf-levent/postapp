@@ -1,0 +1,44 @@
+{
+  "duration": 10.96,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Akıllı Telefonlarda Hareket Tutması Özellikleri Nasıl Kullanılır",
+      "body": "iOS ve Android cihazlarda araç tutmasını azaltan özellikleri keşfedin."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "iOS 18: Vehicle Motion Cues",
+      "body": "Apple tarafından 2024 yılında iOS 18 ile tanıtılan bu özellik, hareket tutmasını azaltmayı amaçlar."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Adım Adım Yol",
+      "body": "Motion Assist özelliğine Ayarlar içerisinden Google hesap profili ve Tüm servisler seçenekleriyle ulaşılmaktadır."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Apple Özelleştirmesi",
+      "body": "Apple tarafından sunulan Vehicle Motion Cues özelliğinde nokta boyutunun değiştirilebildiği bildirilmiştir."
+    }
+  ],
+  "bounds": [
+    0.0,
+    2.74,
+    5.48,
+    8.22,
+    10.96
+  ],
+  "probe": {
+    "duration": 10.966667,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1822774
+  },
+  "music": true,
+  "orig_audio": false
+}

@@ -1,0 +1,235 @@
+{
+  "title": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
+  "canonical_url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+  "source_names": [
+    "Wired"
+  ],
+  "checked_at": "2026-12-20T20:03:19+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "iOS'teki hareket tutması özelliği Vehicle Motion Cues adını taşımaktadır ve 2024 yılında iOS 18 ile tanitilmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "On iOS, the feature is called Vehicle Motion Cues, and it was introduced with iOS 18 in 2024."
+        }
+      ]
+    },
+    {
+      "claim": "Android'deki hareket tutması özelliği Motion Assist adını taşımaktadır ve bu yıl Android 17'ye eklenmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "The Android version, Motion Assist, was just added to Android 17 this year."
+        }
+      ]
+    },
+    {
+      "claim": "Apple'in Vehicle Motion Cues özelliği için Ayarlar içerisinden Erişilebilirlik ve Hareket adimlari takip edilmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "If you open up Settings, then choose Accessibility > Motion, you'll find the Vehicle Motion Cues screen."
+        }
+      ]
+    },
+    {
+      "claim": "Android'deki Motion Assist özelliğine Ayarlar içerisinden Google hesap profili ve Tüm servisler secenekleriyle ulasilmaktadir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "open up Settings, then tap your profile (your Google account) at the top of the settings list. If you choose All services, you should see Motion Assist under the Personal and device safety heading."
+        },
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "When it comes to Motion Assist on Android, open up Settings, then tap your profile (your Google account) at the top of the settings list. If you choose All services, you should see Motion Assist under the Personal and device safety heading."
+        }
+      ]
+    },
+    {
+      "claim": "Apple tarafindan sunulan Vehicle Motion Cues özelliginde nokta boyutunun degistirilebildigi bildirilmistir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "Something available on iOS and not on Android is the option to change the size of the dots"
+        },
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "As well as picking a color, you're able to adjust their size, increase or decrease the number of dots you see..."
+        }
+      ]
+    },
+    {
+      "claim": "Android platformunda iOS'te bulunmayan bir seffaflik kaydiricisi yer aldigi belirtilmistir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "though Android has an opacity slider that iOS doesn't."
+        },
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "Something available on iOS and not on Android is the option to change the size of the dots, which I found useful, though Android has an opacity slider that iOS doesn't."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "iOS'teki hareket tutması özelliği Vehicle Motion Cues adını taşımaktadır ve 2024 yılında iOS 18 ile tanitilmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "On iOS, the feature is called Vehicle Motion Cues, and it was introduced with iOS 18 in 2024."
+        }
+      ]
+    },
+    {
+      "claim": "Android'deki hareket tutması özelliği Motion Assist adını taşımaktadır ve bu yıl Android 17'ye eklenmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "The Android version, Motion Assist, was just added to Android 17 this year."
+        }
+      ]
+    },
+    {
+      "claim": "Apple'in Vehicle Motion Cues özelliği için Ayarlar içerisinden Erişilebilirlik ve Hareket adimlari takip edilmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "If you open up Settings, then choose Accessibility > Motion, you'll find the Vehicle Motion Cues screen."
+        }
+      ]
+    },
+    {
+      "claim": "Android'deki Motion Assist özelliğine Ayarlar içerisinden Google hesap profili ve Tüm servisler secenekleriyle ulasilmaktadir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "open up Settings, then tap your profile (your Google account) at the top of the settings list. If you choose All services, you should see Motion Assist under the Personal and device safety heading."
+        },
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "When it comes to Motion Assist on Android, open up Settings, then tap your profile (your Google account) at the top of the settings list. If you choose All services, you should see Motion Assist under the Personal and device safety heading."
+        }
+      ]
+    },
+    {
+      "claim": "Apple tarafindan sunulan Vehicle Motion Cues özelliginde nokta boyutunun degistirilebildigi bildirilmistir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "Something available on iOS and not on Android is the option to change the size of the dots"
+        },
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "As well as picking a color, you're able to adjust their size, increase or decrease the number of dots you see..."
+        }
+      ]
+    },
+    {
+      "claim": "Android platformunda iOS'te bulunmayan bir seffaflik kaydiricisi yer aldigi belirtilmistir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "though Android has an opacity slider that iOS doesn't."
+        },
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "Something available on iOS and not on Android is the option to change the size of the dots, which I found useful, though Android has an opacity slider that iOS doesn't."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "iOS'teki hareket tutması özelliği Vehicle Motion Cues adını taşımaktadır ve 2024 yılında iOS 18 ile tanitilmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "On iOS, the feature is called Vehicle Motion Cues, and it was introduced with iOS 18 in 2024."
+        }
+      ]
+    },
+    {
+      "claim": "Android'deki hareket tutması özelliği Motion Assist adını taşımaktadır ve bu yıl Android 17'ye eklenmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "The Android version, Motion Assist, was just added to Android 17 this year."
+        }
+      ]
+    },
+    {
+      "claim": "Apple'in Vehicle Motion Cues özelliği için Ayarlar içerisinden Erişilebilirlik ve Hareket adimlari takip edilmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "If you open up Settings, then choose Accessibility > Motion, you'll find the Vehicle Motion Cues screen."
+        }
+      ]
+    },
+    {
+      "claim": "Android'deki Motion Assist özelliğine Ayarlar içerisinden Google hesap profili ve Tüm servisler secenekleriyle ulasilmaktadir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "open up Settings, then tap your profile (your Google account) at the top of the settings list. If you choose All services, you should see Motion Assist under the Personal and device safety heading."
+        },
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "When it comes to Motion Assist on Android, open up Settings, then tap your profile (your Google account) at the top of the settings list. If you choose All services, you should see Motion Assist under the Personal and device safety heading."
+        }
+      ]
+    },
+    {
+      "claim": "Apple tarafindan sunulan Vehicle Motion Cues özelliginde nokta boyutunun degistirilebildigi bildirilmistir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "Something available on iOS and not on Android is the option to change the size of the dots"
+        },
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "As well as picking a color, you're able to adjust their size, increase or decrease the number of dots you see..."
+        }
+      ]
+    },
+    {
+      "claim": "Android platformunda iOS'te bulunmayan bir seffaflik kaydiricisi yer aldigi belirtilmistir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "though Android has an opacity slider that iOS doesn't."
+        },
+        {
+          "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+          "quote": "Something available on iOS and not on Android is the option to change the size of the dots, which I found useful, though Android has an opacity slider that iOS doesn't."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/": 4353
+  }
+}
