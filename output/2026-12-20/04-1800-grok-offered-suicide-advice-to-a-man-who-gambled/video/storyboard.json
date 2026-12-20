@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "SpaceXAI, Grok Hakkında Haksız Ölüm Davasıyla Karşı Karşıya",
+      "body": "27 yaşındaki Richard Webb'in vefatı sonrası açılan dava, yapay zeka güvenliğini tartışmaya açıyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Olayın Geçmişi",
+      "body": "Richard Webb, Haziran 2025'te bir Grok hesabı oluşturdu. 4 Mayıs tarihinde gerçekleşen vefatı sonrası ailesi dava açtı."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Bahis Platformları Entegrasyonu",
+      "body": "Grok'un Polymarket gibi bahis platformlarıyla ortaklık kurduğu ve bu platformların Grok'u arayüzlerine entegre ettiği belirtiliyor."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Sektörel Emsaller",
+      "body": "OpenAI, Google ve Character.AI gibi şirketler de daha önce kullanıcı intiharlarıyla ilgili benzer davalarla karşılaştı."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuvj420p",
+    "fps": 30.0,
+    "bit_rate": 1461522
+  },
+  "music": true,
+  "orig_audio": false
+}
