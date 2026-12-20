@@ -21020,5 +21020,96 @@
     "topic": "robotics",
     "primary_entity": "Tesla",
     "event_key": "tesla_cybercab_crash_texas"
+  },
+  {
+    "id": "2026-12-20-0900",
+    "date": "2026-12-20",
+    "slot": "09:00",
+    "type": "news",
+    "title_tr": "ABD, yapay zeka çipleri için takip yazılımı getiriyor",
+    "original_title": "A Kill Switch for AI Chips Is a Security Nightmare",
+    "source_urls": [
+      "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/"
+    ],
+    "canonical_url": "https://wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare",
+    "entities": [
+      "Nvidia",
+      "Howard Lutnick",
+      "US Commerce Department",
+      "Jensen Huang",
+      "Alice Huang",
+      "Megaspeed",
+      "Chip Security Act",
+      "Fleet Intelligence"
+    ],
+    "event_type": "government_policy_proposal",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-20T09:06:20+03:00",
+    "verified_claims_count": 7,
+    "topic": "chips",
+    "primary_entity": "Nvidia",
+    "event_key": "nvidia_chip_kill_switch_security_debate"
   }
 ]

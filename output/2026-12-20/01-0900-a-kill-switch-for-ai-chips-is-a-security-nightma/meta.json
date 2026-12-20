@@ -1,0 +1,39 @@
+{
+  "pipeline_version": 2,
+  "slot": "09:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 204.7,
+  "candidates_tried": 7,
+  "gemini_calls": 36,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 27,
+    "gemini-3.5-flash-lite": 4
+  },
+  "canonical_url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+  "entities": [
+    "Nvidia",
+    "Howard Lutnick",
+    "US Commerce Department",
+    "Jensen Huang",
+    "Alice Huang",
+    "Megaspeed",
+    "Chip Security Act",
+    "Fleet Intelligence"
+  ],
+  "event_type": "government_policy_proposal",
+  "topic": "chips",
+  "primary_entity": "Nvidia",
+  "event_key": "nvidia_chip_kill_switch_security_debate",
+  "editorial": {
+    "index": 16,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 7,
+    "topic": "chips",
+    "primary_entity": "Nvidia",
+    "event_key": "nvidia_chip_kill_switch_security_debate",
+    "reason": "Yapay zeka çiplerine uzaktan kapatma (kill switch) özelliği getirilmesi, hem jeopolitik hem de siber güvenlik açısından devasa bir tartışma ve teknik risk barındırıyor."
+  },
+  "generated_at": "2026-12-20T09:06:20+03:00"
+}

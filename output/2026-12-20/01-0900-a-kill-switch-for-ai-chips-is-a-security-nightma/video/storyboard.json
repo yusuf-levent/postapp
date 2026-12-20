@@ -1,0 +1,44 @@
+{
+  "duration": 13.041667,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "ABD, yapay zeka çipleri için takip yazılımı getiriyor",
+      "body": "Ticaret Bakanlığı, gelişmiş çiplerin konumunu izlemek için yeni kurallar hazırlıyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Bakanlık Planı",
+      "body": "ABD Ticaret Bakanlığı, çip üreticilerinin gelişmiş çipler için takip yazılımı kullanmasını zorunlu kılacak."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Geçmişten Gelen Yöntem",
+      "body": "ABD hükümeti 1990'larda, kolluk kuvvetlerinin erişimi için yerleşik arka kapı sunan Clipper Chip projesini desteklemişti."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Ticari Kısıtlamalar",
+      "body": "ABD'nin geçmişteki baskıları ve müttefiklerine yönelik kısıtlamaları, Huawei'nin yıllık gelirinin 2021'de üçte bir azalmasına yol açtı."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.26041675,
+    6.5208335,
+    9.78125025,
+    13.041667
+  ],
+  "probe": {
+    "duration": 13.042,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2609424
+  },
+  "music": true,
+  "orig_audio": false
+}
