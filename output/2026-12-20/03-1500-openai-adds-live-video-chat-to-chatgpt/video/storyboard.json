@@ -1,0 +1,44 @@
+{
+  "duration": 12.4124,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "OpenAI, GPT-Live-1.2 Modelini Piyasaya Sürdü",
+      "body": "Video anlama yeteneğine sahip yeni tam çift yönlü model kullanıcılarla buluşuyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Video ve Ekran Paylaşımı",
+      "body": "GPT-Live-1.2, video anlama ve canlı ekran paylaşma yetenekleriyle birlikte kullanıcıların hizmetine sunuldu."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Üst Planlar İçin Varsayılan",
+      "body": "GPT-Live-1.2; ChatGPT Plus, Pro, Business ve Enterprise kullanıcıları için ses modunun varsayılan modeli oldu."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Yeni Dil Seçenekleri",
+      "body": "İngiltere, Hindistan, Avustralya, İrlanda İngilizcesi, Mısır Arapçası, Mandarin, İspanya İspanyolcası ve Türkçe ses seçenekleri eklendi."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.1031,
+    6.2062,
+    9.3093,
+    12.4124
+  ],
+  "probe": {
+    "duration": 12.433333,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2198966
+  },
+  "music": true,
+  "orig_audio": false
+}
