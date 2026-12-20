@@ -1,0 +1,44 @@
+{
+  "duration": 9.36,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Veri merkezleri için PİSTONLU MOTOR dönemi",
+      "body": "Dev teknoloji şirketleri, veri merkezlerine güç sağlamak için yeni enerji arayışında."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Pistonlu motor kullanımı",
+      "body": "Anthropic, Google, Meta ve OpenAI'a kaynak sağlayan veri merkezi geliştiricileri, tesislerinde pistonlu motorlar kullanmayı planlıyor."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Nscale ve Anthropic iş birliği",
+      "body": "Nscale, Batı Virginia'da 8 gigavatlık tesis için 850'den fazla Caterpillar pistonlu motor kullanacak; Anthropic bu tesisten güç almak için 45 milyar dolarlık anlaşma yaptı."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Sektörel genişleme",
+      "body": "Google'ın Project Roman kampüsü gibi büyük ölçekli veri merkezleri, enerji ihtiyaçlarını karşılamak için 1,7 gigavatlık özel enerji projelerine yöneliyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    2.34,
+    4.68,
+    7.02,
+    9.36
+  ],
+  "probe": {
+    "duration": 9.366016,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2838228
+  },
+  "music": true,
+  "orig_audio": false
+}

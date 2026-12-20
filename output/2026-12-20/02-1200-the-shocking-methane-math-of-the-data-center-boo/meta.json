@@ -1,0 +1,39 @@
+{
+  "pipeline_version": 2,
+  "slot": "12:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 252.8,
+  "candidates_tried": 8,
+  "gemini_calls": 39,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 22,
+    "gemini-3.1-flash-lite": 14
+  },
+  "canonical_url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+  "entities": [
+    "Other",
+    "Anthropic",
+    "Google",
+    "Meta",
+    "OpenAI",
+    "Cleanview",
+    "Zeke Hausfather",
+    "Nscale"
+  ],
+  "event_type": "environmental_impact_report",
+  "topic": "science",
+  "primary_entity": "Other",
+  "event_key": "ai_data_center_methane_emissions_study",
+  "editorial": {
+    "index": 19,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 6,
+    "topic": "science",
+    "primary_entity": "Other",
+    "event_key": "ai_data_center_methane_emissions_study",
+    "reason": "Yapay zeka veri merkezlerinin artan enerji ihtiyacının metan emisyonları üzerindeki çevresel etkisini inceleyen önemli bir araştırma."
+  },
+  "generated_at": "2026-12-20T12:07:19+03:00"
+}

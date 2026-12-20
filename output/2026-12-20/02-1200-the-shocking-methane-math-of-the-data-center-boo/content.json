@@ -1,0 +1,72 @@
+{
+  "cover": {
+    "category_label": "YAPAY ZEKA VE ENERJİ",
+    "title": "Veri merkezleri için PİSTONLU MOTOR dönemi",
+    "highlight_words": [
+      "PİSTONLU MOTOR"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "Dev teknoloji şirketleri, veri merkezlerine güç sağlamak için yeni enerji arayışında.",
+    "source_tags": [
+      "MIT TECHNOLOGY REVIEW"
+    ]
+  },
+  "context": {
+    "heading": "Veri merkezlerinde yeni enerji planı",
+    "cards": [
+      {
+        "card_title": "Pistonlu motor kullanımı",
+        "card_body": "Anthropic, Google, Meta ve OpenAI'a kaynak sağlayan veri merkezi geliştiricileri, tesislerinde pistonlu motorlar kullanmayı planlıyor."
+      },
+      {
+        "card_title": "Şebeke dışı projeler",
+        "card_body": "Cleanview verilerine göre, dünya genelinde toplam kapasitesi 115 gigavatı aşan yaklaşık 100 adet şebeke dışı güç santrali teklifi bulunuyor."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "%70",
+    "stat_caption": "Pistonlu motor kullanan veri merkezlerinin, şebeke elektriğine kıyasla megavat-saat başına üretebileceği potansiyel sera gazı kirliliği artışı.",
+    "stat_quote": "Veri merkezleri, ABD elektrik şebekesindeki ortalama emisyon seviyeleri baz alındığında, megavat-saat başına %70 daha fazla sera gazı kirliliği üretebiliyor. - Zeke Hausfather"
+  },
+  "details": {
+    "heading": "Dev projeler ve teknik detaylar",
+    "cards": [
+      {
+        "card_title": "Nscale ve Anthropic iş birliği",
+        "card_body": "Nscale, Batı Virginia'da 8 gigavatlık tesis için 850'den fazla Caterpillar pistonlu motor kullanacak; Anthropic bu tesisten güç almak için 45 milyar dolarlık anlaşma yaptı."
+      },
+      {
+        "card_title": "Stargate projesi",
+        "card_body": "OpenAI, Oracle, Nvidia ve Softbank ortaklığındaki 500 milyar dolarlık Stargate projesi, Teksas'ta 2,7 gigavatlık bir güç santrali planlıyor."
+      },
+      {
+        "card_title": "Metan salımı farkı",
+        "card_body": "EPA verilerine göre, doğal gaz türbinleri %0,02 metan salarken, dört zamanlı pistonlu motorlar tam kapasitede yaklaşık %2,8 oranında metan salımı yapıyor."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Sektörel ve çevresel yansımalar",
+    "cards": [
+      {
+        "card_title": "Sektörel genişleme",
+        "card_body": "Google'ın Project Roman kampüsü gibi büyük ölçekli veri merkezleri, enerji ihtiyaçlarını karşılamak için 1,7 gigavatlık özel enerji projelerine yöneliyor."
+      },
+      {
+        "card_title": "Çevresel riskler",
+        "card_body": "Pistonlu motorların yaygın kullanımı, veri merkezlerinin operasyonel enerji verimliliği ile sera gazı emisyonları arasındaki dengeyi zorlaştırıyor."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Yapay zeka modellerinin artan enerji ihtiyacı, çevresel sürdürülebilirlik hedefleriyle nasıl dengelenebilir?",
+    "reminder_line": "Teknoloji dünyasındaki güncel gelişmeleri takip etmek için Tekno Pusula'yı izlemeye devam edin."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}
