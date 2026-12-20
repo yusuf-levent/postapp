@@ -21466,5 +21466,91 @@
     "topic": "software",
     "primary_entity": "Apple",
     "event_key": "mobile_os_motion_sickness_relief_feature"
+  },
+  {
+    "id": "2026-12-20-2100",
+    "date": "2026-12-20",
+    "slot": "21:00",
+    "type": "news",
+    "title_tr": "Strutt EV1 akıllı tekerlekli sandalye özelliklerini duyurdu",
+    "original_title": "I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like",
+    "source_urls": [
+      "https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/"
+    ],
+    "canonical_url": "https://wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like",
+    "entities": [
+      "Strutt",
+      "Strutt EV1",
+      "evSense"
+    ],
+    "event_type": "product_review",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-20T21:05:11+03:00",
+    "verified_claims_count": 7,
+    "topic": "robotics",
+    "primary_entity": "Strutt",
+    "event_key": "strutt_smart_wheelchair_hands_on_accessibility"
   }
 ]

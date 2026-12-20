@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://media.wired.com/photos/6b2409f65f734d952d8163f0/191:100/w_1280,c_limit/DSC_0751.jpg",
+      "local_path": "/home/runner/work/postapp/postapp/output/2026-12-20/06-2100-i-spent-months-in-strutt-s-smart-wheelchair-here/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/",
+      "width": 1280,
+      "height": 670,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2015/08/13/432-136185227_medium.mp4",
+      "license": "Pixabay License",
+      "author": "Vimeo-Free-Videos",
+      "credit_url": "https://pixabay.com/videos/id-432/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Who Likes to Party",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Who%20Likes%20to%20Party.mp3"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "duration": 21.021,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Strutt EV1 akıllı tekerlekli sandalye özelliklerini duyurdu",
+      "body": "Lidar destekli evSense sistemiyle otomatik dolaşabilen tekerlekli sandalye."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "evSense Sistemi",
+      "body": "Strutt EV1, lidar destekli evSense sistemiyle kalabalık ortamda insanların etrafından otomatik dolaşır."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Ağırlık ve Ölçüler",
+      "body": "EV1 modelinin ağırlığı yaklaşık 140 pounddur."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "EV1E Fiyatı",
+      "body": "EV1E modelinin fiyatı yaklaşık 3.599 sterlin veya 4.600 dolardır."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.340333333333334,
+    15.180666666666667,
+    21.021
+  ],
+  "probe": {
+    "duration": 21.033333,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2373574
+  },
+  "music": true,
+  "orig_audio": false
+}
