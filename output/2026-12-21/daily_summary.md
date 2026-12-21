@@ -3,4 +3,4 @@
 - ✅ `09:00` [news] OpenAI EIM1 modeli kendi hedeflerini belirledi — 6/6 platform
 - ✅ `12:00` [news] Google'a Gemini Nedeniyle Dava Açıldı — 6/6 platform
 - ✅ `15:00` [news] ABD Senatosu ihracat kontrollerini onayladı — 6/6 platform
-- ⚠️ `18:00` [news] Xiaomi LPDDR6 DRAM Kullanan 18 Fold Modelini Satışa Sundu — 3/6 platform
+- ✅ `18:00` [news] Xiaomi LPDDR6 DRAM Kullanan 18 Fold Modelini Satışa Sundu — 6/6 platform
