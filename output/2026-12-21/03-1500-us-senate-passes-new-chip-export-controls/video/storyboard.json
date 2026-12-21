@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "ABD Senatosu ihracat kontrollerini onayladı",
+      "body": "ABD Senatosu ek çip ihracat kontrollerini oybirliğiyle kabul etti."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Senato Onayı",
+      "body": "ABD Senatosu, ek ihracat kontrollerini içeren tasarıyı oybirliğiyle kabul etti."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Hedeflenen Çipler",
+      "body": "En güçlü yapay zeka çip tasarımlarının transferi engelleniyor."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Temsilciler Meclisi",
+      "body": "Senato'dan geçen tasarı Temsilciler Meclisi'ne taşındı."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 3951226
+  },
+  "music": true,
+  "orig_audio": false
+}

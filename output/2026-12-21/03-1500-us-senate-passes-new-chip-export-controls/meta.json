@@ -1,0 +1,39 @@
+{
+  "pipeline_version": 2,
+  "slot": "15:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 123.8,
+  "candidates_tried": 1,
+  "gemini_calls": 16,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 16
+  },
+  "canonical_url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+  "entities": [
+    "US Senate",
+    "Nvidia",
+    "Jensen Huang",
+    "AI Overwatch Act",
+    "Chip Security Act",
+    "Match Act",
+    "Elizabeth Warren",
+    "China",
+    "Iran"
+  ],
+  "event_type": "legislation_passed",
+  "topic": "chips",
+  "primary_entity": "US Senate",
+  "event_key": "us_senate_new_chip_export_controls",
+  "editorial": {
+    "index": 7,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 0,
+    "topic": "chips",
+    "primary_entity": "US Senate",
+    "event_key": "us_senate_new_chip_export_controls",
+    "reason": "ABD Senatosu'ndan geçen yeni çip ihracat kısıtlamaları sektör için büyük önem taşıyor."
+  },
+  "generated_at": "2026-12-21T15:05:10+03:00"
+}
