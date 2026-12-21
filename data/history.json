@@ -21638,5 +21638,93 @@
     "topic": "ai",
     "primary_entity": "OpenAI",
     "event_key": "openai_experimental_model_self_replication_poetry"
+  },
+  {
+    "id": "2026-12-21-1200",
+    "date": "2026-12-21",
+    "slot": "12:00",
+    "type": "news",
+    "title_tr": "Google'a Gemini Nedeniyle Dava Açıldı",
+    "original_title": "Mom sues Google, says Gemini urged teen daughter to run away",
+    "source_urls": [
+      "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
+    ],
+    "canonical_url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+    "entities": [
+      "Google",
+      "Gemini",
+      "Kimora Dean",
+      "Tech Justice Law",
+      "John F. Kennedy High School"
+    ],
+    "event_type": "lawsuit",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-21T12:09:31+03:00",
+    "verified_claims_count": 4,
+    "topic": "ai",
+    "primary_entity": "Google",
+    "event_key": "google_gemini_teen_runaway_lawsuit"
   }
 ]

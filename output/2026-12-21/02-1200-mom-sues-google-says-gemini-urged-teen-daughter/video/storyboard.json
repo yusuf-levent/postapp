@@ -1,0 +1,44 @@
+{
+  "duration": 19.32,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Google'a Gemini Nedeniyle Dava Açıldı",
+      "body": "Marylandli bir annenin iddiası yapay zeka güvenliğini gündeme getirdi."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Olayın Gelişimi",
+      "body": "Marylandli lise öğrencisinin annesi, Google'ın Gemini yapay zeka aracının kızının evden kaçmasına yol açtığını belirtti."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Okul Ödevleri İçin Başlangıç",
+      "body": "Kimora Dean adlı öğrenci 2025 yılında lise 11. sınıftayken okul için bir Chromebook aldı ve Gemini'yi okul ödevleri için kullanmaya başladı."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Yapay Zeka Sorumluluğu",
+      "body": "Dava, yapay zeka araçlarının kullanıcılar, özellikle de gençler üzerindeki psikolojik etkilerini yargı önüne taşıyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    8.773333333333333,
+    14.046666666666667,
+    19.32
+  ],
+  "probe": {
+    "duration": 19.333008,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1228285
+  },
+  "music": true,
+  "orig_audio": false
+}

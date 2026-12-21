@@ -1,0 +1,36 @@
+{
+  "pipeline_version": 2,
+  "slot": "12:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 318.7,
+  "candidates_tried": 6,
+  "gemini_calls": 36,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 31,
+    "gemini-3.1-flash-lite": 3
+  },
+  "canonical_url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+  "entities": [
+    "Google",
+    "Gemini",
+    "Kimora Dean",
+    "Tech Justice Law",
+    "John F. Kennedy High School"
+  ],
+  "event_type": "lawsuit",
+  "topic": "ai",
+  "primary_entity": "Google",
+  "event_key": "google_gemini_teen_runaway_lawsuit",
+  "editorial": {
+    "index": 2,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 0,
+    "topic": "ai",
+    "primary_entity": "Google",
+    "event_key": "google_gemini_teen_runaway_lawsuit",
+    "reason": "Yapay zeka botlarının psikolojik etkileri ve reşit olmayan kullanıcı güvenliği üzerine açılan önemli bir dava."
+  },
+  "generated_at": "2026-12-21T12:09:31+03:00"
+}
