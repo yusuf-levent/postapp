@@ -1,0 +1,181 @@
+{
+  "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+  "canonical_url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+  "source_names": [
+    "The Verge"
+  ],
+  "checked_at": "2026-12-21T21:04:04+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Hackers accessed Coinbase customers personal data stored by a third party identity verification provider including names birth dates and government ID numbers.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "quote": "Hackers accessed Coinbase customers’ personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers"
+        }
+      ]
+    },
+    {
+      "claim": "Coinbase stated that the exposed data for a small group of customers did not include Social Security numbers payment or bank info or login credentials.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "quote": "The crypto trading platform said in a post on X last week that the exposed data for a “small group of customers” didn’t include Social Security numbers, payment or bank info, or login credentials."
+        }
+      ]
+    },
+    {
+      "claim": "Au10tix stated in a notification on December 5th that it discovered the breach on November 25th.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "quote": "A notification from Au10tix on December 5th said it discovered the breach on November 25th"
+        },
+        {
+          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "quote": "A notification from Au10tix on December 5th said it discovered the breach on November 25th, and has shared information with the affected organizations."
+        }
+      ]
+    },
+    {
+      "claim": "A data breach report sent to the Texas Attorney General states that 17382 Texans data was accessed.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "quote": "a data breach report sent to the Texas Attorney General says 17,382 Texans’ data was accessed"
+        }
+      ]
+    },
+    {
+      "claim": "Coinbase stated that it has stopped providing data to Au10tix and is using a different service for identity verification now.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "quote": "Coinbase says it has “stopped providing data to Au10tix” and is using a different service for identity verification now."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Hackers accessed Coinbase customers personal data stored by a third party identity verification provider including names birth dates and government ID numbers.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "quote": "Hackers accessed Coinbase customers’ personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers"
+        }
+      ]
+    },
+    {
+      "claim": "Coinbase stated that the exposed data for a small group of customers did not include Social Security numbers payment or bank info or login credentials.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "quote": "The crypto trading platform said in a post on X last week that the exposed data for a “small group of customers” didn’t include Social Security numbers, payment or bank info, or login credentials."
+        }
+      ]
+    },
+    {
+      "claim": "Au10tix stated in a notification on December 5th that it discovered the breach on November 25th.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "quote": "A notification from Au10tix on December 5th said it discovered the breach on November 25th"
+        },
+        {
+          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "quote": "A notification from Au10tix on December 5th said it discovered the breach on November 25th, and has shared information with the affected organizations."
+        }
+      ]
+    },
+    {
+      "claim": "A data breach report sent to the Texas Attorney General states that 17382 Texans data was accessed.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "quote": "a data breach report sent to the Texas Attorney General says 17,382 Texans’ data was accessed"
+        }
+      ]
+    },
+    {
+      "claim": "Coinbase stated that it has stopped providing data to Au10tix and is using a different service for identity verification now.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "quote": "Coinbase says it has “stopped providing data to Au10tix” and is using a different service for identity verification now."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Hackers accessed Coinbase customers personal data stored by a third party identity verification provider including names birth dates and government ID numbers.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "quote": "Hackers accessed Coinbase customers’ personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers"
+        }
+      ]
+    },
+    {
+      "claim": "Coinbase stated that the exposed data for a small group of customers did not include Social Security numbers payment or bank info or login credentials.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "quote": "The crypto trading platform said in a post on X last week that the exposed data for a “small group of customers” didn’t include Social Security numbers, payment or bank info, or login credentials."
+        }
+      ]
+    },
+    {
+      "claim": "Au10tix stated in a notification on December 5th that it discovered the breach on November 25th.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "quote": "A notification from Au10tix on December 5th said it discovered the breach on November 25th"
+        },
+        {
+          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "quote": "A notification from Au10tix on December 5th said it discovered the breach on November 25th, and has shared information with the affected organizations."
+        }
+      ]
+    },
+    {
+      "claim": "A data breach report sent to the Texas Attorney General states that 17382 Texans data was accessed.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "quote": "a data breach report sent to the Texas Attorney General says 17,382 Texans’ data was accessed"
+        }
+      ]
+    },
+    {
+      "claim": "Coinbase stated that it has stopped providing data to Au10tix and is using a different service for identity verification now.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "quote": "Coinbase says it has “stopped providing data to Au10tix” and is using a different service for identity verification now."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix": 1994
+  }
+}

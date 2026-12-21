@@ -1,0 +1,33 @@
+{
+  "pipeline_version": 2,
+  "slot": "21:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 137.7,
+  "candidates_tried": 3,
+  "gemini_calls": 22,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 20
+  },
+  "canonical_url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+  "entities": [
+    "Coinbase",
+    "Au10tix",
+    "BleepingComputer"
+  ],
+  "event_type": "data_breach",
+  "topic": "security",
+  "primary_entity": "Coinbase",
+  "event_key": "coinbase_third_party_identity_verification_data_breach",
+  "editorial": {
+    "index": 3,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 0,
+    "topic": "security",
+    "primary_entity": "Coinbase",
+    "event_key": "coinbase_third_party_identity_verification_data_breach",
+    "reason": "Coinbase müşterilerinin kimlik doğrulama verilerinin sızması ciddi bir siber güvenlik olayıdır."
+  },
+  "generated_at": "2026-12-21T21:05:34+03:00"
+}

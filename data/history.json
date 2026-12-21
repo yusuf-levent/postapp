@@ -21993,5 +21993,91 @@
     "topic": "science",
     "primary_entity": "IEEE Spectrum",
     "event_key": "cochlear_implants_invisible_hardware_innovation"
+  },
+  {
+    "id": "2026-12-21-2100",
+    "date": "2026-12-21",
+    "slot": "21:00",
+    "type": "news",
+    "title_tr": "Coinbase müşterilerinin kişisel verilerine erişildi",
+    "original_title": "Coinbase customers’ identity verification data was exposed in a data breach",
+    "source_urls": [
+      "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix"
+    ],
+    "canonical_url": "https://theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+    "entities": [
+      "Coinbase",
+      "Au10tix",
+      "BleepingComputer"
+    ],
+    "event_type": "data_breach",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-21T21:05:34+03:00",
+    "verified_claims_count": 5,
+    "topic": "security",
+    "primary_entity": "Coinbase",
+    "event_key": "coinbase_third_party_identity_verification_data_breach"
   }
 ]

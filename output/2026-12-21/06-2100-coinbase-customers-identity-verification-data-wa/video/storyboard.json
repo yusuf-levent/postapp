@@ -1,0 +1,44 @@
+{
+  "duration": 12.345667,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Coinbase müşterilerinin kişisel verilerine erişildi",
+      "body": "Üçüncü taraf kimlik doğrulama sağlayıcısı üzerinden yaşanan veri ihlalinin detayları açıklandı."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Üçüncü Taraf Sağlayıcı",
+      "body": "Saldırganlar, Coinbase müşterilerinin kişisel verilerini saklayan Au10tix adlı üçüncü taraf kimlik doğrulama sağlayıcısının sistemine erişti."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Kısıtlı Grup",
+      "body": "Coinbase, X platformunda yaptığı açıklamada, ihlalden küçük bir grup müşterinin etkilendiğini belirtti."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Sağlayıcı Değişikliği",
+      "body": "Coinbase, Au10tix'e veri sağlamayı durdurduğunu ve kimlik doğrulama için artık farklı bir servis kullandığını açıkladı."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.08641675,
+    6.1728335,
+    9.259250250000001,
+    12.345667
+  ],
+  "probe": {
+    "duration": 12.366667,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1052098
+  },
+  "music": true,
+  "orig_audio": false
+}

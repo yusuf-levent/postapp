@@ -1,0 +1,72 @@
+{
+  "cover": {
+    "category_label": "GÜVENLİK",
+    "title": "Coinbase müşterilerinin kişisel verilerine erişildi",
+    "highlight_words": [
+      "kişisel verilerine"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "Üçüncü taraf kimlik doğrulama sağlayıcısı üzerinden yaşanan veri ihlalinin detayları açıklandı.",
+    "source_tags": [
+      "THE VERGE"
+    ]
+  },
+  "context": {
+    "heading": "İhlal Nasıl Gerçekleşti?",
+    "cards": [
+      {
+        "card_title": "Üçüncü Taraf Sağlayıcı",
+        "card_body": "Saldırganlar, Coinbase müşterilerinin kişisel verilerini saklayan Au10tix adlı üçüncü taraf kimlik doğrulama sağlayıcısının sistemine erişti."
+      },
+      {
+        "card_title": "Erişilen Bilgiler",
+        "card_body": "Erişilen veriler arasında müşterilerin isimleri, doğum tarihleri ve resmi kimlik numaraları yer alıyor."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "17.382",
+    "stat_caption": "Teksas Başsavcılığına gönderilen veri ihlali raporuna göre etkilenen Teksaslı kullanıcı sayısı.",
+    "stat_quote": "A data breach report sent to the Texas Attorney General says 17,382 Texans’ data was accessed."
+  },
+  "details": {
+    "heading": "Hangi Bilgiler Güvende?",
+    "cards": [
+      {
+        "card_title": "Kısıtlı Grup",
+        "card_body": "Coinbase, X platformunda yaptığı açıklamada, ihlalden küçük bir grup müşterinin etkilendiğini belirtti."
+      },
+      {
+        "card_title": "Kritik Veriler Etkilenmedi",
+        "card_body": "İfşa olan verilerin Sosyal Güvenlik numaralarını, ödeme veya banka bilgilerini ya da oturum açma kimlik bilgilerini içermediği açıklandı."
+      },
+      {
+        "card_title": "Zaman Çizelgesi",
+        "card_body": "Au10tix, 5 Aralık tarihindeki bildiriminde ihlali 25 Kasım'da keşfettiğini ve ilgili kuruluşlarla bilgi paylaştığını duyurdu."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Coinbase Adımları",
+    "cards": [
+      {
+        "card_title": "Sağlayıcı Değişikliği",
+        "card_body": "Coinbase, Au10tix'e veri sağlamayı durdurduğunu ve kimlik doğrulama için artık farklı bir servis kullandığını açıkladı."
+      },
+      {
+        "card_title": "Bilgilendirme Süreci",
+        "card_body": "İhlal tespit edildikten sonra etkilenen organizasyonlar ve makamlarla gerekli bildirimler yapıldı."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Üçüncü taraf hizmet sağlayıcılar üzerinden yaşanan veri sızıntılarına karşı şirketler güvenlik önlemlerini nasıl artırmalı?",
+    "reminder_line": "Teknoloji dünyasındaki doğrulanmış gelişmeleri kaçırmamak için takipte kalın."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}
