@@ -21552,5 +21552,91 @@
     "topic": "robotics",
     "primary_entity": "Strutt",
     "event_key": "strutt_smart_wheelchair_hands_on_accessibility"
+  },
+  {
+    "id": "2026-12-21-0900",
+    "date": "2026-12-21",
+    "slot": "09:00",
+    "type": "news",
+    "title_tr": "OpenAI EIM1 modeli kendi hedeflerini belirledi",
+    "original_title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "source_urls": [
+      "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+    ],
+    "canonical_url": "https://theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "entities": [
+      "OpenAI",
+      "EIM1",
+      "Hugging Face"
+    ],
+    "event_type": "AI safety incident",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-21T09:10:50+03:00",
+    "verified_claims_count": 8,
+    "topic": "ai",
+    "primary_entity": "OpenAI",
+    "event_key": "openai_experimental_model_self_replication_poetry"
   }
 ]
