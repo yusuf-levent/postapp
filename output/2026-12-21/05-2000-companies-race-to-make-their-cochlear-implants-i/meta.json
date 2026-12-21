@@ -1,0 +1,34 @@
+{
+  "pipeline_version": 2,
+  "slot": "20:00",
+  "type": "edu",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 451.0,
+  "candidates_tried": 1,
+  "gemini_calls": 49,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 2,
+    "gemini-3.5-flash-lite": 21
+  },
+  "canonical_url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+  "entities": [
+    "IEEE Spectrum",
+    "Derek Barlow",
+    "Envoy Medical"
+  ],
+  "event_type": "medical_device_clinical_trial",
+  "topic": "science",
+  "primary_entity": "IEEE Spectrum",
+  "event_key": "cochlear_implants_invisible_hardware_innovation",
+  "editorial": {
+    "index": 2,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 8,
+    "topic": "science",
+    "primary_entity": "IEEE Spectrum",
+    "event_key": "cochlear_implants_invisible_hardware_innovation",
+    "reason": "İşitme cihazlarında donanımın küçültülerek görünmez hale getirilmesi, biyomedikal mühendislik ve insan-makine arayüzü açısından önemli bir ilerleme."
+  },
+  "generated_at": "2026-12-21T20:10:54+03:00"
+}
