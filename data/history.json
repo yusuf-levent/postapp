@@ -21818,5 +21818,94 @@
     "topic": "chips",
     "primary_entity": "US Senate",
     "event_key": "us_senate_new_chip_export_controls"
+  },
+  {
+    "id": "2026-12-21-1800",
+    "date": "2026-12-21",
+    "slot": "18:00",
+    "type": "news",
+    "title_tr": "Xiaomi LPDDR6 DRAM Kullanan 18 Fold Modelini Satışa Sundu",
+    "original_title": "China’s Memory-Chip Makers Will Take on the World in 2027",
+    "source_urls": [
+      "https://spectrum.ieee.org/chinese-memory-industry"
+    ],
+    "canonical_url": "https://spectrum.ieee.org/chinese-memory-industry",
+    "entities": [
+      "CXMT",
+      "Xiaomi",
+      "YMTC",
+      "Counterpoint Research",
+      "TechInsights",
+      "Jeongdong Choe"
+    ],
+    "event_type": "market_growth",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-21T18:17:42+03:00",
+    "verified_claims_count": 8,
+    "topic": "chips",
+    "primary_entity": "CXMT",
+    "event_key": "cxmt_lpddr6_dram_consumer_electronics_milestone"
   }
 ]

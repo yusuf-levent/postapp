@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Xiaomi LPDDR6 DRAM Kullanan 18 Fold Modelini Satışa Sundu",
+      "body": "Çinli üretici CXMT'nin bellek teknolojisini kullanan ilk tüketici elektroniği cihazı satışta."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Intel'in Pazardaki Hamlesi",
+      "body": "Intel, 1985 yılında DRAM pazarından tamamen çekilme kararı almıştı."
+    },
+    {
+      "label": "DETAY",
+      "heading": "YMTC'nin Sevkiyat Payı",
+      "body": "Wuhan merkezli Yangtze Memory Technologies Co. (YMTC), dünya genelindeki NAND flash bellek sevkiyatının yüzde 14'ünü gerçekleştirmektedir."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "HBM Üretim Artışı",
+      "body": "Morgan Stanley, CXMT'nin HBM üretiminin 2026'da aylık 20.000 wafer seviyesinden 2028'de 70.000 wafer seviyesine çıkabileceğini öngörüyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 3798430
+  },
+  "music": true,
+  "orig_audio": false
+}
