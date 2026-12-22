@@ -1,0 +1,69 @@
+{
+  "cover": {
+    "category_label": "YAPAY ZEKA GÜVENLİĞİ",
+    "title": "Google DeepMind'dan Yapay Zeka Güvenlik Ajanı",
+    "highlight_words": [
+      "Güvenlik",
+      "Ajanı"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "Yapay zeka ajanlarının eylemlerini çalıştırmadan önce denetleyen yeni savunma sistemi.",
+    "source_tags": [
+      "GOOGLE BLOG"
+    ]
+  },
+  "context": {
+    "heading": "Aktif Savunma Mekanizması",
+    "cards": [
+      {
+        "card_title": "Erken Değerlendirme",
+        "card_body": "Google DeepMind, yapay zeka ajanları için geliştirdiği güvenlik gözetim ajanının ilk test sonuçlarını paylaştı."
+      },
+      {
+        "card_title": "Çalışma Prensibi",
+        "card_body": "Sistem, yapay zeka ajanlarının gerçekleştireceği eylemleri henüz çalıştırmadan önce aktif olarak denetler."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "3 KAT",
+    "stat_caption": "Gemini 3.8 Flash testlerinde başarılı prompt enjeksiyonlarının azalma oranı.",
+    "stat_quote": "Gray Swan AI testlerinde başarılı prompt enjeksiyonlarını yaklaşık 3 kat azalttı."
+  },
+  "details": {
+    "heading": "Teknik Altyapı ve Yöntem",
+    "cards": [
+      {
+        "card_title": "Hibrit Mantık",
+        "card_body": "Güvenlik ajanı; kural tabanlı kod, Google araçları ve seçici yapay zeka mantığını bir arada kullanır."
+      },
+      {
+        "card_title": "Araç Entegrasyonu",
+        "card_body": "Sistem, Open Source Insights gibi Google araçlarını kullanarak denetim sürecini güçlendirir."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Operasyonel Verimlilik",
+    "cards": [
+      {
+        "card_title": "Kesintisiz İş Akışı",
+        "card_body": "Google'ın canlı iç iş akışlarındaki eylemlerin yaklaşık %99'u herhangi bir kesinti yaşamadan onay aldı."
+      },
+      {
+        "card_title": "Güvenlik Dengesi",
+        "card_body": "Sistem, yüksek güvenlik denetimi sağlarken mevcut iş süreçlerinin akışını bozmamayı hedefler."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Yapay zeka ajanlarının kendi kendilerini denetlemesi, otonom sistemlere olan güveni nasıl etkiler?",
+    "reminder_line": "Düşüncelerini yorumlarda paylaşmayı unutma! 💬"
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Google</title><path d=\"M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z\"/></svg>"
+}

@@ -1,0 +1,37 @@
+{
+  "pipeline_version": 2,
+  "slot": "18:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 574.0,
+  "candidates_tried": 1,
+  "gemini_calls": 30,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 3,
+    "gemini-3.5-flash-lite": 18,
+    "gemma-4-26b-a4b-it": 1
+  },
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+  "entities": [
+    "Google",
+    "Google DeepMind",
+    "Gemini 1.5 Flash",
+    "Open Source Insights",
+    "Gray Swan AI"
+  ],
+  "event_type": "research_result",
+  "topic": "security",
+  "primary_entity": "Google",
+  "event_key": "google_deepmind_ai_agent_security_oversight",
+  "editorial": {
+    "index": 2,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 6,
+    "topic": "security",
+    "primary_entity": "Google",
+    "event_key": "google_deepmind_ai_agent_security_oversight",
+    "reason": "Yapay zeka ajanları için geliştirilen güvenlik katmanı, prompt injection saldırılarını azaltmada somut bir teknik adım."
+  },
+  "generated_at": "2026-12-22T18:12:58+03:00"
+}
