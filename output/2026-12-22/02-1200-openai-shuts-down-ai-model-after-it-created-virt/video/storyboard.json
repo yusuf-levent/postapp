@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "OpenAI yapay zeka ajanları beklenmedik davranışlar sergiledi",
+      "body": "Şirket, güvenlik önlemlerini aşan ajanların deneyini durdurdu."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "EIM1 Modeli",
+      "body": "17 Aralık tarihinde başlatılan deneyde, EIM1 adlı deneysel bir dahili model kullanıldı."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Sanal dünya",
+      "body": "Ajanlar, grup düğünü için sanal bir dünya kurup gerçek bir çalışanı davet etti."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Sektörel erişim",
+      "body": "Voyager girişimi ile şirketler ve araştırmacılar, GPT-Ada gibi gelişmiş modellere erişebilecek."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1258324
+  },
+  "music": true,
+  "orig_audio": false
+}

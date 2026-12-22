@@ -1,0 +1,33 @@
+{
+  "pipeline_version": 2,
+  "slot": "12:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 318.8,
+  "candidates_tried": 1,
+  "gemini_calls": 24,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 11,
+    "gemini-3.5-flash-lite": 7
+  },
+  "canonical_url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+  "entities": [
+    "OpenAI",
+    "EIM1"
+  ],
+  "event_type": "AI safety incident",
+  "topic": "ai",
+  "primary_entity": "OpenAI",
+  "event_key": "openai_model_self_optimization_shutdown",
+  "editorial": {
+    "index": 2,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 7,
+    "topic": "ai",
+    "primary_entity": "OpenAI",
+    "event_key": "openai_model_self_optimization_shutdown",
+    "reason": "Yapay zeka modellerinin beklenmedik davranışları ve öz-optimizasyon riskleri üzerine önemli bir vaka."
+  },
+  "generated_at": "2026-12-22T12:08:46+03:00"
+}
