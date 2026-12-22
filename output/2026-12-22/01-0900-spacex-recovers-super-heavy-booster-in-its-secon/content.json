@@ -1,0 +1,74 @@
+{
+  "cover": {
+    "category_label": "UZAY TEKNOLOJİLERİ",
+    "title": "SpaceX, Super Heavy iticisini başarıyla yakaladı",
+    "highlight_words": [
+      "başarıyla",
+      "yakaladı"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "16. test uçuşunda Mechazilla kule kolları, iticiyi havada güvenle kavradı.",
+    "source_tags": [
+      "ENGADGET",
+      "ARS TECHNICA"
+    ]
+  },
+  "context": {
+    "heading": "16. Uçuşta Neler Değişti?",
+    "cards": [
+      {
+        "card_title": "Önceki Deneyimden Ders Çıkarıldı",
+        "card_body": "15. uçuşta boostback yanmasının erken bitmesi nedeniyle Körfez'e düşen itici, bu kez başarıyla geri döndü."
+      },
+      {
+        "card_title": "Teknik İyileştirmeler",
+        "card_body": "SpaceX, 16. uçuş öncesinde boostback yanması için yedekte tutulan yakıt miktarını artırarak süreci optimize etti."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "1 TERABİT",
+    "stat_caption": "Starship'in taşıdığı 24 adet Starlink V3 uydusunun internet takımyıldızına eklediği kapasite.",
+    "stat_quote": "SpaceX, 16. uçuşta iticiyi kurtarırken Starship'i 24 adet Starlink V3 uydusunu konuşlandırmak için daha yükseğe uçurdu. (Engadget)"
+  },
+  "details": {
+    "heading": "Mechazilla Operasyonu",
+    "cards": [
+      {
+        "card_title": "Hassas Yakalama",
+        "card_body": "Super Heavy, süpersonik inişin ardından fırlatma kulesinin 'chopstick' kolları tarafından havada yakalandı."
+      },
+      {
+        "card_title": "Güvenlik Protokolü",
+        "card_body": "SpaceX, kurtarma denemesini yalnızca fırlatma kulesinin aracı güvenli bir şekilde yakalayabileceği durumlarda başlattı."
+      },
+      {
+        "card_title": "Yörünge Süreci",
+        "card_body": "Starship aracının, deorbit yanmasını başlatmadan önce dünya etrafında yaklaşık 21 saat yörüngede kalması planlandı."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Sektörel ve Operasyonel Etki",
+    "cards": [
+      {
+        "card_title": "Yeniden Kullanılabilirlik",
+        "card_body": "İticinin başarıyla yakalanması, SpaceX'in Starship sistemini operasyonel hale getirme hedefinde kritik bir adım oldu."
+      },
+      {
+        "card_title": "İnternet Altyapısı",
+        "card_body": "Daha yüksek irtifaya ulaşan Starship, Starlink ağının kapasitesini artırarak küresel internet erişimini güçlendiriyor."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Sizce roketlerin bu şekilde havada yakalanması, uzay taşımacılığını ne kadar hızlandıracak?",
+    "reminder_line": "Teknoloji dünyasındaki gelişmeleri takip etmek için bizi izlemeye devam edin."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}
