@@ -53,12 +53,12 @@
     },
     "facebook": {
       "platform": "facebook",
-      "state": "submitted",
+      "state": "published",
       "external_id": "6b2abca28172c626b1a2b1f6",
-      "permalink": "",
+      "permalink": "https://www.facebook.com/reel/2308989273161818/",
       "attempts": 1,
-      "last_error": "Buffer yayını henüz doğrulanmadı (sending).",
-      "remote_status": "sending",
+      "last_error": "",
+      "remote_status": "sent",
       "retry_at": 0
     }
   }
