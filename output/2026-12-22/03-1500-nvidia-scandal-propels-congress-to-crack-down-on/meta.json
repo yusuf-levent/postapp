@@ -1,0 +1,38 @@
+{
+  "pipeline_version": 2,
+  "slot": "15:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 316.8,
+  "candidates_tried": 1,
+  "gemini_calls": 22,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 10,
+    "gemini-3.1-flash-lite": 8
+  },
+  "canonical_url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+  "entities": [
+    "Nvidia",
+    "NVIDIA",
+    "Donald Trump",
+    "Congress",
+    "AI OVERWATCH Act",
+    "MATCH Act",
+    "Chip Security Act"
+  ],
+  "event_type": "legislation_passed",
+  "topic": "chips",
+  "primary_entity": "Nvidia",
+  "event_key": "us_congress_chip_export_control_bills_nvidia_scandal",
+  "editorial": {
+    "index": 0,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 6,
+    "topic": "chips",
+    "primary_entity": "Nvidia",
+    "event_key": "us_congress_chip_export_control_bills_nvidia_scandal",
+    "reason": "Nvidia skandalı sonrası ABD Kongresi'nin çip ihracatını kısıtlayan yeni yasa tasarılarını onaylaması."
+  },
+  "generated_at": "2026-12-22T15:08:29+03:00"
+}

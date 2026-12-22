@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "ABD Kongresi Nvidia Çip İhracatını Sıkılaştırıyor",
+      "body": "Kongre, çip ihracat kontrol yasalarını Başkan Trump'ın onayına sundu."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Yeni Yasal Paket",
+      "body": "Temsilciler Meclisi, AI OVERWATCH, MATCH ve Çip Güvenlik yasalarını içeren paketi oy birliğiyle kabul etti."
+    },
+    {
+      "label": "DETAY",
+      "heading": "CEO Jensen Huang İddiaları",
+      "body": "CEO Jensen Huang'ın, Çin istihbaratı ile bağlantılı olduğundan şüphelenilen bir yöneticiyle ilişkisi olduğu ortaya çıktı."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Ticaret Bakanlığı'na Eleştiri",
+      "body": "Ticaret Bakanı Howard Lutnick, Nvidia'ya karşı yumuşak davrandığı gerekçesiyle Senato Bankacılık Komitesi'nde eleştirildi."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 3639831
+  },
+  "music": true,
+  "orig_audio": false
+}
