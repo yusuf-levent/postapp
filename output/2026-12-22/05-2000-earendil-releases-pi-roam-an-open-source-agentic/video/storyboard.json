@@ -1,0 +1,44 @@
+{
+  "duration": 10.01,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Earendil, Pi Platformu ile 25 Milyon Dolar Yatırım Aldı",
+      "body": "Yazılım dünyasının yeni odak noktası Pi ve sunduğu altyapı çözümleri."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Maliyet Sorunu",
+      "body": "Kodlama görevlerinde kullanılan modellerin maliyetleri, özellikle büyük ölçekli projelerde ciddi bir bütçe kalemi oluşturuyor."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Claude Code ile Kıyaslama",
+      "body": "Yapılan bir çalışmada, Claude Code'un aynı kodlama görevlerini aynı modelle gerçekleştirirken Pi'den iki kat daha maliyetli olduğu görüldü."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Stratejik Büyüme",
+      "body": "Mario Zechner, Nisan 2026'da Earendil'e katılarak Pi projesini şirkete dahil etti."
+    }
+  ],
+  "bounds": [
+    0.0,
+    2.5025,
+    5.005,
+    7.5075,
+    10.01
+  ],
+  "probe": {
+    "duration": 10.033333,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2968383
+  },
+  "music": true,
+  "orig_audio": false
+}

@@ -1,0 +1,142 @@
+{
+  "cover": {
+    "category_label": "Yazılım Dünyası",
+    "title": "Earendil, Pi Platformu ile 25 Milyon Dolar Yatırım Aldı",
+    "highlight_words": [
+      "Earendil",
+      "Pi",
+      "Yatırım"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "Yazılım dünyasının yeni odak noktası Pi ve sunduğu altyapı çözümleri.",
+    "source_tags": [
+      "TechCrunch",
+      "Yazılım",
+      "Yatırım"
+    ]
+  },
+  "problem": {
+    "heading": "Yazılımda Verimlilik Arayışı",
+    "cards": [
+      {
+        "card_title": "Maliyet Sorunu",
+        "card_body": "Kodlama görevlerinde kullanılan modellerin maliyetleri, özellikle büyük ölçekli projelerde ciddi bir bütçe kalemi oluşturuyor."
+      },
+      {
+        "card_title": "Standart Arayışı",
+        "card_body": "Geliştiriciler, Unix bilişiminin erken dönem standartları gibi güvenilir ve etkili araçlara ihtiyaç duyuyor."
+      }
+    ],
+    "code_block": ""
+  },
+  "steps": [
+    {
+      "heading": "Pi Nedir ve Neden Önemli?",
+      "cards": [
+        {
+          "card_title": "Geniş Kullanım",
+          "card_body": "Earendil CEO'su Colin Daymond Hanna, Pi Durable yazılımının haftada 2,4 milyon kez indirildiğini açıkladı."
+        },
+        {
+          "card_title": "Uzman Görüşü",
+          "card_body": "Shopify CEO'su Tobi Lutke, Pi'yi Unix bilişimini mümkün kılan erken dönem standartlarına benzetiyor."
+        },
+        {
+          "card_title": "Etkinlik",
+          "card_body": "Databricks çalışmasına göre Pi, çeşitli büyük dil modelleri için en etkili araçlardan biri olarak öne çıkıyor."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "Maliyet Avantajı",
+      "cards": [
+        {
+          "card_title": "Claude Code ile Kıyaslama",
+          "card_body": "Yapılan bir çalışmada, Claude Code'un aynı kodlama görevlerini aynı modelle gerçekleştirirken Pi'den iki kat daha maliyetli olduğu görüldü."
+        },
+        {
+          "card_title": "Ekonomik Çözüm",
+          "card_body": "Pi, benzer görevleri daha düşük maliyetle tamamlayarak geliştiricilere bütçe avantajı sağlıyor."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "Earendil ve Pi Ekosistemi",
+      "cards": [
+        {
+          "card_title": "Stratejik Büyüme",
+          "card_body": "Mario Zechner, Nisan 2026'da Earendil'e katılarak Pi projesini şirkete dahil etti."
+        },
+        {
+          "card_title": "Yeni Platform: Pi Roam",
+          "card_body": "Earendil, Pi Roam adlı yeni platformunu piyasaya sürdü."
+        },
+        {
+          "card_title": "Hizmet Modeli",
+          "card_body": "Ücretsiz Pi yazılımının yanı sıra, Radius adında ücretli bir altyapı hizmeti sunulmaya başlandı."
+        }
+      ],
+      "code_block": "Earendil, USV, Accel ve Balderton liderliğinde 25 milyon dolarlık tohum yatırım aldı."
+    }
+  ],
+  "cta": {
+    "question": "Yazılım projelerinizde maliyet optimizasyonu için hangi araçları kullanıyorsunuz?",
+    "reminder_line": "Teknoloji dünyasındaki güncel gelişmeleri takip etmek için bizi izlemeye devam edin."
+  },
+  "context": {
+    "heading": "Yazılımda Verimlilik Arayışı",
+    "cards": [
+      {
+        "card_title": "Maliyet Sorunu",
+        "card_body": "Kodlama görevlerinde kullanılan modellerin maliyetleri, özellikle büyük ölçekli projelerde ciddi bir bütçe kalemi oluşturuyor."
+      },
+      {
+        "card_title": "Standart Arayışı",
+        "card_body": "Geliştiriciler, Unix bilişiminin erken dönem standartları gibi güvenilir ve etkili araçlara ihtiyaç duyuyor."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "💡",
+    "stat_caption": "Pi Nedir ve Neden Önemli?",
+    "stat_quote": ""
+  },
+  "details": {
+    "heading": "Maliyet Avantajı",
+    "cards": [
+      {
+        "card_title": "Claude Code ile Kıyaslama",
+        "card_body": "Yapılan bir çalışmada, Claude Code'un aynı kodlama görevlerini aynı modelle gerçekleştirirken Pi'den iki kat daha maliyetli olduğu görüldü."
+      },
+      {
+        "card_title": "Ekonomik Çözüm",
+        "card_body": "Pi, benzer görevleri daha düşük maliyetle tamamlayarak geliştiricilere bütçe avantajı sağlıyor."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Earendil ve Pi Ekosistemi",
+    "cards": [
+      {
+        "card_title": "Stratejik Büyüme",
+        "card_body": "Mario Zechner, Nisan 2026'da Earendil'e katılarak Pi projesini şirkete dahil etti."
+      },
+      {
+        "card_title": "Yeni Platform: Pi Roam",
+        "card_body": "Earendil, Pi Roam adlı yeni platformunu piyasaya sürdü."
+      },
+      {
+        "card_title": "Hizmet Modeli",
+        "card_body": "Ücretsiz Pi yazılımının yanı sıra, Radius adında ücretli bir altyapı hizmeti sunulmaya başlandı."
+      }
+    ]
+  },
+  "tag_label_2": "NEDEN ÖNEMLİ?",
+  "tag_label_3": "İPUCU",
+  "tag_label_4": "ADIM ADIM",
+  "tag_label_5": "PRATİK",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}

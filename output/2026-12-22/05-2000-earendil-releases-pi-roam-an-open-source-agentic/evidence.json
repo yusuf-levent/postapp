@@ -1,0 +1,271 @@
+{
+  "title": "Earendil releases Pi Roam, an open source agentic operating system",
+  "canonical_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+  "source_names": [
+    "TechCrunch"
+  ],
+  "checked_at": "2026-12-22T20:15:07+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Earendil, USV, Accel ve Balderton liderliğinde 25 milyon dolarlık bir tohum yatırım turu aldığını duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "Earendil, based in Vienna, is also announcing a $25 million seed round led by USV, Accel, and Balderton."
+        }
+      ]
+    },
+    {
+      "claim": "Earendil, Pi Roam adlı yeni bir platformu piyasaya sürdüğünü açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "The startup behind Pi, a popular open source AI model harness, is releasing Pi Roam, a novel platform that allows multiple users to build, share, and run AI agents."
+        }
+      ]
+    },
+    {
+      "claim": "Mario Zechner, Nisan 2026'da Earendil'e katılarak Pi projesini şirkete dahil etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "Pi was built as an open source alternative harness by Mario Zechner, who joined Earendil and took Pi with him in April 2026."
+        }
+      ]
+    },
+    {
+      "claim": "Databricks tarafından yapılan bir çalışma, Pi'nin çeşitli büyük dil modelleri için en etkili araçlardan biri olduğunu ortaya koydu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "Databricks ran a study in the summer that found Pi to be one of the most effective harnesses for a variety of LLMs"
+        }
+      ]
+    },
+    {
+      "claim": "Earendil CEO'su Colin Daymond Hanna, Pi Durable yazılımının haftada 2,4 milyon kez indirildiğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "In October, the company released Pi Durable, a version of the software designed to support long-running agents, which CEO Colin Daymond Hanna tells TechCrunch is being downloaded 2.4 million times a week."
+        }
+      ]
+    },
+    {
+      "claim": "Earendil, ücretsiz indirilebilen Pi yazılımının yanı sıra Radius adında ücretli bir altyapı hizmeti sunmaya başladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "And while Pi is free to download and use, Earendil is now offering a paid infrastructure service called Radius, which provides paid inference and related services."
+        }
+      ]
+    },
+    {
+      "claim": "Shopify CEO'su Tobi Lutke, Pi'yi Unix bilişimini mümkün kılan erken dönem standartlarına benzettiğini ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "Shopify CEO Tobi Lutke is a fan, who compares Pi to the early standards that enabled Unix computing."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "It quickly won over users — Shopify CEO Tobi Lutke is a fan, who compares Pi to the early standards that enabled Unix computing."
+        }
+      ]
+    },
+    {
+      "claim": "Bir çalışma, Claude Code'un aynı kodlama görevlerini aynı modelle gerçekleştirirken Pi'den iki kat daha maliyetli olduğunu gösterdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "a recent study found that Claude Code cost twice as much as Pi to do the same coding tasks with the same model, with no statistically significant difference in success rate."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Earendil, USV, Accel ve Balderton liderliğinde 25 milyon dolarlık bir tohum yatırım turu aldığını duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "Earendil, based in Vienna, is also announcing a $25 million seed round led by USV, Accel, and Balderton."
+        }
+      ]
+    },
+    {
+      "claim": "Earendil, Pi Roam adlı yeni bir platformu piyasaya sürdüğünü açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "The startup behind Pi, a popular open source AI model harness, is releasing Pi Roam, a novel platform that allows multiple users to build, share, and run AI agents."
+        }
+      ]
+    },
+    {
+      "claim": "Mario Zechner, Nisan 2026'da Earendil'e katılarak Pi projesini şirkete dahil etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "Pi was built as an open source alternative harness by Mario Zechner, who joined Earendil and took Pi with him in April 2026."
+        }
+      ]
+    },
+    {
+      "claim": "Databricks tarafından yapılan bir çalışma, Pi'nin çeşitli büyük dil modelleri için en etkili araçlardan biri olduğunu ortaya koydu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "Databricks ran a study in the summer that found Pi to be one of the most effective harnesses for a variety of LLMs"
+        }
+      ]
+    },
+    {
+      "claim": "Earendil CEO'su Colin Daymond Hanna, Pi Durable yazılımının haftada 2,4 milyon kez indirildiğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "In October, the company released Pi Durable, a version of the software designed to support long-running agents, which CEO Colin Daymond Hanna tells TechCrunch is being downloaded 2.4 million times a week."
+        }
+      ]
+    },
+    {
+      "claim": "Earendil, ücretsiz indirilebilen Pi yazılımının yanı sıra Radius adında ücretli bir altyapı hizmeti sunmaya başladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "And while Pi is free to download and use, Earendil is now offering a paid infrastructure service called Radius, which provides paid inference and related services."
+        }
+      ]
+    },
+    {
+      "claim": "Shopify CEO'su Tobi Lutke, Pi'yi Unix bilişimini mümkün kılan erken dönem standartlarına benzettiğini ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "Shopify CEO Tobi Lutke is a fan, who compares Pi to the early standards that enabled Unix computing."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "It quickly won over users — Shopify CEO Tobi Lutke is a fan, who compares Pi to the early standards that enabled Unix computing."
+        }
+      ]
+    },
+    {
+      "claim": "Bir çalışma, Claude Code'un aynı kodlama görevlerini aynı modelle gerçekleştirirken Pi'den iki kat daha maliyetli olduğunu gösterdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "a recent study found that Claude Code cost twice as much as Pi to do the same coding tasks with the same model, with no statistically significant difference in success rate."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Earendil, USV, Accel ve Balderton liderliğinde 25 milyon dolarlık bir tohum yatırım turu aldığını duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "Earendil, based in Vienna, is also announcing a $25 million seed round led by USV, Accel, and Balderton."
+        }
+      ]
+    },
+    {
+      "claim": "Earendil, Pi Roam adlı yeni bir platformu piyasaya sürdüğünü açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "The startup behind Pi, a popular open source AI model harness, is releasing Pi Roam, a novel platform that allows multiple users to build, share, and run AI agents."
+        }
+      ]
+    },
+    {
+      "claim": "Mario Zechner, Nisan 2026'da Earendil'e katılarak Pi projesini şirkete dahil etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "Pi was built as an open source alternative harness by Mario Zechner, who joined Earendil and took Pi with him in April 2026."
+        }
+      ]
+    },
+    {
+      "claim": "Databricks tarafından yapılan bir çalışma, Pi'nin çeşitli büyük dil modelleri için en etkili araçlardan biri olduğunu ortaya koydu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "Databricks ran a study in the summer that found Pi to be one of the most effective harnesses for a variety of LLMs"
+        }
+      ]
+    },
+    {
+      "claim": "Earendil CEO'su Colin Daymond Hanna, Pi Durable yazılımının haftada 2,4 milyon kez indirildiğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "In October, the company released Pi Durable, a version of the software designed to support long-running agents, which CEO Colin Daymond Hanna tells TechCrunch is being downloaded 2.4 million times a week."
+        }
+      ]
+    },
+    {
+      "claim": "Earendil, ücretsiz indirilebilen Pi yazılımının yanı sıra Radius adında ücretli bir altyapı hizmeti sunmaya başladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "And while Pi is free to download and use, Earendil is now offering a paid infrastructure service called Radius, which provides paid inference and related services."
+        }
+      ]
+    },
+    {
+      "claim": "Shopify CEO'su Tobi Lutke, Pi'yi Unix bilişimini mümkün kılan erken dönem standartlarına benzettiğini ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "Shopify CEO Tobi Lutke is a fan, who compares Pi to the early standards that enabled Unix computing."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "It quickly won over users — Shopify CEO Tobi Lutke is a fan, who compares Pi to the early standards that enabled Unix computing."
+        }
+      ]
+    },
+    {
+      "claim": "Bir çalışma, Claude Code'un aynı kodlama görevlerini aynı modelle gerçekleştirirken Pi'den iki kat daha maliyetli olduğunu gösterdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "quote": "a recent study found that Claude Code cost twice as much as Pi to do the same coding tasks with the same model, with no statistically significant difference in success rate."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/": 5425
+  }
+}
