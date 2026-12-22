@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Meta, Muse yapay zeka ajanlarını birbirine bağlıyor",
+      "body": "Kişisel yapay zeka ajanları artık birbirleriyle iletişim kurarak görevleri yönetebilecek."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Kişisel Yapay Zeka Ajanı",
+      "body": "Muse, hedeflerinize ulaşmanıza yardımcı olan, fikirler öneren ve günlük görevlerinizi üstlenen bir yapay zeka asistanıdır."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Koordinasyon Görevleri",
+      "body": "Ajanlar takvimleri karşılaştırabilir, bilgi aktarabilir ve ortak sorulara yanıt bularak planlama yapabilir."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Zaman Yönetimi",
+      "body": "Koordinasyon yükünü yapay zekaya devrederek, takvim çakışmalarını ve planlama süreçlerini hızlandırır."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 735858
+  },
+  "music": false,
+  "orig_audio": true
+}

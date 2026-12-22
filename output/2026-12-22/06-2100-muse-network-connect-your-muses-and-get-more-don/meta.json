@@ -1,0 +1,33 @@
+{
+  "pipeline_version": 2,
+  "slot": "21:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 118.9,
+  "candidates_tried": 2,
+  "gemini_calls": 12,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 11
+  },
+  "canonical_url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+  "entities": [
+    "Meta",
+    "Muse",
+    "Muse Network"
+  ],
+  "event_type": "product_launch",
+  "topic": "ai",
+  "primary_entity": "Meta",
+  "event_key": "meta_muse_network_agent_coordination",
+  "editorial": {
+    "index": 8,
+    "publishable": true,
+    "importance": 6,
+    "education_value": 4,
+    "topic": "ai",
+    "primary_entity": "Meta",
+    "event_key": "meta_muse_network_agent_coordination",
+    "reason": "Kullanıcıların yapay zeka ajanlarının birbirleriyle iletişim kurarak görev planlaması yapması, çoklu ajan sistemlerinin (multi-agent systems) tüketici uygulamalarına somut bir örneğidir."
+  },
+  "generated_at": "2026-12-22T21:06:22+03:00"
+}
