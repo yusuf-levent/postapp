@@ -1,0 +1,38 @@
+{
+  "pipeline_version": 2,
+  "slot": "20:00",
+  "type": "edu",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 153.9,
+  "candidates_tried": 1,
+  "gemini_calls": 28,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 15,
+    "gemini-3.5-flash-lite": 11
+  },
+  "canonical_url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+  "entities": [
+    "IEEE",
+    "HENON",
+    "CubeSat",
+    "European Space Agency",
+    "Ariane 6",
+    "Plato mission",
+    "Roger Walker"
+  ],
+  "event_type": "space_mission_announcement",
+  "topic": "space",
+  "primary_entity": "IEEE",
+  "event_key": "henon_cubesat_solar_storm_protection_mission",
+  "editorial": {
+    "index": 14,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 8,
+    "topic": "space",
+    "primary_entity": "IEEE",
+    "event_key": "henon_cubesat_solar_storm_protection_mission",
+    "reason": "CubeSat teknolojisinin kendi itki sistemleriyle derin uzayda konumlanması, uzay araştırmalarında maliyet ve çeviklik açısından yeni bir standart."
+  },
+  "generated_at": "2026-12-23T20:06:32+03:00"
+}

@@ -1,0 +1,283 @@
+{
+  "title": "Guarding the Planet from Solar Storms",
+  "canonical_url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+  "source_names": [
+    "IEEE Spectrum"
+  ],
+  "checked_at": "2026-12-23T20:04:20+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "HENON, kendi iticilerini kullanarak derin uzayda bir hedefe ulaşan ilk CubeSat uydusu olmayı hedeflemektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "HENON will be the first CubeSat to use its own thrusters to cross a vast region of space to reach a destination, a distant retrograde orbit around the sun that’s never before been occupied by an artificial satellite."
+        },
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "HENON will be the first CubeSat to use its own thrusters to cross a vast region of space to reach a destination"
+        }
+      ]
+    },
+    {
+      "claim": "HENON CubeSat'in Mart ayında Ariane 6 roketiyle fırlatılması planlanmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "The CubeSat is set to launch in March aboard an Ariane 6 rocket, as a piggyback on the Plato mission, which will search for earthlike exoplanets."
+        },
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "The CubeSat is set to launch in March aboard an Ariane 6 rocket"
+        }
+      ]
+    },
+    {
+      "claim": "Lagrange noktası 1 (L1), Dünya'dan yaklaşık 1,5 milyon kilometre uzaklıkta bulunmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "The Lagrange point 1 (L1) is a region on the sun-Earth axis, around 1.5 million km from Earth, where the gravitational forces of the two bodies are in balance."
+        }
+      ]
+    },
+    {
+      "claim": "Mevcut uydular, koronal kütle atımları (CME) Dünya'ya ulaşmadan en fazla bir saat önce uyarı verebilmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "But the warning only reaches Earth one hour—at best—before the CME does."
+        }
+      ]
+    },
+    {
+      "claim": "HENON CubeSat, toplamda yaklaşık 200 watt güç üreten iki güneş paneliyle çalışmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "The HENON CubeSat is powered by two solar panels that generate about 200 watts altogether."
+        }
+      ]
+    },
+    {
+      "claim": "HENON CubeSat'in ağırlığı 30 kilogramdır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "This is where the 30-kilogram HENON will make a difference."
+        }
+      ]
+    },
+    {
+      "claim": "Avrupa Uzay Ajansı'ndan Roger Walker, HENON görevinin maliyetinin yaklaşık 25 milyon euro olduğunu belirtmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "One of the chief goals of HENON “is to lower the entry-level cost of deep space exploration by more than an order of magnitude,” says Walker. “If you want to do a deep space mission today using conventional technology, it would be a mission of some 250 million euros [US $280 million] or so. We are doing it for around 25 million.”"
+        }
+      ]
+    },
+    {
+      "claim": "HENON, sensörleri sayesinde koronal kütle atımlarını Dünya ile karşılaşmadan 6 saat öncesine kadar örnekleyebilecektir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "The CubeSat will use these tools to sample the passing mass ejection up to 6 hours before its encounter with Earth."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "HENON, kendi iticilerini kullanarak derin uzayda bir hedefe ulaşan ilk CubeSat uydusu olmayı hedeflemektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "HENON will be the first CubeSat to use its own thrusters to cross a vast region of space to reach a destination, a distant retrograde orbit around the sun that’s never before been occupied by an artificial satellite."
+        },
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "HENON will be the first CubeSat to use its own thrusters to cross a vast region of space to reach a destination"
+        }
+      ]
+    },
+    {
+      "claim": "HENON CubeSat'in Mart ayında Ariane 6 roketiyle fırlatılması planlanmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "The CubeSat is set to launch in March aboard an Ariane 6 rocket, as a piggyback on the Plato mission, which will search for earthlike exoplanets."
+        },
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "The CubeSat is set to launch in March aboard an Ariane 6 rocket"
+        }
+      ]
+    },
+    {
+      "claim": "Lagrange noktası 1 (L1), Dünya'dan yaklaşık 1,5 milyon kilometre uzaklıkta bulunmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "The Lagrange point 1 (L1) is a region on the sun-Earth axis, around 1.5 million km from Earth, where the gravitational forces of the two bodies are in balance."
+        }
+      ]
+    },
+    {
+      "claim": "Mevcut uydular, koronal kütle atımları (CME) Dünya'ya ulaşmadan en fazla bir saat önce uyarı verebilmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "But the warning only reaches Earth one hour—at best—before the CME does."
+        }
+      ]
+    },
+    {
+      "claim": "HENON CubeSat, toplamda yaklaşık 200 watt güç üreten iki güneş paneliyle çalışmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "The HENON CubeSat is powered by two solar panels that generate about 200 watts altogether."
+        }
+      ]
+    },
+    {
+      "claim": "HENON CubeSat'in ağırlığı 30 kilogramdır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "This is where the 30-kilogram HENON will make a difference."
+        }
+      ]
+    },
+    {
+      "claim": "Avrupa Uzay Ajansı'ndan Roger Walker, HENON görevinin maliyetinin yaklaşık 25 milyon euro olduğunu belirtmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "One of the chief goals of HENON “is to lower the entry-level cost of deep space exploration by more than an order of magnitude,” says Walker. “If you want to do a deep space mission today using conventional technology, it would be a mission of some 250 million euros [US $280 million] or so. We are doing it for around 25 million.”"
+        }
+      ]
+    },
+    {
+      "claim": "HENON, sensörleri sayesinde koronal kütle atımlarını Dünya ile karşılaşmadan 6 saat öncesine kadar örnekleyebilecektir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "The CubeSat will use these tools to sample the passing mass ejection up to 6 hours before its encounter with Earth."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "HENON, kendi iticilerini kullanarak derin uzayda bir hedefe ulaşan ilk CubeSat uydusu olmayı hedeflemektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "HENON will be the first CubeSat to use its own thrusters to cross a vast region of space to reach a destination, a distant retrograde orbit around the sun that’s never before been occupied by an artificial satellite."
+        },
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "HENON will be the first CubeSat to use its own thrusters to cross a vast region of space to reach a destination"
+        }
+      ]
+    },
+    {
+      "claim": "HENON CubeSat'in Mart ayında Ariane 6 roketiyle fırlatılması planlanmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "The CubeSat is set to launch in March aboard an Ariane 6 rocket, as a piggyback on the Plato mission, which will search for earthlike exoplanets."
+        },
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "The CubeSat is set to launch in March aboard an Ariane 6 rocket"
+        }
+      ]
+    },
+    {
+      "claim": "Lagrange noktası 1 (L1), Dünya'dan yaklaşık 1,5 milyon kilometre uzaklıkta bulunmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "The Lagrange point 1 (L1) is a region on the sun-Earth axis, around 1.5 million km from Earth, where the gravitational forces of the two bodies are in balance."
+        }
+      ]
+    },
+    {
+      "claim": "Mevcut uydular, koronal kütle atımları (CME) Dünya'ya ulaşmadan en fazla bir saat önce uyarı verebilmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "But the warning only reaches Earth one hour—at best—before the CME does."
+        }
+      ]
+    },
+    {
+      "claim": "HENON CubeSat, toplamda yaklaşık 200 watt güç üreten iki güneş paneliyle çalışmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "The HENON CubeSat is powered by two solar panels that generate about 200 watts altogether."
+        }
+      ]
+    },
+    {
+      "claim": "HENON CubeSat'in ağırlığı 30 kilogramdır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "This is where the 30-kilogram HENON will make a difference."
+        }
+      ]
+    },
+    {
+      "claim": "Avrupa Uzay Ajansı'ndan Roger Walker, HENON görevinin maliyetinin yaklaşık 25 milyon euro olduğunu belirtmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "One of the chief goals of HENON “is to lower the entry-level cost of deep space exploration by more than an order of magnitude,” says Walker. “If you want to do a deep space mission today using conventional technology, it would be a mission of some 250 million euros [US $280 million] or so. We are doing it for around 25 million.”"
+        }
+      ]
+    },
+    {
+      "claim": "HENON, sensörleri sayesinde koronal kütle atımlarını Dünya ile karşılaşmadan 6 saat öncesine kadar örnekleyebilecektir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+          "quote": "The CubeSat will use these tools to sample the passing mass ejection up to 6 hours before its encounter with Earth."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://spectrum.ieee.org/guarding-from-solar-storms": 6475
+  }
+}

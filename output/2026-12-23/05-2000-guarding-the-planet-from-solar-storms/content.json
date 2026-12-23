@@ -1,0 +1,130 @@
+{
+  "cover": {
+    "category_label": "Uzay Teknolojileri",
+    "title": "HENON CubeSat, Güneş Fırtınalarını Önceden Tespit Edecek",
+    "highlight_words": [
+      "CubeSat",
+      "Güneş Fırtınası",
+      "Uzay"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "30 kilogramlık uydu, koronal kütle atımlarını 6 saat önceden haber verecek.",
+    "source_tags": [
+      "Uzay",
+      "Uydu",
+      "Teknoloji"
+    ]
+  },
+  "problem": {
+    "heading": "Güneş Fırtınaları Neden Tehlikeli?",
+    "cards": [
+      {
+        "card_title": "Kısıtlı Uyarı Süresi",
+        "card_body": "Mevcut uydu sistemleri, koronal kütle atımlarını (CME) Dünya'ya ulaşmadan en fazla bir saat önce tespit edebiliyor. Bu süre, kritik altyapıları korumak için oldukça yetersiz."
+      },
+      {
+        "card_title": "Uzay Havası Riski",
+        "card_body": "Güneş'ten gelen yüklü parçacıklar, Dünya'daki elektrik şebekelerini, uydu iletişimini ve navigasyon sistemlerini doğrudan etkileyerek ciddi aksamalara yol açabiliyor."
+      }
+    ],
+    "code_block": ""
+  },
+  "steps": [
+    {
+      "heading": "HENON Projesi Nedir?",
+      "cards": [
+        {
+          "card_title": "Kendi İticili İlk CubeSat",
+          "card_body": "HENON, kendi iticilerini kullanarak derin uzayda hedefine ulaşan ilk CubeSat uydusu olmayı hedefliyor. 30 kilogram ağırlığındaki bu araç, kompakt yapısıyla dikkat çekiyor."
+        },
+        {
+          "card_title": "Güç Kaynağı",
+          "card_body": "Uydu, enerji ihtiyacını toplamda 200 watt güç üreten iki adet güneş paneli sayesinde karşılıyor."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "Görev Detayları ve Hedef",
+      "cards": [
+        {
+          "card_title": "L1 Noktasına Yolculuk",
+          "card_body": "HENON, Dünya'dan yaklaşık 1,5 milyon kilometre uzaklıkta bulunan Lagrange noktası 1'e (L1) yerleşecek. Bu konum, Güneş'i sürekli gözlemlemek için ideal bir nokta."
+        },
+        {
+          "card_title": "Erken Uyarı Kapasitesi",
+          "card_body": "Gelişmiş sensörleri sayesinde HENON, koronal kütle atımlarını Dünya ile karşılaşmadan 6 saat öncesine kadar örnekleyebilecek. Bu, mevcut sistemlere göre 6 kat daha fazla uyarı süresi demek."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "Fırlatma ve Maliyet",
+      "cards": [
+        {
+          "card_title": "Fırlatma Takvimi",
+          "card_body": "HENON CubeSat'in Mart ayında Ariane 6 roketiyle uzaya fırlatılması planlanıyor."
+        },
+        {
+          "card_title": "Proje Bütçesi",
+          "card_body": "Avrupa Uzay Ajansı'ndan Roger Walker, bu önemli görevin toplam maliyetinin yaklaşık 25 milyon euro olduğunu açıkladı."
+        }
+      ],
+      "code_block": ""
+    }
+  ],
+  "cta": {
+    "question": "Sizce uzay hava durumu tahminleri, günlük hayatımızdaki teknolojileri ne kadar etkiliyor?",
+    "reminder_line": "Daha fazla uzay teknolojisi haberi için Tekno Pusula'yı takipte kalın."
+  },
+  "context": {
+    "heading": "Güneş Fırtınaları Neden Tehlikeli?",
+    "cards": [
+      {
+        "card_title": "Kısıtlı Uyarı Süresi",
+        "card_body": "Mevcut uydu sistemleri, koronal kütle atımlarını (CME) Dünya'ya ulaşmadan en fazla bir saat önce tespit edebiliyor. Bu süre, kritik altyapıları korumak için oldukça yetersiz."
+      },
+      {
+        "card_title": "Uzay Havası Riski",
+        "card_body": "Güneş'ten gelen yüklü parçacıklar, Dünya'daki elektrik şebekelerini, uydu iletişimini ve navigasyon sistemlerini doğrudan etkileyerek ciddi aksamalara yol açabiliyor."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "💡",
+    "stat_caption": "HENON Projesi Nedir?",
+    "stat_quote": ""
+  },
+  "details": {
+    "heading": "Görev Detayları ve Hedef",
+    "cards": [
+      {
+        "card_title": "L1 Noktasına Yolculuk",
+        "card_body": "HENON, Dünya'dan yaklaşık 1,5 milyon kilometre uzaklıkta bulunan Lagrange noktası 1'e (L1) yerleşecek. Bu konum, Güneş'i sürekli gözlemlemek için ideal bir nokta."
+      },
+      {
+        "card_title": "Erken Uyarı Kapasitesi",
+        "card_body": "Gelişmiş sensörleri sayesinde HENON, koronal kütle atımlarını Dünya ile karşılaşmadan 6 saat öncesine kadar örnekleyebilecek. Bu, mevcut sistemlere göre 6 kat daha fazla uyarı süresi demek."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Fırlatma ve Maliyet",
+    "cards": [
+      {
+        "card_title": "Fırlatma Takvimi",
+        "card_body": "HENON CubeSat'in Mart ayında Ariane 6 roketiyle uzaya fırlatılması planlanıyor."
+      },
+      {
+        "card_title": "Proje Bütçesi",
+        "card_body": "Avrupa Uzay Ajansı'ndan Roger Walker, bu önemli görevin toplam maliyetinin yaklaşık 25 milyon euro olduğunu açıkladı."
+      }
+    ]
+  },
+  "tag_label_2": "NEDEN ÖNEMLİ?",
+  "tag_label_3": "İPUCU",
+  "tag_label_4": "ADIM ADIM",
+  "tag_label_5": "PRATİK",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}

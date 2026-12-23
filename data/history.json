@@ -22979,5 +22979,95 @@
     "topic": "software",
     "primary_entity": "Hugging Face",
     "event_key": "hugging_face_lfm3_dflash2_optimization"
+  },
+  {
+    "id": "2026-12-23-2000",
+    "date": "2026-12-23",
+    "slot": "20:00",
+    "type": "edu",
+    "title_tr": "HENON CubeSat, Güneş Fırtınalarını Önceden Tespit Edecek",
+    "original_title": "Guarding the Planet from Solar Storms",
+    "source_urls": [
+      "https://spectrum.ieee.org/guarding-from-solar-storms"
+    ],
+    "canonical_url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+    "entities": [
+      "IEEE",
+      "HENON",
+      "CubeSat",
+      "European Space Agency",
+      "Ariane 6",
+      "Plato mission",
+      "Roger Walker"
+    ],
+    "event_type": "space_mission_announcement",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-23T20:06:32+03:00",
+    "verified_claims_count": 8,
+    "topic": "space",
+    "primary_entity": "IEEE",
+    "event_key": "henon_cubesat_solar_storm_protection_mission"
   }
 ]
