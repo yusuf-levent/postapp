@@ -23069,5 +23069,94 @@
     "topic": "space",
     "primary_entity": "IEEE",
     "event_key": "henon_cubesat_solar_storm_protection_mission"
+  },
+  {
+    "id": "2026-12-23-2100",
+    "date": "2026-12-23",
+    "slot": "21:00",
+    "type": "news",
+    "title_tr": "Lucid ilk robotaksi partisini Kaliforniya'ya sevk etti",
+    "original_title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber",
+    "entities": [
+      "Lucid",
+      "Lucid Gravity",
+      "Uber",
+      "Schuler",
+      "Kay Stepper",
+      "Casa Grande"
+    ],
+    "event_type": "manufacturing_partnership",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-23T21:08:12+03:00",
+    "verified_claims_count": 8,
+    "topic": "robotics",
+    "primary_entity": "Lucid",
+    "event_key": "lucid_robotaxi_commercial_deployment"
   }
 ]

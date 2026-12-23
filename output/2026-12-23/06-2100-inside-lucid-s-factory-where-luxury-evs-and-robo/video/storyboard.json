@@ -1,0 +1,44 @@
+{
+  "duration": 10.6,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Lucid ilk robotaksi partisini Kaliforniya'ya sevk etti",
+      "body": "Lucid, ticari kullanıma hazır robotaksi sevkiyatını gerçekleştirdi."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Kaliforniya Sevkiyatı",
+      "body": "Lucid, ilk ticari kullanıma hazır robotaksi partisini Kaliforniya'ya sevk ettiğini açıkladı."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Casa Grande Fabrikası",
+      "body": "Lucid'in Arizona'daki fabrikası 3.9 milyon metrekare büyüklüğe sahiptir."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Uber Tedariki",
+      "body": "Lucid, Uber'e yaklaşık 10.000 Gravity robotaksi ve 25.000 orta sınıf elektrikli araç tabanlı robotaksi tedarik etmeyi hedefliyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    2.65,
+    5.3,
+    7.949999999999999,
+    10.6
+  ],
+  "probe": {
+    "duration": 10.6,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 6634568
+  },
+  "music": true,
+  "orig_audio": false
+}

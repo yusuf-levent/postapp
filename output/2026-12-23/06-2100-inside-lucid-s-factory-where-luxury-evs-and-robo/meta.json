@@ -1,0 +1,37 @@
+{
+  "pipeline_version": 2,
+  "slot": "21:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 214.8,
+  "candidates_tried": 4,
+  "gemini_calls": 35,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 17,
+    "gemini-3.5-flash-lite": 15
+  },
+  "canonical_url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+  "entities": [
+    "Lucid",
+    "Lucid Gravity",
+    "Uber",
+    "Schuler",
+    "Kay Stepper",
+    "Casa Grande"
+  ],
+  "event_type": "manufacturing_partnership",
+  "topic": "robotics",
+  "primary_entity": "Lucid",
+  "event_key": "lucid_robotaxi_commercial_deployment",
+  "editorial": {
+    "index": 14,
+    "publishable": true,
+    "importance": 6,
+    "education_value": 3,
+    "topic": "robotics",
+    "primary_entity": "Lucid",
+    "event_key": "lucid_robotaxi_commercial_deployment",
+    "reason": "Otonom araçların ticari üretime geçmesi ve robotaksi filolarının yaygınlaşması açısından somut bir sektörel gelişme."
+  },
+  "generated_at": "2026-12-23T21:08:12+03:00"
+}
