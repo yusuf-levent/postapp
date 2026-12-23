@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "General Motors, OnStar asistanını Gemini ile güncelliyor",
+      "body": "Google Cloud iş birliğiyle araç içi yapay zeka deneyimi yeniden tasarlanıyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Google Cloud Gücü",
+      "body": "GM, yeni OnStar asistanını Google Cloud'un otomotiv odaklı Gemini (GCX) modeli üzerine inşa ediyor."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Kontrol ve Eğlence",
+      "body": "Sürücüler iklim ayarlarını, araç fonksiyonlarını ve eğlence sistemlerini sesli komutlarla yönetebilecek."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Genişleyen Ekosistem",
+      "body": "2027 yılı itibarıyla bu teknoloji, Cadillac LYRIQ'in ardından GM'nin diğer araç filolarına da entegre edilecek."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2207621
+  },
+  "music": true,
+  "orig_audio": false
+}

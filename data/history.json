@@ -22800,5 +22800,94 @@
     "topic": "space",
     "primary_entity": "SpaceX",
     "event_key": "spacex_starship_full_stack_recovery"
+  },
+  {
+    "id": "2026-12-23-1500",
+    "date": "2026-12-23",
+    "slot": "15:00",
+    "type": "news",
+    "title_tr": "General Motors, OnStar asistanını Gemini ile güncelliyor",
+    "original_title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+    "source_urls": [
+      "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/"
+    ],
+    "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq",
+    "entities": [
+      "GM",
+      "Google",
+      "Google Cloud",
+      "Gemini",
+      "OnStar",
+      "Cadillac LYRIQ"
+    ],
+    "event_type": "product_launch",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-23T15:07:44+03:00",
+    "verified_claims_count": 6,
+    "topic": "ai",
+    "primary_entity": "GM",
+    "event_key": "gm_google_cloud_gemini_onstar_assistant"
   }
 ]

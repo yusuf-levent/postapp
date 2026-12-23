@@ -1,0 +1,37 @@
+{
+  "pipeline_version": 2,
+  "slot": "15:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 243.5,
+  "candidates_tried": 4,
+  "gemini_calls": 31,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 8,
+    "gemini-3.1-flash-lite": 20
+  },
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+  "entities": [
+    "GM",
+    "Google",
+    "Google Cloud",
+    "Gemini",
+    "OnStar",
+    "Cadillac LYRIQ"
+  ],
+  "event_type": "product_launch",
+  "topic": "ai",
+  "primary_entity": "GM",
+  "event_key": "gm_google_cloud_gemini_onstar_assistant",
+  "editorial": {
+    "index": 4,
+    "publishable": true,
+    "importance": 6,
+    "education_value": 7,
+    "topic": "ai",
+    "primary_entity": "GM",
+    "event_key": "gm_google_cloud_gemini_onstar_assistant",
+    "reason": "GM araç içi yapay zeka asistanını Google Gemini ile yeniliyor."
+  },
+  "generated_at": "2026-12-23T15:07:44+03:00"
+}

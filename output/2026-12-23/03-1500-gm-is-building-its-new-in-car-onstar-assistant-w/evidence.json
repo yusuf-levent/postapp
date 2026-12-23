@@ -1,0 +1,211 @@
+{
+  "title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+  "source_names": [
+    "Google Blog"
+  ],
+  "checked_at": "2026-12-23T15:05:16+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "General Motors, yeni nesil araç içi OnStar asistanını Google Cloud ve Gemini ile birlikte geliştiriyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "quote": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini"
+        }
+      ]
+    },
+    {
+      "claim": "GM'nin yeni OnStar Yapay Zeka Asistanı, müşteri deneyimi için Google Cloud’un Otomotiv ajanı Gemini (GCX) üzerine inşa edilmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "quote": "Built with Google Cloud’s Automotive agent in Gemini for customer experience (GCX), GM’s new OnStar AI Assistant uses Gemini frontier models to bring natural conversation to its customers and connect vehicle context with broad world knowledge."
+        }
+      ]
+    },
+    {
+      "claim": "Sürücüler asistan aracılığıyla iklim ve araç ayarlarını kontrol edebilir, yeni destinasyonlar keşfedebilir ve eğlenceyi yönetebilir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "quote": "Drivers can effortlessly control climate and vehicle settings, discover new destinations, and manage entertainment designed to keep their hands on the wheel and eyes on the road."
+        }
+      ]
+    },
+    {
+      "claim": "Hibrit yapay zeka mimarisi sayesinde, araç çevrimdışı olsa veya çekmeyen bölgelerde seyahat etse bile konuşmalar devam edebilir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "quote": "Because it’s built on hybrid AI architecture, conversations can continue whether the vehicle is online or traveling through connectivity dead zones."
+        }
+      ]
+    },
+    {
+      "claim": "Gemini destekli OnStar Yapay Zeka Asistanına sahip ilk araç 2027 Cadillac LYRIQ olacak.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "quote": "The 2027 Cadillac LYRIQ will be the first vehicle to feature the Gemini-enabled OnStar AI Assistant, with more to come across GM’s fleet of vehicles in 2027."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "quote": "The 2027 Cadillac LYRIQ will be the first vehicle to feature the Gemini-enabled OnStar AI Assistant"
+        }
+      ]
+    },
+    {
+      "claim": "Gemini destekli OnStar Yapay Zeka Asistanı, 2027 yılında GM'nin diğer araç filolarında da yer alacak.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "quote": "The 2027 Cadillac LYRIQ will be the first vehicle to feature the Gemini-enabled OnStar AI Assistant, with more to come across GM’s fleet of vehicles in 2027."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "General Motors, yeni nesil araç içi OnStar asistanını Google Cloud ve Gemini ile birlikte geliştiriyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "quote": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini"
+        }
+      ]
+    },
+    {
+      "claim": "GM'nin yeni OnStar Yapay Zeka Asistanı, müşteri deneyimi için Google Cloud’un Otomotiv ajanı Gemini (GCX) üzerine inşa edilmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "quote": "Built with Google Cloud’s Automotive agent in Gemini for customer experience (GCX), GM’s new OnStar AI Assistant uses Gemini frontier models to bring natural conversation to its customers and connect vehicle context with broad world knowledge."
+        }
+      ]
+    },
+    {
+      "claim": "Sürücüler asistan aracılığıyla iklim ve araç ayarlarını kontrol edebilir, yeni destinasyonlar keşfedebilir ve eğlenceyi yönetebilir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "quote": "Drivers can effortlessly control climate and vehicle settings, discover new destinations, and manage entertainment designed to keep their hands on the wheel and eyes on the road."
+        }
+      ]
+    },
+    {
+      "claim": "Hibrit yapay zeka mimarisi sayesinde, araç çevrimdışı olsa veya çekmeyen bölgelerde seyahat etse bile konuşmalar devam edebilir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "quote": "Because it’s built on hybrid AI architecture, conversations can continue whether the vehicle is online or traveling through connectivity dead zones."
+        }
+      ]
+    },
+    {
+      "claim": "Gemini destekli OnStar Yapay Zeka Asistanına sahip ilk araç 2027 Cadillac LYRIQ olacak.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "quote": "The 2027 Cadillac LYRIQ will be the first vehicle to feature the Gemini-enabled OnStar AI Assistant, with more to come across GM’s fleet of vehicles in 2027."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "quote": "The 2027 Cadillac LYRIQ will be the first vehicle to feature the Gemini-enabled OnStar AI Assistant"
+        }
+      ]
+    },
+    {
+      "claim": "Gemini destekli OnStar Yapay Zeka Asistanı, 2027 yılında GM'nin diğer araç filolarında da yer alacak.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "quote": "The 2027 Cadillac LYRIQ will be the first vehicle to feature the Gemini-enabled OnStar AI Assistant, with more to come across GM’s fleet of vehicles in 2027."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "General Motors, yeni nesil araç içi OnStar asistanını Google Cloud ve Gemini ile birlikte geliştiriyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "quote": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini"
+        }
+      ]
+    },
+    {
+      "claim": "GM'nin yeni OnStar Yapay Zeka Asistanı, müşteri deneyimi için Google Cloud’un Otomotiv ajanı Gemini (GCX) üzerine inşa edilmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "quote": "Built with Google Cloud’s Automotive agent in Gemini for customer experience (GCX), GM’s new OnStar AI Assistant uses Gemini frontier models to bring natural conversation to its customers and connect vehicle context with broad world knowledge."
+        }
+      ]
+    },
+    {
+      "claim": "Sürücüler asistan aracılığıyla iklim ve araç ayarlarını kontrol edebilir, yeni destinasyonlar keşfedebilir ve eğlenceyi yönetebilir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "quote": "Drivers can effortlessly control climate and vehicle settings, discover new destinations, and manage entertainment designed to keep their hands on the wheel and eyes on the road."
+        }
+      ]
+    },
+    {
+      "claim": "Hibrit yapay zeka mimarisi sayesinde, araç çevrimdışı olsa veya çekmeyen bölgelerde seyahat etse bile konuşmalar devam edebilir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "quote": "Because it’s built on hybrid AI architecture, conversations can continue whether the vehicle is online or traveling through connectivity dead zones."
+        }
+      ]
+    },
+    {
+      "claim": "Gemini destekli OnStar Yapay Zeka Asistanına sahip ilk araç 2027 Cadillac LYRIQ olacak.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "quote": "The 2027 Cadillac LYRIQ will be the first vehicle to feature the Gemini-enabled OnStar AI Assistant, with more to come across GM’s fleet of vehicles in 2027."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "quote": "The 2027 Cadillac LYRIQ will be the first vehicle to feature the Gemini-enabled OnStar AI Assistant"
+        }
+      ]
+    },
+    {
+      "claim": "Gemini destekli OnStar Yapay Zeka Asistanı, 2027 yılında GM'nin diğer araç filolarında da yer alacak.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "quote": "The 2027 Cadillac LYRIQ will be the first vehicle to feature the Gemini-enabled OnStar AI Assistant, with more to come across GM’s fleet of vehicles in 2027."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/": 1284
+  }
+}
