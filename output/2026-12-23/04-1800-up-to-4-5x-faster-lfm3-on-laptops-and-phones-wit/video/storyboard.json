@@ -1,0 +1,44 @@
+{
+  "duration": 9.876667,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Liquid AI, LFM3-DFlash2 modellerini yayınladı",
+      "body": "Edge cihazlar için geliştirilen yeni drafter ailesi, token üretim hızını artırıyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Drafter Ailesi",
+      "body": "LFM3-1.7B-DFlash2 ve LFM3-VL-2B-DFlash2 modelleri, LFM3 serisi için spekülatif kod çözme desteği sunuyor."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Apple M5 Max Performansı",
+      "body": "LFM3-1.7B modeli, önerilen ayarlarla saniyede 1.353 token üreterek 3,4 kat hız artışı sağlıyor."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Yazılım Desteği",
+      "body": "lfm3-metal yazılımı, Mac ve iPhone cihazlarında DFlash2 ağaç doğrulama ile modellerin çalışmasını sağlıyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    2.46916675,
+    4.9383335,
+    7.40750025,
+    9.876667
+  ],
+  "probe": {
+    "duration": 9.9,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1465360
+  },
+  "music": true,
+  "orig_audio": false
+}

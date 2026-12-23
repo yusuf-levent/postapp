@@ -1,0 +1,259 @@
+{
+  "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+  "canonical_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "source_names": [
+    "Hugging Face Blog"
+  ],
+  "checked_at": "2026-12-23T18:05:24+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Liquid AI, LFM3-1.7B-DFlash2 ve LFM3-VL-2B-DFlash2 modellerini içeren LFM3-DFlash2 drafter ailesini yayınladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "quote": "Today, we release the LFM3-DFlash2 drafter family: LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2, speculative-decoding draft models for LFM3-1.7B and LFM3-VL-2B."
+        }
+      ]
+    },
+    {
+      "claim": "Apple M5 Max çipinde LFM3-1.7B modeli, önerilen örnekleme ayarlarıyla saniyede 1.353 token üreterek drafter olmadan 3,4 kat daha hızlı çalışmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "quote": "On an Apple M5 Max, LFM3-1.7B generates 1,353 tokens per second with the recommended sampling, 3.4x faster than without a drafter."
+        }
+      ]
+    },
+    {
+      "claim": "Samsung Galaxy S26 Ultra cihazında LFM3-1.7B modeli, saniyede 178 token üreterek drafter olmadan 4,5 kat daha hızlı çalışmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "quote": "On a Samsung Galaxy S26 Ultra, LFM3-1.7B generates 178 tokens per second, 4.5x faster than without a drafter."
+        }
+      ]
+    },
+    {
+      "claim": "Drafter modellerinin her biri 338,8 milyon parametreye sahiptir ve tek seferde 15 token taslağı oluşturmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "quote": "Each drafter has 338.8M parameters and drafts the next 15 tokens in one pass (block size 16)."
+        }
+      ]
+    },
+    {
+      "claim": "lfm3-metal yazılımı, Mac ve iPhone cihazlarında LFM3-1.7B ve LFM3-VL-2B modellerini DFlash2 ağaç doğrulama ile çalıştırmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "quote": "lfm3-metal runs LFM3-1.7B and LFM3-VL-2B with DFlash2 tree verification on Mac and iPhone."
+        }
+      ]
+    },
+    {
+      "claim": "DFlash2 kullanımı, Metal 4 Neural Accelerators (M5 veya A19 ve üzeri) çip gerektirmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "quote": "It needs a chip with Metal 4 Neural Accelerators (M5 or A19 and newer)."
+        }
+      ]
+    },
+    {
+      "claim": "Apple M4 gibi daha az işlem gücüne sahip cihazlar için LFM3-1.7B-DSpark ve LFM3-VL-2B-DSpark modelleri sunulmuştur.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "quote": "For devices with less spare compute, such as Apple M4 chips, the collection also includes DSpark drafters for LFM3: LFM3-1.7B-DSpark and LFM3-VL-2B-DSpark."
+        }
+      ]
+    },
+    {
+      "claim": "Liquid AI, LFM3-DFlash2 hakkındaki blog yazısını Aralık 2026 tarihinde yayınlamıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "quote": "Liquid AI, \"LFM3-DFlash2: Hardware-Aware Draft Trees for Edge Devices\", Liquid AI Blog, Dec 2026."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Liquid AI, LFM3-1.7B-DFlash2 ve LFM3-VL-2B-DFlash2 modellerini içeren LFM3-DFlash2 drafter ailesini yayınladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "quote": "Today, we release the LFM3-DFlash2 drafter family: LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2, speculative-decoding draft models for LFM3-1.7B and LFM3-VL-2B."
+        }
+      ]
+    },
+    {
+      "claim": "Apple M5 Max çipinde LFM3-1.7B modeli, önerilen örnekleme ayarlarıyla saniyede 1.353 token üreterek drafter olmadan 3,4 kat daha hızlı çalışmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "quote": "On an Apple M5 Max, LFM3-1.7B generates 1,353 tokens per second with the recommended sampling, 3.4x faster than without a drafter."
+        }
+      ]
+    },
+    {
+      "claim": "Samsung Galaxy S26 Ultra cihazında LFM3-1.7B modeli, saniyede 178 token üreterek drafter olmadan 4,5 kat daha hızlı çalışmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "quote": "On a Samsung Galaxy S26 Ultra, LFM3-1.7B generates 178 tokens per second, 4.5x faster than without a drafter."
+        }
+      ]
+    },
+    {
+      "claim": "Drafter modellerinin her biri 338,8 milyon parametreye sahiptir ve tek seferde 15 token taslağı oluşturmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "quote": "Each drafter has 338.8M parameters and drafts the next 15 tokens in one pass (block size 16)."
+        }
+      ]
+    },
+    {
+      "claim": "lfm3-metal yazılımı, Mac ve iPhone cihazlarında LFM3-1.7B ve LFM3-VL-2B modellerini DFlash2 ağaç doğrulama ile çalıştırmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "quote": "lfm3-metal runs LFM3-1.7B and LFM3-VL-2B with DFlash2 tree verification on Mac and iPhone."
+        }
+      ]
+    },
+    {
+      "claim": "DFlash2 kullanımı, Metal 4 Neural Accelerators (M5 veya A19 ve üzeri) çip gerektirmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "quote": "It needs a chip with Metal 4 Neural Accelerators (M5 or A19 and newer)."
+        }
+      ]
+    },
+    {
+      "claim": "Apple M4 gibi daha az işlem gücüne sahip cihazlar için LFM3-1.7B-DSpark ve LFM3-VL-2B-DSpark modelleri sunulmuştur.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "quote": "For devices with less spare compute, such as Apple M4 chips, the collection also includes DSpark drafters for LFM3: LFM3-1.7B-DSpark and LFM3-VL-2B-DSpark."
+        }
+      ]
+    },
+    {
+      "claim": "Liquid AI, LFM3-DFlash2 hakkındaki blog yazısını Aralık 2026 tarihinde yayınlamıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "quote": "Liquid AI, \"LFM3-DFlash2: Hardware-Aware Draft Trees for Edge Devices\", Liquid AI Blog, Dec 2026."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Liquid AI, LFM3-1.7B-DFlash2 ve LFM3-VL-2B-DFlash2 modellerini içeren LFM3-DFlash2 drafter ailesini yayınladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "quote": "Today, we release the LFM3-DFlash2 drafter family: LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2, speculative-decoding draft models for LFM3-1.7B and LFM3-VL-2B."
+        }
+      ]
+    },
+    {
+      "claim": "Apple M5 Max çipinde LFM3-1.7B modeli, önerilen örnekleme ayarlarıyla saniyede 1.353 token üreterek drafter olmadan 3,4 kat daha hızlı çalışmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "quote": "On an Apple M5 Max, LFM3-1.7B generates 1,353 tokens per second with the recommended sampling, 3.4x faster than without a drafter."
+        }
+      ]
+    },
+    {
+      "claim": "Samsung Galaxy S26 Ultra cihazında LFM3-1.7B modeli, saniyede 178 token üreterek drafter olmadan 4,5 kat daha hızlı çalışmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "quote": "On a Samsung Galaxy S26 Ultra, LFM3-1.7B generates 178 tokens per second, 4.5x faster than without a drafter."
+        }
+      ]
+    },
+    {
+      "claim": "Drafter modellerinin her biri 338,8 milyon parametreye sahiptir ve tek seferde 15 token taslağı oluşturmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "quote": "Each drafter has 338.8M parameters and drafts the next 15 tokens in one pass (block size 16)."
+        }
+      ]
+    },
+    {
+      "claim": "lfm3-metal yazılımı, Mac ve iPhone cihazlarında LFM3-1.7B ve LFM3-VL-2B modellerini DFlash2 ağaç doğrulama ile çalıştırmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "quote": "lfm3-metal runs LFM3-1.7B and LFM3-VL-2B with DFlash2 tree verification on Mac and iPhone."
+        }
+      ]
+    },
+    {
+      "claim": "DFlash2 kullanımı, Metal 4 Neural Accelerators (M5 veya A19 ve üzeri) çip gerektirmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "quote": "It needs a chip with Metal 4 Neural Accelerators (M5 or A19 and newer)."
+        }
+      ]
+    },
+    {
+      "claim": "Apple M4 gibi daha az işlem gücüne sahip cihazlar için LFM3-1.7B-DSpark ve LFM3-VL-2B-DSpark modelleri sunulmuştur.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "quote": "For devices with less spare compute, such as Apple M4 chips, the collection also includes DSpark drafters for LFM3: LFM3-1.7B-DSpark and LFM3-VL-2B-DSpark."
+        }
+      ]
+    },
+    {
+      "claim": "Liquid AI, LFM3-DFlash2 hakkındaki blog yazısını Aralık 2026 tarihinde yayınlamıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "quote": "Liquid AI, \"LFM3-DFlash2: Hardware-Aware Draft Trees for Edge Devices\", Liquid AI Blog, Dec 2026."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": 5574
+  }
+}
