@@ -1,0 +1,39 @@
+{
+  "pipeline_version": 2,
+  "slot": "09:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 169.7,
+  "candidates_tried": 1,
+  "gemini_calls": 21,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 1,
+    "gemini-3.1-flash-lite": 19
+  },
+  "canonical_url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+  "entities": [
+    "OpenAI",
+    "GPT-Ada",
+    "Voyager",
+    "Ada Lovelace",
+    "AMD",
+    "Shopify",
+    "Epic Games",
+    "SemiAnalysis"
+  ],
+  "event_type": "product_launch",
+  "topic": "ai",
+  "primary_entity": "OpenAI",
+  "event_key": "openai_gpt_ada_model_partner_testing",
+  "editorial": {
+    "index": 7,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 6,
+    "topic": "ai",
+    "primary_entity": "OpenAI",
+    "event_key": "openai_gpt_ada_model_partner_testing",
+    "reason": "OpenAI'ın henüz yayınlanmamış güçlü GPT-Ada modeli için iş ortakları araması önemli bir yapay zeka gelişmesi."
+  },
+  "generated_at": "2026-12-23T09:07:08+03:00"
+}
