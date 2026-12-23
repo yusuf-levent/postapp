@@ -22711,5 +22711,94 @@
     "topic": "ai",
     "primary_entity": "OpenAI",
     "event_key": "openai_gpt_ada_model_partner_testing"
+  },
+  {
+    "id": "2026-12-23-1200",
+    "date": "2026-12-23",
+    "slot": "12:00",
+    "type": "news",
+    "title_tr": "SpaceX, Starship'i ve güçlendiricisini İLK KEZ kurtardı",
+    "original_title": "SpaceX recovered Starship and its booster together for the first time",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
+    "entities": [
+      "SpaceX",
+      "Starship",
+      "Raptor",
+      "Starbase",
+      "Falcon 9",
+      "Space Shuttle"
+    ],
+    "event_type": "rocket_test_and_recovery",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-23T12:08:37+03:00",
+    "verified_claims_count": 8,
+    "topic": "space",
+    "primary_entity": "SpaceX",
+    "event_key": "spacex_starship_full_stack_recovery"
   }
 ]
