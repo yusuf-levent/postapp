@@ -1,0 +1,332 @@
+{
+  "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+  "canonical_url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+  "source_names": [
+    "The Verge",
+    "Engadget",
+    "BBC News – Technology"
+  ],
+  "checked_at": "2026-12-24T21:04:08+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "SpaceX, Ukrayna'daki Starlink bağlantılarını kötüye kullanımı önlemek amacıyla kasıtlı olarak yavaşlattığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "quote": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’"
+        },
+        {
+          "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+          "quote": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Elon Musk's SpaceX has confirmed it imposed speed limits on âits internet satellite service in Ukraine in October, alleging Kyiv had violated the terms of its contract by using it for drone warfare."
+        }
+      ]
+    },
+    {
+      "claim": "SpaceX'in ABD Hava Kuvvetleri ile yaptığı sözleşme, Ukrayna'ya yalnızca kara ve deniz kullanımı için Starlink hatları sağlamayı kapsıyordu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "quote": "Now SpaceX says its contract with the US Air Force was to provide Ukraine Starlink lines for land and sea use only."
+        },
+        {
+          "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+          "quote": "These Starshield Roaming lines for Ukraine are apparently limited to land and seas and are \"not available for use on aircraft.\""
+        }
+      ]
+    },
+    {
+      "claim": "ABD Hava Kuvvetleri tarafından yönetilen ve Ukrayna için ayrılan hizmet anlaşması 3.500 adet Starshield Roaming hattını kapsıyordu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "quote": "including a deal allocating 3,500 lines of US Air Force-managed service for Ukraine for land and sea uses, but not aircraft."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "quote": "The company said it had a contract with the US Air Force's commercial satellite communications office for \"about 3,500 Starshield Roaming lines for Ukraine\"."
+        }
+      ]
+    },
+    {
+      "claim": "SpaceX, Ekim ayında Ukrayna Grup Hizmet Planı hatlarının drone savaşlarında kullanılabileceğini fark etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "quote": "It says that in October, it found that those “Ukraine Group Service Plan” lines could be being used for drone warfare"
+        }
+      ]
+    },
+    {
+      "claim": "SpaceX, hatlar üzerindeki yetkisiz drone kullanımının kapsamlı olduğunu ve perakende olarak satın alınan ticari Starlink mini cihazlarının da kullanıldığını tespit etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "quote": "and afterward found that “unauthorized drone use on the lines had been extensive,” in addition to operations using commercial Starlink minis bought at retail."
+        },
+        {
+          "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+          "quote": "SpaceX said it discovered \"extension\" unauthorized drone use on those lines. In addition, the drone use went through commercial Starlink minis purchased from retail stores instead of through terminals controlled by the US Air Force."
+        },
+        {
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "quote": "afterward found that “unauthorized drone use on the lines had been extensive,” in addition to operations using commercial Starlink minis bought at retail."
+        }
+      ]
+    },
+    {
+      "claim": "SpaceX, sivil hatlar için yapılan küçük ayarlamaların yanı sıra tüm Starlink tabanlı iletişimin hızını saatte 80 mile çıkacak şekilde değiştirdiğini kabul etti.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "SpaceX, Ukraynalı sivil vatandaşları korumak amacıyla UGSP hatlarındaki saatte 80 mil sınırını hızlı ve gönüllü olarak kaldırdı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "quote": "“but quickly and voluntarily lifted the 80-mph limit on UGSP lines there, beyond the contract, to protect Ukrainian civilians.”"
+        }
+      ]
+    },
+    {
+      "claim": "Ukrayna'nın ABD büyükelçiliği, hız kısıtlamasından önce kötüye kullanım konusunda hiçbir önceden bildirim almadıklarını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "quote": "According to CNBC, Ukraine’s US embassy says it never received any advance notice about misuse prior to the throttling"
+        },
+        {
+          "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+          "quote": "Ukraine didn't know that its Starlink lines were being misused until they were already being throttled, he added."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "SpaceX, Ukrayna'daki Starlink bağlantılarını kötüye kullanımı önlemek amacıyla kasıtlı olarak yavaşlattığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "quote": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’"
+        },
+        {
+          "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+          "quote": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Elon Musk's SpaceX has confirmed it imposed speed limits on âits internet satellite service in Ukraine in October, alleging Kyiv had violated the terms of its contract by using it for drone warfare."
+        }
+      ]
+    },
+    {
+      "claim": "SpaceX'in ABD Hava Kuvvetleri ile yaptığı sözleşme, Ukrayna'ya yalnızca kara ve deniz kullanımı için Starlink hatları sağlamayı kapsıyordu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "quote": "Now SpaceX says its contract with the US Air Force was to provide Ukraine Starlink lines for land and sea use only."
+        },
+        {
+          "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+          "quote": "These Starshield Roaming lines for Ukraine are apparently limited to land and seas and are \"not available for use on aircraft.\""
+        }
+      ]
+    },
+    {
+      "claim": "ABD Hava Kuvvetleri tarafından yönetilen ve Ukrayna için ayrılan hizmet anlaşması 3.500 adet Starshield Roaming hattını kapsıyordu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "quote": "including a deal allocating 3,500 lines of US Air Force-managed service for Ukraine for land and sea uses, but not aircraft."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "quote": "The company said it had a contract with the US Air Force's commercial satellite communications office for \"about 3,500 Starshield Roaming lines for Ukraine\"."
+        }
+      ]
+    },
+    {
+      "claim": "SpaceX, Ekim ayında Ukrayna Grup Hizmet Planı hatlarının drone savaşlarında kullanılabileceğini fark etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "quote": "It says that in October, it found that those “Ukraine Group Service Plan” lines could be being used for drone warfare"
+        }
+      ]
+    },
+    {
+      "claim": "SpaceX, hatlar üzerindeki yetkisiz drone kullanımının kapsamlı olduğunu ve perakende olarak satın alınan ticari Starlink mini cihazlarının da kullanıldığını tespit etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "quote": "and afterward found that “unauthorized drone use on the lines had been extensive,” in addition to operations using commercial Starlink minis bought at retail."
+        },
+        {
+          "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+          "quote": "SpaceX said it discovered \"extension\" unauthorized drone use on those lines. In addition, the drone use went through commercial Starlink minis purchased from retail stores instead of through terminals controlled by the US Air Force."
+        },
+        {
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "quote": "afterward found that “unauthorized drone use on the lines had been extensive,” in addition to operations using commercial Starlink minis bought at retail."
+        }
+      ]
+    },
+    {
+      "claim": "SpaceX, sivil hatlar için yapılan küçük ayarlamaların yanı sıra tüm Starlink tabanlı iletişimin hızını saatte 80 mile çıkacak şekilde değiştirdiğini kabul etti.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "SpaceX, Ukraynalı sivil vatandaşları korumak amacıyla UGSP hatlarındaki saatte 80 mil sınırını hızlı ve gönüllü olarak kaldırdı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "quote": "“but quickly and voluntarily lifted the 80-mph limit on UGSP lines there, beyond the contract, to protect Ukrainian civilians.”"
+        }
+      ]
+    },
+    {
+      "claim": "Ukrayna'nın ABD büyükelçiliği, hız kısıtlamasından önce kötüye kullanım konusunda hiçbir önceden bildirim almadıklarını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "quote": "According to CNBC, Ukraine’s US embassy says it never received any advance notice about misuse prior to the throttling"
+        },
+        {
+          "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+          "quote": "Ukraine didn't know that its Starlink lines were being misused until they were already being throttled, he added."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "SpaceX, Ukrayna'daki Starlink bağlantılarını kötüye kullanımı önlemek amacıyla kasıtlı olarak yavaşlattığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "quote": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’"
+        },
+        {
+          "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+          "quote": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Elon Musk's SpaceX has confirmed it imposed speed limits on âits internet satellite service in Ukraine in October, alleging Kyiv had violated the terms of its contract by using it for drone warfare."
+        }
+      ]
+    },
+    {
+      "claim": "SpaceX'in ABD Hava Kuvvetleri ile yaptığı sözleşme, Ukrayna'ya yalnızca kara ve deniz kullanımı için Starlink hatları sağlamayı kapsıyordu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "quote": "Now SpaceX says its contract with the US Air Force was to provide Ukraine Starlink lines for land and sea use only."
+        },
+        {
+          "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+          "quote": "These Starshield Roaming lines for Ukraine are apparently limited to land and seas and are \"not available for use on aircraft.\""
+        }
+      ]
+    },
+    {
+      "claim": "ABD Hava Kuvvetleri tarafından yönetilen ve Ukrayna için ayrılan hizmet anlaşması 3.500 adet Starshield Roaming hattını kapsıyordu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "quote": "including a deal allocating 3,500 lines of US Air Force-managed service for Ukraine for land and sea uses, but not aircraft."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "quote": "The company said it had a contract with the US Air Force's commercial satellite communications office for \"about 3,500 Starshield Roaming lines for Ukraine\"."
+        }
+      ]
+    },
+    {
+      "claim": "SpaceX, Ekim ayında Ukrayna Grup Hizmet Planı hatlarının drone savaşlarında kullanılabileceğini fark etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "quote": "It says that in October, it found that those “Ukraine Group Service Plan” lines could be being used for drone warfare"
+        }
+      ]
+    },
+    {
+      "claim": "SpaceX, hatlar üzerindeki yetkisiz drone kullanımının kapsamlı olduğunu ve perakende olarak satın alınan ticari Starlink mini cihazlarının da kullanıldığını tespit etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "quote": "and afterward found that “unauthorized drone use on the lines had been extensive,” in addition to operations using commercial Starlink minis bought at retail."
+        },
+        {
+          "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+          "quote": "SpaceX said it discovered \"extension\" unauthorized drone use on those lines. In addition, the drone use went through commercial Starlink minis purchased from retail stores instead of through terminals controlled by the US Air Force."
+        },
+        {
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "quote": "afterward found that “unauthorized drone use on the lines had been extensive,” in addition to operations using commercial Starlink minis bought at retail."
+        }
+      ]
+    },
+    {
+      "claim": "SpaceX, sivil hatlar için yapılan küçük ayarlamaların yanı sıra tüm Starlink tabanlı iletişimin hızını saatte 80 mile çıkacak şekilde değiştirdiğini kabul etti.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "SpaceX, Ukraynalı sivil vatandaşları korumak amacıyla UGSP hatlarındaki saatte 80 mil sınırını hızlı ve gönüllü olarak kaldırdı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "quote": "“but quickly and voluntarily lifted the 80-mph limit on UGSP lines there, beyond the contract, to protect Ukrainian civilians.”"
+        }
+      ]
+    },
+    {
+      "claim": "Ukrayna'nın ABD büyükelçiliği, hız kısıtlamasından önce kötüye kullanım konusunda hiçbir önceden bildirim almadıklarını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "quote": "According to CNBC, Ukraine’s US embassy says it never received any advance notice about misuse prior to the throttling"
+        },
+        {
+          "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+          "quote": "Ukraine didn't know that its Starlink lines were being misused until they were already being throttled, he added."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown": 2108,
+    "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/": 3102,
+    "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss": 6525
+  }
+}

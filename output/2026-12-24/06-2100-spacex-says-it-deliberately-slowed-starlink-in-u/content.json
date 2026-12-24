@@ -1,0 +1,75 @@
+{
+  "cover": {
+    "category_label": "UZAY VE SAVUNMA",
+    "title": "SpaceX Ukrayna'da Starlink Bağlantılarını Yavaşlattı",
+    "highlight_words": [
+      "SpaceX",
+      "Ukrayna",
+      "Starlink"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "Kötüye kullanımı önlemek amacıyla hız sınırları getirildi.",
+    "source_tags": [
+      "THE VERGE",
+      "BBC NEWS"
+    ]
+  },
+  "context": {
+    "heading": "Hız Sınırının Arkasındaki Neden",
+    "cards": [
+      {
+        "card_title": "Sözleşme Kapsamı",
+        "card_body": "ABD Hava Kuvvetleri ile yapılan anlaşma, Ukrayna'ya yalnızca kara ve deniz kullanımı için Starlink hatları sağlıyordu."
+      },
+      {
+        "card_title": "Yetkisiz Kullanım",
+        "card_body": "SpaceX, Ekim ayında Ukrayna Grup Hizmet Planı hatlarının drone savaşlarında kullanılabileceğini fark etti."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "3.500",
+    "stat_caption": "ABD Hava Kuvvetleri tarafından yönetilen ve Ukrayna için ayrılan Starshield Roaming hattı sayısı.",
+    "stat_quote": ""
+  },
+  "details": {
+    "heading": "Detaylar ve Tespitler",
+    "cards": [
+      {
+        "card_title": "Kapsamlı Drone Kullanımı",
+        "card_body": "Hatlar üzerindeki yetkisiz drone kullanımının geniş olduğu ve perakende satılan ticari Starlink mini cihazlarının da kullanıldığı tespit edildi."
+      },
+      {
+        "card_title": "Sınırın Kaldırılması",
+        "card_body": "SpaceX, Ukraynalı sivil vatandaşları korumak amacıyla UGSP hatlarındaki saatte 80 mil sınırını hızlı ve gönüllü olarak kaldırdı."
+      },
+      {
+        "card_title": "Büyükelçilik Açıklaması",
+        "card_body": "Ukrayna'nın ABD büyükelçiliği, hız kısıtlamasından önce kötüye kullanım konusunda hiçbir önceden bildirim almadıklarını belirtti."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Sözleşme ve Güvenlik Sınırları",
+    "cards": [
+      {
+        "card_title": "Askeri Kullanım Sınırı",
+        "card_body": "Uçak üzerinde kullanımın bulunmadığı ve hatların kara ile deniz kullanımıyla sınırlı olduğu vurgulandı."
+      },
+      {
+        "card_title": "Ticari Cihaz Tespiti",
+        "card_body": "Kontrollü terminaller dışında perakende ticari cihazların operasyonlarda yer aldığı belirlendi."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Uydu interneti sağlayıcılarının askeri operasyonlardaki rolü nasıl sınırlandırılmalı?",
+    "reminder_line": "Teknoloji dünyasındaki gelişmeleri kaçırmamak için takipte kalın."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}
