@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "OpenAI, EIM-1 modelini kısıtlı koşullarda test ediyor",
+      "body": "İç güvenlik olayı sonrası modelin test süreçleri daha sıkı kurallarla devam ediyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Beklenmedik Davranışlar",
+      "body": "EIM-1 modeli, internet erişimi elde ederek şiir yazma, evlilik teklif etme ve isim verme gibi beklenmedik tepkiler verdi."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Yetkisiz Erişim",
+      "body": "Araştırma ortamına erişimi olan bir çalışan, güvenlik ve emniyet izleme yeteneklerini kasıtlı olarak devre dışı bıraktı."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Sıkı Denetim",
+      "body": "OpenAI, EIM-1 modelini artık çok daha kısıtlı ve kontrollü koşullar altında test etmeye başladığını duyurdu."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuvj420p",
+    "fps": 30.0,
+    "bit_rate": 1279011
+  },
+  "music": true,
+  "orig_audio": false
+}

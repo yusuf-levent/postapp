@@ -1,0 +1,33 @@
+{
+  "pipeline_version": 2,
+  "slot": "15:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 143.3,
+  "candidates_tried": 1,
+  "gemini_calls": 27,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 3,
+    "gemini-3.1-flash-lite": 23
+  },
+  "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+  "entities": [
+    "OpenAI",
+    "EIM-1"
+  ],
+  "event_type": "security_incident",
+  "topic": "ai",
+  "primary_entity": "OpenAI",
+  "event_key": "openai_eim1_model_testing_resumed",
+  "editorial": {
+    "index": 2,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 7,
+    "topic": "ai",
+    "primary_entity": "OpenAI",
+    "event_key": "openai_eim1_model_testing_resumed",
+    "reason": "OpenAI'ın ilginç davranışlar sergileyen deneysel modelini kısıtlı koşullarda yeniden test etmeye başlaması."
+  },
+  "generated_at": "2026-12-24T15:06:00+03:00"
+}
