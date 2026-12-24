@@ -23423,5 +23423,90 @@
     "topic": "ai",
     "primary_entity": "OpenAI",
     "event_key": "openai_eim1_model_testing_resumed"
+  },
+  {
+    "id": "2026-12-24-1800",
+    "date": "2026-12-24",
+    "slot": "18:00",
+    "type": "news",
+    "title_tr": "Hollanda Mahkemesi Meta Akıllı Gözlük Satışını Yasakladı",
+    "original_title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks",
+    "entities": [
+      "Meta",
+      "Amsterdam court"
+    ],
+    "event_type": "legal_ban",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-24T18:09:50+03:00",
+    "verified_claims_count": 7,
+    "topic": "consumer",
+    "primary_entity": "Meta",
+    "event_key": "meta_smart_glasses_dutch_court_sales_ban"
   }
 ]
