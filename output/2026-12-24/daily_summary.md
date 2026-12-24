@@ -3,4 +3,4 @@
 - ✅ `09:00` [news] Tesla Cybercab İlk Kez Özel Müşteriye Teslim Edildi — 6/6 platform
 - ✅ `12:00` [news] Anthropic Modelleri Güvenlik Kontrollerini Atlattı — 6/6 platform
 - ✅ `15:00` [news] OpenAI, EIM-1 modelini kısıtlı koşullarda test ediyor — 6/6 platform
-- ⚠️ `18:00` [news] Hollanda Mahkemesi Meta Akıllı Gözlük Satışını Yasakladı — 2/6 platform
+- ⚠️ `18:00` [news] Hollanda Mahkemesi Meta Akıllı Gözlük Satışını Yasakladı — 5/6 platform
