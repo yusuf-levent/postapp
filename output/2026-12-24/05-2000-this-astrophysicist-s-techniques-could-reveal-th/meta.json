@@ -1,0 +1,37 @@
+{
+  "pipeline_version": 2,
+  "slot": "20:00",
+  "type": "edu",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 256.2,
+  "candidates_tried": 2,
+  "gemini_calls": 33,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 18,
+    "gemini-3.1-flash-lite": 12
+  },
+  "canonical_url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+  "entities": [
+    "Seiji Fujimoto",
+    "Cosmic Dawn Center",
+    "University of Copenhagen",
+    "Technical University of Denmark",
+    "University of Toronto",
+    "Jeyhan Kartaltepe"
+  ],
+  "event_type": "research_result",
+  "topic": "science",
+  "primary_entity": "Seiji Fujimoto",
+  "event_key": "astrophysics_first_stars_detection_techniques",
+  "editorial": {
+    "index": 22,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 8,
+    "topic": "science",
+    "primary_entity": "Seiji Fujimoto",
+    "event_key": "astrophysics_first_stars_detection_techniques",
+    "reason": "Evrendeki ilk yıldızları keşfetmeye yönelik astrofizik teknikleri bilimsel açıdan yüksek eğitim değeri taşıyor."
+  },
+  "generated_at": "2026-12-24T20:07:49+03:00"
+}

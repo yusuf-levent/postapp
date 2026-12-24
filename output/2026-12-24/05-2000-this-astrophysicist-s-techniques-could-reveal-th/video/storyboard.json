@@ -1,0 +1,44 @@
+{
+  "duration": 14.5,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Seiji Fujimoto ve Evrenin İlk Işıkları",
+      "body": "Kariyer yolculuğu ve James Webb ile yürütülen yeni gözlem projesi."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Akademik Köken",
+      "body": "1991 Kyoto doğumlu olan Fujimoto, 2010 yılında Tokyo Üniversitesi'nde astronomi eğitimine başladı. Kariyeri boyunca 300'e yakın makaleye katkı sağladı."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Projenin Amacı",
+      "body": "Evrenin en eski anlarını, ilk galaksileri ve yıldızları incelemek üzere kurgulanmış kapsamlı bir araştırma projesidir."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "300 Saatlik Süre",
+      "body": "Fujimoto, VENUS projesi kapsamında James Webb Uzay Teleskobu'nda 300 saatlik gözlem süresi elde etti."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    7.166666666666666,
+    10.833333333333332,
+    14.5
+  ],
+  "probe": {
+    "duration": 14.5,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 3042806
+  },
+  "music": true,
+  "orig_audio": false
+}
