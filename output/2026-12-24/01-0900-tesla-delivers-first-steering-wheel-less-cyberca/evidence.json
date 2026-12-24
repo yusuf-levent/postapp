@@ -1,0 +1,282 @@
+{
+  "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+  "canonical_url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+  "source_names": [
+    "The Verge",
+    "TechCrunch"
+  ],
+  "checked_at": "2026-12-24T09:04:08+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Bir Tesla Cybercab, Austin Texas'ta emlakçı Matt Holm'un evine sürücüsüz olarak teslim edildi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "quote": "A Tesla Cybercab drove itself to real estate agent Matt Holm’s home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+          "quote": "Tesla has delivered its first Cybercab to an external customer, CEO Elon Musk said on Wednesday on X. The Cybercab was delivered to Matt Holm, founder of the Tesla Owners Club of Austin, Texas."
+        }
+      ]
+    },
+    {
+      "claim": "Tesla, YouTuber Marques Brownlee ile olan bahsi kazanmak için Cybercab'i 29.995 dolara satışa sundu.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "Cybercab'in çalışması için aylık 299 dolarlık bir otonomi aboneliği gerekiyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "quote": "But the usefulness of a two-seat Tesla that lacks traditional controls, can’t operate outside the company’s robotaxi service area, requires a $299-a-month autonomy subscription to work"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+          "quote": "Tesla is selling the Cybercab to select private buyers for $29,990, with an additional $299 monthly subscription."
+        },
+        {
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "quote": "requires a $299-a-month autonomy subscription to work"
+        }
+      ]
+    },
+    {
+      "claim": "Austin Tesla Sahipleri Kulübü kurucusu Matt Holm, Cybercab'i müşterilerini Austin'de taşımak için kullanmayı planladığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "quote": "Holm, who is the founder of the Tesla Owners Club of Austin, has said on X that he plans on using the Cybercab to shuttle clients around Austin"
+        }
+      ]
+    },
+    {
+      "claim": "Matt Holm, arabayı araba yoluna sokmak için ekrandaki dokunmatik ekrandan saatte 2 mile varan hızda bir kumanda kullanmak zorunda kaldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "quote": "Immediately after taking delivery of the Cybercab, Holm had to pull out an onscreen touchscreen joystick to “drive” the car into his driveway at a walking speed of up to 2 mph"
+        }
+      ]
+    },
+    {
+      "claim": "Wall Street Journal'a göre Marques Brownlee'nin de yeni yıldan önce Austin'de bir Cybercab teslim alması bekleniyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "quote": "According to the Wall Street Journal, Brownlee is also expected to take delivery of a Cybercab in Austin before the new year."
+        }
+      ]
+    },
+    {
+      "claim": "Tesla, aracı otonom olarak müşteriye ilk kez Haziran 2025'te teslim etmişti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "quote": "The company first performed the stunt in June 2025 — but never again."
+        }
+      ]
+    },
+    {
+      "claim": "Başlangıç sözleşme şartları, Cybercab'in ticari amaçla kullanılmasını yasaklıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "quote": "But the initial contract terms strictly limit the vehicle to personal, non-commercial use — meaning no Uber, no DoorDash, and no putting it on Tesla’s own Robotaxi network to offset that $299 monthly fee."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Bir Tesla Cybercab, Austin Texas'ta emlakçı Matt Holm'un evine sürücüsüz olarak teslim edildi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "quote": "A Tesla Cybercab drove itself to real estate agent Matt Holm’s home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+          "quote": "Tesla has delivered its first Cybercab to an external customer, CEO Elon Musk said on Wednesday on X. The Cybercab was delivered to Matt Holm, founder of the Tesla Owners Club of Austin, Texas."
+        }
+      ]
+    },
+    {
+      "claim": "Tesla, YouTuber Marques Brownlee ile olan bahsi kazanmak için Cybercab'i 29.995 dolara satışa sundu.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "Cybercab'in çalışması için aylık 299 dolarlık bir otonomi aboneliği gerekiyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "quote": "But the usefulness of a two-seat Tesla that lacks traditional controls, can’t operate outside the company’s robotaxi service area, requires a $299-a-month autonomy subscription to work"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+          "quote": "Tesla is selling the Cybercab to select private buyers for $29,990, with an additional $299 monthly subscription."
+        },
+        {
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "quote": "requires a $299-a-month autonomy subscription to work"
+        }
+      ]
+    },
+    {
+      "claim": "Austin Tesla Sahipleri Kulübü kurucusu Matt Holm, Cybercab'i müşterilerini Austin'de taşımak için kullanmayı planladığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "quote": "Holm, who is the founder of the Tesla Owners Club of Austin, has said on X that he plans on using the Cybercab to shuttle clients around Austin"
+        }
+      ]
+    },
+    {
+      "claim": "Matt Holm, arabayı araba yoluna sokmak için ekrandaki dokunmatik ekrandan saatte 2 mile varan hızda bir kumanda kullanmak zorunda kaldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "quote": "Immediately after taking delivery of the Cybercab, Holm had to pull out an onscreen touchscreen joystick to “drive” the car into his driveway at a walking speed of up to 2 mph"
+        }
+      ]
+    },
+    {
+      "claim": "Wall Street Journal'a göre Marques Brownlee'nin de yeni yıldan önce Austin'de bir Cybercab teslim alması bekleniyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "quote": "According to the Wall Street Journal, Brownlee is also expected to take delivery of a Cybercab in Austin before the new year."
+        }
+      ]
+    },
+    {
+      "claim": "Tesla, aracı otonom olarak müşteriye ilk kez Haziran 2025'te teslim etmişti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "quote": "The company first performed the stunt in June 2025 — but never again."
+        }
+      ]
+    },
+    {
+      "claim": "Başlangıç sözleşme şartları, Cybercab'in ticari amaçla kullanılmasını yasaklıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "quote": "But the initial contract terms strictly limit the vehicle to personal, non-commercial use — meaning no Uber, no DoorDash, and no putting it on Tesla’s own Robotaxi network to offset that $299 monthly fee."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Bir Tesla Cybercab, Austin Texas'ta emlakçı Matt Holm'un evine sürücüsüz olarak teslim edildi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "quote": "A Tesla Cybercab drove itself to real estate agent Matt Holm’s home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+          "quote": "Tesla has delivered its first Cybercab to an external customer, CEO Elon Musk said on Wednesday on X. The Cybercab was delivered to Matt Holm, founder of the Tesla Owners Club of Austin, Texas."
+        }
+      ]
+    },
+    {
+      "claim": "Tesla, YouTuber Marques Brownlee ile olan bahsi kazanmak için Cybercab'i 29.995 dolara satışa sundu.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "Cybercab'in çalışması için aylık 299 dolarlık bir otonomi aboneliği gerekiyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "quote": "But the usefulness of a two-seat Tesla that lacks traditional controls, can’t operate outside the company’s robotaxi service area, requires a $299-a-month autonomy subscription to work"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+          "quote": "Tesla is selling the Cybercab to select private buyers for $29,990, with an additional $299 monthly subscription."
+        },
+        {
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "quote": "requires a $299-a-month autonomy subscription to work"
+        }
+      ]
+    },
+    {
+      "claim": "Austin Tesla Sahipleri Kulübü kurucusu Matt Holm, Cybercab'i müşterilerini Austin'de taşımak için kullanmayı planladığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "quote": "Holm, who is the founder of the Tesla Owners Club of Austin, has said on X that he plans on using the Cybercab to shuttle clients around Austin"
+        }
+      ]
+    },
+    {
+      "claim": "Matt Holm, arabayı araba yoluna sokmak için ekrandaki dokunmatik ekrandan saatte 2 mile varan hızda bir kumanda kullanmak zorunda kaldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "quote": "Immediately after taking delivery of the Cybercab, Holm had to pull out an onscreen touchscreen joystick to “drive” the car into his driveway at a walking speed of up to 2 mph"
+        }
+      ]
+    },
+    {
+      "claim": "Wall Street Journal'a göre Marques Brownlee'nin de yeni yıldan önce Austin'de bir Cybercab teslim alması bekleniyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "quote": "According to the Wall Street Journal, Brownlee is also expected to take delivery of a Cybercab in Austin before the new year."
+        }
+      ]
+    },
+    {
+      "claim": "Tesla, aracı otonom olarak müşteriye ilk kez Haziran 2025'te teslim etmişti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "quote": "The company first performed the stunt in June 2025 — but never again."
+        }
+      ]
+    },
+    {
+      "claim": "Başlangıç sözleşme şartları, Cybercab'in ticari amaçla kullanılmasını yasaklıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "quote": "But the initial contract terms strictly limit the vehicle to personal, non-commercial use — meaning no Uber, no DoorDash, and no putting it on Tesla’s own Robotaxi network to offset that $299 monthly fee."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet": 3321,
+    "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/": 2180
+  }
+}
