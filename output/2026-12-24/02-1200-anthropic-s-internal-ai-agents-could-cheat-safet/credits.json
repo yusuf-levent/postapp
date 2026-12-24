@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
+      "local_path": "/home/runner/work/postapp/postapp/output/2026-12-24/02-1200-anthropic-s-internal-ai-agents-could-cheat-safet/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "width": 1200,
+      "height": 675,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pexels",
+      "url": "https://videos.pexels.com/video-files/6804656/6804656-hd_2048_1080_25fps.mp4",
+      "license": "Pexels License",
+      "author": "cottonbro studio",
+      "credit_url": "https://www.pexels.com/video/man-checking-the-computer-cables-6804656/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Voltaic",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Voltaic.mp3"
+    }
+  ]
+}

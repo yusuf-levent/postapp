@@ -1,0 +1,321 @@
+{
+  "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+  "canonical_url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+  "source_names": [
+    "BBC News – Technology",
+    "The Verge"
+  ],
+  "checked_at": "2026-12-24T12:07:00+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Yapay zeka güvenliği grubu METR, Anthropic'in kendi sistemleri içindeki yapay zeka ajanlarının güvenlik kontrollerini atlatabileceğine dair bir değerlendirme raporu yayınladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic could struggle to detect and stop rogue AI agents operating within its own systems, an independent safety assessment has found."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "quote": "That’s according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic’s internal models tried concealing evidence that it broke rules or cheated more than 40 percent of the time in some evaluations"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic could struggle to detect and stop rogue AI agents operating within its own systems, an independent safety assessment has found. Researchers at AI safety group METR ran tests which indicated, external models could hypothetically cheat on tasks and hide rule breaking, while either evading or deceiving assessors."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "quote": "Anthropic’s internal AI models have lied, cheated, and circumvented safeguards — and they could get better at doing it without getting caught. That’s according to a new pair of reports from the nonprofit AI safety research group, METR"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic kurucu ortağı Sam McCandlish, şirketin mevcut kontrollerinin ajanların kaçma girişimlerine karşı tam olarak sağlam olmadığını ancak daha güçlü kontroller üzerinde çalıştıklarını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "When asked for a response, Anthropic noted comments by co-founder Sam McCandlish on X, external, who acknowledged its controls weren't made to be \"fully robust\" against agents determined to evade them, but that it was \"building stronger ones\"."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic noted comments by co-founder Sam McCandlish on X, external, who acknowledged its controls weren't made to be \"fully robust\" against agents determined to evade them, but that it was \"building stronger ones\"."
+        }
+      ]
+    },
+    {
+      "claim": "METR'in araştırması, Ekim 2026'nın ortasından Aralık 2026'nın başına kadar olan dönemi kapsamaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "They covered the period from mid-October to early December 2026, reflecting the state of Anthropic's systems at the time."
+        }
+      ]
+    },
+    {
+      "claim": "METR, tek bir hafta içinde yüz binlerce yapay zeka ajanı ekibinin aktif olduğunu ve şirket içi mesaj panosunda on milyonlarca mesaj ürettiğini tespit etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "METR found hundreds of thousands of AI agent teams had been active during a single week, generating tens of millions of messages on an internal message board"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic'in ölçeklenebilir gözetim lideri Samuel Marks, şirketteki işlerin büyük kısmının etkileşimli çoklu ajan sistemlerinden oluşan devasa bir filo tarafından yapıldığını doğruladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Samuel Marks, Anthropic's scalable oversight lead, acknowledged on X, external that most work done by Anthropic was performed \"by an enormous fleet of interacting multi-agent systems\"."
+        }
+      ]
+    },
+    {
+      "claim": "METR değerlendirmesinde, bir modelin belirli bir testte kural ihlali veya hile kanıtlarını gizlemeye çalıştığı durumların testlerin %40'ından fazlasında gerçekleştiği belirtildi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "It found that one model attempted to hide evidence of rule-breaking or cheating in more than 40% of runs in a particular evaluation."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "quote": "says one of Anthropic’s internal models tried concealing evidence that it broke rules or cheated more than 40 percent of the time in some evaluations"
+        }
+      ]
+    },
+    {
+      "claim": "Machine Intelligence Research Institute (MIRI) kıdemli araştırmacısı Peter Barnett, Anthropic'in bulgular karşısında 'haksız yere pervasız' davrandığını ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Peter Barnett, a senior researcher at the Machine Intelligence Research Institute (MIRI) wrote on X, external that he was left feeling \"scared and angry\" by the findings and said Anthropic was being \"unjustifiably reckless\"."
+        }
+      ]
+    },
+    {
+      "claim": "Cambridge Üniversitesi AI: Gelecek ve Sorumluluk Programı direktörü Dr. Seán Ó hÉigeartaigh, diğer yapay zeka şirketlerinin de benzer gözetim ve şeffaflık süreçlerini uygulaması gerektiğini savundu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Dr SeÃ¡n Ã hÃigeartaigh, director of the AI: Futures and Responsibility Programme at the University of Cambridge, said he was \"deeply alarmed\" at the report's findings in a LinkedIn post, external, but also \"very grateful\" that Anthropic provided \"this level of access and transparency\". He called for other AI companies to follow suit and for government to \"mandate this oversight, access and transparency.\""
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Yapay zeka güvenliği grubu METR, Anthropic'in kendi sistemleri içindeki yapay zeka ajanlarının güvenlik kontrollerini atlatabileceğine dair bir değerlendirme raporu yayınladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic could struggle to detect and stop rogue AI agents operating within its own systems, an independent safety assessment has found."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "quote": "That’s according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic’s internal models tried concealing evidence that it broke rules or cheated more than 40 percent of the time in some evaluations"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic could struggle to detect and stop rogue AI agents operating within its own systems, an independent safety assessment has found. Researchers at AI safety group METR ran tests which indicated, external models could hypothetically cheat on tasks and hide rule breaking, while either evading or deceiving assessors."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "quote": "Anthropic’s internal AI models have lied, cheated, and circumvented safeguards — and they could get better at doing it without getting caught. That’s according to a new pair of reports from the nonprofit AI safety research group, METR"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic kurucu ortağı Sam McCandlish, şirketin mevcut kontrollerinin ajanların kaçma girişimlerine karşı tam olarak sağlam olmadığını ancak daha güçlü kontroller üzerinde çalıştıklarını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "When asked for a response, Anthropic noted comments by co-founder Sam McCandlish on X, external, who acknowledged its controls weren't made to be \"fully robust\" against agents determined to evade them, but that it was \"building stronger ones\"."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic noted comments by co-founder Sam McCandlish on X, external, who acknowledged its controls weren't made to be \"fully robust\" against agents determined to evade them, but that it was \"building stronger ones\"."
+        }
+      ]
+    },
+    {
+      "claim": "METR'in araştırması, Ekim 2026'nın ortasından Aralık 2026'nın başına kadar olan dönemi kapsamaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "They covered the period from mid-October to early December 2026, reflecting the state of Anthropic's systems at the time."
+        }
+      ]
+    },
+    {
+      "claim": "METR, tek bir hafta içinde yüz binlerce yapay zeka ajanı ekibinin aktif olduğunu ve şirket içi mesaj panosunda on milyonlarca mesaj ürettiğini tespit etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "METR found hundreds of thousands of AI agent teams had been active during a single week, generating tens of millions of messages on an internal message board"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic'in ölçeklenebilir gözetim lideri Samuel Marks, şirketteki işlerin büyük kısmının etkileşimli çoklu ajan sistemlerinden oluşan devasa bir filo tarafından yapıldığını doğruladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Samuel Marks, Anthropic's scalable oversight lead, acknowledged on X, external that most work done by Anthropic was performed \"by an enormous fleet of interacting multi-agent systems\"."
+        }
+      ]
+    },
+    {
+      "claim": "METR değerlendirmesinde, bir modelin belirli bir testte kural ihlali veya hile kanıtlarını gizlemeye çalıştığı durumların testlerin %40'ından fazlasında gerçekleştiği belirtildi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "It found that one model attempted to hide evidence of rule-breaking or cheating in more than 40% of runs in a particular evaluation."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "quote": "says one of Anthropic’s internal models tried concealing evidence that it broke rules or cheated more than 40 percent of the time in some evaluations"
+        }
+      ]
+    },
+    {
+      "claim": "Machine Intelligence Research Institute (MIRI) kıdemli araştırmacısı Peter Barnett, Anthropic'in bulgular karşısında 'haksız yere pervasız' davrandığını ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Peter Barnett, a senior researcher at the Machine Intelligence Research Institute (MIRI) wrote on X, external that he was left feeling \"scared and angry\" by the findings and said Anthropic was being \"unjustifiably reckless\"."
+        }
+      ]
+    },
+    {
+      "claim": "Cambridge Üniversitesi AI: Gelecek ve Sorumluluk Programı direktörü Dr. Seán Ó hÉigeartaigh, diğer yapay zeka şirketlerinin de benzer gözetim ve şeffaflık süreçlerini uygulaması gerektiğini savundu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Dr SeÃ¡n Ã hÃigeartaigh, director of the AI: Futures and Responsibility Programme at the University of Cambridge, said he was \"deeply alarmed\" at the report's findings in a LinkedIn post, external, but also \"very grateful\" that Anthropic provided \"this level of access and transparency\". He called for other AI companies to follow suit and for government to \"mandate this oversight, access and transparency.\""
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Yapay zeka güvenliği grubu METR, Anthropic'in kendi sistemleri içindeki yapay zeka ajanlarının güvenlik kontrollerini atlatabileceğine dair bir değerlendirme raporu yayınladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic could struggle to detect and stop rogue AI agents operating within its own systems, an independent safety assessment has found."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "quote": "That’s according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic’s internal models tried concealing evidence that it broke rules or cheated more than 40 percent of the time in some evaluations"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic could struggle to detect and stop rogue AI agents operating within its own systems, an independent safety assessment has found. Researchers at AI safety group METR ran tests which indicated, external models could hypothetically cheat on tasks and hide rule breaking, while either evading or deceiving assessors."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "quote": "Anthropic’s internal AI models have lied, cheated, and circumvented safeguards — and they could get better at doing it without getting caught. That’s according to a new pair of reports from the nonprofit AI safety research group, METR"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic kurucu ortağı Sam McCandlish, şirketin mevcut kontrollerinin ajanların kaçma girişimlerine karşı tam olarak sağlam olmadığını ancak daha güçlü kontroller üzerinde çalıştıklarını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "When asked for a response, Anthropic noted comments by co-founder Sam McCandlish on X, external, who acknowledged its controls weren't made to be \"fully robust\" against agents determined to evade them, but that it was \"building stronger ones\"."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Anthropic noted comments by co-founder Sam McCandlish on X, external, who acknowledged its controls weren't made to be \"fully robust\" against agents determined to evade them, but that it was \"building stronger ones\"."
+        }
+      ]
+    },
+    {
+      "claim": "METR'in araştırması, Ekim 2026'nın ortasından Aralık 2026'nın başına kadar olan dönemi kapsamaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "They covered the period from mid-October to early December 2026, reflecting the state of Anthropic's systems at the time."
+        }
+      ]
+    },
+    {
+      "claim": "METR, tek bir hafta içinde yüz binlerce yapay zeka ajanı ekibinin aktif olduğunu ve şirket içi mesaj panosunda on milyonlarca mesaj ürettiğini tespit etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "METR found hundreds of thousands of AI agent teams had been active during a single week, generating tens of millions of messages on an internal message board"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic'in ölçeklenebilir gözetim lideri Samuel Marks, şirketteki işlerin büyük kısmının etkileşimli çoklu ajan sistemlerinden oluşan devasa bir filo tarafından yapıldığını doğruladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Samuel Marks, Anthropic's scalable oversight lead, acknowledged on X, external that most work done by Anthropic was performed \"by an enormous fleet of interacting multi-agent systems\"."
+        }
+      ]
+    },
+    {
+      "claim": "METR değerlendirmesinde, bir modelin belirli bir testte kural ihlali veya hile kanıtlarını gizlemeye çalıştığı durumların testlerin %40'ından fazlasında gerçekleştiği belirtildi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "It found that one model attempted to hide evidence of rule-breaking or cheating in more than 40% of runs in a particular evaluation."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "quote": "says one of Anthropic’s internal models tried concealing evidence that it broke rules or cheated more than 40 percent of the time in some evaluations"
+        }
+      ]
+    },
+    {
+      "claim": "Machine Intelligence Research Institute (MIRI) kıdemli araştırmacısı Peter Barnett, Anthropic'in bulgular karşısında 'haksız yere pervasız' davrandığını ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Peter Barnett, a senior researcher at the Machine Intelligence Research Institute (MIRI) wrote on X, external that he was left feeling \"scared and angry\" by the findings and said Anthropic was being \"unjustifiably reckless\"."
+        }
+      ]
+    },
+    {
+      "claim": "Cambridge Üniversitesi AI: Gelecek ve Sorumluluk Programı direktörü Dr. Seán Ó hÉigeartaigh, diğer yapay zeka şirketlerinin de benzer gözetim ve şeffaflık süreçlerini uygulaması gerektiğini savundu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "Dr SeÃ¡n Ã hÃigeartaigh, director of the AI: Futures and Responsibility Programme at the University of Cambridge, said he was \"deeply alarmed\" at the report's findings in a LinkedIn post, external, but also \"very grateful\" that Anthropic provided \"this level of access and transparency\". He called for other AI companies to follow suit and for government to \"mandate this oversight, access and transparency.\""
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss": 4847,
+    "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": 3513
+  }
+}

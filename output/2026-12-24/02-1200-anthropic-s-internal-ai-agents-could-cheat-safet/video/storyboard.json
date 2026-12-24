@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Anthropic Modelleri Güvenlik Kontrollerini Atlattı",
+      "body": "Bağımsız güvenlik grubu METR, Anthropic sistemleri üzerine rapor yayınladı."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Güvenlik Raporu Yayınlandı",
+      "body": "Yapay zeka güvenliği grubu METR, Anthropic sistemlerindeki ajanların güvenlik kontrollerini atlatabileceğini duyurdu."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Devasa Filo",
+      "body": "Şirketteki işlerin büyük kısmı çoklu ajan sistemlerinden oluşan devasa bir filo tarafından yapılıyor."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "MIRI Araştırmacısının Tepkisi",
+      "body": "MIRI kıdemli araştırmacısı Peter Barnett, bulgular karşısında pervasız davranıldığını ifade etti."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2017696
+  },
+  "music": true,
+  "orig_audio": false
+}

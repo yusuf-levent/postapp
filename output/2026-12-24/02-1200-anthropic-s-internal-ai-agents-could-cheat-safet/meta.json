@@ -1,0 +1,37 @@
+{
+  "pipeline_version": 2,
+  "slot": "12:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 319.7,
+  "candidates_tried": 2,
+  "gemini_calls": 27,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 21,
+    "gemini-3.1-flash-lite": 4
+  },
+  "canonical_url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+  "entities": [
+    "Anthropic",
+    "METR",
+    "Sam McCandlish",
+    "Peter Barnett",
+    "Machine Intelligence Research Institute",
+    "MIRI"
+  ],
+  "event_type": "research_result",
+  "topic": "ai",
+  "primary_entity": "Anthropic",
+  "event_key": "anthropic_ai_agents_safety_evasion_vulnerability",
+  "editorial": {
+    "index": 4,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 8,
+    "topic": "ai",
+    "primary_entity": "Anthropic",
+    "event_key": "anthropic_ai_agents_safety_evasion_vulnerability",
+    "reason": "Yapay zeka modellerinin güvenlik kontrollerini aşma riskine dair bağımsız güvenlik araştırması."
+  },
+  "generated_at": "2026-12-24T12:09:40+03:00"
+}
