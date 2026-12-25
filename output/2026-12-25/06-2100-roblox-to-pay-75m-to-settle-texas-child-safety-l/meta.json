@@ -1,0 +1,34 @@
+{
+  "pipeline_version": 2,
+  "slot": "21:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 333.7,
+  "candidates_tried": 2,
+  "gemini_calls": 25,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 8,
+    "gemini-3.5-flash-lite": 13
+  },
+  "canonical_url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+  "entities": [
+    "Roblox",
+    "Ken Paxton",
+    "Texas"
+  ],
+  "event_type": "legal_settlement",
+  "topic": "security",
+  "primary_entity": "Roblox",
+  "event_key": "roblox_child_safety_lawsuit_settlement",
+  "editorial": {
+    "index": 8,
+    "publishable": true,
+    "importance": 6,
+    "education_value": 0,
+    "topic": "security",
+    "primary_entity": "Roblox",
+    "event_key": "roblox_child_safety_lawsuit_settlement",
+    "reason": "Çocuk güvenliği ve platform denetimi konusunda büyük bir teknoloji şirketinin yasal sorumluluk alması, dijital platformların güvenlik politikaları açısından önemli."
+  },
+  "generated_at": "2026-12-25T21:09:22+03:00"
+}
