@@ -1,0 +1,44 @@
+{
+  "duration": 10.01,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Bob Coecke Kuantum Gitar ile Müzik Üretiyor",
+      "body": "Eski Oxford profesörü ve müzisyen Bob Coecke kuantum teknolojisini müzikle buluşturuyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Kim Bu İsim?",
+      "body": "Belçikalı fizikçi Bob Coecke, Oxford Üniversitesi'nde eski bir kuantum temelleri profesörüdür."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Akademik Yayın",
+      "body": "Enstrümanın teknik mimarisi ve canlı performans yeteneklerini anlatan makale ekim ayında yayımlandı."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Yeni Albüm Çalışması",
+      "body": "Bob Coecke, Black Tish grubuyla kuantum gitarı içeren yeni bir albüm üzerinde çalışıyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    2.5025,
+    5.005,
+    7.5075,
+    10.01
+  ],
+  "probe": {
+    "duration": 10.033333,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 5230375
+  },
+  "music": true,
+  "orig_audio": false
+}

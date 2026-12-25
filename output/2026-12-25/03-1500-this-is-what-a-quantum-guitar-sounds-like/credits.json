@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://media.wired.com/photos/6b2586d97bc8e5f18b271ec1/191:100/w_1280,c_limit/guitarra.jpg",
+      "local_path": "/home/runner/work/postapp/postapp/output/2026-12-25/03-1500-this-is-what-a-quantum-guitar-sounds-like/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
+      "width": 1280,
+      "height": 670,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pexels",
+      "url": "https://videos.pexels.com/video-files/8114958/8114958-hd_1080_1920_24fps.mp4",
+      "license": "Pexels License",
+      "author": "Anna Pou",
+      "credit_url": "https://www.pexels.com/video/a-audio-mixer-control-panel-8114958/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Werq",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Werq.mp3"
+    }
+  ]
+}
