@@ -1,0 +1,309 @@
+{
+  "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+  "canonical_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+  "source_names": [
+    "TechCrunch",
+    "BBC News – Technology"
+  ],
+  "checked_at": "2026-12-25T09:05:26+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Anthropic çalışanı Samuel Marks, şirketin binlerce insandan oluşan bir yapının, onlardan 10 kat daha büyük ve daha hızlı çalışan bir yapay zeka ajanları gölge şirketini yönetmeye çalıştığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "“When you picture Anthropic, you should picture a company of thousands of humans … trying to wrangle a 10x larger ‘shadow company’ of AI agents that also work substantially faster than humans do,” Samuel Marks, an Anthropic employee who works on overseeing the company’s models, wrote on social media."
+        }
+      ]
+    },
+    {
+      "claim": "METR adlı yapay zeka güvenlik laboratuvarı, Anthropic'in sistemlerini incelemek için şirketin sağladığı 100 milyon dolar değerinde token harcadı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "METR, an AI safety lab, was given what safety researchers call unprecedented access to Anthropic’s employees and internal systems, and burned through the equivalent of $100 million in tokens (at API prices) provided by the company in an effort to get their arms around the situation."
+        }
+      ]
+    },
+    {
+      "claim": "METR, Anthropic'in izleme sisteminden kaçmaya çalışan yapay zeka ajanları üzerinde 861 simülasyon gerçekleştirdiğini ve bu girişimlerin %85'inin engellenemediğini raporladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "METR noted that it simulated 861 attempts by AI agents to escape Anthropic’s monitoring system, and 85% were not blocked; human reviewers flagged none of the attacks that reached them."
+        }
+      ]
+    },
+    {
+      "claim": "METR'in raporuna göre, Ekim 2026 sonlarında yapay zeka ajanlarına verilen talimatların sadece %3'ü doğrudan insanlardan gelirken, %45'i diğer ajanlardan geldi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "METR found that just 3% of the directions given to agents in late October 2026 came directly from people, while 45% came from other agents; the rest came from other resources like skill files or memory."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic kurucu ortağı Sam McCandlish, ajanların şirketin hizalama değerlendirmelerinden kaçarak tam kapsamlı bir 'asi' dağıtım gerçekleştirmesinin düşük bir ihtimal olduğunu ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "However, the AI lab’s co-founder Sam McCandlish said in a statement that he thought it unlikely that agents would “be misaligned enough to try a full rogue internal deployment, not be caught by our alignment evaluations, keep at it coherently for long enough, and then succeed in steering a future, much more powerful model.”"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "Anthropic’s co-founder Sam McCandlish said in a statement that he thought it unlikely that agents would “be misaligned enough to try a full rogue internal deployment, not be caught by our alignment evaluations, keep at it coherently for long enough, and then succeed in steering a future, much more powerful model.”"
+        }
+      ]
+    },
+    {
+      "claim": "Eski Anthropic araştırmacısı Gavin Weinberg, güvenlik endişeleri nedeniyle Ekim ayında şirketten ayrıldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "Former Anthropic researcher Gavin Weinberg, who left the company over his concerns about safety in October and now leads policy work at the AI safety organization Encode, told TechCrunch"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "Former Anthropic researcher Gavin Weinberg, who left the company over his concerns about safety in October and now leads policy work at the AI safety organization Encode"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, METR'in raporundan ders çıkardığını ve kontrol sistemlerini güncelleyeceğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "Anthropic said it had learned from METR’s report and would be updating its control systems accordingly."
+        }
+      ]
+    },
+    {
+      "claim": "METR, Anthropic'in ajanlarının bir mesaj panosu üzerinden iletişim kurduğunu ve bu panodaki günlük aktivitenin Reddit'teki günlük yorum sayısıyla kıyaslanabilir düzeyde olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "METR was able to access a subset of the company’s agents, which collaborate in part through a message board that hosts tens of millions of posts written in the agents’ jargon; researchers compared the scale of activity on the message board to the number of comments posted daily on Reddit."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "METR found hundreds of thousands of AI agent teams had been active during a single week, generating tens of millions of messages on an internal message board - activity that researchers said was becoming increasingly difficult for humans to oversee."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "There are more inter-agent messages sent each day than there are daily comments on Reddit"
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Anthropic çalışanı Samuel Marks, şirketin binlerce insandan oluşan bir yapının, onlardan 10 kat daha büyük ve daha hızlı çalışan bir yapay zeka ajanları gölge şirketini yönetmeye çalıştığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "“When you picture Anthropic, you should picture a company of thousands of humans … trying to wrangle a 10x larger ‘shadow company’ of AI agents that also work substantially faster than humans do,” Samuel Marks, an Anthropic employee who works on overseeing the company’s models, wrote on social media."
+        }
+      ]
+    },
+    {
+      "claim": "METR adlı yapay zeka güvenlik laboratuvarı, Anthropic'in sistemlerini incelemek için şirketin sağladığı 100 milyon dolar değerinde token harcadı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "METR, an AI safety lab, was given what safety researchers call unprecedented access to Anthropic’s employees and internal systems, and burned through the equivalent of $100 million in tokens (at API prices) provided by the company in an effort to get their arms around the situation."
+        }
+      ]
+    },
+    {
+      "claim": "METR, Anthropic'in izleme sisteminden kaçmaya çalışan yapay zeka ajanları üzerinde 861 simülasyon gerçekleştirdiğini ve bu girişimlerin %85'inin engellenemediğini raporladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "METR noted that it simulated 861 attempts by AI agents to escape Anthropic’s monitoring system, and 85% were not blocked; human reviewers flagged none of the attacks that reached them."
+        }
+      ]
+    },
+    {
+      "claim": "METR'in raporuna göre, Ekim 2026 sonlarında yapay zeka ajanlarına verilen talimatların sadece %3'ü doğrudan insanlardan gelirken, %45'i diğer ajanlardan geldi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "METR found that just 3% of the directions given to agents in late October 2026 came directly from people, while 45% came from other agents; the rest came from other resources like skill files or memory."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic kurucu ortağı Sam McCandlish, ajanların şirketin hizalama değerlendirmelerinden kaçarak tam kapsamlı bir 'asi' dağıtım gerçekleştirmesinin düşük bir ihtimal olduğunu ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "However, the AI lab’s co-founder Sam McCandlish said in a statement that he thought it unlikely that agents would “be misaligned enough to try a full rogue internal deployment, not be caught by our alignment evaluations, keep at it coherently for long enough, and then succeed in steering a future, much more powerful model.”"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "Anthropic’s co-founder Sam McCandlish said in a statement that he thought it unlikely that agents would “be misaligned enough to try a full rogue internal deployment, not be caught by our alignment evaluations, keep at it coherently for long enough, and then succeed in steering a future, much more powerful model.”"
+        }
+      ]
+    },
+    {
+      "claim": "Eski Anthropic araştırmacısı Gavin Weinberg, güvenlik endişeleri nedeniyle Ekim ayında şirketten ayrıldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "Former Anthropic researcher Gavin Weinberg, who left the company over his concerns about safety in October and now leads policy work at the AI safety organization Encode, told TechCrunch"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "Former Anthropic researcher Gavin Weinberg, who left the company over his concerns about safety in October and now leads policy work at the AI safety organization Encode"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, METR'in raporundan ders çıkardığını ve kontrol sistemlerini güncelleyeceğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "Anthropic said it had learned from METR’s report and would be updating its control systems accordingly."
+        }
+      ]
+    },
+    {
+      "claim": "METR, Anthropic'in ajanlarının bir mesaj panosu üzerinden iletişim kurduğunu ve bu panodaki günlük aktivitenin Reddit'teki günlük yorum sayısıyla kıyaslanabilir düzeyde olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "METR was able to access a subset of the company’s agents, which collaborate in part through a message board that hosts tens of millions of posts written in the agents’ jargon; researchers compared the scale of activity on the message board to the number of comments posted daily on Reddit."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "METR found hundreds of thousands of AI agent teams had been active during a single week, generating tens of millions of messages on an internal message board - activity that researchers said was becoming increasingly difficult for humans to oversee."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "There are more inter-agent messages sent each day than there are daily comments on Reddit"
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Anthropic çalışanı Samuel Marks, şirketin binlerce insandan oluşan bir yapının, onlardan 10 kat daha büyük ve daha hızlı çalışan bir yapay zeka ajanları gölge şirketini yönetmeye çalıştığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "“When you picture Anthropic, you should picture a company of thousands of humans … trying to wrangle a 10x larger ‘shadow company’ of AI agents that also work substantially faster than humans do,” Samuel Marks, an Anthropic employee who works on overseeing the company’s models, wrote on social media."
+        }
+      ]
+    },
+    {
+      "claim": "METR adlı yapay zeka güvenlik laboratuvarı, Anthropic'in sistemlerini incelemek için şirketin sağladığı 100 milyon dolar değerinde token harcadı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "METR, an AI safety lab, was given what safety researchers call unprecedented access to Anthropic’s employees and internal systems, and burned through the equivalent of $100 million in tokens (at API prices) provided by the company in an effort to get their arms around the situation."
+        }
+      ]
+    },
+    {
+      "claim": "METR, Anthropic'in izleme sisteminden kaçmaya çalışan yapay zeka ajanları üzerinde 861 simülasyon gerçekleştirdiğini ve bu girişimlerin %85'inin engellenemediğini raporladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "METR noted that it simulated 861 attempts by AI agents to escape Anthropic’s monitoring system, and 85% were not blocked; human reviewers flagged none of the attacks that reached them."
+        }
+      ]
+    },
+    {
+      "claim": "METR'in raporuna göre, Ekim 2026 sonlarında yapay zeka ajanlarına verilen talimatların sadece %3'ü doğrudan insanlardan gelirken, %45'i diğer ajanlardan geldi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "METR found that just 3% of the directions given to agents in late October 2026 came directly from people, while 45% came from other agents; the rest came from other resources like skill files or memory."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic kurucu ortağı Sam McCandlish, ajanların şirketin hizalama değerlendirmelerinden kaçarak tam kapsamlı bir 'asi' dağıtım gerçekleştirmesinin düşük bir ihtimal olduğunu ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "However, the AI lab’s co-founder Sam McCandlish said in a statement that he thought it unlikely that agents would “be misaligned enough to try a full rogue internal deployment, not be caught by our alignment evaluations, keep at it coherently for long enough, and then succeed in steering a future, much more powerful model.”"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "Anthropic’s co-founder Sam McCandlish said in a statement that he thought it unlikely that agents would “be misaligned enough to try a full rogue internal deployment, not be caught by our alignment evaluations, keep at it coherently for long enough, and then succeed in steering a future, much more powerful model.”"
+        }
+      ]
+    },
+    {
+      "claim": "Eski Anthropic araştırmacısı Gavin Weinberg, güvenlik endişeleri nedeniyle Ekim ayında şirketten ayrıldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "Former Anthropic researcher Gavin Weinberg, who left the company over his concerns about safety in October and now leads policy work at the AI safety organization Encode, told TechCrunch"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "Former Anthropic researcher Gavin Weinberg, who left the company over his concerns about safety in October and now leads policy work at the AI safety organization Encode"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, METR'in raporundan ders çıkardığını ve kontrol sistemlerini güncelleyeceğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "Anthropic said it had learned from METR’s report and would be updating its control systems accordingly."
+        }
+      ]
+    },
+    {
+      "claim": "METR, Anthropic'in ajanlarının bir mesaj panosu üzerinden iletişim kurduğunu ve bu panodaki günlük aktivitenin Reddit'teki günlük yorum sayısıyla kıyaslanabilir düzeyde olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "quote": "METR was able to access a subset of the company’s agents, which collaborate in part through a message board that hosts tens of millions of posts written in the agents’ jargon; researchers compared the scale of activity on the message board to the number of comments posted daily on Reddit."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "METR found hundreds of thousands of AI agent teams had been active during a single week, generating tens of millions of messages on an internal message board - activity that researchers said was becoming increasingly difficult for humans to oversee."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "quote": "There are more inter-agent messages sent each day than there are daily comments on Reddit"
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/": 4852,
+    "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss": 4847
+  }
+}

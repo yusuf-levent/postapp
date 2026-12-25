@@ -1,0 +1,44 @@
+{
+  "duration": 11.03,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Anthropic, yapay zeka \"ajanlarını\" \"yönetmeye\" çalışıyor",
+      "body": "Şirket, insanlardan 10 kat hızlı çalışan bir \"gölge şirket\" ile mücadele ediyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "İnsan ve Ajan Dengesi",
+      "body": "Anthropic, binlerce insandan oluşan yapısıyla, kendisinden 10 kat büyük ve hızlı çalışan bir ajan yapısını yönetmeye çalışıyor."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Talimat Kaynakları",
+      "body": "Ekim 2026 verilerine göre, ajanlara verilen talimatların sadece %3'ü insanlardan, %45'i ise diğer ajanlardan geliyor."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Sektörel Endişeler",
+      "body": "Eski araştırmacı Gavin Weinberg, güvenlik endişeleri nedeniyle şirketten ayrıldı; bu durum sektörde denetim tartışmalarını artırdı."
+    }
+  ],
+  "bounds": [
+    0.0,
+    2.7575,
+    5.515,
+    8.272499999999999,
+    11.03
+  ],
+  "probe": {
+    "duration": 11.033333,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 3327265
+  },
+  "music": true,
+  "orig_audio": false
+}

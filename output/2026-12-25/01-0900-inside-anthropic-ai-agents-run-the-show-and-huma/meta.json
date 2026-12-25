@@ -1,0 +1,36 @@
+{
+  "pipeline_version": 2,
+  "slot": "09:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 298.9,
+  "candidates_tried": 1,
+  "gemini_calls": 22,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 13,
+    "gemini-3.1-flash-lite": 7
+  },
+  "canonical_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+  "entities": [
+    "Anthropic",
+    "METR",
+    "Samuel Marks",
+    "OpenAI",
+    "Hugging Face"
+  ],
+  "event_type": "research_report_release",
+  "topic": "ai",
+  "primary_entity": "Anthropic",
+  "event_key": "anthropic_ai_agents_internal_operations_report",
+  "editorial": {
+    "index": 3,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 7,
+    "topic": "ai",
+    "primary_entity": "Anthropic",
+    "event_key": "anthropic_ai_agents_internal_operations_report",
+    "reason": "Anthropic içindeki otonom ajanların operasyonları yönettiğine dair somut ve çarpıcı araştırma raporu."
+  },
+  "generated_at": "2026-12-25T09:09:49+03:00"
+}
