@@ -4,3 +4,4 @@
 - ✅ `12:00` [news] SpaceX Alçak Dünya Yörüngesine Uydu Fırlatmak İçin Onay Aldı — 6/6 platform
 - ✅ `15:00` [news] Bob Coecke Kuantum Gitar ile Müzik Üretiyor — 6/6 platform
 - ✅ `18:00` [news] Rabbit R1 Cihazı İçin OS3 Güncellemesi Yayınlandı — 6/6 platform
+- ⏭️ `20:00` slotu atlandı — editöryal ve doğrulama kurallarını geçen aday yok
