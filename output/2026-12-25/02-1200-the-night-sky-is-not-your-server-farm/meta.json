@@ -1,0 +1,35 @@
+{
+  "pipeline_version": 2,
+  "slot": "12:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 222.5,
+  "candidates_tried": 3,
+  "gemini_calls": 30,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 17,
+    "gemini-3.1-flash-lite": 12
+  },
+  "canonical_url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+  "entities": [
+    "SpaceX",
+    "Federal Communications Commission",
+    "Starmind",
+    "Brendan Carr"
+  ],
+  "event_type": "regulatory_approval",
+  "topic": "space",
+  "primary_entity": "SpaceX",
+  "event_key": "spacex_orbital_data_centers_concept",
+  "editorial": {
+    "index": 12,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 6,
+    "topic": "space",
+    "primary_entity": "SpaceX",
+    "event_key": "spacex_orbital_data_centers_concept",
+    "reason": "Uzayda veri merkezi kurma planları teknoloji ve altyapı açısından yenilikçi bir yaklaşım sunuyor."
+  },
+  "generated_at": "2026-12-25T12:07:39+03:00"
+}
