@@ -1,0 +1,34 @@
+{
+  "pipeline_version": 2,
+  "slot": "18:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 119.8,
+  "candidates_tried": 1,
+  "gemini_calls": 21,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 21
+  },
+  "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+  "entities": [
+    "Rabbit",
+    "R1",
+    "OS3",
+    "Jesse Lyu"
+  ],
+  "event_type": "software_update",
+  "topic": "ai",
+  "primary_entity": "Rabbit",
+  "event_key": "rabbit_r1_os3_agentic_os_update",
+  "editorial": {
+    "index": 18,
+    "publishable": true,
+    "importance": 6,
+    "education_value": 0,
+    "topic": "ai",
+    "primary_entity": "Rabbit",
+    "event_key": "rabbit_r1_os3_agentic_os_update",
+    "reason": "AI cihazı Rabbit R1 için agentic işletim sistemi içeren kapsamlı yazılım güncellemesi."
+  },
+  "generated_at": "2026-12-25T18:05:38+03:00"
+}

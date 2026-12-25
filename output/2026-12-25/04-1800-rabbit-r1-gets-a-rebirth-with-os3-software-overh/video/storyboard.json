@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Rabbit R1 Cihazı İçin OS3 Güncellemesi Yayınlandı",
+      "body": "Rabbit, R1 donanımı için yeni yazılım güncellemesini duyurdu."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "OS3 Sürümü",
+      "body": "Rabbit, R1 cihazı için agentic operating system olarak adlandırılan OS3 yazılım güncellemesini yayınladı."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Puan Durumu",
+      "body": "R1 cihazı 2024 yılında piyasaya çıktığında The Verge tarafından 10 üzerinden 3 puan almıştı."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Yazılım Tepkisi",
+      "body": "Yeni yazılıma gelecek olan tepki, şirketin daha fazla cihaz üretip üretmeyeceğini belirleyecek."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1753030
+  },
+  "music": true,
+  "orig_audio": false
+}
