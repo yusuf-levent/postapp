@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://media.wired.com/photos/6b181745a7f8a3d69bea88f5/191:100/w_1280,c_limit/ra%CC%81diovy%CC%81_signa%CC%81l_FRB_20240304B_16-9.jpg",
+      "local_path": "/home/runner/work/postapp/postapp/output/2026-12-26/05-2000-a-mysterious-radio-burst-from-deep-space-travele/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
+      "width": 1280,
+      "height": 670,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pexels",
+      "url": "https://videos.pexels.com/video-files/2954003/2954003-hd_1920_1080_30fps.mp4",
+      "license": "Pexels License",
+      "author": "Matthias Groeneveld",
+      "credit_url": "https://www.pexels.com/video/a-radio-telescope-in-a-research-center-astronomy-2954003/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Voltaic",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Voltaic.mp3"
+    }
+  ]
+}

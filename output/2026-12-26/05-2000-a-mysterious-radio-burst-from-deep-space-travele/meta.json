@@ -1,0 +1,34 @@
+{
+  "pipeline_version": 2,
+  "slot": "20:00",
+  "type": "edu",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 113.4,
+  "candidates_tried": 1,
+  "gemini_calls": 14,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 14
+  },
+  "canonical_url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
+  "entities": [
+    "NASA",
+    "MeerKAT",
+    "James Webb Space Telescope",
+    "FRB 20240304B"
+  ],
+  "event_type": "research_result",
+  "topic": "science",
+  "primary_entity": "NASA",
+  "event_key": "fast_radio_burst_cosmic_noon_discovery",
+  "editorial": {
+    "index": 21,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 7,
+    "topic": "science",
+    "primary_entity": "NASA",
+    "event_key": "fast_radio_burst_cosmic_noon_discovery",
+    "reason": "Kozmik öğle dönemine ait 11 milyar yıllık gizemli hızlı radyo patlamasının keşfi, uzay bilimi açısından önemli."
+  },
+  "generated_at": "2026-12-26T20:07:07+03:00"
+}
