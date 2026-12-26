@@ -1,0 +1,259 @@
+{
+  "title": "You’ll Need to Update Your Phone More Often Now",
+  "canonical_url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+  "source_names": [
+    "Wired"
+  ],
+  "checked_at": "2026-12-26T15:04:44+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Haziran ayında Apple, yapay zekanın cihaz güncellemeleri arasındaki süreyi kısaltmaya zorladığını kabul etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "quote": "In June, Apple admitted AI is forcing it to shorten the time between the discovery of security vulnerabilities and updates for your devices."
+        }
+      ]
+    },
+    {
+      "claim": "Aralık ayındaki iPhone güvenlik güncellemesi 130'dan fazla düzeltme içerdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "quote": "The December iPhone security upgrade included over 130 fixes"
+        }
+      ]
+    },
+    {
+      "claim": "Google'ın Eylül ayı Android güncellemesi 180 hatayı ele aldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "quote": "while Google’s September Android update addressed 180 flaws."
+        }
+      ]
+    },
+    {
+      "claim": "Apple, 2026 yılında 798 iOS açığını giderirken bu sayı 2025'te 356 idi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "quote": "In total, Apple addressed 798 iOS vulnerabilities in 2026, compared to 356 in 2025."
+        }
+      ]
+    },
+    {
+      "claim": "Google'ın Android Güvenlik Bültenlerine göre 2026'da 755 hata giderilirken 2025'te bu sayı 555 idi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "quote": "Google's Android Security Bulletins also show a substantial increase in the number of bugs being squashed, at 755 in 2026 compared with 555 in 2025."
+        }
+      ]
+    },
+    {
+      "claim": "Eylül ayında Google, bulunan kusur sayısı nedeniyle Chrome tarayıcısını dört haftalık programdan iki haftalık yayın programına geçirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "quote": "In September, Google officially switched its Chrome browser from a four-week to a two-week release schedule, due to the number of flaws being found."
+        }
+      ]
+    },
+    {
+      "claim": "2025'teki 20 güncellemeye kıyasla 2026'da güvenlik düzeltmesi içeren 27 Apple iOS güncellemesi yapıldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "quote": "There were 27 Apple iOS updates containing a security fix in 2026 compared with 20 in 2025."
+        }
+      ]
+    },
+    {
+      "claim": "Rapid7 güvenlik istihbarat başkanı Rik Ferguson, yapay zeka yeteneklerinin daha erişilebilir hale geldikçe bir açığı istismar etmeden önce yamalamak için kalan sürenin azalacağını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "quote": "“As the capabilities of AI become more widely accessible, the time available to get a fix onto your phone before somebody works out how to exploit a vulnerability is likely to diminish,” says Rik Ferguson, VP of security intelligence at security firm Rapid7."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Haziran ayında Apple, yapay zekanın cihaz güncellemeleri arasındaki süreyi kısaltmaya zorladığını kabul etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "quote": "In June, Apple admitted AI is forcing it to shorten the time between the discovery of security vulnerabilities and updates for your devices."
+        }
+      ]
+    },
+    {
+      "claim": "Aralık ayındaki iPhone güvenlik güncellemesi 130'dan fazla düzeltme içerdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "quote": "The December iPhone security upgrade included over 130 fixes"
+        }
+      ]
+    },
+    {
+      "claim": "Google'ın Eylül ayı Android güncellemesi 180 hatayı ele aldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "quote": "while Google’s September Android update addressed 180 flaws."
+        }
+      ]
+    },
+    {
+      "claim": "Apple, 2026 yılında 798 iOS açığını giderirken bu sayı 2025'te 356 idi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "quote": "In total, Apple addressed 798 iOS vulnerabilities in 2026, compared to 356 in 2025."
+        }
+      ]
+    },
+    {
+      "claim": "Google'ın Android Güvenlik Bültenlerine göre 2026'da 755 hata giderilirken 2025'te bu sayı 555 idi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "quote": "Google's Android Security Bulletins also show a substantial increase in the number of bugs being squashed, at 755 in 2026 compared with 555 in 2025."
+        }
+      ]
+    },
+    {
+      "claim": "Eylül ayında Google, bulunan kusur sayısı nedeniyle Chrome tarayıcısını dört haftalık programdan iki haftalık yayın programına geçirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "quote": "In September, Google officially switched its Chrome browser from a four-week to a two-week release schedule, due to the number of flaws being found."
+        }
+      ]
+    },
+    {
+      "claim": "2025'teki 20 güncellemeye kıyasla 2026'da güvenlik düzeltmesi içeren 27 Apple iOS güncellemesi yapıldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "quote": "There were 27 Apple iOS updates containing a security fix in 2026 compared with 20 in 2025."
+        }
+      ]
+    },
+    {
+      "claim": "Rapid7 güvenlik istihbarat başkanı Rik Ferguson, yapay zeka yeteneklerinin daha erişilebilir hale geldikçe bir açığı istismar etmeden önce yamalamak için kalan sürenin azalacağını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "quote": "“As the capabilities of AI become more widely accessible, the time available to get a fix onto your phone before somebody works out how to exploit a vulnerability is likely to diminish,” says Rik Ferguson, VP of security intelligence at security firm Rapid7."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Haziran ayında Apple, yapay zekanın cihaz güncellemeleri arasındaki süreyi kısaltmaya zorladığını kabul etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "quote": "In June, Apple admitted AI is forcing it to shorten the time between the discovery of security vulnerabilities and updates for your devices."
+        }
+      ]
+    },
+    {
+      "claim": "Aralık ayındaki iPhone güvenlik güncellemesi 130'dan fazla düzeltme içerdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "quote": "The December iPhone security upgrade included over 130 fixes"
+        }
+      ]
+    },
+    {
+      "claim": "Google'ın Eylül ayı Android güncellemesi 180 hatayı ele aldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "quote": "while Google’s September Android update addressed 180 flaws."
+        }
+      ]
+    },
+    {
+      "claim": "Apple, 2026 yılında 798 iOS açığını giderirken bu sayı 2025'te 356 idi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "quote": "In total, Apple addressed 798 iOS vulnerabilities in 2026, compared to 356 in 2025."
+        }
+      ]
+    },
+    {
+      "claim": "Google'ın Android Güvenlik Bültenlerine göre 2026'da 755 hata giderilirken 2025'te bu sayı 555 idi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "quote": "Google's Android Security Bulletins also show a substantial increase in the number of bugs being squashed, at 755 in 2026 compared with 555 in 2025."
+        }
+      ]
+    },
+    {
+      "claim": "Eylül ayında Google, bulunan kusur sayısı nedeniyle Chrome tarayıcısını dört haftalık programdan iki haftalık yayın programına geçirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "quote": "In September, Google officially switched its Chrome browser from a four-week to a two-week release schedule, due to the number of flaws being found."
+        }
+      ]
+    },
+    {
+      "claim": "2025'teki 20 güncellemeye kıyasla 2026'da güvenlik düzeltmesi içeren 27 Apple iOS güncellemesi yapıldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "quote": "There were 27 Apple iOS updates containing a security fix in 2026 compared with 20 in 2025."
+        }
+      ]
+    },
+    {
+      "claim": "Rapid7 güvenlik istihbarat başkanı Rik Ferguson, yapay zeka yeteneklerinin daha erişilebilir hale geldikçe bir açığı istismar etmeden önce yamalamak için kalan sürenin azalacağını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "quote": "“As the capabilities of AI become more widely accessible, the time available to get a fix onto your phone before somebody works out how to exploit a vulnerability is likely to diminish,” says Rik Ferguson, VP of security intelligence at security firm Rapid7."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/": 5690
+  }
+}

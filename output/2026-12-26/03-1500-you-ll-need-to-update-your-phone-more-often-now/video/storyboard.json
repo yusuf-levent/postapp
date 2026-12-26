@@ -1,0 +1,44 @@
+{
+  "duration": 8.468333,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Apple Yapay Zeka Güncelleme Sıklığını Artırıyor",
+      "body": "Yapay zeka teknolojileri cihaz güncellemeleri arasındaki süreyi kısaltıyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Apple'ın Kabulü",
+      "body": "Haziran ayında Apple, yapay zekanın cihaz güncellemeleri arasındaki süreyi kısaltmaya zorladığını kabul etti."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Apple iOS Verileri",
+      "body": "Apple, 2026 yılında 798 iOS açığını giderirken bu sayı 2025'te 356 idi."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Artan Yama Sayısı",
+      "body": "Aralık ayındaki iPhone güvenlik güncellemesi 130'dan fazla düzeltme içerirken, Google'ın Eylül ayı Android güncellemesi 180 hatayı ele aldı."
+    }
+  ],
+  "bounds": [
+    0.0,
+    2.11708325,
+    4.2341665,
+    6.351249749999999,
+    8.468333
+  ],
+  "probe": {
+    "duration": 8.5,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 3513124
+  },
+  "music": true,
+  "orig_audio": false
+}

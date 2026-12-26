@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/191:100/w_1280,c_limit/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
+      "local_path": "/home/runner/work/postapp/postapp/output/2026-12-26/03-1500-you-ll-need-to-update-your-phone-more-often-now/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "width": 1280,
+      "height": 670,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pexels",
+      "url": "https://videos.pexels.com/video-files/4232959/4232959-hd_1920_1080_24fps.mp4",
+      "license": "Pexels License",
+      "author": "Ricky Esquivel",
+      "credit_url": "https://www.pexels.com/video/person-scrolling-through-social-media-4232959/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Disco Medusae",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Disco%20Medusae.mp3"
+    }
+  ]
+}

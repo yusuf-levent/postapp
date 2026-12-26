@@ -1,0 +1,37 @@
+{
+  "pipeline_version": 2,
+  "slot": "15:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 122.8,
+  "candidates_tried": 2,
+  "gemini_calls": 34,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 15,
+    "gemini-3.1-flash-lite": 17
+  },
+  "canonical_url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+  "entities": [
+    "Apple",
+    "Google",
+    "Microsoft",
+    "iOS",
+    "Android",
+    "Chrome"
+  ],
+  "event_type": "security_update_increase",
+  "topic": "security",
+  "primary_entity": "Apple",
+  "event_key": "ai_tools_accelerate_software_flaws_mobile_updates",
+  "editorial": {
+    "index": 3,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 7,
+    "topic": "security",
+    "primary_entity": "Apple",
+    "event_key": "ai_tools_accelerate_software_flaws_mobile_updates",
+    "reason": "Yapay zeka araçlarının yazılım açıklarını hızlandırması ve işletim sistemi güncelleme döngülerini kökten değiştirmesi."
+  },
+  "generated_at": "2026-12-26T15:06:13+03:00"
+}

@@ -1,0 +1,73 @@
+{
+  "cover": {
+    "category_label": "TEKNOLOJİ GÜVENLİĞİ",
+    "title": "Apple Yapay Zeka Güncelleme Sıklığını Artırıyor",
+    "highlight_words": [
+      "Yapay Zeka",
+      "Güncelleme"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "Yapay zeka teknolojileri cihaz güncellemeleri arasındaki süreyi kısaltıyor.",
+    "source_tags": [
+      "WIRED"
+    ]
+  },
+  "context": {
+    "heading": "Güncelleme Sıklığı Neden Artıyor?",
+    "cards": [
+      {
+        "card_title": "Apple'ın Kabulü",
+        "card_body": "Haziran ayında Apple, yapay zekanın cihaz güncellemeleri arasındaki süreyi kısaltmaya zorladığını kabul etti."
+      },
+      {
+        "card_title": "Chrome Programı",
+        "card_body": "Eylül ayında Google, bulunan kusur sayısı nedeniyle Chrome tarayıcısını iki haftalık yayın programına geçirdi."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "798",
+    "stat_caption": "Apple tarafından 2026 yılında giderilen iOS açığı sayısı.",
+    "stat_quote": "As the capabilities of AI become more widely accessible, the time available to get a fix onto your phone before somebody works out how to exploit a vulnerability is likely to diminish."
+  },
+  "details": {
+    "heading": "Yıllara Göre Güvenlik Düzeltmeleri",
+    "cards": [
+      {
+        "card_title": "Apple iOS Verileri",
+        "card_body": "Apple, 2026 yılında 798 iOS açığını giderirken bu sayı 2025'te 356 idi."
+      },
+      {
+        "card_title": "Android Güvenlik Bültenleri",
+        "card_body": "Google'ın Android Güvenlik Bültenlerine göre 2026'da 755 hata giderilirken 2025'te bu sayı 555 idi."
+      },
+      {
+        "card_title": "Güncelleme Sayıları",
+        "card_body": "2025'teki 20 güncellemeye kıyasla 2026'da güvenlik düzeltmesi içeren 27 Apple iOS güncellemesi yapıldı."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Sektör ve Kullanıcı Etkisi",
+    "cards": [
+      {
+        "card_title": "Artan Yama Sayısı",
+        "card_body": "Aralık ayındaki iPhone güvenlik güncellemesi 130'dan fazla düzeltme içerirken, Google'ın Eylül ayı Android güncellemesi 180 hatayı ele aldı."
+      },
+      {
+        "card_title": "Zaman Daralması",
+        "card_body": "Yapay zeka yetenekleri erişilebilir hale geldikçe, bir açığı istismar etmeden önce yamalamak için kalan süre azalıyor."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Cihazlarınızı güncellem süresinin kısalması güvenlik alışkanlıklarınızı nasıl etkiliyor?",
+    "reminder_line": "Tekno Pusula ile doğrulanmış teknolojileri takip edin."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Apple</title><path d=\"M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701\"/></svg>"
+}
