@@ -1,0 +1,44 @@
+{
+  "duration": 14.293333,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Araştırmacılar Güvenlik Endişesiyle İstifa Ediyor",
+      "body": "2026 yılında en az 16 araştırmacı ve mühendis yapay zeka güvenliği gerekçesiyle işten ayrıldı."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Şubat Ayından Beri Ayrılıklar",
+      "body": "En az 16 araştırmacı ve mühendis, yapay zekanın kontrol edilebilenden hızlı ilerlediği uyarısıyla işlerinden ayrıldı veya çıkarıldı."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Mrinank Sharma",
+      "body": "Anthropic'teki güvenlik taahhütlerine ve risk yönetimine olan inancını yitirdiği için şubat ayında şirketten ayrıldı."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Bağımsız Değerlendirme",
+      "body": "Joe Benton gibi isimler Anthropic'ten ayrılarak METR gibi bağımsız yapay zeka güvenliği değerlendiricilerine katıldı."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    7.097777666666667,
+    10.695555333333335,
+    14.293333
+  ],
+  "probe": {
+    "duration": 14.293,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 3627290
+  },
+  "music": true,
+  "orig_audio": false
+}

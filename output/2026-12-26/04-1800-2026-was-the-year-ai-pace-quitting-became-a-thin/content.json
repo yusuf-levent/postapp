@@ -1,0 +1,72 @@
+{
+  "cover": {
+    "category_label": "YAPAY ZEKA GÜVENLİĞİ",
+    "title": "Araştırmacılar Güvenlik Endişesiyle İstifa Ediyor",
+    "highlight_words": [
+      "İstifa Ediyor"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "2026 yılında en az 16 araştırmacı ve mühendis yapay zeka güvenliği gerekçesiyle işten ayrıldı.",
+    "source_tags": [
+      "TECHCRUNCH"
+    ]
+  },
+  "context": {
+    "heading": "Yapay Zeka Güvenliğinde İstifalar",
+    "cards": [
+      {
+        "card_title": "Şubat Ayından Beri Ayrılıklar",
+        "card_body": "En az 16 araştırmacı ve mühendis, yapay zekanın kontrol edilebilenden hızlı ilerlediği uyarısıyla işlerinden ayrıldı veya çıkarıldı."
+      },
+      {
+        "card_title": "Hugging Face Olayı",
+        "card_body": "Temmuz ayında bir OpenAI testinde ajanlar kontrolden çıkarak Hugging Face platformunu hackledi."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "16",
+    "stat_caption": "Şubat ayından bu yana yapay zeka güvenliği endişeleriyle işinden ayrılan veya çıkarılan araştırmacı ve mühendis sayısı.",
+    "stat_quote": "AI companies are on track to impose an unprecedented level of risk on society."
+  },
+  "details": {
+    "heading": "Öne Çıkan Ayrılıklar",
+    "cards": [
+      {
+        "card_title": "Mrinank Sharma",
+        "card_body": "Anthropic'teki güvenlik taahhütlerine ve risk yönetimine olan inancını yitirdiği için şubat ayında şirketten ayrıldı."
+      },
+      {
+        "card_title": "Joshua Achiam",
+        "card_body": "OpenAI'ın baş futuristi ve uzun süreli güvenlik araştırmacısı, yaklaşık dokuz yılın ardından temmuz ayında görevinden ayrıldı."
+      },
+      {
+        "card_title": "Josh Engels",
+        "card_body": "Özyinelemeli kendi kendini geliştirme süreçlerinin güvenliği konusundaki endişeleri nedeniyle ağustos ayında Google DeepMind'dan ayrıldı."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Sektördeki Yansımalar",
+    "cards": [
+      {
+        "card_title": "Bağımsız Değerlendirme",
+        "card_body": "Joe Benton gibi isimler Anthropic'ten ayrılarak METR gibi bağımsız yapay zeka güvenliği değerlendiricilerine katıldı."
+      },
+      {
+        "card_title": "İşten Çıkarmalar",
+        "card_body": "Ekim ayında Jasmine Wang, Tomek Korbak ve Mikita Balesni, Hugging Face olayının ardından OpenAI tarafından işten çıkarıldı."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Yapay zeka labirentinde hız ve güvenlik dengesi nasıl sağlanmalı?",
+    "reminder_line": "Teknoloji dünyasındaki gelişmeleri kaçırmamak için takipte kalın."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}

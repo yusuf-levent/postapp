@@ -1,0 +1,36 @@
+{
+  "pipeline_version": 2,
+  "slot": "18:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 89.4,
+  "candidates_tried": 1,
+  "gemini_calls": 17,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 15,
+    "gemini-3.1-flash-lite": 1
+  },
+  "canonical_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+  "entities": [
+    "TechCrunch",
+    "OpenAI",
+    "Hugging Face",
+    "Anthropic",
+    "Sam Altman"
+  ],
+  "event_type": "employee_resignations_and_ai_safety",
+  "topic": "ai",
+  "primary_entity": "TechCrunch",
+  "event_key": "ai_researchers_pace_quitting_safety_trend_2026",
+  "editorial": {
+    "index": 17,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 6,
+    "topic": "ai",
+    "primary_entity": "TechCrunch",
+    "event_key": "ai_researchers_pace_quitting_safety_trend_2026",
+    "reason": "Yapay zeka araştırmacılarının güvenlik endişeleriyle sektörden ayrılma trendini (pace-quitting) ele alan önemli bir sektörel analiz."
+  },
+  "generated_at": "2026-12-26T18:05:46+03:00"
+}

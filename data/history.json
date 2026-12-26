@@ -24210,5 +24210,93 @@
     "topic": "security",
     "primary_entity": "Apple",
     "event_key": "ai_tools_accelerate_software_flaws_mobile_updates"
+  },
+  {
+    "id": "2026-12-26-1800",
+    "date": "2026-12-26",
+    "slot": "18:00",
+    "type": "news",
+    "title_tr": "Araştırmacılar Güvenlik Endişesiyle İstifa Ediyor",
+    "original_title": "2026 was the year AI pace-quitting became a thing",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+    "entities": [
+      "TechCrunch",
+      "OpenAI",
+      "Hugging Face",
+      "Anthropic",
+      "Sam Altman"
+    ],
+    "event_type": "employee_resignations_and_ai_safety",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-26T18:05:46+03:00",
+    "verified_claims_count": 7,
+    "topic": "ai",
+    "primary_entity": "TechCrunch",
+    "event_key": "ai_researchers_pace_quitting_safety_trend_2026"
   }
 ]
