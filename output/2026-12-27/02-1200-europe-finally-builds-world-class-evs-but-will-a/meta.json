@@ -1,0 +1,40 @@
+{
+  "pipeline_version": 2,
+  "slot": "12:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 122.2,
+  "candidates_tried": 1,
+  "gemini_calls": 18,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 3,
+    "gemini-3.1-flash-lite": 14
+  },
+  "canonical_url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+  "entities": [
+    "BMW",
+    "Mercedes-Benz",
+    "Volvo",
+    "Tesla",
+    "iX3 50 xDrive",
+    "Model Y Performance",
+    "GLC 400 4Matic",
+    "EX60",
+    "Neue Klasse"
+  ],
+  "event_type": "product_review",
+  "topic": "consumer",
+  "primary_entity": "BMW",
+  "event_key": "bmw_ix3_neue_klasse_ev_range_test",
+  "editorial": {
+    "index": 10,
+    "publishable": true,
+    "importance": 6,
+    "education_value": 7,
+    "topic": "consumer",
+    "primary_entity": "BMW",
+    "event_key": "bmw_ix3_neue_klasse_ev_range_test",
+    "reason": "Yeni nesil elektrikli araç menzil ve teknik performans testi."
+  },
+  "generated_at": "2026-12-27T12:05:55+03:00"
+}

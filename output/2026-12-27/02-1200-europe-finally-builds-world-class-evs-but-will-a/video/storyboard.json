@@ -1,0 +1,44 @@
+{
+  "duration": 15.72,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "2027 BMW iX3 430 mil menzile ulaşıyor",
+      "body": "Avrupalı üreticilerin yeni nesil elektrikli araçları yüksek performansla geliyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "800 Volt Mimarisi",
+      "body": "BMW, Mercedes ve Volvo gibi Avrupalı üreticiler, yeni nesil elektrikli araçlarını 800 voltluk güçlü mimari üzerine kuruyor."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Volkswagen'de Büyük Değişim",
+      "body": "Volkswagen, Almanya'da 100.000 kişiyi işten çıkarmayı ve dört fabrikayı kapatmayı planladığını duyurdu."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "ABD Pazar Payı",
+      "body": "Mobility Global verilerine göre, elektrikli araçların ABD pazarındaki payının 2030 yılına kadar yüzde 12'ye çıkması bekleniyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    7.573333333333333,
+    11.646666666666667,
+    15.719999999999999
+  ],
+  "probe": {
+    "duration": 15.733333,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 3050550
+  },
+  "music": true,
+  "orig_audio": false
+}
