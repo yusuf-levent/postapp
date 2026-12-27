@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Mythic AI, Vanguard çipini 2027'de piyasaya sürüyor",
+      "body": "Büyük dil modellerinin iş yükleri için tasarlanan yeni veri işleme cihazı geliyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Analogdan Dijitale Geçiş",
+      "body": "Syntiant mühendisleri, flaş bellek içinde analog hesaplama hedefiyle yola çıkıp 2019'da tamamen dijital tasarıma döndü."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Vanguard'ın Performansı",
+      "body": "Mythic AI, Vanguard çipinin watt başına 120 tera işlem kapasitesine ulaşabileceğini iddia ediyor."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Büyük Dil Modelleri",
+      "body": "Vanguard, büyük dil modellerinin yoğun iş yüklerini daha verimli işlemek üzere özel olarak tasarlanıyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuvj420p",
+    "fps": 30.0,
+    "bit_rate": 1105882
+  },
+  "music": true,
+  "orig_audio": false
+}

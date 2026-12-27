@@ -1,0 +1,35 @@
+{
+  "pipeline_version": 2,
+  "slot": "18:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 176.6,
+  "candidates_tried": 2,
+  "gemini_calls": 28,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 7,
+    "gemini-3.1-flash-lite": 20
+  },
+  "canonical_url": "https://spectrum.ieee.org/analog-ai-chips",
+  "entities": [
+    "Mythic AI",
+    "Vanguard",
+    "EnCharge AI",
+    "Naveen Verma"
+  ],
+  "event_type": "product_launch",
+  "topic": "chips",
+  "primary_entity": "Mythic AI",
+  "event_key": "mythic_ai_vanguard_analog_chip_launch",
+  "editorial": {
+    "index": 3,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 7,
+    "topic": "chips",
+    "primary_entity": "Mythic AI",
+    "event_key": "mythic_ai_vanguard_analog_chip_launch",
+    "reason": "Mythic AI'ın büyük dil modelleri için geliştirdiği analog hesaplama yapabilen Vanguard çipi somut bir donanım yeniliğidir."
+  },
+  "generated_at": "2026-12-27T18:07:23+03:00"
+}

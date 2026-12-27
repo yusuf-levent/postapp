@@ -1,0 +1,229 @@
+{
+  "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+  "canonical_url": "https://spectrum.ieee.org/analog-ai-chips",
+  "source_names": [
+    "IEEE Spectrum"
+  ],
+  "checked_at": "2026-12-27T18:05:05+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "2027 yılında çip üreticisi Mythic AI, büyük dil modellerinin iş yükleri için tasarlanan Vanguard adlı veri işleme cihazını piyasaya sürecek.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/analog-ai-chips",
+          "quote": "In 2027, chipmaker Mythic AI will launch Vanguard, a data-processing device designed for the hefty workloads of large language models."
+        }
+      ]
+    },
+    {
+      "claim": "Syntiant mühendisleri, flaş bellek içinde analog hesaplama yapma umutlarıyla başlayıp 2019 yılında tamamen dijital bir tasarıma yöneldi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/analog-ai-chips",
+          "quote": "For these reasons, engineers at Syntiant, in Irvine, Calif., who had initially hoped to carry out analog computing within flash memory, shifted to a purely digital design in 2019."
+        }
+      ]
+    },
+    {
+      "claim": "EnCharge şirketinin CEO'su Naveen Verma, endüstride güç verimliliğinin temel kısıtlayıcı olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/analog-ai-chips",
+          "quote": "“The industry is at a point right now where power efficiency across the board is the binding constraint,” says Naveen Verma, EnCharge’s CEO and an electrical engineer at Princeton University."
+        }
+      ]
+    },
+    {
+      "claim": "EnCharge'ın EN100 çipi watt başına 40 tera işlem kapasitesine ulaşabiliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/analog-ai-chips",
+          "quote": "The company claims the EN100 can reach 40 tera operations per second (TOPS) per watt."
+        }
+      ]
+    },
+    {
+      "claim": "Mythic, Vanguard çipinin watt başına 120 tera işleme ulaşabileceğini iddia ediyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/analog-ai-chips",
+          "quote": "This approach allows the Vanguard chip to reach 120 TOPS per watt, the company claims."
+        }
+      ]
+    },
+    {
+      "claim": "Mythic, 2027 yılının ilk çeyreğinde Vanguard'ın tasarımını tamamlamayı ve yıl sonuna doğru örnek üretmeye başlamayı planlıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/analog-ai-chips",
+          "quote": "Mythic plans to finalize the design of Vanguard in the first quarter of 2027 and to start producing samples near the end of the year."
+        }
+      ]
+    },
+    {
+      "claim": "Polonya Politeknik Üniversitesi'nden elektrik mühendisi Daniele Ielmini, uç yapay zekanın analog bellek içi hesaplama için pazardaki ilk iniş noktası olacağını ifade etti.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "IBM araştırmacılarının 2025 yılında hayal ettiği gibi, uzmanların karışımı modeli mimarisindeki her uzmana kendi katmanı verilebilir.",
+      "verdict": "not_found",
+      "evidence": []
+    }
+  ],
+  "round1": [
+    {
+      "claim": "2027 yılında çip üreticisi Mythic AI, büyük dil modellerinin iş yükleri için tasarlanan Vanguard adlı veri işleme cihazını piyasaya sürecek.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/analog-ai-chips",
+          "quote": "In 2027, chipmaker Mythic AI will launch Vanguard, a data-processing device designed for the hefty workloads of large language models."
+        }
+      ]
+    },
+    {
+      "claim": "Syntiant mühendisleri, flaş bellek içinde analog hesaplama yapma umutlarıyla başlayıp 2019 yılında tamamen dijital bir tasarıma yöneldi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/analog-ai-chips",
+          "quote": "For these reasons, engineers at Syntiant, in Irvine, Calif., who had initially hoped to carry out analog computing within flash memory, shifted to a purely digital design in 2019."
+        }
+      ]
+    },
+    {
+      "claim": "EnCharge şirketinin CEO'su Naveen Verma, endüstride güç verimliliğinin temel kısıtlayıcı olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/analog-ai-chips",
+          "quote": "“The industry is at a point right now where power efficiency across the board is the binding constraint,” says Naveen Verma, EnCharge’s CEO and an electrical engineer at Princeton University."
+        }
+      ]
+    },
+    {
+      "claim": "EnCharge'ın EN100 çipi watt başına 40 tera işlem kapasitesine ulaşabiliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/analog-ai-chips",
+          "quote": "The company claims the EN100 can reach 40 tera operations per second (TOPS) per watt."
+        }
+      ]
+    },
+    {
+      "claim": "Mythic, Vanguard çipinin watt başına 120 tera işleme ulaşabileceğini iddia ediyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/analog-ai-chips",
+          "quote": "This approach allows the Vanguard chip to reach 120 TOPS per watt, the company claims."
+        }
+      ]
+    },
+    {
+      "claim": "Mythic, 2027 yılının ilk çeyreğinde Vanguard'ın tasarımını tamamlamayı ve yıl sonuna doğru örnek üretmeye başlamayı planlıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/analog-ai-chips",
+          "quote": "Mythic plans to finalize the design of Vanguard in the first quarter of 2027 and to start producing samples near the end of the year."
+        }
+      ]
+    },
+    {
+      "claim": "Polonya Politeknik Üniversitesi'nden elektrik mühendisi Daniele Ielmini, uç yapay zekanın analog bellek içi hesaplama için pazardaki ilk iniş noktası olacağını ifade etti.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "IBM araştırmacılarının 2025 yılında hayal ettiği gibi, uzmanların karışımı modeli mimarisindeki her uzmana kendi katmanı verilebilir.",
+      "verdict": "not_found",
+      "evidence": []
+    }
+  ],
+  "round2": [
+    {
+      "claim": "2027 yılında çip üreticisi Mythic AI, büyük dil modellerinin iş yükleri için tasarlanan Vanguard adlı veri işleme cihazını piyasaya sürecek.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/analog-ai-chips",
+          "quote": "In 2027, chipmaker Mythic AI will launch Vanguard, a data-processing device designed for the hefty workloads of large language models."
+        }
+      ]
+    },
+    {
+      "claim": "Syntiant mühendisleri, flaş bellek içinde analog hesaplama yapma umutlarıyla başlayıp 2019 yılında tamamen dijital bir tasarıma yöneldi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/analog-ai-chips",
+          "quote": "For these reasons, engineers at Syntiant, in Irvine, Calif., who had initially hoped to carry out analog computing within flash memory, shifted to a purely digital design in 2019."
+        }
+      ]
+    },
+    {
+      "claim": "EnCharge şirketinin CEO'su Naveen Verma, endüstride güç verimliliğinin temel kısıtlayıcı olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/analog-ai-chips",
+          "quote": "“The industry is at a point right now where power efficiency across the board is the binding constraint,” says Naveen Verma, EnCharge’s CEO and an electrical engineer at Princeton University."
+        }
+      ]
+    },
+    {
+      "claim": "EnCharge'ın EN100 çipi watt başına 40 tera işlem kapasitesine ulaşabiliyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/analog-ai-chips",
+          "quote": "The company claims the EN100 can reach 40 tera operations per second (TOPS) per watt."
+        }
+      ]
+    },
+    {
+      "claim": "Mythic, Vanguard çipinin watt başına 120 tera işleme ulaşabileceğini iddia ediyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/analog-ai-chips",
+          "quote": "This approach allows the Vanguard chip to reach 120 TOPS per watt, the company claims."
+        }
+      ]
+    },
+    {
+      "claim": "Mythic, 2027 yılının ilk çeyreğinde Vanguard'ın tasarımını tamamlamayı ve yıl sonuna doğru örnek üretmeye başlamayı planlıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://spectrum.ieee.org/analog-ai-chips",
+          "quote": "Mythic plans to finalize the design of Vanguard in the first quarter of 2027 and to start producing samples near the end of the year."
+        }
+      ]
+    },
+    {
+      "claim": "Polonya Politeknik Üniversitesi'nden elektrik mühendisi Daniele Ielmini, uç yapay zekanın analog bellek içi hesaplama için pazardaki ilk iniş noktası olacağını ifade etti.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "IBM araştırmacılarının 2025 yılında hayal ettiği gibi, uzmanların karışımı modeli mimarisindeki her uzmana kendi katmanı verilebilir.",
+      "verdict": "not_found",
+      "evidence": []
+    }
+  ],
+  "source_texts": {
+    "https://spectrum.ieee.org/analog-ai-chips": 9216
+  }
+}
