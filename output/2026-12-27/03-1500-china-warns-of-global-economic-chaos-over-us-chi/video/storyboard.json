@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "ABD, Yeni Çip Yasasını İmzalıyor",
+      "body": "Kongre'den geçen yeni düzenleme, küresel teknoloji ticaretinde dengeleri değiştiriyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "ABD'nin Stratejik Hamlesi",
+      "body": "ABD, 2022'den bu yana askeri ve teknolojik kapasite endişeleriyle en gelişmiş çiplerin Çin'e ihracatını yasaklamıştı."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Çin'in Tepkisi",
+      "body": "Çin Ticaret Bakanlığı, yasanın uluslararası tedarik zincirlerinde kaos yaratacağını ve egemenliğe müdahale olduğunu belirtti."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Nvidia İçin Risk",
+      "body": "Analist Dan Ives, en kötü senaryoda Nvidia'nın çip satışlarının %15 ila %20'sinin etkilenebileceğini öngörüyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 3727106
+  },
+  "music": true,
+  "orig_audio": false
+}

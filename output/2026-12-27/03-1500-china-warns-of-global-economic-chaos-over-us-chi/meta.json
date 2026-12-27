@@ -1,0 +1,38 @@
+{
+  "pipeline_version": 2,
+  "slot": "15:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 383.5,
+  "candidates_tried": 3,
+  "gemini_calls": 33,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 27,
+    "gemini-3.5-flash-lite": 1
+  },
+  "canonical_url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+  "entities": [
+    "US Government",
+    "China",
+    "US",
+    "Donald Trump",
+    "Nvidia",
+    "Chinese Commerce Ministry",
+    "Wall Street Journal"
+  ],
+  "event_type": "geopolitical_trade_regulation",
+  "topic": "chips",
+  "primary_entity": "US Government",
+  "event_key": "china_us_chip_law_trade_war_warning",
+  "editorial": {
+    "index": 20,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 5,
+    "topic": "chips",
+    "primary_entity": "US Government",
+    "event_key": "china_us_chip_law_trade_war_warning",
+    "reason": "Çip ihracat yasalarının küresel ticaret ve teknoloji tedarik zinciri üzerindeki somut etkisi."
+  },
+  "generated_at": "2026-12-27T15:10:25+03:00"
+}
