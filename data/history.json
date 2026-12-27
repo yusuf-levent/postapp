@@ -24741,5 +24741,100 @@
     "topic": "chips",
     "primary_entity": "Mythic AI",
     "event_key": "mythic_ai_vanguard_analog_chip_launch"
+  },
+  {
+    "id": "2026-12-27-2000",
+    "date": "2026-12-27",
+    "slot": "20:00",
+    "type": "edu",
+    "title_tr": "Kuzey Koreli Hackerlar Binance Çalışanlarını Hedef Aldı",
+    "original_title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+    "entities": [
+      "Binance",
+      "The Wall Street Journal",
+      "Federal Bureau of Investigation",
+      "FaceStealer",
+      "Google",
+      "Gemini",
+      "Anthropic",
+      "Claude",
+      "OpenAI",
+      "ChatGPT",
+      "xAI",
+      "Grok"
+    ],
+    "event_type": "cyberattack",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-27T20:08:32+03:00",
+    "verified_claims_count": 6,
+    "topic": "security",
+    "primary_entity": "Binance",
+    "event_key": "north_korean_crypto_hacks_ai_social_engineering"
   }
 ]

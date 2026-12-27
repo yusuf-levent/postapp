@@ -1,0 +1,44 @@
+{
+  "duration": 15.08,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Kuzey Koreli Hackerlar Binance Çalışanlarını Hedef Aldı",
+      "body": "FBI'ın 'FaceStealer' olarak adlandırdığı operasyonun detayları ve yapay zeka kullanımı."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Hedef ve Yöntem",
+      "body": "Kuzey Koreli hackerlar, Binance borsasında çalışan en az beş kişinin bilgisayarına sızdı. FBI, bu operasyonu 'FaceStealer' olarak tanımlıyor."
+    },
+    {
+      "label": "DETAY",
+      "heading": "İhlal Kabulü",
+      "body": "Binance, The Wall Street Journal'a yaptığı açıklamada söz konusu ihlallerden haberdar olduklarını doğruladı."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Şüpheli Bağlantılar",
+      "body": "Yapay zeka ile üretilmiş gibi duran, dil bilgisi kusursuz ancak şüpheli içeriklere karşı dikkatli olun."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    7.359999999999999,
+    11.219999999999999,
+    15.08
+  ],
+  "probe": {
+    "duration": 15.08,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2451000
+  },
+  "music": true,
+  "orig_audio": false
+}

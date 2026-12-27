@@ -1,0 +1,199 @@
+{
+  "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+  "canonical_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+  "source_names": [
+    "TechCrunch"
+  ],
+  "checked_at": "2026-12-27T20:05:51+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "The Wall Street Journal, Kuzey Koreli hackerların Binance borsasındaki en az beş çalışanın bilgisayarlarını ele geçirdiğini bildirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "quote": "North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to a new report in The Wall Street Journal."
+        }
+      ]
+    },
+    {
+      "claim": "Federal Soruşturma Bürosu (FBI), Kuzey Koreli operasyonu 'FaceStealer' olarak adlandırdı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "quote": "The WSJ says it reviewed data from servers tied to a North Korean operation that the Federal Bureau of Investigation has dubbed “FaceStealer.”"
+        }
+      ]
+    },
+    {
+      "claim": "FBI verilerine göre FaceStealer operasyonu 1.400'den fazla kurbandan bilgi çaldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "quote": "the data reportedly includes information stolen from more than 1,400 victims, and the FBI says FaceStealer has resulted in more than $400 million in stolen crypto."
+        }
+      ]
+    },
+    {
+      "claim": "FBI, FaceStealer operasyonu sonucunda 400 milyon dolardan fazla kripto paranın çalındığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "quote": "the FBI says FaceStealer has resulted in more than $400 million in stolen crypto."
+        }
+      ]
+    },
+    {
+      "claim": "Hackerların Google Gemini, Anthropic Claude, OpenAI ChatGPT ve xAI Grok gibi yapay zeka araçlarını kullandığı iddia edildi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "quote": "The data reportedly reveals that the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s, ChatGPT, and xAI’s Grok."
+        }
+      ]
+    },
+    {
+      "claim": "Binance, The Wall Street Journal'a yaptığı açıklamada ihlallerden haberdar olduğunu ve o dönemde gerekli müdahaleleri yaptığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "quote": "Binance told the WSJ that it was aware of the breaches and had addressed them at the time."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "The Wall Street Journal, Kuzey Koreli hackerların Binance borsasındaki en az beş çalışanın bilgisayarlarını ele geçirdiğini bildirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "quote": "North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to a new report in The Wall Street Journal."
+        }
+      ]
+    },
+    {
+      "claim": "Federal Soruşturma Bürosu (FBI), Kuzey Koreli operasyonu 'FaceStealer' olarak adlandırdı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "quote": "The WSJ says it reviewed data from servers tied to a North Korean operation that the Federal Bureau of Investigation has dubbed “FaceStealer.”"
+        }
+      ]
+    },
+    {
+      "claim": "FBI verilerine göre FaceStealer operasyonu 1.400'den fazla kurbandan bilgi çaldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "quote": "the data reportedly includes information stolen from more than 1,400 victims, and the FBI says FaceStealer has resulted in more than $400 million in stolen crypto."
+        }
+      ]
+    },
+    {
+      "claim": "FBI, FaceStealer operasyonu sonucunda 400 milyon dolardan fazla kripto paranın çalındığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "quote": "the FBI says FaceStealer has resulted in more than $400 million in stolen crypto."
+        }
+      ]
+    },
+    {
+      "claim": "Hackerların Google Gemini, Anthropic Claude, OpenAI ChatGPT ve xAI Grok gibi yapay zeka araçlarını kullandığı iddia edildi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "quote": "The data reportedly reveals that the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s, ChatGPT, and xAI’s Grok."
+        }
+      ]
+    },
+    {
+      "claim": "Binance, The Wall Street Journal'a yaptığı açıklamada ihlallerden haberdar olduğunu ve o dönemde gerekli müdahaleleri yaptığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "quote": "Binance told the WSJ that it was aware of the breaches and had addressed them at the time."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "The Wall Street Journal, Kuzey Koreli hackerların Binance borsasındaki en az beş çalışanın bilgisayarlarını ele geçirdiğini bildirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "quote": "North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to a new report in The Wall Street Journal."
+        }
+      ]
+    },
+    {
+      "claim": "Federal Soruşturma Bürosu (FBI), Kuzey Koreli operasyonu 'FaceStealer' olarak adlandırdı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "quote": "The WSJ says it reviewed data from servers tied to a North Korean operation that the Federal Bureau of Investigation has dubbed “FaceStealer.”"
+        }
+      ]
+    },
+    {
+      "claim": "FBI verilerine göre FaceStealer operasyonu 1.400'den fazla kurbandan bilgi çaldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "quote": "the data reportedly includes information stolen from more than 1,400 victims, and the FBI says FaceStealer has resulted in more than $400 million in stolen crypto."
+        }
+      ]
+    },
+    {
+      "claim": "FBI, FaceStealer operasyonu sonucunda 400 milyon dolardan fazla kripto paranın çalındığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "quote": "the FBI says FaceStealer has resulted in more than $400 million in stolen crypto."
+        }
+      ]
+    },
+    {
+      "claim": "Hackerların Google Gemini, Anthropic Claude, OpenAI ChatGPT ve xAI Grok gibi yapay zeka araçlarını kullandığı iddia edildi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "quote": "The data reportedly reveals that the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s, ChatGPT, and xAI’s Grok."
+        }
+      ]
+    },
+    {
+      "claim": "Binance, The Wall Street Journal'a yaptığı açıklamada ihlallerden haberdar olduğunu ve o dönemde gerekli müdahaleleri yaptığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "quote": "Binance told the WSJ that it was aware of the breaches and had addressed them at the time."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/": 1307
+  }
+}

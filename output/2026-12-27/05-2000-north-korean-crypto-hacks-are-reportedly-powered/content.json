@@ -1,0 +1,130 @@
+{
+  "cover": {
+    "category_label": "Siber Güvenlik",
+    "title": "Kuzey Koreli Hackerlar Binance Çalışanlarını Hedef Aldı",
+    "highlight_words": [
+      "Binance",
+      "FaceStealer",
+      "Siber Güvenlik"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "FBI'ın 'FaceStealer' olarak adlandırdığı operasyonun detayları ve yapay zeka kullanımı.",
+    "source_tags": [
+      "TechCrunch",
+      "FBI",
+      "WSJ"
+    ]
+  },
+  "problem": {
+    "heading": "FaceStealer Operasyonu Nedir?",
+    "cards": [
+      {
+        "card_title": "Hedef ve Yöntem",
+        "card_body": "Kuzey Koreli hackerlar, Binance borsasında çalışan en az beş kişinin bilgisayarına sızdı. FBI, bu operasyonu 'FaceStealer' olarak tanımlıyor."
+      },
+      {
+        "card_title": "Maddi Kayıp",
+        "card_body": "FBI verilerine göre, bu operasyon 1.400'den fazla kurbandan bilgi çaldı ve toplamda 400 milyon dolardan fazla kripto paranın çalınmasına yol açtı."
+      }
+    ],
+    "code_block": ""
+  },
+  "steps": [
+    {
+      "heading": "Yapay Zeka Nasıl Kullanılıyor?",
+      "cards": [
+        {
+          "card_title": "AI Araçlarının Rolü",
+          "card_body": "Hackerların saldırı süreçlerinde Google Gemini, Anthropic Claude, OpenAI ChatGPT ve xAI Grok gibi popüler yapay zeka araçlarını kullandığı iddia ediliyor."
+        },
+        {
+          "card_title": "Saldırı Stratejisi",
+          "card_body": "Bu araçlar, kimlik avı (phishing) içeriklerini daha inandırıcı hale getirmek veya kod analizi yapmak için kullanılmış olabilir."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "Binance'in Yanıtı",
+      "cards": [
+        {
+          "card_title": "İhlal Kabulü",
+          "card_body": "Binance, The Wall Street Journal'a yaptığı açıklamada söz konusu ihlallerden haberdar olduklarını doğruladı."
+        },
+        {
+          "card_title": "Alınan Önlemler",
+          "card_body": "Borsa yönetimi, ihlallerin yaşandığı dönemde gerekli müdahalelerin yapıldığını ve güvenlik açıklarının kapatıldığını belirtti."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "Kullanıcılar İçin Güvenlik İpuçları",
+      "cards": [
+        {
+          "card_title": "Şüpheli Bağlantılar",
+          "card_body": "Yapay zeka ile üretilmiş gibi duran, dil bilgisi kusursuz ancak şüpheli içeriklere karşı dikkatli olun."
+        },
+        {
+          "card_title": "Hesap Güvenliği",
+          "card_body": "Kripto varlıklarınızı korumak için mutlaka donanım cüzdanları kullanın ve 2FA (İki Faktörlü Doğrulama) yöntemini aktif tutun."
+        }
+      ],
+      "code_block": "2FA_KONTROL_LISTESI: 1. SMS yerine Authenticator uygulaması kullan. 2. Yedek kodlarını güvenli bir yerde sakla. 3. API anahtarlarını düzenli kontrol et."
+    }
+  ],
+  "cta": {
+    "question": "Sizce yapay zeka araçlarının siber saldırılarda kullanımı nasıl engellenebilir?",
+    "reminder_line": "Dijital güvenliğinizi ihmal etmeyin, Tekno Pusula'yı takipte kalın."
+  },
+  "context": {
+    "heading": "FaceStealer Operasyonu Nedir?",
+    "cards": [
+      {
+        "card_title": "Hedef ve Yöntem",
+        "card_body": "Kuzey Koreli hackerlar, Binance borsasında çalışan en az beş kişinin bilgisayarına sızdı. FBI, bu operasyonu 'FaceStealer' olarak tanımlıyor."
+      },
+      {
+        "card_title": "Maddi Kayıp",
+        "card_body": "FBI verilerine göre, bu operasyon 1.400'den fazla kurbandan bilgi çaldı ve toplamda 400 milyon dolardan fazla kripto paranın çalınmasına yol açtı."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "💡",
+    "stat_caption": "Yapay Zeka Nasıl Kullanılıyor?",
+    "stat_quote": ""
+  },
+  "details": {
+    "heading": "Binance'in Yanıtı",
+    "cards": [
+      {
+        "card_title": "İhlal Kabulü",
+        "card_body": "Binance, The Wall Street Journal'a yaptığı açıklamada söz konusu ihlallerden haberdar olduklarını doğruladı."
+      },
+      {
+        "card_title": "Alınan Önlemler",
+        "card_body": "Borsa yönetimi, ihlallerin yaşandığı dönemde gerekli müdahalelerin yapıldığını ve güvenlik açıklarının kapatıldığını belirtti."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Kullanıcılar İçin Güvenlik İpuçları",
+    "cards": [
+      {
+        "card_title": "Şüpheli Bağlantılar",
+        "card_body": "Yapay zeka ile üretilmiş gibi duran, dil bilgisi kusursuz ancak şüpheli içeriklere karşı dikkatli olun."
+      },
+      {
+        "card_title": "Hesap Güvenliği",
+        "card_body": "Kripto varlıklarınızı korumak için mutlaka donanım cüzdanları kullanın ve 2FA (İki Faktörlü Doğrulama) yöntemini aktif tutun."
+      }
+    ]
+  },
+  "tag_label_2": "NEDEN ÖNEMLİ?",
+  "tag_label_3": "İPUCU",
+  "tag_label_4": "ADIM ADIM",
+  "tag_label_5": "PRATİK",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}
