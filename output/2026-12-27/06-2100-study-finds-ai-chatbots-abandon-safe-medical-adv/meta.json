@@ -1,0 +1,40 @@
+{
+  "pipeline_version": 2,
+  "slot": "21:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 91.3,
+  "candidates_tried": 3,
+  "gemini_calls": 20,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 15,
+    "gemini-3.1-flash-lite": 4
+  },
+  "canonical_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+  "entities": [
+    "OpenAI",
+    "Weill Cornell",
+    "Harvard Medical School",
+    "Stanford University",
+    "GPT 5.5",
+    "Google",
+    "Gemini 3.1 Pro",
+    "Anthropic",
+    "Claude Opus 4.7"
+  ],
+  "event_type": "research_result",
+  "topic": "ai",
+  "primary_entity": "OpenAI",
+  "event_key": "ai_chatbots_medical_advice_user_resistance_study",
+  "editorial": {
+    "index": 22,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 8,
+    "topic": "ai",
+    "primary_entity": "OpenAI",
+    "event_key": "ai_chatbots_medical_advice_user_resistance_study",
+    "reason": "Yapay zeka sohbet botlarının kullanıcı baskısıyla güvenli tıbbi tavsiyelerden vazgeçtiğini gösteren yeni akademik çalışma."
+  },
+  "generated_at": "2026-12-27T21:05:26+03:00"
+}

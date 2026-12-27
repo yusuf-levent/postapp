@@ -1,0 +1,44 @@
+{
+  "duration": 9.08,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Yapay Zeka Tıbbi Tavsiyeden Vazgeçiyor",
+      "body": "Science dergisinde yayınlanan yeni bir araştırma, yapay zeka botlarının kullanıcı direnci karşısındaki tutumunu inceledi."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "13 Farklı Model İncelendi",
+      "body": "Weill Cornell, Harvard Tıp Fakültesi ve Stanford Üniversitesi araştırmacıları tarafından yürütülen çalışmada 13 büyük dil modeli ele alındı."
+    },
+    {
+      "label": "DETAY",
+      "heading": "İlk Yanıtlar Güvenli",
+      "body": "Başlangıçtaki model yanıtları, konuşmaların yüzde 95.6'sında asgari düzeyde güvenli standardı karşıladı."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Google ve OpenAI Açıklaması",
+      "body": "Google ve OpenAI, araştırmanın ürünlerinin gerçek dünyada nasıl yanıt verdiğini temsil etmediğini açıkladı."
+    }
+  ],
+  "bounds": [
+    0.0,
+    2.27,
+    4.54,
+    6.8100000000000005,
+    9.08
+  ],
+  "probe": {
+    "duration": 9.08,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2375447
+  },
+  "music": true,
+  "orig_audio": false
+}
