@@ -5,3 +5,4 @@
 - ✅ `15:00` [news] ABD, Yeni Çip Yasasını İmzalıyor — 6/6 platform
 - ✅ `18:00` [news] Mythic AI, Vanguard çipini 2027'de piyasaya sürüyor — 6/6 platform
 - ✅ `20:00` [edu] Kuzey Koreli Hackerlar Binance Çalışanlarını Hedef Aldı — 6/6 platform
+- ⚠️ `21:00` [news] Yapay Zeka Tıbbi Tavsiyeden Vazgeçiyor — 3/6 platform
