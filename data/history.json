@@ -24385,5 +24385,92 @@
     "topic": "science",
     "primary_entity": "NASA",
     "event_key": "fast_radio_burst_cosmic_noon_discovery"
+  },
+  {
+    "id": "2026-12-27-0900",
+    "date": "2026-12-27",
+    "slot": "09:00",
+    "type": "news",
+    "title_tr": "Google Gemini Gems Özelliği Skills'e Dönüşüyor",
+    "original_title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+    "source_urls": [
+      "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
+    ],
+    "canonical_url": "https://wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+    "entities": [
+      "Google",
+      "Gemini",
+      "Gems",
+      "Skills"
+    ],
+    "event_type": "product_update",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-27T09:07:44+03:00",
+    "verified_claims_count": 7,
+    "topic": "ai",
+    "primary_entity": "Google",
+    "event_key": "google_gemini_ai_gems_free_skills"
   }
 ]

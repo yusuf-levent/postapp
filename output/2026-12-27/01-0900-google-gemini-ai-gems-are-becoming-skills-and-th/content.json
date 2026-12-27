@@ -1,0 +1,73 @@
+{
+  "cover": {
+    "category_label": "YAPAY ZEKA",
+    "title": "Google Gemini Gems Özelliği Skills'e Dönüşüyor",
+    "highlight_words": [
+      "Gems",
+      "Skills"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "Google Gemini uygulamasında kullanılan Gems özelliği Skills adını alarak güncelleniyor.",
+    "source_tags": [
+      "WIRED"
+    ]
+  },
+  "context": {
+    "heading": "Gems Özelliğinin Geçmişi",
+    "cards": [
+      {
+        "card_title": "Ağustos 2024 Başlangıcı",
+        "card_body": "Google, Ağustos 2024 tarihinde Gemini uygulamasına belirli senaryolar için yapay zekayı özelleştiren Gems'i eklemiştir."
+      },
+      {
+        "card_title": "Mart 2025 Genişlemesi",
+        "card_body": "Başlangıçta ücretli kullanıcılara özel olan Gems özelliği, Mart 2025 tarihinde ücretsiz hesapların kullanımına sunulmuştur."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "MART 2027",
+    "stat_caption": "Workspace Business hesapları için Skills'e geçiş tarihi",
+    "stat_quote": ""
+  },
+  "details": {
+    "heading": "Geçiş Takvimi ve Kapsam",
+    "cards": [
+      {
+        "card_title": "Kişisel Hesaplar",
+        "card_body": "Kişisel Google hesapları için Gems özelliğinin Skills'e geçiş süreci Kasım 2026 tarihinde başlamıştır."
+      },
+      {
+        "card_title": "Workspace Hesapları",
+        "card_body": "Workspace Business hesapları için geçişin Mart 2027, Education hesapları için ise Haziran 2027 tarihinde gerçekleşeceği belirtilmiştir."
+      },
+      {
+        "card_title": "Ücretsiz Kullanım",
+        "card_body": "Skills özelliği, abonelik ücreti ödeyip ödemediğine bakılmaksızın her Gemini kullanıcısının kullanımına sunulacaktır."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Mevcut Durum ve Özellikler",
+    "cards": [
+      {
+        "card_title": "Eksik Özellikler",
+        "card_body": "Şu an için Skills ile başkalarıyla paylaşım yapılamıyor ve Google Drive ile Gemini Notebook dosyaları eklenemiyor."
+      },
+      {
+        "card_title": "Gelecek Güncellemeler",
+        "card_body": "Google, Gems'teki bazı özelliklerin henüz aktarılmadığını ve bu özelliklerin zaman içinde aktarılacağını belirtmiştir."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Google Gemini üzerindeki bu dönüşüm hakkında ne düşünüyorsunuz?",
+    "reminder_line": "Teknoloji dünyasındaki gelişmeleri kaçırmamak için takipte kalın."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Google</title><path d=\"M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z\"/></svg>"
+}

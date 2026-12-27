@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/191:100/w_1280,c_limit/GettyImages-2248947426.jpg",
+      "local_path": "/home/runner/work/postapp/postapp/output/2026-12-27/01-0900-google-gemini-ai-gems-are-becoming-skills-and-th/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "width": 1280,
+      "height": 670,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pexels",
+      "url": "https://videos.pexels.com/video-files/7989854/7989854-hd_1080_1920_25fps.mp4",
+      "license": "Pexels License",
+      "author": "Mikhail Nilov",
+      "credit_url": "https://www.pexels.com/video/a-man-using-a-computer-in-the-office-7989854/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Overcast",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Overcast.mp3"
+    }
+  ]
+}

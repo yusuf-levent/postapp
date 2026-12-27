@@ -1,0 +1,44 @@
+{
+  "duration": 20.8,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Google Gemini Gems Özelliği Skills'e Dönüşüyor",
+      "body": "Google Gemini uygulamasında kullanılan Gems özelliği Skills adını alarak güncelleniyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Ağustos 2024 Başlangıcı",
+      "body": "Google, Ağustos 2024 tarihinde Gemini uygulamasına belirli senaryolar için yapay zekayı özelleştiren Gems'i eklemiştir."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Kişisel Hesaplar",
+      "body": "Kişisel Google hesapları için Gems özelliğinin Skills'e geçiş süreci Kasım 2026 tarihinde başlamıştır."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Eksik Özellikler",
+      "body": "Şu an için Skills ile başkalarıyla paylaşım yapılamıyor ve Google Drive ile Gemini Notebook dosyaları eklenemiyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.266666666666666,
+    15.033333333333333,
+    20.8
+  ],
+  "probe": {
+    "duration": 20.8,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2570813
+  },
+  "music": true,
+  "orig_audio": false
+}

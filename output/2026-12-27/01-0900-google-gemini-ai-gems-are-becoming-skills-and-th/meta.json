@@ -1,0 +1,35 @@
+{
+  "pipeline_version": 2,
+  "slot": "09:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 216.7,
+  "candidates_tried": 2,
+  "gemini_calls": 23,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 12,
+    "gemini-3.1-flash-lite": 9
+  },
+  "canonical_url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+  "entities": [
+    "Google",
+    "Gemini",
+    "Gems",
+    "Skills"
+  ],
+  "event_type": "product_update",
+  "topic": "ai",
+  "primary_entity": "Google",
+  "event_key": "google_gemini_ai_gems_free_skills",
+  "editorial": {
+    "index": 20,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 8,
+    "topic": "ai",
+    "primary_entity": "Google",
+    "event_key": "google_gemini_ai_gems_free_skills",
+    "reason": "Google Gemini AI Gems özelliklerinin tüm kullanıcılar için ücretsiz sunulması kayda değer bir yapay zeka gelişmesidir."
+  },
+  "generated_at": "2026-12-27T09:07:44+03:00"
+}
