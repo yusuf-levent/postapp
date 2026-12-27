@@ -4,4 +4,4 @@
 - ✅ `12:00` [news] 2027 BMW iX3 430 mil menzile ulaşıyor — 6/6 platform
 - ✅ `15:00` [news] ABD, Yeni Çip Yasasını İmzalıyor — 6/6 platform
 - ✅ `18:00` [news] Mythic AI, Vanguard çipini 2027'de piyasaya sürüyor — 6/6 platform
-- ⚠️ `20:00` [edu] Kuzey Koreli Hackerlar Binance Çalışanlarını Hedef Aldı — 3/6 platform
+- ⚠️ `20:00` [edu] Kuzey Koreli Hackerlar Binance Çalışanlarını Hedef Aldı — 5/6 platform
