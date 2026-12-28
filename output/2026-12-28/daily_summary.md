@@ -2,4 +2,4 @@
 
 - ✅ `09:00` [news] Google Gemini Modellerine Kriptografi Kısıtlaması Getiriyor — 6/6 platform
 - ✅ `12:00` [news] Yeni Çip İhracat Kontrolleri ve 3. Dünya Savaşı Uyarısı — 6/6 platform
-- ⚠️ `15:00` [news] Singapur'dan Nvidia çip skandalına "yasal" müdahale — 3/6 platform
+- ⚠️ `15:00` [news] Singapur'dan Nvidia çip skandalına "yasal" müdahale — 5/6 platform
