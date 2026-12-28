@@ -1,4 +1,4 @@
 # Günlük Özet — 2026-12-28
 
 - ✅ `09:00` [news] Google Gemini Modellerine Kriptografi Kısıtlaması Getiriyor — 6/6 platform
-- ⚠️ `12:00` [news] Yeni Çip İhracat Kontrolleri ve 3. Dünya Savaşı Uyarısı — 3/6 platform
+- ✅ `12:00` [news] Yeni Çip İhracat Kontrolleri ve 3. Dünya Savaşı Uyarısı — 6/6 platform
