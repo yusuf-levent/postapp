@@ -1,0 +1,39 @@
+{
+  "pipeline_version": 2,
+  "slot": "12:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 267.0,
+  "candidates_tried": 4,
+  "gemini_calls": 33,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 13,
+    "gemini-3.1-flash-lite": 14
+  },
+  "canonical_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+  "entities": [
+    "US Government",
+    "Donald Trump",
+    "China",
+    "Taiwan",
+    "Nvidia",
+    "Jensen Huang",
+    "House",
+    "Senate"
+  ],
+  "event_type": "political_statement",
+  "topic": "chips",
+  "primary_entity": "US Government",
+  "event_key": "trump_chip_export_bill_taiwan_warning",
+  "editorial": {
+    "index": 7,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 0,
+    "topic": "chips",
+    "primary_entity": "US Government",
+    "event_key": "trump_chip_export_bill_taiwan_warning",
+    "reason": "Çip ihracat kısıtlamaları ve jeopolitik teknoloji politikaları açısından yüksek etkiye sahip uyarı."
+  },
+  "generated_at": "2026-12-28T12:08:24+03:00"
+}

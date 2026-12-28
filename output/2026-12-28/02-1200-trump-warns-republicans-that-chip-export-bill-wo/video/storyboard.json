@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Yeni Çip İhracat Kontrolleri ve 3. Dünya Savaşı Uyarısı",
+      "body": "ABD'nin yeni çip kısıtlamaları ve Donald Trump'ın Tayvan ile ilgili endişeleri."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Oybirliğiyle Kabul Edildi",
+      "body": "ABD Temsilciler Meclisi ve Senatosu, gelişmiş yapay zeka çiplerine erişimi kısıtlayan tasarıyı oybirliğiyle onayladı."
+    },
+    {
+      "label": "DETAY",
+      "heading": "İlişkilerde Ani Değişim",
+      "body": "Trump, Çin ile ilişkilerin barış ve uyumdan, dakikalar içinde savaş benzeri bir ortama dönüştüğünü savundu."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Çin'in Yanıtı",
+      "body": "Çin hükümeti, açıklanan yeni çip ihracat kontrollerine karşı kararlı karşı önlemlerle yanıt vereceğini duyurdu."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2209307
+  },
+  "music": true,
+  "orig_audio": false
+}

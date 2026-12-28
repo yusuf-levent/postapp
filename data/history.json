@@ -25022,5 +25022,96 @@
     "topic": "ai",
     "primary_entity": "Google",
     "event_key": "google_gemini_cryptography_safety_guardrails"
+  },
+  {
+    "id": "2026-12-28-1200",
+    "date": "2026-12-28",
+    "slot": "12:00",
+    "type": "news",
+    "title_tr": "Yeni Çip İhracat Kontrolleri ve 3. Dünya Savaşı Uyarısı",
+    "original_title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+    "entities": [
+      "US Government",
+      "Donald Trump",
+      "China",
+      "Taiwan",
+      "Nvidia",
+      "Jensen Huang",
+      "House",
+      "Senate"
+    ],
+    "event_type": "political_statement",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-28T12:08:24+03:00",
+    "verified_claims_count": 7,
+    "topic": "chips",
+    "primary_entity": "US Government",
+    "event_key": "trump_chip_export_bill_taiwan_warning"
   }
 ]
