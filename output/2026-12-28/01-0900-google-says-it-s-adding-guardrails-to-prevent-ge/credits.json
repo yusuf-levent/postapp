@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
+      "local_path": "/home/runner/work/postapp/postapp/output/2026-12-28/01-0900-google-says-it-s-adding-guardrails-to-prevent-ge/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "width": 1200,
+      "height": 823,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pexels",
+      "url": "https://videos.pexels.com/video-files/34459460/14601224_1080_1920_25fps.mp4",
+      "license": "Pexels License",
+      "author": "Jakub Zerdzicki",
+      "credit_url": "https://www.pexels.com/video/colorful-html-code-on-computer-monitor-34459460/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Pookatori and Friends",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Pookatori%20and%20Friends.mp3"
+    }
+  ]
+}
