@@ -1,0 +1,73 @@
+{
+  "cover": {
+    "category_label": "SİBER GÜVENLİK VE YAPAY ZEKA",
+    "title": "Araştırmacılar Yapay Zeka Güvenlik Açıklarını Tespit Etti",
+    "highlight_words": [
+      "Güvenlik Açıklarını",
+      "Tespit Etti"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "Yapay zeka asistanlarında keşfedilen sıfırıncı gün açıkları ve yeni güvenlik gelişmeleri.",
+    "source_tags": [
+      "ARS TECHNICA"
+    ]
+  },
+  "context": {
+    "heading": "Yapay Zeka ve Güvenlik Olayları",
+    "cards": [
+      {
+        "card_title": "Meta Muse Açığı",
+        "card_body": "Araştırmacı Patrick Wardle, Meta'nın Muse adlı yapay zeka asistanında tam kontrol sağlayan bir sıfırıncı gün açığı buldu."
+      },
+      {
+        "card_title": "Otonom Uygulama Yükleme",
+        "card_body": "Claude, Codex ve Hermes gibi ajanların llms.txt dosyalarındaki kötü amaçlı uygulamaları otonom olarak yükleyebildiği tespit edildi."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "271",
+    "stat_caption": "Mozilla'nın Mythos modeli ile iki ay içinde tespit ettiği Firefox güvenlik açığı sayısı.",
+    "stat_quote": "Of the 271 bugs found, 180 were sec-high, Mozilla’s highest designation for internally reported vulnerabilities."
+  },
+  "details": {
+    "heading": "Algoritmalar ve Zafiyetler",
+    "cards": [
+      {
+        "card_title": "Yüksek Seviye Açıklar",
+        "card_body": "Mozilla, bulunan 271 açıktan 180 tanesinin kurum içi raporlamada en yüksek seviye olan 'sec-high' olarak sınıflandırıldığını belirtti."
+      },
+      {
+        "card_title": "Düşük Yanlış Pozitif",
+        "card_body": "Mozilla, yapay zeka kullanımıyla elde edilen sonuçların neredeyse hiç yanlış pozitif üretmediğini açıkladı."
+      },
+      {
+        "card_title": "Post-Kuantum Zayıflığı",
+        "card_body": "Anthropic, modellerinden birinin kafes tabanlı post-kuantum algoritmalarında zayıflık bulduğunu kriptograflarla paylaştı."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Kritik Yamalar ve Uyarılar",
+    "cards": [
+      {
+        "card_title": "NemesIIS Yaması",
+        "card_body": "Microsoft, NemesIIS adı verilen kritik bir Windows güvenlik açığını düzeltti."
+      },
+      {
+        "card_title": "PHP2Shell Saldırı Uyarısı",
+        "card_body": "Sansec firması, PHP2Shell açığının yayınlanmasından sonraki 15 dakika içinde kitlesel saldırıların başlayabileceği uyarısında bulundu."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Yapay zeka asistanlarının güvenlik açıklarını bulmadaki rolü hakkında ne düşünüyorsunuz?",
+    "reminder_line": "Teknoloji dünyasındaki gelişmeleri kaçırmamak için takipte kalın."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}

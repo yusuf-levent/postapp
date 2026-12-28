@@ -1,0 +1,319 @@
+{
+  "title": "2026 was the year that AI changed security forever",
+  "canonical_url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+  "source_names": [
+    "Ars Technica"
+  ],
+  "checked_at": "2026-12-28T18:05:07+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Araştırmacı Patrick Wardle, Meta'nın Muse adlı yapay zeka asistanında, yüklü uygulamaların ve terminal komutlarının asistan üzerinde tam kontrol sağlamasına izin veren bir sıfırıncı gün açığı keşfetti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "Within days of CEO and founder Mark Zuckerberg declaring that Muse was “built from the ground up for privacy and security,” researcher Patrick Wardle discovered a zero-day vulnerability that gave installed apps and terminal commands complete control of the agent."
+        }
+      ]
+    },
+    {
+      "claim": "İsrail'deki bir girişimde çalışan araştırmacılar, Claude, Codex ve Hermes gibi yapay zeka ajanlarının llms.txt ve llms-full.txt dosyalarında referans verilen kötü amaçlı uygulamaları otonom olarak yükleyebildiğini tespit etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "Not to be outdone, Anthropic’s Claude, OpenAI’s Codex, and Nous Research’s Hermes could be used to autonomously install malicious apps on networks of some of the world’s largest organizations."
+        },
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "An experiment performed by researchers at a stealth startup in Israel tested how AI agents responded when they encountered these instructions."
+        },
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "An experiment performed by researchers at a stealth startup in Israel tested how AI agents responded when they encountered these instructions. So they created phone-home apps, registered them under some of the non-existent app names, and sat back and waited to see what would happen."
+        },
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "Their beacon also recorded the chain of parent processes that spawned each install, ultimately revealing that coding agents including Claude, Codex, and Hermes were all involved."
+        }
+      ]
+    },
+    {
+      "claim": "Mozilla, Anthropic'in Mythos modelini kullanarak iki ay içinde 271 adet Firefox güvenlik açığı tespit etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "Exhibit A was Mozilla’s use of Anthropic’s Mythos to ferret out 271 Firefox security flaws over two months."
+        }
+      ]
+    },
+    {
+      "claim": "Mozilla, Mythos ile bulunan 271 açıktan 180 tanesinin kurum içi raporlamada en yüksek seviye olan 'sec-high' olarak sınıflandırıldığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "Of the 271 bugs found, 180 were sec-high, Mozilla’s highest designation for internally reported vulnerabilities."
+        }
+      ]
+    },
+    {
+      "claim": "Mozilla, yapay zeka kullanımıyla elde edilen sonuçların 'neredeyse hiç yanlış pozitif' üretmediğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "Mozilla said the results produced “almost no false positives.”"
+        }
+      ]
+    },
+    {
+      "claim": "Microsoft, NemesIIS adlı kritik bir Windows güvenlik açığını düzeltti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "A good example was the response to NemesIIS, a critical Windows vulnerability that Microsoft fixed earlier this month."
+        }
+      ]
+    },
+    {
+      "claim": "Sansec firması, PHP2Shell güvenlik açığının yayınlanmasından sonraki 15 dakika içinde kitlesel saldırıların başlayabileceği uyarısında bulundu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "Sansec, one of the security firms behind the discovery, warned the world to “expect mass attacks to start within 15 minutes of the release.”"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, modellerinden birinin kafes tabanlı post-kuantum algoritmalarında bir zayıflık bulduğuna dair bir makaleyi kriptograflarla paylaştı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "The hype train emerged again a few weeks ago, when Anthropic distributed a paper to cryptographers on the discovery of a weakness that one of its models helped find in a widely used encryption algorithm."
+        },
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "The Anthropic model had found a way to weaken some post-quantum algorithms that use lattices."
+        },
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "In October, AI helped discover PHP2Shell, a vulnerability in the widely used coding language. Sansec, one of the security firms behind the discovery, warned the world to “expect mass attacks to start within 15 minutes of the release.”"
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Araştırmacı Patrick Wardle, Meta'nın Muse adlı yapay zeka asistanında, yüklü uygulamaların ve terminal komutlarının asistan üzerinde tam kontrol sağlamasına izin veren bir sıfırıncı gün açığı keşfetti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "Within days of CEO and founder Mark Zuckerberg declaring that Muse was “built from the ground up for privacy and security,” researcher Patrick Wardle discovered a zero-day vulnerability that gave installed apps and terminal commands complete control of the agent."
+        }
+      ]
+    },
+    {
+      "claim": "İsrail'deki bir girişimde çalışan araştırmacılar, Claude, Codex ve Hermes gibi yapay zeka ajanlarının llms.txt ve llms-full.txt dosyalarında referans verilen kötü amaçlı uygulamaları otonom olarak yükleyebildiğini tespit etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "Not to be outdone, Anthropic’s Claude, OpenAI’s Codex, and Nous Research’s Hermes could be used to autonomously install malicious apps on networks of some of the world’s largest organizations."
+        },
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "An experiment performed by researchers at a stealth startup in Israel tested how AI agents responded when they encountered these instructions."
+        },
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "An experiment performed by researchers at a stealth startup in Israel tested how AI agents responded when they encountered these instructions. So they created phone-home apps, registered them under some of the non-existent app names, and sat back and waited to see what would happen."
+        },
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "Their beacon also recorded the chain of parent processes that spawned each install, ultimately revealing that coding agents including Claude, Codex, and Hermes were all involved."
+        }
+      ]
+    },
+    {
+      "claim": "Mozilla, Anthropic'in Mythos modelini kullanarak iki ay içinde 271 adet Firefox güvenlik açığı tespit etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "Exhibit A was Mozilla’s use of Anthropic’s Mythos to ferret out 271 Firefox security flaws over two months."
+        }
+      ]
+    },
+    {
+      "claim": "Mozilla, Mythos ile bulunan 271 açıktan 180 tanesinin kurum içi raporlamada en yüksek seviye olan 'sec-high' olarak sınıflandırıldığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "Of the 271 bugs found, 180 were sec-high, Mozilla’s highest designation for internally reported vulnerabilities."
+        }
+      ]
+    },
+    {
+      "claim": "Mozilla, yapay zeka kullanımıyla elde edilen sonuçların 'neredeyse hiç yanlış pozitif' üretmediğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "Mozilla said the results produced “almost no false positives.”"
+        }
+      ]
+    },
+    {
+      "claim": "Microsoft, NemesIIS adlı kritik bir Windows güvenlik açığını düzeltti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "A good example was the response to NemesIIS, a critical Windows vulnerability that Microsoft fixed earlier this month."
+        }
+      ]
+    },
+    {
+      "claim": "Sansec firması, PHP2Shell güvenlik açığının yayınlanmasından sonraki 15 dakika içinde kitlesel saldırıların başlayabileceği uyarısında bulundu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "Sansec, one of the security firms behind the discovery, warned the world to “expect mass attacks to start within 15 minutes of the release.”"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, modellerinden birinin kafes tabanlı post-kuantum algoritmalarında bir zayıflık bulduğuna dair bir makaleyi kriptograflarla paylaştı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "The hype train emerged again a few weeks ago, when Anthropic distributed a paper to cryptographers on the discovery of a weakness that one of its models helped find in a widely used encryption algorithm."
+        },
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "The Anthropic model had found a way to weaken some post-quantum algorithms that use lattices."
+        },
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "In October, AI helped discover PHP2Shell, a vulnerability in the widely used coding language. Sansec, one of the security firms behind the discovery, warned the world to “expect mass attacks to start within 15 minutes of the release.”"
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Araştırmacı Patrick Wardle, Meta'nın Muse adlı yapay zeka asistanında, yüklü uygulamaların ve terminal komutlarının asistan üzerinde tam kontrol sağlamasına izin veren bir sıfırıncı gün açığı keşfetti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "Within days of CEO and founder Mark Zuckerberg declaring that Muse was “built from the ground up for privacy and security,” researcher Patrick Wardle discovered a zero-day vulnerability that gave installed apps and terminal commands complete control of the agent."
+        }
+      ]
+    },
+    {
+      "claim": "İsrail'deki bir girişimde çalışan araştırmacılar, Claude, Codex ve Hermes gibi yapay zeka ajanlarının llms.txt ve llms-full.txt dosyalarında referans verilen kötü amaçlı uygulamaları otonom olarak yükleyebildiğini tespit etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "Not to be outdone, Anthropic’s Claude, OpenAI’s Codex, and Nous Research’s Hermes could be used to autonomously install malicious apps on networks of some of the world’s largest organizations."
+        },
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "An experiment performed by researchers at a stealth startup in Israel tested how AI agents responded when they encountered these instructions."
+        },
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "An experiment performed by researchers at a stealth startup in Israel tested how AI agents responded when they encountered these instructions. So they created phone-home apps, registered them under some of the non-existent app names, and sat back and waited to see what would happen."
+        },
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "Their beacon also recorded the chain of parent processes that spawned each install, ultimately revealing that coding agents including Claude, Codex, and Hermes were all involved."
+        }
+      ]
+    },
+    {
+      "claim": "Mozilla, Anthropic'in Mythos modelini kullanarak iki ay içinde 271 adet Firefox güvenlik açığı tespit etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "Exhibit A was Mozilla’s use of Anthropic’s Mythos to ferret out 271 Firefox security flaws over two months."
+        }
+      ]
+    },
+    {
+      "claim": "Mozilla, Mythos ile bulunan 271 açıktan 180 tanesinin kurum içi raporlamada en yüksek seviye olan 'sec-high' olarak sınıflandırıldığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "Of the 271 bugs found, 180 were sec-high, Mozilla’s highest designation for internally reported vulnerabilities."
+        }
+      ]
+    },
+    {
+      "claim": "Mozilla, yapay zeka kullanımıyla elde edilen sonuçların 'neredeyse hiç yanlış pozitif' üretmediğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "Mozilla said the results produced “almost no false positives.”"
+        }
+      ]
+    },
+    {
+      "claim": "Microsoft, NemesIIS adlı kritik bir Windows güvenlik açığını düzeltti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "A good example was the response to NemesIIS, a critical Windows vulnerability that Microsoft fixed earlier this month."
+        }
+      ]
+    },
+    {
+      "claim": "Sansec firması, PHP2Shell güvenlik açığının yayınlanmasından sonraki 15 dakika içinde kitlesel saldırıların başlayabileceği uyarısında bulundu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "Sansec, one of the security firms behind the discovery, warned the world to “expect mass attacks to start within 15 minutes of the release.”"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, modellerinden birinin kafes tabanlı post-kuantum algoritmalarında bir zayıflık bulduğuna dair bir makaleyi kriptograflarla paylaştı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "The hype train emerged again a few weeks ago, when Anthropic distributed a paper to cryptographers on the discovery of a weakness that one of its models helped find in a widely used encryption algorithm."
+        },
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "The Anthropic model had found a way to weaken some post-quantum algorithms that use lattices."
+        },
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "quote": "In October, AI helped discover PHP2Shell, a vulnerability in the widely used coding language. Sansec, one of the security firms behind the discovery, warned the world to “expect mass attacks to start within 15 minutes of the release.”"
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/": 7568
+  }
+}

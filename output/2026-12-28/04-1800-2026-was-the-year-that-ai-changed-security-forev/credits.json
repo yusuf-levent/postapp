@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
+      "local_path": "/home/runner/work/postapp/postapp/output/2026-12-28/04-1800-2026-was-the-year-that-ai-changed-security-forev/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "width": 1152,
+      "height": 648,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pexels",
+      "url": "https://videos.pexels.com/video-files/33314914/14188115_1080_1920_25fps.mp4",
+      "license": "Pexels License",
+      "author": "Jakub Zerdzicki",
+      "credit_url": "https://www.pexels.com/video/modern-workspace-with-coding-on-screen-33314914/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Laser Groove",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Laser%20Groove.mp3"
+    }
+  ]
+}

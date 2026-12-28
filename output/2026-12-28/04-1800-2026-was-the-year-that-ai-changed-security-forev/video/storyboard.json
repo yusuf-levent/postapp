@@ -1,0 +1,44 @@
+{
+  "duration": 9.88,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Araştırmacılar Yapay Zeka Güvenlik Açıklarını Tespit Etti",
+      "body": "Yapay zeka asistanlarında keşfedilen sıfırıncı gün açıkları ve yeni güvenlik gelişmeleri."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Meta Muse Açığı",
+      "body": "Araştırmacı Patrick Wardle, Meta'nın Muse adlı yapay zeka asistanında tam kontrol sağlayan bir sıfırıncı gün açığı buldu."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Yüksek Seviye Açıklar",
+      "body": "Mozilla, bulunan 271 açıktan 180 tanesinin kurum içi raporlamada en yüksek seviye olan 'sec-high' olarak sınıflandırıldığını belirtti."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "NemesIIS Yaması",
+      "body": "Microsoft, NemesIIS adı verilen kritik bir Windows güvenlik açığını düzeltti."
+    }
+  ],
+  "bounds": [
+    0.0,
+    2.47,
+    4.94,
+    7.41,
+    9.88
+  ],
+  "probe": {
+    "duration": 9.88,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 4010418
+  },
+  "music": true,
+  "orig_audio": false
+}
