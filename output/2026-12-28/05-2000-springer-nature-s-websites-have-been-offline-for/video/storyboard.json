@@ -1,0 +1,44 @@
+{
+  "duration": 14.92,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Springer Nature Sistemleri Siber Saldırı Nedeniyle Erişime Kapandı",
+      "body": "Nature ve bağlı platformlarda yaşanan kesintinin detayları ve güncel durum."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Sistem Kesintisi",
+      "body": "24 Aralık'ta tespit edilen siber saldırı sonrası Nature, BioMed Central ve Springer Nature'a ait web siteleri üç gündür çevrimdışı durumda."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Aşamalı Plan",
+      "body": "Springer Nature, devam eden araştırmalar tamamlandıktan sonra platformlarını aşamalı bir yaklaşımla tekrar çevrimiçi getirmeyi planlıyor."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Güncel Durum",
+      "body": "Şirket, 27 Aralık'ta yaptığı son duyuru ile sistemlerin güvenli bir şekilde geri getirilmesi için çalışmaların sürdüğünü teyit etti."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    7.306666666666667,
+    11.113333333333333,
+    14.92
+  ],
+  "probe": {
+    "duration": 14.933333,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 894773
+  },
+  "music": true,
+  "orig_audio": false
+}

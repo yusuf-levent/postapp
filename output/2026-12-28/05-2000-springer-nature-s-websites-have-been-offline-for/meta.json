@@ -1,0 +1,35 @@
+{
+  "pipeline_version": 2,
+  "slot": "20:00",
+  "type": "edu",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 219.6,
+  "candidates_tried": 1,
+  "gemini_calls": 23,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 15,
+    "gemini-3.1-flash-lite": 6
+  },
+  "canonical_url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+  "entities": [
+    "Springer Nature",
+    "Nature",
+    "BioMed Central",
+    "Bleeping Computer"
+  ],
+  "event_type": "cyberattack",
+  "topic": "security",
+  "primary_entity": "Springer Nature",
+  "event_key": "springer_nature_cyberattack_systems_offline",
+  "editorial": {
+    "index": 7,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 6,
+    "topic": "security",
+    "primary_entity": "Springer Nature",
+    "event_key": "springer_nature_cyberattack_systems_offline",
+    "reason": "Büyük bir akademik yayınevinin siber saldırı nedeniyle sistemleri kapatması."
+  },
+  "generated_at": "2026-12-28T20:07:29+03:00"
+}
