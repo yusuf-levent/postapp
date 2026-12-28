@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+      "local_path": "/home/runner/work/postapp/postapp/output/2026-12-28/03-1500-singapore-becomes-first-country-to-charge-megasp/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "width": 1200,
+      "height": 675,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pexels",
+      "url": "https://videos.pexels.com/video-files/6754822/6754822-hd_1920_1080_25fps.mp4",
+      "license": "Pexels License",
+      "author": "Tima Miroshnichenko",
+      "credit_url": "https://www.pexels.com/video/close-up-shot-of-a-printed-circuit-board-6754822/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Werq",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Werq.mp3"
+    }
+  ]
+}

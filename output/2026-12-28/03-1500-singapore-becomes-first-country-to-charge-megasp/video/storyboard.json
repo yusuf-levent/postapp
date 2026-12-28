@@ -1,0 +1,44 @@
+{
+  "duration": 14.68,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Singapur'dan Nvidia çip skandalına \"yasal\" müdahale",
+      "body": "Megaspeed firması, yasa dışı çip transferi iddialarıyla karşı karşıya."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "İlk cezai suçlama",
+      "body": "Singapur, Nvidia çipleriyle ilgili yürütülen soruşturma kapsamında Megaspeed firmasına karşı cezai suçlamalarda bulunan ilk ülke oldu."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Suçlama konusu",
+      "body": "Megaspeed ve Aperia International, 2024 yılında suç yoluyla elde edilen bilgisayar sunucularını transfer etmek için komplo kurmakla suçlanıyor."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Bireysel sorumluluk",
+      "body": "Soruşturma sadece şirketleri değil, Nvidia çipleriyle ilgili bu yasa dışı süreçte rol oynadığı tespit edilen beş kişiyi de kapsıyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    7.226666666666667,
+    10.953333333333333,
+    14.68
+  ],
+  "probe": {
+    "duration": 14.68,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1510606
+  },
+  "music": true,
+  "orig_audio": false
+}

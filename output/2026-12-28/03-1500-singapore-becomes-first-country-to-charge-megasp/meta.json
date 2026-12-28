@@ -1,0 +1,37 @@
+{
+  "pipeline_version": 2,
+  "slot": "15:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 181.9,
+  "candidates_tried": 3,
+  "gemini_calls": 20,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 5,
+    "gemini-3.1-flash-lite": 14
+  },
+  "canonical_url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+  "entities": [
+    "Megaspeed",
+    "NVIDIA",
+    "Nvidia",
+    "Jensen Huang",
+    "Aperia International",
+    "Singapore"
+  ],
+  "event_type": "criminal_investigation",
+  "topic": "chips",
+  "primary_entity": "Megaspeed",
+  "event_key": "singapore_charges_megaspeed_nvidia_chip_scandal",
+  "editorial": {
+    "index": 3,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 4,
+    "topic": "chips",
+    "primary_entity": "Megaspeed",
+    "event_key": "singapore_charges_megaspeed_nvidia_chip_scandal",
+    "reason": "Singapur'un Nvidia çip skandalıyla ilgili yasal işlem başlatan ilk ülke olması sektörel açıdan önemlidir."
+  },
+  "generated_at": "2026-12-28T15:07:08+03:00"
+}
