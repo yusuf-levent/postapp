@@ -1,0 +1,44 @@
+{
+  "duration": 9.5,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "ABD, CXMT'yi 1260H listesinden çıkardı",
+      "body": "Pentagon, mahkeme kararı sonrası Çinli bellek üreticisi CXMT'ye yönelik kısıtlamayı kaldırdı."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Kara Liste Geçmişi",
+      "body": "Pentagon, CXMT'yi 2026 yılının ortalarında Alibaba ve Baidu ile birlikte 1260H listesine dahil etmişti."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Apple'ın Testleri",
+      "body": "Financial Times'ın Temmuz ayındaki haberine göre Apple, CXMT DRAM çiplerini cihazlarında test ediyordu."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Fiyat Artışları",
+      "body": "Haziran ortasındaki bellek krizi nedeniyle Apple, cihazlarının çoğunda fiyat artışına gitti; bazı modeller 300 dolar pahalandı."
+    }
+  ],
+  "bounds": [
+    0.0,
+    2.375,
+    4.75,
+    7.125,
+    9.5
+  ],
+  "probe": {
+    "duration": 9.5,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1798484
+  },
+  "music": true,
+  "orig_audio": false
+}

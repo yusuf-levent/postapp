@@ -1,0 +1,39 @@
+{
+  "pipeline_version": 2,
+  "slot": "15:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 217.9,
+  "candidates_tried": 4,
+  "gemini_calls": 23,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 20
+  },
+  "canonical_url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+  "entities": [
+    "CXMT",
+    "Pentagon",
+    "US Defense Department",
+    "ChangXin Memory Technologies Inc.",
+    "Apple",
+    "Alibaba",
+    "Baidu",
+    "Financial Times",
+    "Bloomberg"
+  ],
+  "event_type": "blacklist_removal",
+  "topic": "chips",
+  "primary_entity": "CXMT",
+  "event_key": "pentagon_cxmt_blacklist_removal",
+  "editorial": {
+    "index": 8,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 4,
+    "topic": "chips",
+    "primary_entity": "CXMT",
+    "event_key": "pentagon_cxmt_blacklist_removal",
+    "reason": "ABD Savunma Bakanlığı'nın Çinli bellek üreticisi CXMT'yi kara listeden çıkarması ve Apple'ın bu çiplerle ilgilenmesi, küresel çip tedarik zinciri ve jeopolitik teknoloji dengeleri için kritik bir değişim."
+  },
+  "generated_at": "2026-12-29T15:07:51+03:00"
+}

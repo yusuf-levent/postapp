@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://www.engadget.com/img/gallery/pentagon-removes-chinese-ram-manufacturer-cxmt-from-its-blacklist/l-intro-1798512395.jpg",
+      "local_path": "/home/runner/work/postapp/postapp/output/2026-12-29/03-1500-pentagon-removes-chinese-ram-manufacturer-cxmt-f/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+      "width": 1600,
+      "height": 898,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pexels",
+      "url": "https://videos.pexels.com/video-files/32386559/13814873_1920_1080_50fps.mp4",
+      "license": "Pexels License",
+      "author": "Usman AbdulrasheedGambo",
+      "credit_url": "https://www.pexels.com/video/automated-manufacturing-line-in-action-32386559/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Eternity",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Eternity.mp3"
+    }
+  ]
+}
