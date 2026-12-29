@@ -1,0 +1,44 @@
+{
+  "duration": 11.72,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Megaspeed Şirketi Yasa Dışı Transferle Suçlanıyor",
+      "body": "Singapur'da Nvidia çipli sunucuların transferiyle ilgili dava süreci başladı."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "576 Sunuculuk Komplo",
+      "body": "Megaspeed, Nvidia çipleri içeren 576 sunucuyu yasa dışı yollarla Superphi adlı firmaya transfer etmekle suçlanıyor."
+    },
+    {
+      "label": "DETAY",
+      "heading": "İstihbarat Suçlaması",
+      "body": "ABD istihbaratı, Megaspeed'in eski yöneticisi Alice Huang'ı Çin'e bilgi sızdırmakla suçladı."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Siyasi Müdahale",
+      "body": "Jensen Huang'ın görevine dönüşü Başkan Trump'ın çağrısıyla gerçekleşti; süreç siyasi tartışmalara konu oldu."
+    }
+  ],
+  "bounds": [
+    0.0,
+    2.93,
+    5.86,
+    8.790000000000001,
+    11.72
+  ],
+  "probe": {
+    "duration": 11.733333,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1258421
+  },
+  "music": true,
+  "orig_audio": false
+}
