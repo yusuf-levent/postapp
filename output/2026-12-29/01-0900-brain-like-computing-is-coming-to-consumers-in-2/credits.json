@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://spectrum.ieee.org/media-library/image.jpg?id=68941658&width=1200&height=600&coordinates=0%2C210%2C0%2C210",
+      "local_path": "/home/runner/work/postapp/postapp/output/2026-12-29/01-0900-brain-like-computing-is-coming-to-consumers-in-2/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+      "width": 1200,
+      "height": 600,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pexels",
+      "url": "https://videos.pexels.com/video-files/5736195/5736195-hd_1920_1080_25fps.mp4",
+      "license": "Pexels License",
+      "author": "Wojciech",
+      "credit_url": "https://www.pexels.com/video/a-close-up-shot-of-a-person-soldering-5736195/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Werq",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Werq.mp3"
+    }
+  ]
+}

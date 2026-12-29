@@ -25377,5 +25377,95 @@
     "topic": "security",
     "primary_entity": "Springer Nature",
     "event_key": "springer_nature_cyberattack_systems_offline"
+  },
+  {
+    "id": "2026-12-29-0900",
+    "date": "2026-12-29",
+    "slot": "09:00",
+    "type": "news",
+    "title_tr": "Nöromorfik Çiplerle Cihazlarda Yeni Dönem",
+    "original_title": "Brain-Like Computing Is Coming to Consumers in 2027",
+    "source_urls": [
+      "https://spectrum.ieee.org/neuromorphic-gadgets"
+    ],
+    "canonical_url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+    "entities": [
+      "LexChip",
+      "Joya Design",
+      "BabyCry",
+      "Innatera",
+      "Pulsar",
+      "Dylan Muir",
+      "SynSense"
+    ],
+    "event_type": "product_launch",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-29T09:11:35+03:00",
+    "verified_claims_count": 7,
+    "topic": "chips",
+    "primary_entity": "LexChip",
+    "event_key": "neuromorphic_chips_consumer_market_2027"
   }
 ]

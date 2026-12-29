@@ -1,0 +1,38 @@
+{
+  "pipeline_version": 2,
+  "slot": "09:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 271.6,
+  "candidates_tried": 4,
+  "gemini_calls": 24,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 14,
+    "gemini-3.5-flash-lite": 7
+  },
+  "canonical_url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+  "entities": [
+    "LexChip",
+    "Joya Design",
+    "BabyCry",
+    "Innatera",
+    "Pulsar",
+    "Dylan Muir",
+    "SynSense"
+  ],
+  "event_type": "product_launch",
+  "topic": "chips",
+  "primary_entity": "LexChip",
+  "event_key": "neuromorphic_chips_consumer_market_2027",
+  "editorial": {
+    "index": 14,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 8,
+    "topic": "chips",
+    "primary_entity": "LexChip",
+    "event_key": "neuromorphic_chips_consumer_market_2027",
+    "reason": "Nöromorfik çiplerin tüketici cihazlarına girmesi, yapay zeka işleme verimliliğinde büyük bir mimari değişim potansiyeli taşıyor."
+  },
+  "generated_at": "2026-12-29T09:11:35+03:00"
+}

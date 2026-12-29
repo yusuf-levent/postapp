@@ -1,0 +1,44 @@
+{
+  "duration": 13.246667,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Nöromorfik Çiplerle Cihazlarda Yeni Dönem",
+      "body": "Beyin benzeri mimariye sahip çipler, tüketici elektroniğinde verimliliği artırıyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Beyin Benzeri Mimari",
+      "body": "Innatera'nın Pulsar mikrodenetleyicisi gibi çipler, yapay nöronlar arasında sinyaller göndererek hesaplama yapıyor."
+    },
+    {
+      "label": "DETAY",
+      "heading": "BabyCry Monitörü",
+      "body": "Xiamen merkezli Joya Design, 2027 yılında BabyCry adlı akıllı bebek monitörünü piyasaya sürmeyi planlıyor."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Sektörel Uygulamalar",
+      "body": "Akıllı gözlüklerden duman dedektörlerine kadar birçok cihaz, düşük güç tüketimi sayesinde daha uzun ömürlü hale geliyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.31166675,
+    6.6233335,
+    9.93500025,
+    13.246667
+  ],
+  "probe": {
+    "duration": 13.247,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1954778
+  },
+  "music": true,
+  "orig_audio": false
+}
