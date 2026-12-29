@@ -4,3 +4,4 @@
 - ✅ `12:00` [news] Megaspeed Şirketi Yasa Dışı Transferle Suçlanıyor — 6/6 platform
 - ✅ `15:00` [news] ABD, CXMT'yi 1260H listesinden çıkardı — 6/6 platform
 - ✅ `18:00` [news] Claude Desktop uygulamasından Umber Finch modülü kaldırıldı — 6/6 platform
+- ⏭️ `20:00` slotu atlandı — editöryal ve doğrulama kurallarını geçen aday yok
