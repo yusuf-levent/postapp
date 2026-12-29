@@ -1,0 +1,295 @@
+{
+  "title": "Anthropic removes Claude feature that silently scanned your devices",
+  "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+  "source_names": [
+    "The Verge"
+  ],
+  "checked_at": "2026-12-29T18:10:25+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Anthropic, Claude Desktop uygulamasından kullanıcı cihazları hakkında bilgi toplayan 'Umber Finch' adlı bir modülü kaldırdı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users’ devices"
+        }
+      ]
+    },
+    {
+      "claim": "Çinli geliştirici WildVariable, 'Umber Finch' modülünün bilgisayarında 153 yerel sistem sorgusu gerçekleştirdiğini ve 136 veri alanından oluşan bir rapor oluşturduğunu tespit etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "The undisclosed “Umber Finch” module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, 'Umber Finch' modülünün 15 Aralık ile 27 Aralık tarihleri arasında bir 'dolandırıcılık önleme testi' olarak çalıştırıldığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "Anthropic said the module was a “fraud prevention test” that ran between December 15th and December 27th"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "In an updated Claude Support article, Anthropic said the module was a “fraud prevention test” that ran between December 15th and December 27th"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, söz konusu testin Free, Pro, Max ve Ultra hesaplarının yüzde 10'undan daha azında uygulandığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "on fewer than 10 percent of Free, Pro, Max, and Ultra accounts."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "In an updated Claude Support article, Anthropic said the module was a “fraud prevention test” that ran between December 15th and December 27th on fewer than 10 percent of Free, Pro, Max, and Ultra accounts."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, testin sohbetleri, belgeleri veya kullanıcının yazdığı herhangi bir şeyi okumadığını ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "The company said the test “did not read your chats, documents, or anything you typed,”"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, testin hesap istismarlarındaki artış nedeniyle başlatıldığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "and that it was introduced after detecting a spike in account abuse"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "The company said the test “did not read your chats, documents, or anything you typed,” and that it was introduced after detecting a spike in account abuse"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, testin sonlandırıldığını, kodun uygulamadan kaldırıldığını ve toplanan verilerin silindiğini duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "Anthropic says it has now terminated the test, removed its code from the app, and are deleting the data that was gathered using it."
+        }
+      ]
+    },
+    {
+      "claim": "Kullanıcılar, Claude Desktop uygulamasını en son sürüme güncelleyerek aktif olmayan kodları kaldırabilir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "Users can also remove any inactive code by updating to the latest version of the Claude Desktop app."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Anthropic, Claude Desktop uygulamasından kullanıcı cihazları hakkında bilgi toplayan 'Umber Finch' adlı bir modülü kaldırdı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users’ devices"
+        }
+      ]
+    },
+    {
+      "claim": "Çinli geliştirici WildVariable, 'Umber Finch' modülünün bilgisayarında 153 yerel sistem sorgusu gerçekleştirdiğini ve 136 veri alanından oluşan bir rapor oluşturduğunu tespit etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "The undisclosed “Umber Finch” module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, 'Umber Finch' modülünün 15 Aralık ile 27 Aralık tarihleri arasında bir 'dolandırıcılık önleme testi' olarak çalıştırıldığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "Anthropic said the module was a “fraud prevention test” that ran between December 15th and December 27th"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "In an updated Claude Support article, Anthropic said the module was a “fraud prevention test” that ran between December 15th and December 27th"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, söz konusu testin Free, Pro, Max ve Ultra hesaplarının yüzde 10'undan daha azında uygulandığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "on fewer than 10 percent of Free, Pro, Max, and Ultra accounts."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "In an updated Claude Support article, Anthropic said the module was a “fraud prevention test” that ran between December 15th and December 27th on fewer than 10 percent of Free, Pro, Max, and Ultra accounts."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, testin sohbetleri, belgeleri veya kullanıcının yazdığı herhangi bir şeyi okumadığını ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "The company said the test “did not read your chats, documents, or anything you typed,”"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, testin hesap istismarlarındaki artış nedeniyle başlatıldığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "and that it was introduced after detecting a spike in account abuse"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "The company said the test “did not read your chats, documents, or anything you typed,” and that it was introduced after detecting a spike in account abuse"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, testin sonlandırıldığını, kodun uygulamadan kaldırıldığını ve toplanan verilerin silindiğini duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "Anthropic says it has now terminated the test, removed its code from the app, and are deleting the data that was gathered using it."
+        }
+      ]
+    },
+    {
+      "claim": "Kullanıcılar, Claude Desktop uygulamasını en son sürüme güncelleyerek aktif olmayan kodları kaldırabilir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "Users can also remove any inactive code by updating to the latest version of the Claude Desktop app."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Anthropic, Claude Desktop uygulamasından kullanıcı cihazları hakkında bilgi toplayan 'Umber Finch' adlı bir modülü kaldırdı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users’ devices"
+        }
+      ]
+    },
+    {
+      "claim": "Çinli geliştirici WildVariable, 'Umber Finch' modülünün bilgisayarında 153 yerel sistem sorgusu gerçekleştirdiğini ve 136 veri alanından oluşan bir rapor oluşturduğunu tespit etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "The undisclosed “Umber Finch” module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, 'Umber Finch' modülünün 15 Aralık ile 27 Aralık tarihleri arasında bir 'dolandırıcılık önleme testi' olarak çalıştırıldığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "Anthropic said the module was a “fraud prevention test” that ran between December 15th and December 27th"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "In an updated Claude Support article, Anthropic said the module was a “fraud prevention test” that ran between December 15th and December 27th"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, söz konusu testin Free, Pro, Max ve Ultra hesaplarının yüzde 10'undan daha azında uygulandığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "on fewer than 10 percent of Free, Pro, Max, and Ultra accounts."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "In an updated Claude Support article, Anthropic said the module was a “fraud prevention test” that ran between December 15th and December 27th on fewer than 10 percent of Free, Pro, Max, and Ultra accounts."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, testin sohbetleri, belgeleri veya kullanıcının yazdığı herhangi bir şeyi okumadığını ifade etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "The company said the test “did not read your chats, documents, or anything you typed,”"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, testin hesap istismarlarındaki artış nedeniyle başlatıldığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "and that it was introduced after detecting a spike in account abuse"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "The company said the test “did not read your chats, documents, or anything you typed,” and that it was introduced after detecting a spike in account abuse"
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, testin sonlandırıldığını, kodun uygulamadan kaldırıldığını ve toplanan verilerin silindiğini duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "Anthropic says it has now terminated the test, removed its code from the app, and are deleting the data that was gathered using it."
+        }
+      ]
+    },
+    {
+      "claim": "Kullanıcılar, Claude Desktop uygulamasını en son sürüme güncelleyerek aktif olmayan kodları kaldırabilir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "quote": "Users can also remove any inactive code by updating to the latest version of the Claude Desktop app."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": 1966
+  }
+}

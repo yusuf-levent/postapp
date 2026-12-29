@@ -1,0 +1,73 @@
+{
+  "cover": {
+    "category_label": "GÜVENLİK VE GİZLİLİK",
+    "title": "Claude Desktop uygulamasından Umber Finch modülü kaldırıldı",
+    "highlight_words": [
+      "Umber Finch",
+      "kaldırıldı"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "Anthropic, cihaz verisi toplayan tartışmalı modülün kaldırıldığını duyurdu.",
+    "source_tags": [
+      "THE VERGE"
+    ]
+  },
+  "context": {
+    "heading": "Olayın Arka Planı",
+    "cards": [
+      {
+        "card_title": "Umber Finch Nedir?",
+        "card_body": "Claude Desktop uygulamasında yer alan ve kullanıcı cihazları hakkında sessizce bilgi toplayan bir modüldü."
+      },
+      {
+        "card_title": "Nasıl Fark Edildi?",
+        "card_body": "Geliştirici WildVariable, modülün bilgisayarında 153 sistem sorgusu yaparak 136 veri alanı topladığını tespit etti."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "%10",
+    "stat_caption": "Testin uygulandığı hesapların oranı",
+    "stat_quote": "Anthropic, testin Free, Pro, Max ve Ultra hesaplarının yüzde 10'undan daha azında uygulandığını belirtti."
+  },
+  "details": {
+    "heading": "Anthropic'in Açıklamaları",
+    "cards": [
+      {
+        "card_title": "Testin Amacı",
+        "card_body": "Şirket, bu modülün hesap istismarlarındaki artış nedeniyle bir 'dolandırıcılık önleme testi' olarak kullanıldığını açıkladı."
+      },
+      {
+        "card_title": "Veri Kapsamı",
+        "card_body": "Anthropic, testin sohbetleri, belgeleri veya kullanıcının yazdığı herhangi bir içeriği okumadığını ifade etti."
+      },
+      {
+        "card_title": "Güncel Durum",
+        "card_body": "Test 15-27 Aralık tarihleri arasında yürütüldü. Şirket kodu kaldırdı ve toplanan verilerin silindiğini duyurdu."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Kullanıcılar Ne Yapmalı?",
+    "cards": [
+      {
+        "card_title": "Uygulamayı Güncelleyin",
+        "card_body": "Kullanıcılar, Claude Desktop uygulamasını en son sürüme güncelleyerek aktif olmayan kod kalıntılarını cihazlarından kaldırabilir."
+      },
+      {
+        "card_title": "Şeffaflık İhtiyacı",
+        "card_body": "Bu olay, yapay zeka uygulamalarının arka planda gerçekleştirdiği sistem sorgularının kullanıcılar tarafından denetlenebilirliğini gündeme getirdi."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Yapay zeka uygulamalarının güvenlik testleri için cihaz verilerine erişimi sizce ne kadar şeffaf olmalı?",
+    "reminder_line": "Teknoloji dünyasındaki güncel gelişmelerden haberdar olmak için takipte kalın."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Anthropic</title><path d=\"M17.3041 3.541h-3.6718l6.696 16.918H24Zm-10.6082 0L0 20.459h3.7442l1.3693-3.5527h7.0052l1.3693 3.5528h3.7442L10.5363 3.5409Zm-.3712 10.2232 2.2914-5.9456 2.2914 5.9456Z\"/></svg>"
+}

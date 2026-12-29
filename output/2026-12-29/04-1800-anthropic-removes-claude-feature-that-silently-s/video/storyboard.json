@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Claude Desktop uygulamasından Umber Finch modülü kaldırıldı",
+      "body": "Anthropic, cihaz verisi toplayan tartışmalı modülün kaldırıldığını duyurdu."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Umber Finch Nedir?",
+      "body": "Claude Desktop uygulamasında yer alan ve kullanıcı cihazları hakkında sessizce bilgi toplayan bir modüldü."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Testin Amacı",
+      "body": "Şirket, bu modülün hesap istismarlarındaki artış nedeniyle bir 'dolandırıcılık önleme testi' olarak kullanıldığını açıkladı."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Uygulamayı Güncelleyin",
+      "body": "Kullanıcılar, Claude Desktop uygulamasını en son sürüme güncelleyerek aktif olmayan kod kalıntılarını cihazlarından kaldırabilir."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 948005
+  },
+  "music": true,
+  "orig_audio": false
+}
