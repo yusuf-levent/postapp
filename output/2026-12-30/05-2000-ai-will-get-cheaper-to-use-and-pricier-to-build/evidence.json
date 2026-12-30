@@ -1,0 +1,244 @@
+{
+  "title": "AI will get cheaper to use, and pricier to build, in 2027",
+  "canonical_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+  "source_names": [
+    "TechCrunch"
+  ],
+  "checked_at": "2026-12-30T20:03:26+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Yaz aylarından bu yana token tüketimi %89 oranında artarken, toplam token harcamaları sabit kaldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "quote": "Since the summer, token consumption has surged 89%, but overall token spending has remained flat"
+        }
+      ]
+    },
+    {
+      "claim": "HFS ve Rackspace tarafından Kasım ayında yayınlanan bir rapora göre, üst düzey karar vericilerin yalnızca %58'i üretkenlik artışı, %42'si maliyet düşüşü ve %21'i gelir artışı bildirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "quote": "They cite several studies, including a November report from HFS and Rackspace that found only 58% of senior decision-makers reported productivity gains and 42% reported cost reductions, with only 21% reporting revenue growth."
+        }
+      ]
+    },
+    {
+      "claim": "Flume Fabric CEO'su Prashanth Vijay, işletmelerin daha ucuz açık ağırlıklı alternatiflere yönelmesiyle kapalı sınır modellere yapılan harcamalarda bir yavaşlama öngördüğünü belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "quote": "Prashanth Vijay, CEO and co-founder of GPU infrastructure company Flume Fabric, predicts a cooldown in spending on closed frontier models as enterprises become more comfortable using cheaper open-weight alternatives"
+        }
+      ]
+    },
+    {
+      "claim": "Theory Ventures kurucusu Tomasz Tunguz, 2027 yılında GPU kiralama fiyatlarının iki katına çıkacağını tahmin ettiğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "quote": "Tomasz Tunguz, founder and GP of Theory Ventures, predicts GPU rental prices will double in 2027 as frontier training and continuous inference drive demand."
+        }
+      ]
+    },
+    {
+      "claim": "Premji Invest ortağı Vedant Agrawal, 2026 yılındaki Fed faiz artışları nedeniyle 2027'de zayıf neocloud şirketlerinin eleneceği bir süreç yaşanacağını öngördü.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "quote": "In light of the Fed rate increases of 2026, Vedant Agrawal, partner at Premji, foresees a neocloud shakeout next year, with “weaker players sold or forced out.”"
+        }
+      ]
+    },
+    {
+      "claim": "Tomasz Tunguz, siyasi tepkiler nedeniyle 2027 yılında yeni ABD veri merkezi izinlerinin sıfıra düşeceğini tahmin ettiğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "quote": "Tunguz thinks new U.S. data center permits will fall to zero in 2027 amid political pushback."
+        }
+      ]
+    },
+    {
+      "claim": "Makalede Moonshot, DeepSeek, MiniMax ve Z.ai şirketleri Çin'in büyük yapay zeka laboratuvarları olarak listelendi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "quote": "He pointed out that China’s major labs, including Moonshot, DeepSeek, MiniMax, and Z.ai, are producing models that are just behind the frontier."
+        }
+      ]
+    },
+    {
+      "claim": "California'nın SB 27 yasa tasarısı, şirketlerin Ar-Ge ve yeni nesil model geliştirme süreçlerinde daha az işlem gücü kullanmasını zorunlu kılarak sınır yapay zeka gelişimini yavaşlatmayı hedefliyor.",
+      "verdict": "not_found",
+      "evidence": []
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Yaz aylarından bu yana token tüketimi %89 oranında artarken, toplam token harcamaları sabit kaldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "quote": "Since the summer, token consumption has surged 89%, but overall token spending has remained flat"
+        }
+      ]
+    },
+    {
+      "claim": "HFS ve Rackspace tarafından Kasım ayında yayınlanan bir rapora göre, üst düzey karar vericilerin yalnızca %58'i üretkenlik artışı, %42'si maliyet düşüşü ve %21'i gelir artışı bildirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "quote": "They cite several studies, including a November report from HFS and Rackspace that found only 58% of senior decision-makers reported productivity gains and 42% reported cost reductions, with only 21% reporting revenue growth."
+        }
+      ]
+    },
+    {
+      "claim": "Flume Fabric CEO'su Prashanth Vijay, işletmelerin daha ucuz açık ağırlıklı alternatiflere yönelmesiyle kapalı sınır modellere yapılan harcamalarda bir yavaşlama öngördüğünü belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "quote": "Prashanth Vijay, CEO and co-founder of GPU infrastructure company Flume Fabric, predicts a cooldown in spending on closed frontier models as enterprises become more comfortable using cheaper open-weight alternatives"
+        }
+      ]
+    },
+    {
+      "claim": "Theory Ventures kurucusu Tomasz Tunguz, 2027 yılında GPU kiralama fiyatlarının iki katına çıkacağını tahmin ettiğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "quote": "Tomasz Tunguz, founder and GP of Theory Ventures, predicts GPU rental prices will double in 2027 as frontier training and continuous inference drive demand."
+        }
+      ]
+    },
+    {
+      "claim": "Premji Invest ortağı Vedant Agrawal, 2026 yılındaki Fed faiz artışları nedeniyle 2027'de zayıf neocloud şirketlerinin eleneceği bir süreç yaşanacağını öngördü.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "quote": "In light of the Fed rate increases of 2026, Vedant Agrawal, partner at Premji, foresees a neocloud shakeout next year, with “weaker players sold or forced out.”"
+        }
+      ]
+    },
+    {
+      "claim": "Tomasz Tunguz, siyasi tepkiler nedeniyle 2027 yılında yeni ABD veri merkezi izinlerinin sıfıra düşeceğini tahmin ettiğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "quote": "Tunguz thinks new U.S. data center permits will fall to zero in 2027 amid political pushback."
+        }
+      ]
+    },
+    {
+      "claim": "Makalede Moonshot, DeepSeek, MiniMax ve Z.ai şirketleri Çin'in büyük yapay zeka laboratuvarları olarak listelendi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "quote": "He pointed out that China’s major labs, including Moonshot, DeepSeek, MiniMax, and Z.ai, are producing models that are just behind the frontier."
+        }
+      ]
+    },
+    {
+      "claim": "California'nın SB 27 yasa tasarısı, şirketlerin Ar-Ge ve yeni nesil model geliştirme süreçlerinde daha az işlem gücü kullanmasını zorunlu kılarak sınır yapay zeka gelişimini yavaşlatmayı hedefliyor.",
+      "verdict": "not_found",
+      "evidence": []
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Yaz aylarından bu yana token tüketimi %89 oranında artarken, toplam token harcamaları sabit kaldı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "quote": "Since the summer, token consumption has surged 89%, but overall token spending has remained flat"
+        }
+      ]
+    },
+    {
+      "claim": "HFS ve Rackspace tarafından Kasım ayında yayınlanan bir rapora göre, üst düzey karar vericilerin yalnızca %58'i üretkenlik artışı, %42'si maliyet düşüşü ve %21'i gelir artışı bildirdi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "quote": "They cite several studies, including a November report from HFS and Rackspace that found only 58% of senior decision-makers reported productivity gains and 42% reported cost reductions, with only 21% reporting revenue growth."
+        }
+      ]
+    },
+    {
+      "claim": "Flume Fabric CEO'su Prashanth Vijay, işletmelerin daha ucuz açık ağırlıklı alternatiflere yönelmesiyle kapalı sınır modellere yapılan harcamalarda bir yavaşlama öngördüğünü belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "quote": "Prashanth Vijay, CEO and co-founder of GPU infrastructure company Flume Fabric, predicts a cooldown in spending on closed frontier models as enterprises become more comfortable using cheaper open-weight alternatives"
+        }
+      ]
+    },
+    {
+      "claim": "Theory Ventures kurucusu Tomasz Tunguz, 2027 yılında GPU kiralama fiyatlarının iki katına çıkacağını tahmin ettiğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "quote": "Tomasz Tunguz, founder and GP of Theory Ventures, predicts GPU rental prices will double in 2027 as frontier training and continuous inference drive demand."
+        }
+      ]
+    },
+    {
+      "claim": "Premji Invest ortağı Vedant Agrawal, 2026 yılındaki Fed faiz artışları nedeniyle 2027'de zayıf neocloud şirketlerinin eleneceği bir süreç yaşanacağını öngördü.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "quote": "In light of the Fed rate increases of 2026, Vedant Agrawal, partner at Premji, foresees a neocloud shakeout next year, with “weaker players sold or forced out.”"
+        }
+      ]
+    },
+    {
+      "claim": "Tomasz Tunguz, siyasi tepkiler nedeniyle 2027 yılında yeni ABD veri merkezi izinlerinin sıfıra düşeceğini tahmin ettiğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "quote": "Tunguz thinks new U.S. data center permits will fall to zero in 2027 amid political pushback."
+        }
+      ]
+    },
+    {
+      "claim": "Makalede Moonshot, DeepSeek, MiniMax ve Z.ai şirketleri Çin'in büyük yapay zeka laboratuvarları olarak listelendi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "quote": "He pointed out that China’s major labs, including Moonshot, DeepSeek, MiniMax, and Z.ai, are producing models that are just behind the frontier."
+        }
+      ]
+    },
+    {
+      "claim": "California'nın SB 27 yasa tasarısı, şirketlerin Ar-Ge ve yeni nesil model geliştirme süreçlerinde daha az işlem gücü kullanmasını zorunlu kılarak sınır yapay zeka gelişimini yavaşlatmayı hedefliyor.",
+      "verdict": "not_found",
+      "evidence": []
+    }
+  ],
+  "source_texts": {
+    "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/": 9514
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "cover": {
+    "category_label": "Yapay Zeka Ekonomisi",
+    "title": "Yapay Zeka Yatırımlarında Yeni Dönem: Veriler Ne Söylüyor?",
+    "highlight_words": [
+      "Yapay Zeka",
+      "Ekonomi",
+      "Veri"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "Token tüketimi artarken harcamalar neden sabit kaldı? Sektördeki güncel değişimleri inceledik.",
+    "source_tags": [
+      "TechCrunch",
+      "Piyasa Analizi"
+    ]
+  },
+  "problem": {
+    "heading": "Yapay Zeka Kullanımında Çelişkili Tablo",
+    "cards": [
+      {
+        "card_title": "Token Tüketimi vs. Harcama",
+        "card_body": "Yaz aylarından bu yana token tüketimi %89 oranında artış gösterdi. Ancak ilginç bir şekilde, toplam token harcamaları aynı seviyede sabit kaldı."
+      },
+      {
+        "card_title": "Beklenti ve Gerçeklik",
+        "card_body": "HFS ve Rackspace raporuna göre; karar vericilerin %58'i üretkenlik artışı, %42'si maliyet düşüşü, %21'i ise gelir artışı bildirdi."
+      }
+    ],
+    "code_block": ""
+  },
+  "steps": [
+    {
+      "heading": "Model Tercihlerinde Değişim",
+      "cards": [
+        {
+          "card_title": "Kapalı Modellerden Uzaklaşma",
+          "card_body": "Flume Fabric CEO'su Prashanth Vijay, işletmelerin daha maliyet etkin olan açık ağırlıklı alternatiflere yöneldiğini belirtiyor."
+        },
+        {
+          "card_title": "Pazar Eğilimi",
+          "card_body": "Bu yönelim, kapalı sınır modellere yapılan harcamalarda yavaşlamayı beraberinde getiriyor."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "Altyapı ve Maliyet Projeksiyonları",
+      "cards": [
+        {
+          "card_title": "GPU Kiralama Fiyatları",
+          "card_body": "Theory Ventures kurucusu Tomasz Tunguz, 2027 yılında GPU kiralama maliyetlerinin iki katına çıkacağını öngörüyor."
+        },
+        {
+          "card_title": "Veri Merkezi Kısıtları",
+          "card_body": "Tunguz ayrıca, siyasi tepkiler nedeniyle 2027'de yeni ABD veri merkezi izinlerinin sıfıra düşebileceğini tahmin ediyor."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "2027'ye Doğru Sektörel Eleme",
+      "cards": [
+        {
+          "card_title": "Neocloud Şirketleri",
+          "card_body": "Premji Invest ortağı Vedant Agrawal, 2026 Fed faiz artışlarının etkisiyle 2027'de zayıf neocloud şirketlerinin eleneceğini öngörüyor."
+        },
+        {
+          "card_title": "Küresel Oyuncular",
+          "card_body": "Çin tarafında ise Moonshot, DeepSeek, MiniMax ve Z.ai gibi laboratuvarlar büyük ölçekli çalışmalarına devam ediyor."
+        }
+      ],
+      "code_block": ""
+    }
+  ],
+  "cta": {
+    "question": "Şirketinizde yapay zeka maliyetlerini optimize etmek için açık ağırlıklı modellere geçiş yapmayı planlıyor musunuz?",
+    "reminder_line": "Teknoloji dünyasındaki gelişmeleri takip etmek için bizi takipte kalın."
+  },
+  "context": {
+    "heading": "Yapay Zeka Kullanımında Çelişkili Tablo",
+    "cards": [
+      {
+        "card_title": "Token Tüketimi vs. Harcama",
+        "card_body": "Yaz aylarından bu yana token tüketimi %89 oranında artış gösterdi. Ancak ilginç bir şekilde, toplam token harcamaları aynı seviyede sabit kaldı."
+      },
+      {
+        "card_title": "Beklenti ve Gerçeklik",
+        "card_body": "HFS ve Rackspace raporuna göre; karar vericilerin %58'i üretkenlik artışı, %42'si maliyet düşüşü, %21'i ise gelir artışı bildirdi."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "💡",
+    "stat_caption": "Model Tercihlerinde Değişim",
+    "stat_quote": ""
+  },
+  "details": {
+    "heading": "Altyapı ve Maliyet Projeksiyonları",
+    "cards": [
+      {
+        "card_title": "GPU Kiralama Fiyatları",
+        "card_body": "Theory Ventures kurucusu Tomasz Tunguz, 2027 yılında GPU kiralama maliyetlerinin iki katına çıkacağını öngörüyor."
+      },
+      {
+        "card_title": "Veri Merkezi Kısıtları",
+        "card_body": "Tunguz ayrıca, siyasi tepkiler nedeniyle 2027'de yeni ABD veri merkezi izinlerinin sıfıra düşebileceğini tahmin ediyor."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "2027'ye Doğru Sektörel Eleme",
+    "cards": [
+      {
+        "card_title": "Neocloud Şirketleri",
+        "card_body": "Premji Invest ortağı Vedant Agrawal, 2026 Fed faiz artışlarının etkisiyle 2027'de zayıf neocloud şirketlerinin eleneceğini öngörüyor."
+      },
+      {
+        "card_title": "Küresel Oyuncular",
+        "card_body": "Çin tarafında ise Moonshot, DeepSeek, MiniMax ve Z.ai gibi laboratuvarlar büyük ölçekli çalışmalarına devam ediyor."
+      }
+    ]
+  },
+  "tag_label_2": "NEDEN ÖNEMLİ?",
+  "tag_label_3": "İPUCU",
+  "tag_label_4": "ADIM ADIM",
+  "tag_label_5": "PRATİK",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}
