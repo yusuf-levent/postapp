@@ -1,0 +1,74 @@
+{
+  "cover": {
+    "category_label": "SİBER GÜVENLİK",
+    "title": "Google Yapay Zeka Kodları Çalındı",
+    "highlight_words": [
+      "Yapay Zeka",
+      "Kodları"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "Google, Noel tatilindeki siber saldırıda yapay zeka modellerinin kodlarının çalındığını açıkladı.",
+    "source_tags": [
+      "BBC NEWS",
+      "ENGADGET"
+    ]
+  },
+  "context": {
+    "heading": "Noel Tatilinde Siber Saldırı",
+    "cards": [
+      {
+        "card_title": "Saldırı Tarihi",
+        "card_body": "Google Güvenlik Mühendisliği Başkan Yardımcısı Heather Adkins ve Google Cloud bilgi güvenliği şefi Chris Betz, siber saldırının 24 ve 25 Aralık tarihlerinde gerçekleştiğini açıkladı."
+      },
+      {
+        "card_title": "Güvenlik Açığı",
+        "card_body": "Saldırganın bir çalışan kimliğindeki açığı kullanarak Gemini modellerinin kodlarının bulunduğu bulut test ortamına eriştiği belirtildi."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "İLK KEZ",
+    "stat_caption": "Büyük Bir Yapay Zeka Şirketinden Kod Çalındığı Açıklandı",
+    "stat_quote": "The incident is believed to be the first publicly disclosed attack where code has been stolen from a major AI company."
+  },
+  "details": {
+    "heading": "Hangi Modeller Etkilendi?",
+    "cards": [
+      {
+        "card_title": "Gemini 4 Hydrogen ve Carbon",
+        "card_body": "Saldırganın ele geçirdiği kodların Gemini 4 Hydrogen ve en gelişmiş model olan Gemini 4 Carbon sistemlerine ait olduğu bildirildi."
+      },
+      {
+        "card_title": "Modellerin Geçmişi",
+        "card_body": "Bahsi geçen iki yapay zeka modelinin kasım ayında piyasaya sürüldüğü ancak kodlarının Google tarafından gizli tutulduğu ifade edildi."
+      },
+      {
+        "card_title": "FBI İncelemesi",
+        "card_body": "Google, siber saldırıyı araştırmak ve saldırganın kimliğini tespit etmek için Federal Soruşturma Bürosu (FBI) ile birlikte çalıştığını duyurdu."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Sektörde Artan İncelemeler",
+    "cards": [
+      {
+        "card_title": "Kongre Duruşması",
+        "card_body": "Yapay zeka endüstrisindeki denetimler artarken; OpenAI, Google ve Anthropic gibi ABD'li teknoloji firmalarının üst düzey yöneticileri şubat ayında Kongre'de ifade vermeye çağrıldı."
+      },
+      {
+        "card_title": "Komite Açıklaması",
+        "card_body": "Temsilciler Meclisi Enerji ve Ticaret Komitesi'nin yeni başkanı Frank Pallone, salı günü bu duruşmanın yapılacağını kamuoyuna duyurdu."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Yapay zeka modellerinin kaynak kodlarının bulut ortamlarında saklanması güvenlik risklerini artırıyor mu?",
+    "reminder_line": "Teknoloji ve yapay zeka dünyasındaki doğrulanmış gelişmeleri takip etmek için bizi izlemeye devam edin."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Google</title><path d=\"M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z\"/></svg>"
+}

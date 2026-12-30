@@ -1,0 +1,38 @@
+{
+  "pipeline_version": 2,
+  "slot": "09:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 170.5,
+  "candidates_tried": 1,
+  "gemini_calls": 22,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 19,
+    "gemini-3.1-flash-lite": 2
+  },
+  "canonical_url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+  "entities": [
+    "Google",
+    "Gemini 4 Hydrogen",
+    "Gemini 4 Carbon",
+    "FBI",
+    "Alphabet",
+    "Heather Adkins",
+    "Chris Betz"
+  ],
+  "event_type": "cybersecurity_breach",
+  "topic": "security",
+  "primary_entity": "Google",
+  "event_key": "google_gemini_ai_code_stolen_christmas_hack",
+  "editorial": {
+    "index": 3,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 7,
+    "topic": "security",
+    "primary_entity": "Google",
+    "event_key": "google_gemini_ai_code_stolen_christmas_hack",
+    "reason": "Google'ın yapay zeka modellerine ait kodların Noel saldırısında çalınması ciddi bir güvenlik ihlalidir."
+  },
+  "generated_at": "2026-12-30T09:11:16+03:00"
+}

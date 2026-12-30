@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+      "local_path": "/home/runner/work/postapp/postapp/output/2026-12-30/01-0900-google-says-cutting-edge-ai-code-stolen-in-chris/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "width": 1200,
+      "height": 675,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pexels",
+      "url": "https://videos.pexels.com/video-files/33230268/14159463_1920_1080_25fps.mp4",
+      "license": "Pexels License",
+      "author": "Jakub Zerdzicki",
+      "credit_url": "https://www.pexels.com/video/dynamic-coding-workspace-with-rgb-lighting-33230268/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Long Time Coming",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Time%20Coming.mp3"
+    }
+  ]
+}
