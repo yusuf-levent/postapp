@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Nvidia çip kiralama modeline geçiş yapıyor",
+      "body": "Şirket, doğrudan satış yerine kendi çiplerini müşterilerine kiralamaya başlıyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Yatırım ağı",
+      "body": "Nvidia; CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta ve IREN gibi şirketlere yatırım yaptı."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Borç artışı",
+      "body": "CoreWeave'in borcu son bir yıl içerisinde üç katından fazla artış gösterdi."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Veri merkezi büyümesi",
+      "body": "ABD genelinde 2027'ye kadar 500 yeni veri merkezinin açılması, altyapı kapasitesinin hızla genişleyeceğini gösteriyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuvj420p",
+    "fps": 30.0,
+    "bit_rate": 2825870
+  },
+  "music": true,
+  "orig_audio": false
+}

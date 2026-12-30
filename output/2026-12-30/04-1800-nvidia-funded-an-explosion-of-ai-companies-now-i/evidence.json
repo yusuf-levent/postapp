@@ -1,0 +1,241 @@
+{
+  "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+  "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+  "source_names": [
+    "The Verge"
+  ],
+  "checked_at": "2026-12-30T18:09:45+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Pitchbook verilerine göre Nvidia; CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta ve IREN gibi şirketlere yatırım yapmıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "quote": "The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data."
+        }
+      ]
+    },
+    {
+      "claim": "Nvidia, doğrudan satış yerine çipleri müşterilere kiralama modeline geçeceğini açıklamıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "quote": "And so, to better control where the chips end up, Nvidia has said it will rent chips to customers directly instead of selling them."
+        }
+      ]
+    },
+    {
+      "claim": "The Washington Post, 2027 yılında ABD'de 500 yeni veri merkezinin faaliyete geçeceğini tahmin etmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "quote": "In 2027, The Washington Post estimates 500 new data centers will come online in the US."
+        }
+      ]
+    },
+    {
+      "claim": "CoreWeave'in borcu son bir yılda üç katından fazla artmıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "quote": "Over the last year, CoreWeave’s debt has more than tripled"
+        }
+      ]
+    },
+    {
+      "claim": "Bloomberg analist tahminlerine göre CoreWeave'in gelecek yıl yaklaşık 46 milyar dolar harcaması ve 27 milyar dolardan fazla nakit yakması beklenmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "quote": "it’s “expected to spend about $46 billion and burn more than $27 billion in cash next year alone,” according to Bloomberg’s analyst estimates."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "quote": "Over the last year, CoreWeave’s debt has more than tripled, and it’s “expected to spend about $46 billion and burn more than $27 billion in cash next year alone,” according to Bloomberg’s analyst estimates."
+        }
+      ]
+    },
+    {
+      "claim": "CoreWeave, 2027 yılına kadar finansmanının sağlandığını iddia etmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "quote": "But the offering means CoreWeave is funded through 2027, the company claims."
+        }
+      ]
+    },
+    {
+      "claim": "Nvidia'nın en son kazanç raporuna göre 32 milyar dolara kadar taahhüdü bulunmaktadır.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "Nscale, finansman sağlayamadığı için Anthropic adına Batı Virginia'da inşa ettiği veri merkezinin yapımını durdurduğunu açıklamıştır.",
+      "verdict": "not_found",
+      "evidence": []
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Pitchbook verilerine göre Nvidia; CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta ve IREN gibi şirketlere yatırım yapmıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "quote": "The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data."
+        }
+      ]
+    },
+    {
+      "claim": "Nvidia, doğrudan satış yerine çipleri müşterilere kiralama modeline geçeceğini açıklamıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "quote": "And so, to better control where the chips end up, Nvidia has said it will rent chips to customers directly instead of selling them."
+        }
+      ]
+    },
+    {
+      "claim": "The Washington Post, 2027 yılında ABD'de 500 yeni veri merkezinin faaliyete geçeceğini tahmin etmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "quote": "In 2027, The Washington Post estimates 500 new data centers will come online in the US."
+        }
+      ]
+    },
+    {
+      "claim": "CoreWeave'in borcu son bir yılda üç katından fazla artmıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "quote": "Over the last year, CoreWeave’s debt has more than tripled"
+        }
+      ]
+    },
+    {
+      "claim": "Bloomberg analist tahminlerine göre CoreWeave'in gelecek yıl yaklaşık 46 milyar dolar harcaması ve 27 milyar dolardan fazla nakit yakması beklenmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "quote": "it’s “expected to spend about $46 billion and burn more than $27 billion in cash next year alone,” according to Bloomberg’s analyst estimates."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "quote": "Over the last year, CoreWeave’s debt has more than tripled, and it’s “expected to spend about $46 billion and burn more than $27 billion in cash next year alone,” according to Bloomberg’s analyst estimates."
+        }
+      ]
+    },
+    {
+      "claim": "CoreWeave, 2027 yılına kadar finansmanının sağlandığını iddia etmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "quote": "But the offering means CoreWeave is funded through 2027, the company claims."
+        }
+      ]
+    },
+    {
+      "claim": "Nvidia'nın en son kazanç raporuna göre 32 milyar dolara kadar taahhüdü bulunmaktadır.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "Nscale, finansman sağlayamadığı için Anthropic adına Batı Virginia'da inşa ettiği veri merkezinin yapımını durdurduğunu açıklamıştır.",
+      "verdict": "not_found",
+      "evidence": []
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Pitchbook verilerine göre Nvidia; CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta ve IREN gibi şirketlere yatırım yapmıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "quote": "The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data."
+        }
+      ]
+    },
+    {
+      "claim": "Nvidia, doğrudan satış yerine çipleri müşterilere kiralama modeline geçeceğini açıklamıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "quote": "And so, to better control where the chips end up, Nvidia has said it will rent chips to customers directly instead of selling them."
+        }
+      ]
+    },
+    {
+      "claim": "The Washington Post, 2027 yılında ABD'de 500 yeni veri merkezinin faaliyete geçeceğini tahmin etmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "quote": "In 2027, The Washington Post estimates 500 new data centers will come online in the US."
+        }
+      ]
+    },
+    {
+      "claim": "CoreWeave'in borcu son bir yılda üç katından fazla artmıştır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "quote": "Over the last year, CoreWeave’s debt has more than tripled"
+        }
+      ]
+    },
+    {
+      "claim": "Bloomberg analist tahminlerine göre CoreWeave'in gelecek yıl yaklaşık 46 milyar dolar harcaması ve 27 milyar dolardan fazla nakit yakması beklenmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "quote": "it’s “expected to spend about $46 billion and burn more than $27 billion in cash next year alone,” according to Bloomberg’s analyst estimates."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "quote": "Over the last year, CoreWeave’s debt has more than tripled, and it’s “expected to spend about $46 billion and burn more than $27 billion in cash next year alone,” according to Bloomberg’s analyst estimates."
+        }
+      ]
+    },
+    {
+      "claim": "CoreWeave, 2027 yılına kadar finansmanının sağlandığını iddia etmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "quote": "But the offering means CoreWeave is funded through 2027, the company claims."
+        }
+      ]
+    },
+    {
+      "claim": "Nvidia'nın en son kazanç raporuna göre 32 milyar dolara kadar taahhüdü bulunmaktadır.",
+      "verdict": "not_found",
+      "evidence": []
+    },
+    {
+      "claim": "Nscale, finansman sağlayamadığı için Anthropic adına Batı Virginia'da inşa ettiği veri merkezinin yapımını durdurduğunu açıklamıştır.",
+      "verdict": "not_found",
+      "evidence": []
+    }
+  ],
+  "source_texts": {
+    "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing": 12456
+  }
+}

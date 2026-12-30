@@ -1,0 +1,47 @@
+{
+  "pipeline_version": 2,
+  "slot": "18:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 512.3,
+  "candidates_tried": 5,
+  "gemini_calls": 49,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 32,
+    "gemini-3.5-flash-lite": 6
+  },
+  "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+  "entities": [
+    "Nvidia",
+    "NVIDIA",
+    "CoreWeave",
+    "Crusoe",
+    "Lambda",
+    "Nebius",
+    "Nscale",
+    "GMI Cloud",
+    "Volta",
+    "IREN",
+    "Pitchbook",
+    "Mattan Griffel",
+    "Meta",
+    "Google",
+    "Amazon",
+    "Columbia University"
+  ],
+  "event_type": "corporate_investment_and_business_strategy",
+  "topic": "chips",
+  "primary_entity": "Nvidia",
+  "event_key": "nvidia_neocloud_investment_risk_2027",
+  "editorial": {
+    "index": 5,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 5,
+    "topic": "chips",
+    "primary_entity": "Nvidia",
+    "event_key": "nvidia_neocloud_investment_risk_2027",
+    "reason": "Nvidia'nın desteklediği 'neocloud' şirketlerinin 2027'deki finansal ve operasyonel riskleri, AI altyapı ekosistemi için kritik bir sektör gelişmesi."
+  },
+  "generated_at": "2026-12-30T18:12:44+03:00"
+}
