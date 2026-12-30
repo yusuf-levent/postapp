@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Beyin sinyalleri konuşmaya dönüşüyor",
+      "body": "ALS hastası Casey Harrell, beyin implantı ile iletişim kuruyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Uzman ekip",
+      "body": "University of California, Davis bünyesindeki 15 kişilik ekip, bu karmaşık süreci yönetiyor."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Cerrahi müdahale",
+      "body": "Harrell'ın konuşma motor korteksine dört adet mikroelektrot dizisi yerleştirildi."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "İletişim özgürlüğü",
+      "body": "ALS nedeniyle konuşma yetisi kısıtlanan Harrell, teknoloji sayesinde yeniden iletişim kurabiliyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2527006
+  },
+  "music": true,
+  "orig_audio": false
+}

@@ -1,0 +1,37 @@
+{
+  "pipeline_version": 2,
+  "slot": "15:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 316.7,
+  "candidates_tried": 2,
+  "gemini_calls": 26,
+  "model_usage": {
+    "gemini-3.1-flash-lite": 21,
+    "gemini-3.5-flash-lite": 2
+  },
+  "canonical_url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+  "entities": [
+    "Neuralink",
+    "Nicholas Card",
+    "Casey Harrell",
+    "University of California, Davis",
+    "BrainGate",
+    "ALS"
+  ],
+  "event_type": "research_result",
+  "topic": "science",
+  "primary_entity": "Neuralink",
+  "event_key": "neural_implant_speech_motor_cortex_training",
+  "editorial": {
+    "index": 15,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 9,
+    "topic": "science",
+    "primary_entity": "Neuralink",
+    "event_key": "neural_implant_speech_motor_cortex_training",
+    "reason": "Nöral implant teknolojilerinin konuşma yetisini kaybetmiş bireyler için nasıl eğitildiği ve çalıştığına dair somut bir bilimsel gelişme."
+  },
+  "generated_at": "2026-12-30T15:09:28+03:00"
+}
