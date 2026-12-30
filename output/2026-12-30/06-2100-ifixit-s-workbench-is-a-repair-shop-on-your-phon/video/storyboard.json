@@ -1,0 +1,44 @@
+{
+  "duration": 14.058333,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "iFixit Workbench Hizmetini Kullanıma Sundu",
+      "body": "Kullanıcıların cihazlarını takip etmesini sağlayan ücretsiz araç duyuruldu."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Geniş Ürün Yelpazesi",
+      "body": "iFixit, telefonlardan oyun konsollarına ve arabalara kadar geniş bir ürün yelpazesi için onarım kılavuzları sunmaktadır."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Cihaz Takibi",
+      "body": "Workbench, kullanıcıların kullandıkları tüm cihazları eklemesine ve takip etmesine olanak tanır."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Thumbstick Sapması",
+      "body": "PlayStation kontrolcülerinde, dokunulmadığında bile tetiklenen yaygın bir çubuk sapması sorunu yaşanmaktadır."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    7.0194443333333325,
+    10.538888666666665,
+    14.058333
+  ],
+  "probe": {
+    "duration": 14.058,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 659611
+  },
+  "music": true,
+  "orig_audio": false
+}

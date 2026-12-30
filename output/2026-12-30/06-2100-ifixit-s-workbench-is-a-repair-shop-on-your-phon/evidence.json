@@ -1,0 +1,307 @@
+{
+  "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
+  "canonical_url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+  "source_names": [
+    "Wired"
+  ],
+  "checked_at": "2026-12-30T21:01:57+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Sony PlayStation kontrolcülerinde yaygın olarak thumbstick sapması sorunu yaşanmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "The problem is the dreaded stick drift—an issue that makes the thumbsticks trigger even when you don’t touch the controls. It’s widespread, even affecting Nintendo’s Joy-Cons, and has resulted in several lawsuits. It happened to the controller that came with my PS5 and the one I bought to replace it."
+        },
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "The DualSense controllers are known for their cool, novel haptic triggers, but I can't stop focusing on the thumbsticks. The problem is the dreaded stick drift—an issue that makes the thumbsticks trigger even when you don’t touch the controls. It’s widespread"
+        }
+      ]
+    },
+    {
+      "claim": "iFixit, telefonlardan oyun konsollarına ve arabalara kadar geniş bir ürün yelpazesi için onarım kılavuzları sunmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "These cover everything from phones to gaming consoles to cars."
+        }
+      ]
+    },
+    {
+      "claim": "iFixit, geçen yıldan bu yana tüm onarım içeriklerinin FixBot adlı dahili sohbet robotu içeren bir uygulamada erişilebilir olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "As of last year, all of that is available in iFixit’s app, accessible via a simple search or by querying the internal chatbot, called FixBot."
+        }
+      ]
+    },
+    {
+      "claim": "iFixit, aralık ayı başında Workbench adlı yeni bir özellik paketi duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "But in early December, iFixit announced an additional suite of features called Workbench—a free service, available on the iFixit website or directly in the app."
+        },
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "But in early December, iFixit announced an additional suite of features called Workbench"
+        }
+      ]
+    },
+    {
+      "claim": "Workbench, kullanıcıların cihazlarını eklemesine, takip etmesine ve bakım ipuçları almasına olanak tanıyan ücretsiz bir hizmettir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "Workbench—a free service, available on the iFixit website or directly in the app. Workbench lets you add and keep track of all the devices you use."
+        },
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "Workbench also gives you tips on how to maintain devices."
+        }
+      ]
+    },
+    {
+      "claim": "iFixit CEO'su Kyle Wiens, şirketin Workbench hizmetini sonsuza kadar ücretsiz tutmayı planladığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "iFixit CEO Kyle Wiens tells WIRED the plan is for Workbench to be free forever."
+        }
+      ]
+    },
+    {
+      "claim": "iFixit, onarım için gerekli parça ve araçları satarak gelir elde etmeyi hedeflemektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "iFixit aims to make money by selling parts and tools you may need to fix things."
+        }
+      ]
+    },
+    {
+      "claim": "Yazar, PS5 DualSense kontrolcüsündeki çubuk sapması sorunu için iFixit kılavuzunu kullanarak cihazı temizleyip tamir ettiğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "After a slightly annoying half hour or so, I’d cleaned and fixed the controller."
+        },
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "The result pointed me to a guide. It listed the tools I’d need, including an iFixit-branded opening tool, of course. After a slightly annoying half hour or so, I’d cleaned and fixed the controller."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Sony PlayStation kontrolcülerinde yaygın olarak thumbstick sapması sorunu yaşanmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "The problem is the dreaded stick drift—an issue that makes the thumbsticks trigger even when you don’t touch the controls. It’s widespread, even affecting Nintendo’s Joy-Cons, and has resulted in several lawsuits. It happened to the controller that came with my PS5 and the one I bought to replace it."
+        },
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "The DualSense controllers are known for their cool, novel haptic triggers, but I can't stop focusing on the thumbsticks. The problem is the dreaded stick drift—an issue that makes the thumbsticks trigger even when you don’t touch the controls. It’s widespread"
+        }
+      ]
+    },
+    {
+      "claim": "iFixit, telefonlardan oyun konsollarına ve arabalara kadar geniş bir ürün yelpazesi için onarım kılavuzları sunmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "These cover everything from phones to gaming consoles to cars."
+        }
+      ]
+    },
+    {
+      "claim": "iFixit, geçen yıldan bu yana tüm onarım içeriklerinin FixBot adlı dahili sohbet robotu içeren bir uygulamada erişilebilir olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "As of last year, all of that is available in iFixit’s app, accessible via a simple search or by querying the internal chatbot, called FixBot."
+        }
+      ]
+    },
+    {
+      "claim": "iFixit, aralık ayı başında Workbench adlı yeni bir özellik paketi duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "But in early December, iFixit announced an additional suite of features called Workbench—a free service, available on the iFixit website or directly in the app."
+        },
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "But in early December, iFixit announced an additional suite of features called Workbench"
+        }
+      ]
+    },
+    {
+      "claim": "Workbench, kullanıcıların cihazlarını eklemesine, takip etmesine ve bakım ipuçları almasına olanak tanıyan ücretsiz bir hizmettir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "Workbench—a free service, available on the iFixit website or directly in the app. Workbench lets you add and keep track of all the devices you use."
+        },
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "Workbench also gives you tips on how to maintain devices."
+        }
+      ]
+    },
+    {
+      "claim": "iFixit CEO'su Kyle Wiens, şirketin Workbench hizmetini sonsuza kadar ücretsiz tutmayı planladığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "iFixit CEO Kyle Wiens tells WIRED the plan is for Workbench to be free forever."
+        }
+      ]
+    },
+    {
+      "claim": "iFixit, onarım için gerekli parça ve araçları satarak gelir elde etmeyi hedeflemektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "iFixit aims to make money by selling parts and tools you may need to fix things."
+        }
+      ]
+    },
+    {
+      "claim": "Yazar, PS5 DualSense kontrolcüsündeki çubuk sapması sorunu için iFixit kılavuzunu kullanarak cihazı temizleyip tamir ettiğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "After a slightly annoying half hour or so, I’d cleaned and fixed the controller."
+        },
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "The result pointed me to a guide. It listed the tools I’d need, including an iFixit-branded opening tool, of course. After a slightly annoying half hour or so, I’d cleaned and fixed the controller."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Sony PlayStation kontrolcülerinde yaygın olarak thumbstick sapması sorunu yaşanmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "The problem is the dreaded stick drift—an issue that makes the thumbsticks trigger even when you don’t touch the controls. It’s widespread, even affecting Nintendo’s Joy-Cons, and has resulted in several lawsuits. It happened to the controller that came with my PS5 and the one I bought to replace it."
+        },
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "The DualSense controllers are known for their cool, novel haptic triggers, but I can't stop focusing on the thumbsticks. The problem is the dreaded stick drift—an issue that makes the thumbsticks trigger even when you don’t touch the controls. It’s widespread"
+        }
+      ]
+    },
+    {
+      "claim": "iFixit, telefonlardan oyun konsollarına ve arabalara kadar geniş bir ürün yelpazesi için onarım kılavuzları sunmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "These cover everything from phones to gaming consoles to cars."
+        }
+      ]
+    },
+    {
+      "claim": "iFixit, geçen yıldan bu yana tüm onarım içeriklerinin FixBot adlı dahili sohbet robotu içeren bir uygulamada erişilebilir olduğunu belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "As of last year, all of that is available in iFixit’s app, accessible via a simple search or by querying the internal chatbot, called FixBot."
+        }
+      ]
+    },
+    {
+      "claim": "iFixit, aralık ayı başında Workbench adlı yeni bir özellik paketi duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "But in early December, iFixit announced an additional suite of features called Workbench—a free service, available on the iFixit website or directly in the app."
+        },
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "But in early December, iFixit announced an additional suite of features called Workbench"
+        }
+      ]
+    },
+    {
+      "claim": "Workbench, kullanıcıların cihazlarını eklemesine, takip etmesine ve bakım ipuçları almasına olanak tanıyan ücretsiz bir hizmettir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "Workbench—a free service, available on the iFixit website or directly in the app. Workbench lets you add and keep track of all the devices you use."
+        },
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "Workbench also gives you tips on how to maintain devices."
+        }
+      ]
+    },
+    {
+      "claim": "iFixit CEO'su Kyle Wiens, şirketin Workbench hizmetini sonsuza kadar ücretsiz tutmayı planladığını söyledi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "iFixit CEO Kyle Wiens tells WIRED the plan is for Workbench to be free forever."
+        }
+      ]
+    },
+    {
+      "claim": "iFixit, onarım için gerekli parça ve araçları satarak gelir elde etmeyi hedeflemektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "iFixit aims to make money by selling parts and tools you may need to fix things."
+        }
+      ]
+    },
+    {
+      "claim": "Yazar, PS5 DualSense kontrolcüsündeki çubuk sapması sorunu için iFixit kılavuzunu kullanarak cihazı temizleyip tamir ettiğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "After a slightly annoying half hour or so, I’d cleaned and fixed the controller."
+        },
+        {
+          "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+          "quote": "The result pointed me to a guide. It listed the tools I’d need, including an iFixit-branded opening tool, of course. After a slightly annoying half hour or so, I’d cleaned and fixed the controller."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/": 4479
+  }
+}

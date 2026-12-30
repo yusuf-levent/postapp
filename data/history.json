@@ -26190,5 +26190,97 @@
     "topic": "ai",
     "primary_entity": "TechCrunch",
     "event_key": "ai_market_trends_2027_infrastructure_consolidation"
+  },
+  {
+    "id": "2026-12-30-2100",
+    "date": "2026-12-30",
+    "slot": "21:00",
+    "type": "news",
+    "title_tr": "iFixit Workbench Hizmetini Kullanıma Sundu",
+    "original_title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
+    "source_urls": [
+      "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/"
+    ],
+    "canonical_url": "https://wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone",
+    "entities": [
+      "iFixit",
+      "FixBot",
+      "Workbench",
+      "DualSense",
+      "Nintendo",
+      "Joy-Cons",
+      "PS5",
+      "PlayStation",
+      "Volvo 240"
+    ],
+    "event_type": "product_launch",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-30T21:03:15+03:00",
+    "verified_claims_count": 8,
+    "topic": "software",
+    "primary_entity": "iFixit",
+    "event_key": "ifixit-s-workbench-is-a-repair-shop-on-y"
   }
 ]
