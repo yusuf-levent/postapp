@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "XPeng, İnsansı Robotu IRON İçin Seri Üretime Geçiyor",
+      "body": "Otomotiv devi, robotik işinin 3-4 yıl içinde ana gelir kaynağı olmasını hedefliyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Uzun Vadeli Yatırım",
+      "body": "XPeng, robotik alanındaki çalışmalarına 2018 yılında başladı. Yıllar içinde dört ayaklı ve iki ayaklı robotlar geliştirdi."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Seri Üretim Tarihi",
+      "body": "XPeng, IRON adlı insansı robotunun seri üretimine Ocak 2027'de başlamayı planlıyor."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Ticari Öncelik",
+      "body": "XPeng, robotlarını önce ticari müşterilere sunmayı, ardından tüketici pazarına açılmayı hedefliyor. Denizaşırı distribütörler şimdiden ilgi gösteriyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2018473
+  },
+  "music": true,
+  "orig_audio": false
+}
