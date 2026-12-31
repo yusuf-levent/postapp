@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Snapchat çocuk güvenliği için 350 milyon dolar ödeyecek",
+      "body": "Snapchat ve Meta, genç kullanıcıları korumak adına yeni güvenlik önlemleri alıyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Snapchat'in Ödemesi",
+      "body": "Snapchat, ABD'deki 39 eyalet ve bölgeyle vardığı çocuk güvenliği uzlaşması kapsamında 350 milyon dolar ödemeyi kabul etti."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Zaman Sınırı",
+      "body": "Snapchat, gençler için günlük 90 dakikalık kullanım sınırı getiriyor. Bu sınır; mesajlaşma ve harita gibi alanları kapsamıyor."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Sektörel Standartlar",
+      "body": "Meta'nın 17,1 milyar dolarlık ödeme taahhüdünün bir kısmı, TikTok ve YouTube'un benzer önlemleri almasına bağlanmış durumda."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1715501
+  },
+  "music": true,
+  "orig_audio": false
+}
