@@ -1,0 +1,39 @@
+{
+  "pipeline_version": 2,
+  "slot": "15:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 94.1,
+  "candidates_tried": 2,
+  "gemini_calls": 19,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 19
+  },
+  "canonical_url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+  "entities": [
+    "White House",
+    "Trump",
+    "Commodity Futures Trading Commission",
+    "CFTC",
+    "Kalshi",
+    "Polymarket",
+    "Death Bets Act",
+    "BETINT",
+    "Nicolás Maduro"
+  ],
+  "event_type": "legislation",
+  "topic": "science",
+  "primary_entity": "White House",
+  "event_key": "us_white_house_ban_prediction_market_war_gambling",
+  "editorial": {
+    "index": 18,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 6,
+    "topic": "other",
+    "primary_entity": "White House",
+    "event_key": "us_white_house_ban_prediction_market_war_gambling",
+    "reason": "Savaş ve ölüm içeren tahmin piyasası bahislerinin yasaklanması, regülasyonlar ve yapay zeka/veri piyasaları açısından kritik."
+  },
+  "generated_at": "2026-12-31T15:04:48+03:00"
+}

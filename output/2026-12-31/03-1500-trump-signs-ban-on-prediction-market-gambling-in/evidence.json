@@ -1,0 +1,267 @@
+{
+  "title": "Trump signs ban on prediction market gambling involving war and death",
+  "canonical_url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+  "source_names": [
+    "The Verge",
+    "Engadget"
+  ],
+  "checked_at": "2026-12-31T15:03:45+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "White House announced that the president has signed new legislation widening the bans on what contracts CFTC-registered prediction markets can offer.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer."
+        },
+        {
+          "url": "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
+          "quote": "President Donald Trump has signed the Death Bets Act into law. That means prediction markets are now not allowed to offer bets related to war and other military action, terrorism, assassination and the deaths of people."
+        }
+      ]
+    },
+    {
+      "claim": "The Death Bets Act (S.4035) codifies specific restrictions and adds new language covering contracts reasonably expected to resolve principally based on the death of an individual.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "backers have said the Death Bets Act (S.4035) codifies these specific restrictions and adds new language that widens the restriction to cover any contract that “at the time of listing, is reasonably expected to resolve principally based on a death of an individual.”"
+        },
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the Death Bets Act (S.4035) codifies these specific restrictions and adds new language that widens the restriction to cover any contract that “at the time of listing, is reasonably expected to resolve principally based on a death of an individual.”"
+        }
+      ]
+    },
+    {
+      "claim": "Analytics firm BETINT flagged 61 brand new Polymarket accounts with well-timed wagers tied to the US strike on Cuba.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "this week the analytics firm BETINT flagged 61 brand new Polymarket accounts with incredibly well-timed wagers tied to the US strike on Cuba."
+        },
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "Even more recently, this week the analytics firm BETINT flagged 61 brand new Polymarket accounts with incredibly well-timed wagers tied to the US strike on Cuba."
+        }
+      ]
+    },
+    {
+      "claim": "Kalshi referenced the new law in a filing to the Supreme Court arguing that it undermines arguments by states like Nevada that they should regulate sports wagers.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "Politico reports that Kalshi already referenced the new law in a filing to the Supreme Court yesterday (PDF), arguing that it undermines arguments by states like Nevada that they should be allowed to regulate wagers on sports instead of the CFTC."
+        }
+      ]
+    },
+    {
+      "claim": "Senators Adam Schiff and John Curtis introduced the Prediction Markets Are Gambling Act (S.4160) to ban sports betting and casino-style gambling contracts.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "The Death Bets Act’s Senate cosponsors Adam Schiff (D-CA) and John Curtis (R-UT) have also introduced the Prediction Markets Are Gambling Act (S.4160) to ban sports betting and casino-style gambling contracts that make up the vast majority of activity on prediction markets."
+        }
+      ]
+    },
+    {
+      "claim": "A CFTC report stated that through September, sports wagers and parlays accounted for about 86 percent of prediction market trading volume this year.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "A recent report from the CFTC said that through September, sports wagers and parlays accounted for about 86 percent of prediction market trading volume this year."
+        }
+      ]
+    },
+    {
+      "claim": "John Curtis stated in November when S.4035 passed the Senate unanimously that these platforms must not be allowed to exploit federal financial regulations to circumvent state and tribal gambling laws.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "Curtis said in November when S.4035 passed the Senate unanimously that “These platforms must not be allowed to exploit federal financial regulations to circumvent state and tribal gambling laws."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "White House announced that the president has signed new legislation widening the bans on what contracts CFTC-registered prediction markets can offer.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer."
+        },
+        {
+          "url": "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
+          "quote": "President Donald Trump has signed the Death Bets Act into law. That means prediction markets are now not allowed to offer bets related to war and other military action, terrorism, assassination and the deaths of people."
+        }
+      ]
+    },
+    {
+      "claim": "The Death Bets Act (S.4035) codifies specific restrictions and adds new language covering contracts reasonably expected to resolve principally based on the death of an individual.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "backers have said the Death Bets Act (S.4035) codifies these specific restrictions and adds new language that widens the restriction to cover any contract that “at the time of listing, is reasonably expected to resolve principally based on a death of an individual.”"
+        },
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the Death Bets Act (S.4035) codifies these specific restrictions and adds new language that widens the restriction to cover any contract that “at the time of listing, is reasonably expected to resolve principally based on a death of an individual.”"
+        }
+      ]
+    },
+    {
+      "claim": "Analytics firm BETINT flagged 61 brand new Polymarket accounts with well-timed wagers tied to the US strike on Cuba.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "this week the analytics firm BETINT flagged 61 brand new Polymarket accounts with incredibly well-timed wagers tied to the US strike on Cuba."
+        },
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "Even more recently, this week the analytics firm BETINT flagged 61 brand new Polymarket accounts with incredibly well-timed wagers tied to the US strike on Cuba."
+        }
+      ]
+    },
+    {
+      "claim": "Kalshi referenced the new law in a filing to the Supreme Court arguing that it undermines arguments by states like Nevada that they should regulate sports wagers.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "Politico reports that Kalshi already referenced the new law in a filing to the Supreme Court yesterday (PDF), arguing that it undermines arguments by states like Nevada that they should be allowed to regulate wagers on sports instead of the CFTC."
+        }
+      ]
+    },
+    {
+      "claim": "Senators Adam Schiff and John Curtis introduced the Prediction Markets Are Gambling Act (S.4160) to ban sports betting and casino-style gambling contracts.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "The Death Bets Act’s Senate cosponsors Adam Schiff (D-CA) and John Curtis (R-UT) have also introduced the Prediction Markets Are Gambling Act (S.4160) to ban sports betting and casino-style gambling contracts that make up the vast majority of activity on prediction markets."
+        }
+      ]
+    },
+    {
+      "claim": "A CFTC report stated that through September, sports wagers and parlays accounted for about 86 percent of prediction market trading volume this year.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "A recent report from the CFTC said that through September, sports wagers and parlays accounted for about 86 percent of prediction market trading volume this year."
+        }
+      ]
+    },
+    {
+      "claim": "John Curtis stated in November when S.4035 passed the Senate unanimously that these platforms must not be allowed to exploit federal financial regulations to circumvent state and tribal gambling laws.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "Curtis said in November when S.4035 passed the Senate unanimously that “These platforms must not be allowed to exploit federal financial regulations to circumvent state and tribal gambling laws."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "White House announced that the president has signed new legislation widening the bans on what contracts CFTC-registered prediction markets can offer.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer."
+        },
+        {
+          "url": "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
+          "quote": "President Donald Trump has signed the Death Bets Act into law. That means prediction markets are now not allowed to offer bets related to war and other military action, terrorism, assassination and the deaths of people."
+        }
+      ]
+    },
+    {
+      "claim": "The Death Bets Act (S.4035) codifies specific restrictions and adds new language covering contracts reasonably expected to resolve principally based on the death of an individual.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "backers have said the Death Bets Act (S.4035) codifies these specific restrictions and adds new language that widens the restriction to cover any contract that “at the time of listing, is reasonably expected to resolve principally based on a death of an individual.”"
+        },
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the Death Bets Act (S.4035) codifies these specific restrictions and adds new language that widens the restriction to cover any contract that “at the time of listing, is reasonably expected to resolve principally based on a death of an individual.”"
+        }
+      ]
+    },
+    {
+      "claim": "Analytics firm BETINT flagged 61 brand new Polymarket accounts with well-timed wagers tied to the US strike on Cuba.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "this week the analytics firm BETINT flagged 61 brand new Polymarket accounts with incredibly well-timed wagers tied to the US strike on Cuba."
+        },
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "Even more recently, this week the analytics firm BETINT flagged 61 brand new Polymarket accounts with incredibly well-timed wagers tied to the US strike on Cuba."
+        }
+      ]
+    },
+    {
+      "claim": "Kalshi referenced the new law in a filing to the Supreme Court arguing that it undermines arguments by states like Nevada that they should regulate sports wagers.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "Politico reports that Kalshi already referenced the new law in a filing to the Supreme Court yesterday (PDF), arguing that it undermines arguments by states like Nevada that they should be allowed to regulate wagers on sports instead of the CFTC."
+        }
+      ]
+    },
+    {
+      "claim": "Senators Adam Schiff and John Curtis introduced the Prediction Markets Are Gambling Act (S.4160) to ban sports betting and casino-style gambling contracts.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "The Death Bets Act’s Senate cosponsors Adam Schiff (D-CA) and John Curtis (R-UT) have also introduced the Prediction Markets Are Gambling Act (S.4160) to ban sports betting and casino-style gambling contracts that make up the vast majority of activity on prediction markets."
+        }
+      ]
+    },
+    {
+      "claim": "A CFTC report stated that through September, sports wagers and parlays accounted for about 86 percent of prediction market trading volume this year.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "A recent report from the CFTC said that through September, sports wagers and parlays accounted for about 86 percent of prediction market trading volume this year."
+        }
+      ]
+    },
+    {
+      "claim": "John Curtis stated in November when S.4035 passed the Senate unanimously that these platforms must not be allowed to exploit federal financial regulations to circumvent state and tribal gambling laws.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "quote": "Curtis said in November when S.4035 passed the Senate unanimously that “These platforms must not be allowed to exploit federal financial regulations to circumvent state and tribal gambling laws."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.theverge.com/news/1063637/death-bets-prediction-market-law": 2415,
+    "https://www.engadget.com/2360764/trump-signs-death-bets-act/": 2377
+  }
+}

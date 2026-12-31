@@ -1,0 +1,44 @@
+{
+  "duration": 19.44,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Başkan Trump Ölüm Bahisleri Yasası'nı Onayladı",
+      "body": "CFTC kayıtlı tahmin piyasalarına yeni yasal kısıtlamalar getirildi."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "S.4035 Neleri Yasaklıyor?",
+      "body": "Başkan Donald Trump, savaş, askeri eylem, terör, suikast ve insan ölümleriyle ilgili bahisleri yasaklayan yasayı imzaladı."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Kalshi'nin Hamlesi",
+      "body": "Kalshi, yeni yasayı Yüksek Mahkeme'ye sunduğu dilekçede referans gösterdi."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Federal Düzenlemeler",
+      "body": "John Curtis, platformların federal finans düzenlemelerini kullanarak eyalet yasalarını delmesine izin verilmemesi gerektiğini belirtti."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    8.813333333333333,
+    14.126666666666667,
+    19.44
+  ],
+  "probe": {
+    "duration": 19.44,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2295840
+  },
+  "music": true,
+  "orig_audio": false
+}
