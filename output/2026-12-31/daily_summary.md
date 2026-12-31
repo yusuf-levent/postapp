@@ -5,4 +5,4 @@
 - ✅ `15:00` [news] Başkan Trump Ölüm Bahisleri Yasası'nı Onayladı — 6/6 platform
 - ✅ `18:00` [news] Snapchat çocuk güvenliği için 350 milyon dolar ödeyecek — 6/6 platform
 - ✅ `20:00` [edu] Yapay Zeka Veri Merkezleri Enerji Altyapısını Dönüştürüyor — 6/6 platform
-- ⚠️ `21:00` [news] ABD, Çin menşeli araçlara 2042 yılına kadar yasak getirdi — 3/6 platform
+- ⚠️ `21:00` [news] ABD, Çin menşeli araçlara 2042 yılına kadar yasak getirdi — 4/6 platform
