@@ -1,0 +1,38 @@
+{
+  "pipeline_version": 2,
+  "slot": "21:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 130.8,
+  "candidates_tried": 2,
+  "gemini_calls": 28,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 19,
+    "gemini-3.1-flash-lite": 7
+  },
+  "canonical_url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+  "entities": [
+    "US Government",
+    "Donald Trump",
+    "Xi Jinping",
+    "White House",
+    "Commerce Department",
+    "Mao Ning",
+    "Connected Vehicle Security Act"
+  ],
+  "event_type": "legislation_signing",
+  "topic": "security",
+  "primary_entity": "US Government",
+  "event_key": "us_ban_chinese_cars_market_security",
+  "editorial": {
+    "index": 9,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 0,
+    "topic": "other",
+    "primary_entity": "US Government",
+    "event_key": "us_ban_chinese_cars_market_security",
+    "reason": "ABD'nin ulusal güvenlik gerekçesiyle Çinli otomobillerin pazara girmesini yasaklayan yasa tasarısını imzalaması."
+  },
+  "generated_at": "2026-12-31T21:06:41+03:00"
+}

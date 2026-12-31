@@ -1,0 +1,44 @@
+{
+  "duration": 13.161667,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "ABD, Çin menşeli araçlara 2042 yılına kadar yasak getirdi",
+      "body": "Connected Vehicle Security Act kapsamında Çinli araçlara yönelik yeni kısıtlamalar yürürlüğe girdi."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Connected Vehicle Security Act",
+      "body": "17 Aralık'ta kabul edilen yasa, Çin menşeli araçların ABD pazarındaki satışını en az 2042 yılına kadar durduruyor."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Kademeli Vergi Artışı",
+      "body": "1 Ocak'tan itibaren ithal edilen rafine bakır ve alaşımlarına %15 gümrük vergisi uygulanacak; bu oran bir yıl sonra %30'a çıkacak."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Piyasa Tepkisi",
+      "body": "Gümrük vergisi haberinin ardından Şanghay Vadeli İşlemler Borsası'nda bakır fiyatlarında belirgin bir yükseliş gözlendi."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.29041675,
+    6.5808335,
+    9.87125025,
+    13.161667
+  ],
+  "probe": {
+    "duration": 13.166016,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 3370602
+  },
+  "music": true,
+  "orig_audio": false
+}
