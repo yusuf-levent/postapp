@@ -1,0 +1,44 @@
+{
+  "pipeline_version": 2,
+  "slot": "12:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 135.7,
+  "candidates_tried": 2,
+  "gemini_calls": 30,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 16,
+    "gemini-3.1-flash-lite": 13
+  },
+  "canonical_url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+  "entities": [
+    "US Congress",
+    "Elon Musk",
+    "Mark Zuckerberg",
+    "Sam Altman",
+    "Dario Amodei",
+    "Sundar Pichai",
+    "Frank Pallone",
+    "SpaceX",
+    "Meta",
+    "OpenAI",
+    "Anthropic",
+    "Google",
+    "House Energy and Commerce Committee"
+  ],
+  "event_type": "congressional_hearing",
+  "topic": "ai",
+  "primary_entity": "US Congress",
+  "event_key": "us_congress_ai_safety_ceo_testimony_feb_2027",
+  "editorial": {
+    "index": 5,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 0,
+    "topic": "ai",
+    "primary_entity": "US Congress",
+    "event_key": "us_congress_ai_safety_ceo_testimony_feb_2027",
+    "reason": "Elon Musk, Sam Altman ve diğer büyük teknoloji liderlerinin Kongre'de yapacağı yapay zeka güvenliği oturumu sektör için önemli bir regülasyon gelişmesi."
+  },
+  "generated_at": "2026-12-31T12:06:42+03:00"
+}

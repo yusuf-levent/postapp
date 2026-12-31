@@ -26371,5 +26371,101 @@
     "topic": "security",
     "primary_entity": "Google",
     "event_key": "google_gemini_ai_code_breach_fbi_investigation"
+  },
+  {
+    "id": "2026-12-31-1200",
+    "date": "2026-12-31",
+    "slot": "12:00",
+    "type": "news",
+    "title_tr": "Teknoloji Liderleri Kongre'de İfade Verecek",
+    "original_title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+    "source_urls": [
+      "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/"
+    ],
+    "canonical_url": "https://engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety",
+    "entities": [
+      "US Congress",
+      "Elon Musk",
+      "Mark Zuckerberg",
+      "Sam Altman",
+      "Dario Amodei",
+      "Sundar Pichai",
+      "Frank Pallone",
+      "SpaceX",
+      "Meta",
+      "OpenAI",
+      "Anthropic",
+      "Google",
+      "House Energy and Commerce Committee"
+    ],
+    "event_type": "congressional_hearing",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2026-12-31T12:06:42+03:00",
+    "verified_claims_count": 3,
+    "topic": "ai",
+    "primary_entity": "US Congress",
+    "event_key": "us_congress_ai_safety_ceo_testimony_feb_2027"
   }
 ]
