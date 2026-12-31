@@ -4,4 +4,4 @@
 - ✅ `12:00` [news] Teknoloji Liderleri Kongre'de İfade Verecek — 6/6 platform
 - ✅ `15:00` [news] Başkan Trump Ölüm Bahisleri Yasası'nı Onayladı — 6/6 platform
 - ✅ `18:00` [news] Snapchat çocuk güvenliği için 350 milyon dolar ödeyecek — 6/6 platform
-- ⚠️ `20:00` [edu] Yapay Zeka Veri Merkezleri Enerji Altyapısını Dönüştürüyor — 5/6 platform
+- ✅ `20:00` [edu] Yapay Zeka Veri Merkezleri Enerji Altyapısını Dönüştürüyor — 6/6 platform
