@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Yapay Zeka Veri Merkezleri Enerji Altyapısını Dönüştürüyor",
+      "body": "Büyük ölçekli yapay zeka projelerinin enerji talebi, elektrik şebekelerinde yeni yatırımları zorunlu kılıyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Devasa Ölçekli Projeler",
+      "body": "Meta'nın Louisiana'daki veri merkezi projesi, başlangıçta 27 milyar dolarlık bir yatırımdı. Ancak projenin ölçeği büyüdükçe maliyet 50 milyar dolara ulaştı ve New Orleans'ın toplam elektrik talebinin dört katına ihtiyaç duyar hale geldi."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Nükleer Enerjiye Dönüş",
+      "body": "Google, enerji ihtiyacını sürdürülebilir yollarla karşılamak adına 2020 yılında fırtına hasarı nedeniyle kapanan bir nükleer santrali 2025 yılında yeniden faaliyete geçirme planını açıkladı."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Colossus Örneği",
+      "body": "SpaceX, Memphis, Tennessee'de kurduğu Colossus adlı yapay zeka eğitim süper bilgisayarını sadece 122 günde tamamlayarak altyapı kurulum hızında yeni bir standart belirledi."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 3526379
+  },
+  "music": true,
+  "orig_audio": false
+}
