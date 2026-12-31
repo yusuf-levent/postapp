@@ -1,0 +1,75 @@
+{
+  "cover": {
+    "category_label": "SİBER GÜVENLİK",
+    "title": "FBI, Google'ın Yapay Zeka Kodlarının Çalınmasını Araştırıyor",
+    "highlight_words": [
+      "Google",
+      "Kodların",
+      "Araştırıyor"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "Gemini modellerinin kodları siber saldırıda hedef alındı.",
+    "source_tags": [
+      "THE VERGE",
+      "BBC NEWS"
+    ]
+  },
+  "context": {
+    "heading": "Saldırının Detayları",
+    "cards": [
+      {
+        "card_title": "Zaman Aralıkları",
+        "card_body": "Siber saldırı 24 ve 25 Aralık tarihlerinde dijital test ortamında gerçekleşti."
+      },
+      {
+        "card_title": "Hedefteki Modeller",
+        "card_body": "Kasım ayında piyasaya sürülen Gemini 4 Hydrogen ve Gemini 4 Carbon modelleri hedef alındı."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "2 MODEL",
+    "stat_caption": "Siber saldırıda kod kopyaları elde edilen Gemini yapay zeka modelleri.",
+    "stat_quote": "Google said that copies of code from its Gemini 4 Hydrogen and Gemini 4 Carbon models were obtained by the infiltrator."
+  },
+  "details": {
+    "heading": "Nasıl Gerçekleşti?",
+    "cards": [
+      {
+        "card_title": "Kimlik Bilgileri",
+        "card_body": "Saldırganlar bir Google çalışanının kimlik bilgilerini ve bir açığı kullanarak sisteme sızdı."
+      },
+      {
+        "card_title": "Güvenlik Müdahalesi",
+        "card_body": "Google güvenlik ekipleri saldırganın test ortamına erişimini kısa sürede bloke etti."
+      },
+      {
+        "card_title": "Resmi Açıklama",
+        "card_body": "Google, saldırıyı SEC dosyalamasında maddi siber güvenlik olayları olarak tanımladı."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Mevcut Durum",
+    "cards": [
+      {
+        "card_title": "Veri Güvenliği",
+        "card_body": "Müşteri, kullanıcı veya eğitim verilerine yetkisiz erişim olduğuna dair bir bulgu yok."
+      },
+      {
+        "card_title": "Model Bütünlüğü",
+        "card_body": "Modeller üzerinde herhangi bir manipülasyon veya içeriden katılım işareti bulunmuyor."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Yapay zeka kodlarının korunmasında şirketler siber güvenlik önlemlerini nasıl artırmalı?",
+    "reminder_line": "Teknoloji dünyasındaki gelişmeleri kaçırmamak için bizi takipte kalın."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Google</title><path d=\"M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z\"/></svg>"
+}

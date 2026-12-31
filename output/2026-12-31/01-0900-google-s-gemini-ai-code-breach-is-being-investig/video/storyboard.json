@@ -1,0 +1,44 @@
+{
+  "duration": 12.32,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "FBI, Google'ın Yapay Zeka Kodlarının Çalınmasını Araştırıyor",
+      "body": "Gemini modellerinin kodları siber saldırıda hedef alındı."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Zaman Aralıkları",
+      "body": "Siber saldırı 24 ve 25 Aralık tarihlerinde dijital test ortamında gerçekleşti."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Kimlik Bilgileri",
+      "body": "Saldırganlar bir Google çalışanının kimlik bilgilerini ve bir açığı kullanarak sisteme sızdı."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Veri Güvenliği",
+      "body": "Müşteri, kullanıcı veya eğitim verilerine yetkisiz erişim olduğuna dair bir bulgu yok."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.08,
+    6.16,
+    9.24,
+    12.32
+  ],
+  "probe": {
+    "duration": 12.333333,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1518788
+  },
+  "music": true,
+  "orig_audio": false
+}

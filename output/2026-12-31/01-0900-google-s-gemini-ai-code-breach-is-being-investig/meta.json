@@ -1,0 +1,36 @@
+{
+  "pipeline_version": 2,
+  "slot": "09:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 138.9,
+  "candidates_tried": 1,
+  "gemini_calls": 20,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 20
+  },
+  "canonical_url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+  "entities": [
+    "Google",
+    "Gemini",
+    "FBI",
+    "Financial Times",
+    "The Verge",
+    "SEC"
+  ],
+  "event_type": "cybersecurity_breach",
+  "topic": "security",
+  "primary_entity": "Google",
+  "event_key": "google_gemini_ai_code_breach_fbi_investigation",
+  "editorial": {
+    "index": 2,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 6,
+    "topic": "security",
+    "primary_entity": "Google",
+    "event_key": "google_gemini_ai_code_breach_fbi_investigation",
+    "reason": "Google'ın Gemini AI kodlarının çalınmasıyla ilgili FBI soruşturması ciddi bir siber güvenlik olayıdır."
+  },
+  "generated_at": "2026-12-31T09:05:30+03:00"
+}

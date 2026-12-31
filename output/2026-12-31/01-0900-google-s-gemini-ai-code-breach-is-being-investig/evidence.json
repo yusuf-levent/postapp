@@ -1,0 +1,369 @@
+{
+  "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+  "canonical_url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+  "source_names": [
+    "The Verge",
+    "BBC News – Technology"
+  ],
+  "checked_at": "2026-12-31T09:03:46+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "FBI, Google'a düzenlenen ve iki Gemini yapay zeka modeline ait kodların çalınmasına yol açan siber saldırıyı araştırıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "quote": "Google says it is working with the Federal Bureau of Investigation (FBI) to \"investigate the incident and identify the attacker\"."
+        }
+      ]
+    },
+    {
+      "claim": "Siber saldırı 24 ve 25 Aralık tarihlerinde gerçekleşti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "The attack took place on December 24th and 25th, according to a blog post published by Google yesterday"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "quote": "The firm experienced a \"cyber intrusion\" on 24 and 25 December into a digital testing environment hosting its Gemini models"
+        }
+      ]
+    },
+    {
+      "claim": "Saldırganlar, Google çalışanının kimlik bilgilerini kullanarak bir açığı istismar etti ve Gemini 4 Hydrogen ile Gemini 4 Carbon modellerinin kod kopyalarını elde etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "Google said that “copies of code” from its Gemini 4 Hydrogen and Gemini 4 Carbon models were obtained by the infiltrator by exploiting a vulnerability using Google employee credentials."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "quote": "The attacker exploited a vulnerability involving an employee's credential - such as a password - to obtain copies of Gemini 4 Hydrogen and Carbon code"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "quote": "The attacker exploited a vulnerability involving an employee's credential - such as a password - to obtain copies of Gemini 4 Hydrogen and Carbon code, according to the post."
+        }
+      ]
+    },
+    {
+      "claim": "Google, SEC dosyalamasında saldırıyı maddi siber güvenlik olayları olarak tanımladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "The company described the attack as “material cybersecurity incidents” in its SEC filing."
+        }
+      ]
+    },
+    {
+      "claim": "Gemini 4 Hydrogen ve Carbon modelleri Kasım 2026'da piyasaya sürüldü.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "Gemini 4 Hydrogen and Carbon were both released in November 2026."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "quote": "The two models were released in November"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "quote": "The two models were released in November, though the codes were kept secret by Google, which is part of technology group Alphabet."
+        }
+      ]
+    },
+    {
+      "claim": "Google, Gemini Carbon modelinin şirketin bugüne kadarki en güçlü siber güvenlik yeteneklerini sağladığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "Google says that Gemini Carbon provides its “strongest cybersecurity capabilities to date.”"
+        }
+      ]
+    },
+    {
+      "claim": "Google, güvenlik ekiplerinin saldırganın test ortamına erişimini bloke ettiğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "“Our security teams blocked the attacker’s access to the testing environment."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "quote": "Google's security teams managed to block the attacker's access to the testing environment"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "quote": "Google's security teams managed to block the attacker's access to the testing environment and there are no signs of tampering with any model or unauthorised access to customer data"
+        }
+      ]
+    },
+    {
+      "claim": "Google, model manipülasyonu, içeriden katılım veya müşteri, kullanıcı ya da eğitim verilerine yetkisiz erişim olduğuna dair bir bulgu olmadığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data,"
+        },
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data,” Google said in the attack disclosure."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "FBI, Google'a düzenlenen ve iki Gemini yapay zeka modeline ait kodların çalınmasına yol açan siber saldırıyı araştırıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "quote": "Google says it is working with the Federal Bureau of Investigation (FBI) to \"investigate the incident and identify the attacker\"."
+        }
+      ]
+    },
+    {
+      "claim": "Siber saldırı 24 ve 25 Aralık tarihlerinde gerçekleşti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "The attack took place on December 24th and 25th, according to a blog post published by Google yesterday"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "quote": "The firm experienced a \"cyber intrusion\" on 24 and 25 December into a digital testing environment hosting its Gemini models"
+        }
+      ]
+    },
+    {
+      "claim": "Saldırganlar, Google çalışanının kimlik bilgilerini kullanarak bir açığı istismar etti ve Gemini 4 Hydrogen ile Gemini 4 Carbon modellerinin kod kopyalarını elde etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "Google said that “copies of code” from its Gemini 4 Hydrogen and Gemini 4 Carbon models were obtained by the infiltrator by exploiting a vulnerability using Google employee credentials."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "quote": "The attacker exploited a vulnerability involving an employee's credential - such as a password - to obtain copies of Gemini 4 Hydrogen and Carbon code"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "quote": "The attacker exploited a vulnerability involving an employee's credential - such as a password - to obtain copies of Gemini 4 Hydrogen and Carbon code, according to the post."
+        }
+      ]
+    },
+    {
+      "claim": "Google, SEC dosyalamasında saldırıyı maddi siber güvenlik olayları olarak tanımladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "The company described the attack as “material cybersecurity incidents” in its SEC filing."
+        }
+      ]
+    },
+    {
+      "claim": "Gemini 4 Hydrogen ve Carbon modelleri Kasım 2026'da piyasaya sürüldü.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "Gemini 4 Hydrogen and Carbon were both released in November 2026."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "quote": "The two models were released in November"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "quote": "The two models were released in November, though the codes were kept secret by Google, which is part of technology group Alphabet."
+        }
+      ]
+    },
+    {
+      "claim": "Google, Gemini Carbon modelinin şirketin bugüne kadarki en güçlü siber güvenlik yeteneklerini sağladığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "Google says that Gemini Carbon provides its “strongest cybersecurity capabilities to date.”"
+        }
+      ]
+    },
+    {
+      "claim": "Google, güvenlik ekiplerinin saldırganın test ortamına erişimini bloke ettiğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "“Our security teams blocked the attacker’s access to the testing environment."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "quote": "Google's security teams managed to block the attacker's access to the testing environment"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "quote": "Google's security teams managed to block the attacker's access to the testing environment and there are no signs of tampering with any model or unauthorised access to customer data"
+        }
+      ]
+    },
+    {
+      "claim": "Google, model manipülasyonu, içeriden katılım veya müşteri, kullanıcı ya da eğitim verilerine yetkisiz erişim olduğuna dair bir bulgu olmadığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data,"
+        },
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data,” Google said in the attack disclosure."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "FBI, Google'a düzenlenen ve iki Gemini yapay zeka modeline ait kodların çalınmasına yol açan siber saldırıyı araştırıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "quote": "Google says it is working with the Federal Bureau of Investigation (FBI) to \"investigate the incident and identify the attacker\"."
+        }
+      ]
+    },
+    {
+      "claim": "Siber saldırı 24 ve 25 Aralık tarihlerinde gerçekleşti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "The attack took place on December 24th and 25th, according to a blog post published by Google yesterday"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "quote": "The firm experienced a \"cyber intrusion\" on 24 and 25 December into a digital testing environment hosting its Gemini models"
+        }
+      ]
+    },
+    {
+      "claim": "Saldırganlar, Google çalışanının kimlik bilgilerini kullanarak bir açığı istismar etti ve Gemini 4 Hydrogen ile Gemini 4 Carbon modellerinin kod kopyalarını elde etti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "Google said that “copies of code” from its Gemini 4 Hydrogen and Gemini 4 Carbon models were obtained by the infiltrator by exploiting a vulnerability using Google employee credentials."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "quote": "The attacker exploited a vulnerability involving an employee's credential - such as a password - to obtain copies of Gemini 4 Hydrogen and Carbon code"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "quote": "The attacker exploited a vulnerability involving an employee's credential - such as a password - to obtain copies of Gemini 4 Hydrogen and Carbon code, according to the post."
+        }
+      ]
+    },
+    {
+      "claim": "Google, SEC dosyalamasında saldırıyı maddi siber güvenlik olayları olarak tanımladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "The company described the attack as “material cybersecurity incidents” in its SEC filing."
+        }
+      ]
+    },
+    {
+      "claim": "Gemini 4 Hydrogen ve Carbon modelleri Kasım 2026'da piyasaya sürüldü.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "Gemini 4 Hydrogen and Carbon were both released in November 2026."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "quote": "The two models were released in November"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "quote": "The two models were released in November, though the codes were kept secret by Google, which is part of technology group Alphabet."
+        }
+      ]
+    },
+    {
+      "claim": "Google, Gemini Carbon modelinin şirketin bugüne kadarki en güçlü siber güvenlik yeteneklerini sağladığını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "Google says that Gemini Carbon provides its “strongest cybersecurity capabilities to date.”"
+        }
+      ]
+    },
+    {
+      "claim": "Google, güvenlik ekiplerinin saldırganın test ortamına erişimini bloke ettiğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "“Our security teams blocked the attacker’s access to the testing environment."
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "quote": "Google's security teams managed to block the attacker's access to the testing environment"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "quote": "Google's security teams managed to block the attacker's access to the testing environment and there are no signs of tampering with any model or unauthorised access to customer data"
+        }
+      ]
+    },
+    {
+      "claim": "Google, model manipülasyonu, içeriden katılım veya müşteri, kullanıcı ya da eğitim verilerine yetkisiz erişim olduğuna dair bir bulgu olmadığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data,"
+        },
+        {
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "quote": "There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data,” Google said in the attack disclosure."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi": 2653,
+    "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss": 5188
+  }
+}
