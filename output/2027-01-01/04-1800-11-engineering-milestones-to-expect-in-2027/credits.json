@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://spectrum.ieee.org/media-library/image.png?id=68942355&width=1200&height=600&coordinates=0%2C77%2C0%2C77",
+      "local_path": "/home/runner/work/postapp/postapp/output/2027-01-01/04-1800-11-engineering-milestones-to-expect-in-2027/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+      "width": 1200,
+      "height": 600,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pexels",
+      "url": "https://videos.pexels.com/video-files/8540005/8540005-hd_1080_2048_25fps.mp4",
+      "license": "Pexels License",
+      "author": "kaboompics",
+      "credit_url": "https://www.pexels.com/video/close-up-of-an-erlenmeyer-flask-8540005/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Future Cha Cha",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Future%20Cha%20Cha.mp3"
+    }
+  ]
+}

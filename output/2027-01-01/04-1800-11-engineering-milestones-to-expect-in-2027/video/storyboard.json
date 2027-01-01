@@ -1,0 +1,44 @@
+{
+  "duration": 9.52,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "2027 Yılında Beklenen 2027 Kritik Gelişmeler",
+      "body": "Teknoloji dünyasının geleceğini şekillendirecek önemli projeler ve tarihler belli oldu."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Enerji ve Uzay",
+      "body": "Commonwealth Fusion Systems, Sparc test reaktörünü devreye almayı planlarken, ISRO ise Gaganyaan-4 görevine hazırlanıyor."
+    },
+    {
+      "label": "DETAY",
+      "heading": "İşlemci Üretimi",
+      "body": "Japon hükümeti destekli Rapidus konsorsiyumu, 2 nanometre düğümünde tam ölçekli işlemci üretimine başlamayı hedefliyor."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Mobil Cihazlar",
+      "body": "İnce soğutma teknolojileri, akıllı telefon ve giyilebilir cihazların tasarımında daha kompakt çözümler sunacak."
+    }
+  ],
+  "bounds": [
+    0.0,
+    2.38,
+    4.76,
+    7.14,
+    9.52
+  ],
+  "probe": {
+    "duration": 9.533008,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2032492
+  },
+  "music": true,
+  "orig_audio": false
+}

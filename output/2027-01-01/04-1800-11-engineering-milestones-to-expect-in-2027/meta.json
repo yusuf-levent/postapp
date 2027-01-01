@@ -1,0 +1,37 @@
+{
+  "pipeline_version": 2,
+  "slot": "18:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 168.5,
+  "candidates_tried": 2,
+  "gemini_calls": 35,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 3,
+    "gemini-3.1-flash-lite": 31
+  },
+  "canonical_url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+  "entities": [
+    "Commonwealth Fusion Systems",
+    "Sparc",
+    "Chinese Academy of Sciences",
+    "Experimental Advanced Superconducting Tokamak",
+    "EAST",
+    "International Bureau of Weights and Measures"
+  ],
+  "event_type": "technological_milestone_prediction",
+  "topic": "science",
+  "primary_entity": "Commonwealth Fusion Systems",
+  "event_key": "fusion_reactor_net_energy_milestones_2027",
+  "editorial": {
+    "index": 8,
+    "publishable": true,
+    "importance": 8,
+    "education_value": 9,
+    "topic": "science",
+    "primary_entity": "Commonwealth Fusion Systems",
+    "event_key": "fusion_reactor_net_energy_milestones_2027",
+    "reason": "2027 yılında nükleer füzyon reaktörlerinin net enerji üretimi ve kendi kendine sürdürülebilir ateşleme testleri için kritik bir mühendislik eşiği."
+  },
+  "generated_at": "2027-01-01T18:06:28+03:00"
+}
