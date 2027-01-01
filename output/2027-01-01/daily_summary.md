@@ -4,4 +4,4 @@
 - ✅ `12:00` [news] California'da yeni yasa: Tarayıcılar veri reddi sunacak — 6/6 platform
 - ✅ `15:00` [news] Jeotermal enerji sektörü büyük bir ivme kazanıyor — 6/6 platform
 - ✅ `18:00` [news] 2027 Yılında Beklenen 2027 Kritik Gelişmeler — 6/6 platform
-- ⚠️ `20:00` [edu] Anthropic, Claude Veri Paylaşım Hatasını Açıkladı — 3/6 platform
+- ⚠️ `20:00` [edu] Anthropic, Claude Veri Paylaşım Hatasını Açıkladı — 5/6 platform
