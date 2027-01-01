@@ -1,0 +1,44 @@
+{
+  "duration": 22.0,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Jeotermal enerji sektörü büyük bir ivme kazanıyor",
+      "body": "Yeni sondaj teknikleri ve yatırımlarla jeotermal enerji şebekeleri dönüştürüyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Petrol ve Gazdan Transfer",
+      "body": "2017'de kurulan Fervo Energy, petrol ve gaz sektöründeki sondaj tekniklerini kullanarak jeotermal kaynakları erişilebilir kılıyor."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Fervo Energy Halka Arzı",
+      "body": "Fervo Energy, bu yıl gerçekleştirdiği halka arz ile yaklaşık 2 milyar dolar gelir elde etti."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Cape Station Kapasitesi",
+      "body": "Fervo Energy, Utah'taki Cape Station sahasının 8,4 gigavata kadar elektrik üretebileceğini öngörüyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    9.666666666666668,
+    15.833333333333334,
+    22.0
+  ],
+  "probe": {
+    "duration": 22.0,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2197655
+  },
+  "music": true,
+  "orig_audio": false
+}
