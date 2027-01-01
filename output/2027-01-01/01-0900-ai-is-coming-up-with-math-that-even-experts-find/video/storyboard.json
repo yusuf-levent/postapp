@@ -1,0 +1,44 @@
+{
+  "duration": 16.566667,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Yapay Zeka Ajanları Matematikte Yeni Bir Dönem Başlatıyor",
+      "body": "OpenAI ajanları, Riemann hipotezi üzerinde çalışarak bilimsel keşiflere imza atıyor."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "OpenAI'ın Yeni Görevi",
+      "body": "OpenAI, yapay zeka ajanlarını matematik ve bilgisayar bilimlerinde yeni buluşlar yapmaları için özel olarak görevlendirdi."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Anthropic'in Hamlesi",
+      "body": "OpenAI'dan üç hafta önce bir Anthropic araştırmacısı, Claude yazılımını kullanarak Riemann hipotezi için bir kanıt sunduğunu duyurdu."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Fikirlerin Dönüşümü",
+      "body": "Steven Johnson, çoğu fikrin eskilerin bir remiksi olduğunu belirterek, Gutenberg'in matbaayı şarap presinden esinlenerek bulmasını örnek gösteriyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    7.855555666666667,
+    12.211111333333333,
+    16.566667
+  ],
+  "probe": {
+    "duration": 16.567,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2381406
+  },
+  "music": true,
+  "orig_audio": false
+}

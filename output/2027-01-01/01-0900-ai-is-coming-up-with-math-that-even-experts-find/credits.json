@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
+      "local_path": "/home/runner/work/postapp/postapp/output/2027-01-01/01-0900-ai-is-coming-up-with-math-that-even-experts-find/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "width": 1200,
+      "height": 900,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pexels",
+      "url": "https://videos.pexels.com/video-files/5752045/5752045-hd_1080_1920_30fps.mp4",
+      "license": "Pexels License",
+      "author": "Artem Podrez",
+      "credit_url": "https://www.pexels.com/video/close-up-view-of-a-microscope-5752045/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Desert of Lost Souls",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Desert%20of%20Lost%20Souls.mp3"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "pipeline_version": 2,
+  "slot": "09:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 125.9,
+  "candidates_tried": 2,
+  "gemini_calls": 27,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 15,
+    "gemini-3.1-flash-lite": 10
+  },
+  "canonical_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+  "entities": [
+    "TechCrunch",
+    "OpenAI",
+    "Anthropic",
+    "Claude",
+    "Alessandro Masullo",
+    "James Maynard",
+    "Terence Tao",
+    "Stanford",
+    "Oxford",
+    "UCLA",
+    "New York Times"
+  ],
+  "event_type": "research_result",
+  "topic": "ai",
+  "primary_entity": "TechCrunch",
+  "event_key": "ai_novel_mathematics_discovery_research",
+  "editorial": {
+    "index": 19,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 8,
+    "topic": "ai",
+    "primary_entity": "TechCrunch",
+    "event_key": "ai_novel_mathematics_discovery_research",
+    "reason": "Yapay zekanın uzmanlar tarafından bile alışılmadık bulunan yeni matematik türleri üretmesi bilimsel açıdan kayda değer."
+  },
+  "generated_at": "2027-01-01T09:05:26+03:00"
+}

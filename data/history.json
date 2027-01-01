@@ -26825,5 +26825,99 @@
     "topic": "security",
     "primary_entity": "US Government",
     "event_key": "us_ban_chinese_cars_market_security"
+  },
+  {
+    "id": "2027-01-01-0900",
+    "date": "2027-01-01",
+    "slot": "09:00",
+    "type": "news",
+    "title_tr": "Yapay Zeka Ajanları Matematikte Yeni Bir Dönem Başlatıyor",
+    "original_title": "AI is coming up with math that even experts find strange",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+    ],
+    "canonical_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+    "entities": [
+      "TechCrunch",
+      "OpenAI",
+      "Anthropic",
+      "Claude",
+      "Alessandro Masullo",
+      "James Maynard",
+      "Terence Tao",
+      "Stanford",
+      "Oxford",
+      "UCLA",
+      "New York Times"
+    ],
+    "event_type": "research_result",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2027-01-01T09:05:26+03:00",
+    "verified_claims_count": 8,
+    "topic": "ai",
+    "primary_entity": "TechCrunch",
+    "event_key": "ai_novel_mathematics_discovery_research"
   }
 ]
