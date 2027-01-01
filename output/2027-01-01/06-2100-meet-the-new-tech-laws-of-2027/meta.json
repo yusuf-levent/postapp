@@ -1,0 +1,39 @@
+{
+  "pipeline_version": 2,
+  "slot": "21:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 138.6,
+  "candidates_tried": 3,
+  "gemini_calls": 37,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 19,
+    "gemini-3.1-flash-lite": 16
+  },
+  "canonical_url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+  "entities": [
+    "The Verge",
+    "Gavin Newsom",
+    "California",
+    "New York",
+    "AB 2713",
+    "AB 853",
+    "California AI Transparency Act",
+    "Facebook"
+  ],
+  "event_type": "legislation_enactment",
+  "topic": "software",
+  "primary_entity": "The Verge",
+  "event_key": "tech_laws_regulations_2027_ai_social_media",
+  "editorial": {
+    "index": 0,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 6,
+    "topic": "software",
+    "primary_entity": "The Verge",
+    "event_key": "tech_laws_regulations_2027_ai_social_media",
+    "reason": "Yeni yılda yürürlüğe giren yapay zeka ve sosyal medya düzenlemeleri, sektör için önemli kısıtlamalar ve kurallar getiriyor."
+  },
+  "generated_at": "2027-01-01T21:05:08+03:00"
+}

@@ -27278,5 +27278,96 @@
     "topic": "security",
     "primary_entity": "Anthropic",
     "event_key": "anthropic_unintentional_data_sharing_sift"
+  },
+  {
+    "id": "2027-01-01-2100",
+    "date": "2027-01-01",
+    "slot": "21:00",
+    "type": "news",
+    "title_tr": "ABD'de Yeni Teknoloji Yasaları Yürürlüğe Girdi",
+    "original_title": "Meet the new tech laws of 2027",
+    "source_urls": [
+      "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+    ],
+    "canonical_url": "https://theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "entities": [
+      "The Verge",
+      "Gavin Newsom",
+      "California",
+      "New York",
+      "AB 2713",
+      "AB 853",
+      "California AI Transparency Act",
+      "Facebook"
+    ],
+    "event_type": "legislation_enactment",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2027-01-01T21:05:08+03:00",
+    "verified_claims_count": 7,
+    "topic": "software",
+    "primary_entity": "The Verge",
+    "event_key": "tech_laws_regulations_2027_ai_social_media"
   }
 ]

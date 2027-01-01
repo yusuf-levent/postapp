@@ -1,0 +1,44 @@
+{
+  "duration": 9.708333,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "ABD'de Yeni Teknoloji Yasaları Yürürlüğe Girdi",
+      "body": "Veri merkezlerinden sosyal medya algoritmalarına kadar kritik düzenlemeler başladı."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Takvimler Belirlendi",
+      "body": "New York'taki sosyal medya algoritmik akış kuralları 25 Ocak'ta, diğer birçok teknoloji yasası ise 1 Ocak'ta yürürlüğe girdi."
+    },
+    {
+      "label": "DETAY",
+      "heading": "RAISE Yasası Kapsamı",
+      "body": "New York'taki RAISE Yasası, yıllık brüt geliri 500 milyon dolar veya daha az olan model geliştiricilerini kapsam dışı bıraktı."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Gençler İçin Güvenli Akış",
+      "body": "New York'ta 18 yaş altı gençler için bağımlılık yapıcı akışları yasaklayan SAFE for Kids Yasası 25 Ocak'ta yürürlüğe giriyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    2.42708325,
+    4.8541665,
+    7.28124975,
+    9.708333
+  ],
+  "probe": {
+    "duration": 9.733333,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1898003
+  },
+  "music": true,
+  "orig_audio": false
+}
