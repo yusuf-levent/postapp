@@ -1,0 +1,38 @@
+{
+  "pipeline_version": 2,
+  "slot": "12:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 128.6,
+  "candidates_tried": 2,
+  "gemini_calls": 25,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 9,
+    "gemini-3.1-flash-lite": 14
+  },
+  "canonical_url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+  "entities": [
+    "Engadget",
+    "California",
+    "Opt Me Out Act",
+    "SB 566",
+    "CPPA",
+    "CCPA",
+    "Google"
+  ],
+  "event_type": "legislation_enactment",
+  "topic": "software",
+  "primary_entity": "Engadget",
+  "event_key": "browser_privacy_switch_mandatory_regulation_2027",
+  "editorial": {
+    "index": 13,
+    "publishable": true,
+    "importance": 6,
+    "education_value": 7,
+    "topic": "software",
+    "primary_entity": "Engadget",
+    "event_key": "browser_privacy_switch_mandatory_regulation_2027",
+    "reason": "2027'de tüm ana internet tarayıcılarında zorunlu hale gelecek yeni gizlilik ayarı ve yasal düzenleme hakkında pratik bilgi."
+  },
+  "generated_at": "2027-01-01T12:06:17+03:00"
+}

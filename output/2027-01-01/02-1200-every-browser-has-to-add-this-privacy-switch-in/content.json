@@ -1,0 +1,73 @@
+{
+  "cover": {
+    "category_label": "GİZLİLİK VE GÜVENLİK",
+    "title": "California'da yeni yasa: Tarayıcılar veri reddi sunacak",
+    "highlight_words": [
+      "yeni yasa",
+      "veri paylaşımı"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "Opt Me Out Act (SB 566) ile tarayıcılar artık veri paylaşımını reddetme ayarı sunacak.",
+    "source_tags": [
+      "ENGADGET"
+    ]
+  },
+  "context": {
+    "heading": "Opt Me Out Act Nedir?",
+    "cards": [
+      {
+        "card_title": "Yasal Zorunluluk",
+        "card_body": "California'da yürürlüğe giren SB 566 yasası, tarayıcıların kullanıcılara veri paylaşımını reddetme seçeneği sunmasını zorunlu kılıyor."
+      },
+      {
+        "card_title": "Kapsamdaki İşletmeler",
+        "card_body": "Bu yasa, tarayıcı geliştiren veya bakımını yapan ve CCPA eşiklerini karşılayan tüm işletmeleri kapsamaktadır."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "27.3",
+    "stat_caption": "Safari tarayıcısının veri paylaşımını reddetme ayarını içeren sürüm numarası.",
+    "stat_quote": "Chrome, Safari, Firefox ve Edge bu özelliği ekledi; Brave ve DuckDuckGo ise varsayılan olarak açık tutuyor."
+  },
+  "details": {
+    "heading": "Gizlilik Araçları ve Sınırlar",
+    "cards": [
+      {
+        "card_title": "EFF'in Çözümü",
+        "card_body": "Electronic Frontier Foundation (EFF), tarayıcılar için Privacy Badger adında ücretsiz ve açık kaynaklı bir eklenti sunuyor."
+      },
+      {
+        "card_title": "Özel Pencere Gerçeği",
+        "card_body": "Firefox'un özel pencere özelliği, kullanıcının IP adresini veya konumunu tamamen gizlememektedir."
+      },
+      {
+        "card_title": "Tor'un Sınırları",
+        "card_body": "Tor tarayıcısı yüksek gizlilik sunsa da yavaş hız, CAPTCHA doğrulamaları ve betik engelleme gibi kısıtlamalara sahiptir."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Kullanıcı ve Sektör Etkisi",
+    "cards": [
+      {
+        "card_title": "Kullanıcı Kontrolü",
+        "card_body": "Kullanıcılar, kişisel verilerinin satılmasını veya paylaşılmasını otomatik olarak reddeden bir sinyal gönderme seçeneğine sahip olacak."
+      },
+      {
+        "card_title": "Mutlak Gizlilik Mümkün mü?",
+        "card_body": "Tor projesi dahil uzmanlar, internette tamamen anonim kalmanın teknik olarak imkansız olduğunu kabul etmektedir."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Tarayıcı ayarlarınızda veri paylaşımını reddetme seçeneğini aktif ettiniz mi?",
+    "reminder_line": "Tekno Pusula ile dijital gizliliğinizi takipte kalın."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}

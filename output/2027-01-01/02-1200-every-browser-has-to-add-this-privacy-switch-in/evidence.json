@@ -1,0 +1,259 @@
+{
+  "title": "Every browser has to add this privacy switch in 2027",
+  "canonical_url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+  "source_names": [
+    "Engadget"
+  ],
+  "checked_at": "2027-01-01T12:04:49+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "California'da yürürlüğe girecek olan Opt Me Out Act veya SB 566 adlı yasa, web tarayıcılarının kullanıcılara veri paylaşımını reddetme seçeneği sunmasını zorunlu kılmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+          "quote": "California will kick off the New Year with one-of-a-kind legislation, officially known as the Opt Me Out Act or SB 566, that requires every web browser to include a setting for sending an opt-out preference."
+        }
+      ]
+    },
+    {
+      "claim": "California'daki yeni yasa, tarayıcı geliştiren veya bakımını yapan ve CCPA eşiklerini karşılayan işletmeleri kapsamaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+          "quote": "To be clear, this is a California-specific law requiring businesses that develop or maintain a browser (and also meet CCPA thresholds) to provide an option to automatically signal to websites not to sell or share the user's personal information."
+        }
+      ]
+    },
+    {
+      "claim": "Chrome, Safari, Firefox ve Edge tarayıcıları veri paylaşımını reddetme seçeneğini eklemiş olup, Brave ve DuckDuckGo bu özelliği varsayılan olarak açık tutmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+          "quote": "Chrome, Safari, Firefox and Edge have already added the toggle, while Brave and DuckDuckGo turn it on by default."
+        }
+      ]
+    },
+    {
+      "claim": "Safari tarayıcısında veri paylaşımını reddetme ayarı 27.3 sürümüyle gelmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+          "quote": "The setting showed up in version 27.3 and is off by default."
+        }
+      ]
+    },
+    {
+      "claim": "Electronic Frontier Foundation (EFF), Privacy Badger adında açık kaynaklı ve ücretsiz bir tarayıcı eklentisi sunmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+          "quote": "If you don't have the switch yet, the Electronic Frontier Foundation (EFF) offers a free, open-source browser extension called Privacy Badger that essentially does the same thing for most of the more well-known and used browsers"
+        }
+      ]
+    },
+    {
+      "claim": "Tor projesi, internet anonimliği sağlayan tarayıcıların tamamen gizli olmasının imkansız olduğunu kabul etmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+          "quote": "Even the Tor project, which makes the browser that's most often associated with internet anonymity, admits that such a stealthy measure is virtually impossible."
+        }
+      ]
+    },
+    {
+      "claim": "Firefox'un özel pencere özelliği, kullanıcının IP adresini veya konumunu tamamen gizlememektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+          "quote": "In practice, that \"private window\" doesn't make you completely invisible or hide your IP address/location."
+        }
+      ]
+    },
+    {
+      "claim": "Tor tarayıcısı; yavaş hız, CAPTCHA doğrulamaları, kalıcı veri tutmama ve betik engelleme gibi özelliklere sahiptir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+          "quote": "Tor is largely considered the single most hardcore privacy browser in the world, but it comes with caveats, like slower speeds, enough CAPTCHAs to ruin your day, no persistent data and script blocking."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "California'da yürürlüğe girecek olan Opt Me Out Act veya SB 566 adlı yasa, web tarayıcılarının kullanıcılara veri paylaşımını reddetme seçeneği sunmasını zorunlu kılmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+          "quote": "California will kick off the New Year with one-of-a-kind legislation, officially known as the Opt Me Out Act or SB 566, that requires every web browser to include a setting for sending an opt-out preference."
+        }
+      ]
+    },
+    {
+      "claim": "California'daki yeni yasa, tarayıcı geliştiren veya bakımını yapan ve CCPA eşiklerini karşılayan işletmeleri kapsamaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+          "quote": "To be clear, this is a California-specific law requiring businesses that develop or maintain a browser (and also meet CCPA thresholds) to provide an option to automatically signal to websites not to sell or share the user's personal information."
+        }
+      ]
+    },
+    {
+      "claim": "Chrome, Safari, Firefox ve Edge tarayıcıları veri paylaşımını reddetme seçeneğini eklemiş olup, Brave ve DuckDuckGo bu özelliği varsayılan olarak açık tutmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+          "quote": "Chrome, Safari, Firefox and Edge have already added the toggle, while Brave and DuckDuckGo turn it on by default."
+        }
+      ]
+    },
+    {
+      "claim": "Safari tarayıcısında veri paylaşımını reddetme ayarı 27.3 sürümüyle gelmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+          "quote": "The setting showed up in version 27.3 and is off by default."
+        }
+      ]
+    },
+    {
+      "claim": "Electronic Frontier Foundation (EFF), Privacy Badger adında açık kaynaklı ve ücretsiz bir tarayıcı eklentisi sunmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+          "quote": "If you don't have the switch yet, the Electronic Frontier Foundation (EFF) offers a free, open-source browser extension called Privacy Badger that essentially does the same thing for most of the more well-known and used browsers"
+        }
+      ]
+    },
+    {
+      "claim": "Tor projesi, internet anonimliği sağlayan tarayıcıların tamamen gizli olmasının imkansız olduğunu kabul etmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+          "quote": "Even the Tor project, which makes the browser that's most often associated with internet anonymity, admits that such a stealthy measure is virtually impossible."
+        }
+      ]
+    },
+    {
+      "claim": "Firefox'un özel pencere özelliği, kullanıcının IP adresini veya konumunu tamamen gizlememektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+          "quote": "In practice, that \"private window\" doesn't make you completely invisible or hide your IP address/location."
+        }
+      ]
+    },
+    {
+      "claim": "Tor tarayıcısı; yavaş hız, CAPTCHA doğrulamaları, kalıcı veri tutmama ve betik engelleme gibi özelliklere sahiptir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+          "quote": "Tor is largely considered the single most hardcore privacy browser in the world, but it comes with caveats, like slower speeds, enough CAPTCHAs to ruin your day, no persistent data and script blocking."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "California'da yürürlüğe girecek olan Opt Me Out Act veya SB 566 adlı yasa, web tarayıcılarının kullanıcılara veri paylaşımını reddetme seçeneği sunmasını zorunlu kılmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+          "quote": "California will kick off the New Year with one-of-a-kind legislation, officially known as the Opt Me Out Act or SB 566, that requires every web browser to include a setting for sending an opt-out preference."
+        }
+      ]
+    },
+    {
+      "claim": "California'daki yeni yasa, tarayıcı geliştiren veya bakımını yapan ve CCPA eşiklerini karşılayan işletmeleri kapsamaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+          "quote": "To be clear, this is a California-specific law requiring businesses that develop or maintain a browser (and also meet CCPA thresholds) to provide an option to automatically signal to websites not to sell or share the user's personal information."
+        }
+      ]
+    },
+    {
+      "claim": "Chrome, Safari, Firefox ve Edge tarayıcıları veri paylaşımını reddetme seçeneğini eklemiş olup, Brave ve DuckDuckGo bu özelliği varsayılan olarak açık tutmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+          "quote": "Chrome, Safari, Firefox and Edge have already added the toggle, while Brave and DuckDuckGo turn it on by default."
+        }
+      ]
+    },
+    {
+      "claim": "Safari tarayıcısında veri paylaşımını reddetme ayarı 27.3 sürümüyle gelmiştir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+          "quote": "The setting showed up in version 27.3 and is off by default."
+        }
+      ]
+    },
+    {
+      "claim": "Electronic Frontier Foundation (EFF), Privacy Badger adında açık kaynaklı ve ücretsiz bir tarayıcı eklentisi sunmaktadır.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+          "quote": "If you don't have the switch yet, the Electronic Frontier Foundation (EFF) offers a free, open-source browser extension called Privacy Badger that essentially does the same thing for most of the more well-known and used browsers"
+        }
+      ]
+    },
+    {
+      "claim": "Tor projesi, internet anonimliği sağlayan tarayıcıların tamamen gizli olmasının imkansız olduğunu kabul etmektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+          "quote": "Even the Tor project, which makes the browser that's most often associated with internet anonymity, admits that such a stealthy measure is virtually impossible."
+        }
+      ]
+    },
+    {
+      "claim": "Firefox'un özel pencere özelliği, kullanıcının IP adresini veya konumunu tamamen gizlememektedir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+          "quote": "In practice, that \"private window\" doesn't make you completely invisible or hide your IP address/location."
+        }
+      ]
+    },
+    {
+      "claim": "Tor tarayıcısı; yavaş hız, CAPTCHA doğrulamaları, kalıcı veri tutmama ve betik engelleme gibi özelliklere sahiptir.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+          "quote": "Tor is largely considered the single most hardcore privacy browser in the world, but it comes with caveats, like slower speeds, enough CAPTCHAs to ruin your day, no persistent data and script blocking."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/": 4799
+  }
+}

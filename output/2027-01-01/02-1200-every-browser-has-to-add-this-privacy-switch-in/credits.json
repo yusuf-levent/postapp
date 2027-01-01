@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://www.engadget.com/img/gallery/every-browser-has-to-add-this-privacy-switch-in-2027/l-intro-1798664697.jpg",
+      "local_path": "/home/runner/work/postapp/postapp/output/2027-01-01/02-1200-every-browser-has-to-add-this-privacy-switch-in/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+      "width": 1600,
+      "height": 899,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pexels",
+      "url": "https://videos.pexels.com/video-files/6963412/6963412-hd_1080_1920_30fps.mp4",
+      "license": "Pexels License",
+      "author": "Eva Bronzini",
+      "credit_url": "https://www.pexels.com/video/person-typing-on-a-laptop-6963412/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Getting it Done",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Getting%20it%20Done.mp3"
+    }
+  ]
+}
