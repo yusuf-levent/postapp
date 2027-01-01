@@ -1,0 +1,44 @@
+{
+  "duration": 16.255,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Anthropic, Claude Veri Paylaşım Hatasını Açıkladı",
+      "body": "Kullanıcı verilerinin üçüncü taraf platformlarla paylaşılması hakkında bilmeniz gerekenler."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Veri Paylaşım Hatası",
+      "body": "Anthropic, Claude sohbet başlıklarının ve konum verilerinin, dolandırıcılık önleme platformu Sift'e yanlışlıkla gönderildiğini duyurdu."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Cihaz Bilgileri",
+      "body": "Claude masaüstü uygulamasında, kullanıcıların cihazları hakkında veri toplayan 'Umber Finch' adlı modül tespit edildi."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Yeni Gizlilik İlkeleri",
+      "body": "Anthropic CTO'su Rahul Patil, kullanıcılar için daha şeffaf gizlilik ilkeleri yayınlayacaklarını duyurdu."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    7.751666666666666,
+    12.003333333333332,
+    16.255
+  ],
+  "probe": {
+    "duration": 16.266667,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1365407
+  },
+  "music": true,
+  "orig_audio": false
+}

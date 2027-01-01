@@ -1,0 +1,129 @@
+{
+  "cover": {
+    "category_label": "GİZLİLİK VE GÜVENLİK",
+    "title": "Anthropic, Claude Veri Paylaşım Hatasını Açıkladı",
+    "highlight_words": [
+      "Claude",
+      "Veri",
+      "Gizlilik"
+    ],
+    "highlight_color": "cyan",
+    "subtitle": "Kullanıcı verilerinin üçüncü taraf platformlarla paylaşılması hakkında bilmeniz gerekenler.",
+    "source_tags": [
+      "The Verge",
+      "Anthropic"
+    ]
+  },
+  "problem": {
+    "heading": "Neler Yaşandı?",
+    "cards": [
+      {
+        "card_title": "Veri Paylaşım Hatası",
+        "card_body": "Anthropic, Claude sohbet başlıklarının ve konum verilerinin, dolandırıcılık önleme platformu Sift'e yanlışlıkla gönderildiğini duyurdu."
+      },
+      {
+        "card_title": "Etkilenen Kullanıcılar",
+        "card_body": "Haziran 2024 ile Aralık 2026 tarihleri arasında tüm planlardaki kullanıcılar bu durumdan etkilendi."
+      }
+    ],
+    "code_block": ""
+  },
+  "steps": [
+    {
+      "heading": "Konum Verileri ve Sift",
+      "cards": [
+        {
+          "card_title": "Konum Erişimi",
+          "card_body": "Claude mobil uygulamasında konum erişimi izni veren kullanıcıların verileri, Eylül 2025 ile Temmuz 2026 arasında Sift ile paylaşılmış olabilir."
+        },
+        {
+          "card_title": "Veri Güvencesi",
+          "card_body": "Anthropic, Sift'in bu verileri yapay zeka eğitimi için kullanmadığını ve tüm bilgilerin silinmesi için süreç başlattıklarını belirtti."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "Umber Finch Modülü",
+      "cards": [
+        {
+          "card_title": "Cihaz Bilgileri",
+          "card_body": "Claude masaüstü uygulamasında, kullanıcıların cihazları hakkında veri toplayan 'Umber Finch' adlı modül tespit edildi."
+        },
+        {
+          "card_title": "Kaldırılma Kararı",
+          "card_body": "Anthropic, gizlilik endişeleri nedeniyle bu modülü uygulamadan tamamen kaldırdı."
+        }
+      ],
+      "code_block": ""
+    },
+    {
+      "heading": "Gelecek Adımlar",
+      "cards": [
+        {
+          "card_title": "Yeni Gizlilik İlkeleri",
+          "card_body": "Anthropic CTO'su Rahul Patil, kullanıcılar için daha şeffaf gizlilik ilkeleri yayınlayacaklarını duyurdu."
+        },
+        {
+          "card_title": "Sıkı Denetim",
+          "card_body": "Şirket, veri toplama uygulamalarını daha sıkı denetleyeceğini ve benzer hataların önüne geçeceğini taahhüt etti."
+        }
+      ],
+      "code_block": ""
+    }
+  ],
+  "cta": {
+    "question": "Kullandığınız uygulamaların veri izinlerini en son ne zaman kontrol ettiniz?",
+    "reminder_line": "Dijital ayak izinizi yönetmek için düzenli olarak uygulama izinlerini gözden geçirmeyi unutmayın."
+  },
+  "context": {
+    "heading": "Neler Yaşandı?",
+    "cards": [
+      {
+        "card_title": "Veri Paylaşım Hatası",
+        "card_body": "Anthropic, Claude sohbet başlıklarının ve konum verilerinin, dolandırıcılık önleme platformu Sift'e yanlışlıkla gönderildiğini duyurdu."
+      },
+      {
+        "card_title": "Etkilenen Kullanıcılar",
+        "card_body": "Haziran 2024 ile Aralık 2026 tarihleri arasında tüm planlardaki kullanıcılar bu durumdan etkilendi."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "💡",
+    "stat_caption": "Konum Verileri ve Sift",
+    "stat_quote": ""
+  },
+  "details": {
+    "heading": "Umber Finch Modülü",
+    "cards": [
+      {
+        "card_title": "Cihaz Bilgileri",
+        "card_body": "Claude masaüstü uygulamasında, kullanıcıların cihazları hakkında veri toplayan 'Umber Finch' adlı modül tespit edildi."
+      },
+      {
+        "card_title": "Kaldırılma Kararı",
+        "card_body": "Anthropic, gizlilik endişeleri nedeniyle bu modülü uygulamadan tamamen kaldırdı."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Gelecek Adımlar",
+    "cards": [
+      {
+        "card_title": "Yeni Gizlilik İlkeleri",
+        "card_body": "Anthropic CTO'su Rahul Patil, kullanıcılar için daha şeffaf gizlilik ilkeleri yayınlayacaklarını duyurdu."
+      },
+      {
+        "card_title": "Sıkı Denetim",
+        "card_body": "Şirket, veri toplama uygulamalarını daha sıkı denetleyeceğini ve benzer hataların önüne geçeceğini taahhüt etti."
+      }
+    ]
+  },
+  "tag_label_2": "NEDEN ÖNEMLİ?",
+  "tag_label_3": "İPUCU",
+  "tag_label_4": "ADIM ADIM",
+  "tag_label_5": "PRATİK",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Anthropic</title><path d=\"M17.3041 3.541h-3.6718l6.696 16.918H24Zm-10.6082 0L0 20.459h3.7442l1.3693-3.5527h7.0052l1.3693 3.5528h3.7442L10.5363 3.5409Zm-.3712 10.2232 2.2914-5.9456 2.2914 5.9456Z\"/></svg>"
+}
