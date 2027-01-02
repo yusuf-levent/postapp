@@ -1,0 +1,369 @@
+{
+  "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+  "canonical_url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+  "source_names": [
+    "The Verge",
+    "Engadget"
+  ],
+  "checked_at": "2027-01-02T12:04:20+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Plaud, toplam satışlarının yakın zamanda yarım milyar doları aşmış olabileceğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "Plaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion dollars in total sales."
+        }
+      ]
+    },
+    {
+      "claim": "Plaud, dünya genelinde 3 milyondan fazla kullanıcıya sahip olduğunu açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "It sells AI pins and credit-card-shaped recording devices, as well as a new set of AI recording earbuds, and says it has over 3 million users worldwide."
+        }
+      ]
+    },
+    {
+      "claim": "Plaud şirketi, 15 Aralık tarihinde bir siber güvenlik olayı tespit ettiğini duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "On December 15th, the company says it detected a “cybersecurity incident”"
+        },
+        {
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "quote": "The incident was discovered on December 15"
+        },
+        {
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "quote": "The incident was discovered on December 15 and affected \"a limited portion\" of Plaud's AWS cloud storage, according to a security notice published on its website."
+        }
+      ]
+    },
+    {
+      "claim": "Yetkisiz bir aktörün, müşterilerin belirli kayıtlarına, deşifrelerine ve AI özetlerine eriştiği bildirildi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "certain recordings, transcriptions, and AI summaries belonging to a subset of our customerswere accessed by an unauthorized actor"
+        },
+        {
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "quote": "an unauthorized actor accessed \"certain recordings, transcriptions, and AI summaries belonging to a subset of our customers.\""
+        },
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "“certain recordings, transcriptions, and AI summaries belonging to a subset of our customers” were accessed by an “unauthorized actor.”"
+        },
+        {
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "quote": "AI notetaking company Plaud has disclosed a recent cybersecurity incident in which it says an unauthorized actor accessed \"certain recordings, transcriptions, and AI summaries belonging to a subset of our customers.\""
+        }
+      ]
+    },
+    {
+      "claim": "Plaud sözcüsü Stella Hall, etkilenen müşteri sayısı hakkındaki soruyu yanıtlamayı reddetti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "Plaud is not saying how many customers are affected, and spokesperson Stella Hall declined to answer that question when we reached out."
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, etkilenen müşterilere doğrudan ulaşarak hangi dosyalara erişilmiş olabileceğini bildireceğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "The company says if you are an affected customer, you’ll know because it’ll reach out to you directly, and it’ll try to let you know which specific files a hacker might have accessed."
+        }
+      ]
+    },
+    {
+      "claim": "Plaud, etkilenen müşterilere 90 günlük ekstra hizmeti ücretsiz sunacağını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "It’ll also offer you 90 extra days of Plaud’s services for free."
+        },
+        {
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "quote": "Plaud says it is giving those users 90 days of membership for free"
+        },
+        {
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "quote": "For affected personal and team workspaces, Plaud says it is giving those users 90 days of membership for free \"as a gesture of goodwill.\""
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, yetkisiz erişimi sonlandırdığını, kolluk kuvvetlerini bilgilendirdiğini ve bağımsız siber güvenlik uzmanları kiraladığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "Plaid says it has “shut down the unauthorized access, notified law enforcement and hired independent cybersecurity experts,”"
+        },
+        {
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "quote": "The company says it is working with law enforcement and independent cybersecurity experts, and that the unauthorized access has been remediated."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "Plaid says it has “shut down the unauthorized access, notified law enforcement and hired independent cybersecurity experts”"
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Plaud, toplam satışlarının yakın zamanda yarım milyar doları aşmış olabileceğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "Plaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion dollars in total sales."
+        }
+      ]
+    },
+    {
+      "claim": "Plaud, dünya genelinde 3 milyondan fazla kullanıcıya sahip olduğunu açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "It sells AI pins and credit-card-shaped recording devices, as well as a new set of AI recording earbuds, and says it has over 3 million users worldwide."
+        }
+      ]
+    },
+    {
+      "claim": "Plaud şirketi, 15 Aralık tarihinde bir siber güvenlik olayı tespit ettiğini duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "On December 15th, the company says it detected a “cybersecurity incident”"
+        },
+        {
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "quote": "The incident was discovered on December 15"
+        },
+        {
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "quote": "The incident was discovered on December 15 and affected \"a limited portion\" of Plaud's AWS cloud storage, according to a security notice published on its website."
+        }
+      ]
+    },
+    {
+      "claim": "Yetkisiz bir aktörün, müşterilerin belirli kayıtlarına, deşifrelerine ve AI özetlerine eriştiği bildirildi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "certain recordings, transcriptions, and AI summaries belonging to a subset of our customerswere accessed by an unauthorized actor"
+        },
+        {
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "quote": "an unauthorized actor accessed \"certain recordings, transcriptions, and AI summaries belonging to a subset of our customers.\""
+        },
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "“certain recordings, transcriptions, and AI summaries belonging to a subset of our customers” were accessed by an “unauthorized actor.”"
+        },
+        {
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "quote": "AI notetaking company Plaud has disclosed a recent cybersecurity incident in which it says an unauthorized actor accessed \"certain recordings, transcriptions, and AI summaries belonging to a subset of our customers.\""
+        }
+      ]
+    },
+    {
+      "claim": "Plaud sözcüsü Stella Hall, etkilenen müşteri sayısı hakkındaki soruyu yanıtlamayı reddetti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "Plaud is not saying how many customers are affected, and spokesperson Stella Hall declined to answer that question when we reached out."
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, etkilenen müşterilere doğrudan ulaşarak hangi dosyalara erişilmiş olabileceğini bildireceğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "The company says if you are an affected customer, you’ll know because it’ll reach out to you directly, and it’ll try to let you know which specific files a hacker might have accessed."
+        }
+      ]
+    },
+    {
+      "claim": "Plaud, etkilenen müşterilere 90 günlük ekstra hizmeti ücretsiz sunacağını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "It’ll also offer you 90 extra days of Plaud’s services for free."
+        },
+        {
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "quote": "Plaud says it is giving those users 90 days of membership for free"
+        },
+        {
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "quote": "For affected personal and team workspaces, Plaud says it is giving those users 90 days of membership for free \"as a gesture of goodwill.\""
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, yetkisiz erişimi sonlandırdığını, kolluk kuvvetlerini bilgilendirdiğini ve bağımsız siber güvenlik uzmanları kiraladığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "Plaid says it has “shut down the unauthorized access, notified law enforcement and hired independent cybersecurity experts,”"
+        },
+        {
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "quote": "The company says it is working with law enforcement and independent cybersecurity experts, and that the unauthorized access has been remediated."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "Plaid says it has “shut down the unauthorized access, notified law enforcement and hired independent cybersecurity experts”"
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Plaud, toplam satışlarının yakın zamanda yarım milyar doları aşmış olabileceğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "Plaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion dollars in total sales."
+        }
+      ]
+    },
+    {
+      "claim": "Plaud, dünya genelinde 3 milyondan fazla kullanıcıya sahip olduğunu açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "It sells AI pins and credit-card-shaped recording devices, as well as a new set of AI recording earbuds, and says it has over 3 million users worldwide."
+        }
+      ]
+    },
+    {
+      "claim": "Plaud şirketi, 15 Aralık tarihinde bir siber güvenlik olayı tespit ettiğini duyurdu.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "On December 15th, the company says it detected a “cybersecurity incident”"
+        },
+        {
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "quote": "The incident was discovered on December 15"
+        },
+        {
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "quote": "The incident was discovered on December 15 and affected \"a limited portion\" of Plaud's AWS cloud storage, according to a security notice published on its website."
+        }
+      ]
+    },
+    {
+      "claim": "Yetkisiz bir aktörün, müşterilerin belirli kayıtlarına, deşifrelerine ve AI özetlerine eriştiği bildirildi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "certain recordings, transcriptions, and AI summaries belonging to a subset of our customerswere accessed by an unauthorized actor"
+        },
+        {
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "quote": "an unauthorized actor accessed \"certain recordings, transcriptions, and AI summaries belonging to a subset of our customers.\""
+        },
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "“certain recordings, transcriptions, and AI summaries belonging to a subset of our customers” were accessed by an “unauthorized actor.”"
+        },
+        {
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "quote": "AI notetaking company Plaud has disclosed a recent cybersecurity incident in which it says an unauthorized actor accessed \"certain recordings, transcriptions, and AI summaries belonging to a subset of our customers.\""
+        }
+      ]
+    },
+    {
+      "claim": "Plaud sözcüsü Stella Hall, etkilenen müşteri sayısı hakkındaki soruyu yanıtlamayı reddetti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "Plaud is not saying how many customers are affected, and spokesperson Stella Hall declined to answer that question when we reached out."
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, etkilenen müşterilere doğrudan ulaşarak hangi dosyalara erişilmiş olabileceğini bildireceğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "The company says if you are an affected customer, you’ll know because it’ll reach out to you directly, and it’ll try to let you know which specific files a hacker might have accessed."
+        }
+      ]
+    },
+    {
+      "claim": "Plaud, etkilenen müşterilere 90 günlük ekstra hizmeti ücretsiz sunacağını belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "It’ll also offer you 90 extra days of Plaud’s services for free."
+        },
+        {
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "quote": "Plaud says it is giving those users 90 days of membership for free"
+        },
+        {
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "quote": "For affected personal and team workspaces, Plaud says it is giving those users 90 days of membership for free \"as a gesture of goodwill.\""
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, yetkisiz erişimi sonlandırdığını, kolluk kuvvetlerini bilgilendirdiğini ve bağımsız siber güvenlik uzmanları kiraladığını açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "Plaid says it has “shut down the unauthorized access, notified law enforcement and hired independent cybersecurity experts,”"
+        },
+        {
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "quote": "The company says it is working with law enforcement and independent cybersecurity experts, and that the unauthorized access has been remediated."
+        },
+        {
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "quote": "Plaid says it has “shut down the unauthorized access, notified law enforcement and hired independent cybersecurity experts”"
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder": 2402,
+    "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/": 1420
+  }
+}

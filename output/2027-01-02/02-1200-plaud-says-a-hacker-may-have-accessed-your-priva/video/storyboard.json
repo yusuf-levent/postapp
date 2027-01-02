@@ -1,0 +1,44 @@
+{
+  "duration": 8.7087,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Plaud Siber Güvenlik Olayını Duyurdu",
+      "body": "Yapay zeka ses kayıt cihazı üreticisi veri güvenliği ihlali yaşadı."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Tarih ve Tespit",
+      "body": "Plaud şirketi, 15 Aralık tarihinde AWS bulut depolama alanının sınırlı bir bölümünü etkileyen bir siber güvenlik olayı tespit etti."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Erişimin Sonlandırılması",
+      "body": "Plaud, yetkisiz erişimi sonlandırdığını, kolluk kuvvetlerini bilgilendirdiğini ve bağımsız siber güvenlik uzmanları kiraladığını duyurdu."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Veri Kapsamı",
+      "body": "İhlalin müşterilerin belirli kayıtlarını, deşifrelerini ve yapay zeka özetlerini içeren sınırlı bir müşteri alt kümesini etkilediği bildirildi."
+    }
+  ],
+  "bounds": [
+    0.0,
+    2.177175,
+    4.35435,
+    6.531525,
+    8.7087
+  ],
+  "probe": {
+    "duration": 8.733333,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2800048
+  },
+  "music": true,
+  "orig_audio": false
+}

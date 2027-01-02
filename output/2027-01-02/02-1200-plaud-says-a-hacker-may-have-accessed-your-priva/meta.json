@@ -1,0 +1,33 @@
+{
+  "pipeline_version": 2,
+  "slot": "12:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 106.1,
+  "candidates_tried": 1,
+  "gemini_calls": 21,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 16,
+    "gemini-3.1-flash-lite": 4
+  },
+  "canonical_url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+  "entities": [
+    "Plaud",
+    "Stella Hall"
+  ],
+  "event_type": "data_breach",
+  "topic": "security",
+  "primary_entity": "Plaud",
+  "event_key": "plaud_ai_voice_recorder_data_breach",
+  "editorial": {
+    "index": 1,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 6,
+    "topic": "security",
+    "primary_entity": "Plaud",
+    "event_key": "plaud_ai_voice_recorder_data_breach",
+    "reason": "Plaud yapay zeka ses kayıt cihazlarında kullanıcı verilerinin sızdırıldığı bir veri ihlali yaşandı."
+  },
+  "generated_at": "2027-01-02T12:05:46+03:00"
+}

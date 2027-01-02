@@ -1,0 +1,74 @@
+{
+  "cover": {
+    "category_label": "SİBER GÜVENLİK",
+    "title": "Plaud Siber Güvenlik Olayını Duyurdu",
+    "highlight_words": [
+      "Plaud",
+      "Siber Güvenlik Olayını"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "Yapay zeka ses kayıt cihazı üreticisi veri güvenliği ihlali yaşadı.",
+    "source_tags": [
+      "THE VERGE",
+      "ENGADGET"
+    ]
+  },
+  "context": {
+    "heading": "Olay Nasıl Ortaya Çıktı?",
+    "cards": [
+      {
+        "card_title": "Tarih ve Tespit",
+        "card_body": "Plaud şirketi, 15 Aralık tarihinde AWS bulut depolama alanının sınırlı bir bölümünü etkileyen bir siber güvenlik olayı tespit etti."
+      },
+      {
+        "card_title": "Yetkisiz Erişim",
+        "card_body": "Yetkisiz bir aktörün, müşterilerin belirli ses kayıtlarına, deşifrelerine ve yapay zeka özetlerine eriştiği açıklandı."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "3 MİLYON+",
+    "stat_caption": "Dünya genelinde toplam kullanıcı sayısı",
+    "stat_quote": ""
+  },
+  "details": {
+    "heading": "Şirketin Aldığı Önlemler",
+    "cards": [
+      {
+        "card_title": "Erişimin Sonlandırılması",
+        "card_body": "Plaud, yetkisiz erişimi sonlandırdığını, kolluk kuvvetlerini bilgilendirdiğini ve bağımsız siber güvenlik uzmanları kiraladığını duyurdu."
+      },
+      {
+        "card_title": "Doğrudan İletişim",
+        "card_body": "Şirket, etkilenen müşterilere doğrudan ulaşarak hangi spesifik dosyalara erişilmiş olabileceğini bildireceğini açıkladı."
+      },
+      {
+        "card_title": "Ücretsiz Ekstra Hizmet",
+        "card_body": "Etkilenen kişisel ve takım çalışma alanlarındaki kullanıcılara 90 günlük ek üyeliğin ücretsiz sunulacağı belirtildi."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Etkilenen Alanlar ve Bilinmeyenler",
+    "cards": [
+      {
+        "card_title": "Veri Kapsamı",
+        "card_body": "İhlalin müşterilerin belirli kayıtlarını, deşifrelerini ve yapay zeka özetlerini içeren sınırlı bir müşteri alt kümesini etkilediği bildirildi."
+      },
+      {
+        "card_title": "Etkilenen Kişi Sayısı",
+        "card_body": "Plaud sözcüsü Stella Hall, olaydan tam olarak kaç müşterinin etkilendiği hakkındaki soruları yanıtlamayı reddetti."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Yapay zeka tabanlı ses kayıt cihazlarında veri güvenliğini artırmak için sizce hangi önlemler alınmalı?",
+    "reminder_line": "Teknoloji dünyasındaki güvenli gelişmeler için takipte kalın."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": ""
+}
