@@ -27369,5 +27369,94 @@
     "topic": "software",
     "primary_entity": "The Verge",
     "event_key": "tech_laws_regulations_2027_ai_social_media"
+  },
+  {
+    "id": "2027-01-02-0900",
+    "date": "2027-01-02",
+    "slot": "09:00",
+    "type": "news",
+    "title_tr": "Anthropic, Claude Kullanıcı Verilerini Sift ile Paylaştı",
+    "original_title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+    "source_urls": [
+      "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/"
+    ],
+    "canonical_url": "https://engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+    "entities": [
+      "Anthropic",
+      "Claude",
+      "Sift",
+      "Amazon Bedrock",
+      "Google Vertex AI",
+      "Microsoft Foundry"
+    ],
+    "event_type": "privacy_breach",
+    "embedding": [],
+    "status_per_platform": [
+      {
+        "platform": "instagram",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "tiktok",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "x",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "threads",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "linkedin",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      },
+      {
+        "platform": "facebook",
+        "state": "pending",
+        "external_id": "",
+        "permalink": "",
+        "attempts": 0,
+        "last_error": "",
+        "remote_status": "",
+        "retry_at": 0
+      }
+    ],
+    "created_at": "2027-01-02T09:05:43+03:00",
+    "verified_claims_count": 7,
+    "topic": "security",
+    "primary_entity": "Anthropic",
+    "event_key": "anthropic_unintentional_user_data_fraud_vendor"
   }
 ]

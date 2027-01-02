@@ -1,0 +1,303 @@
+{
+  "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+  "canonical_url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+  "source_names": [
+    "Engadget",
+    "The Verge"
+  ],
+  "checked_at": "2027-01-02T09:03:44+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Anthropic, sohbet, proje ve yapıt başlıklarının dolandırıcılık tespiti için kullanılan Sift adlı tedarikçiye yanlışlıkla gönderildiğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "quote": "In a Claude support article, Anthropic said it \"recently discovered\" that chat, project and artifact titles were \"unintentionally\" sent to Sift, a vendor that it uses for fraud detection."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "quote": "Anthropic said it “unintentionally” sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, Sift'in sohbet başlıklarını kendi modellerini eğitmek için kullanmadığına dair güvence verdiğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "quote": "Anthropic said that Sift assured it that chat titles were not used to train its own models."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "quote": "The company says it’s working with Sift to delete all this information, adding that Sift “assured” Anthropic that it isn’t using the data for training."
+        }
+      ]
+    },
+    {
+      "claim": "Etkilenen alanlar arasında Haziran 2024 ile Aralık 2026 arasındaki tüm planlardaki web ve masaüstü sürümleri yer alıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "quote": "The affected areas are Claude on the web and Claude Desktop (all plans, June 2024-December 2026)"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "quote": "Anthropic admitted to sending chat, project, and artifact titles from Claude’s web and desktop apps shortly after the discovery, saying that this data sharing impacted users on all plans from June 2024 to December 2026."
+        }
+      ]
+    },
+    {
+      "claim": "Önceden doldurulmuş bir istem içeren bağlantılardaki sayfa adreslerinin de hatalı bir şekilde Sift ile paylaşıldığı ifade edildi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "quote": "The company also said that page addresses from links with a pre-filled prompt were also erroneously shared with Sift."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "quote": "Anthropic also shared webpage addresses to pre-filled prompts, which may have revealed information about the chat."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, kullanıcıların Claude mobil uygulamasına konum erişimi vermesi durumunda Eylül 2025 ile Temmuz 2026 arasında cihaz konumunun toplanmış olabileceğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "quote": "In terms of location data, Anthropic explained that Sift may have collected a user's device location, if they had given the Claude mobile app location access, from September 2025 to July 2026."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "quote": "Additionally, Claude’s mobile app may have shared location information with Sift between September 2025 and July 2026 if given location access."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, kullanıcıların iOS ve Android üzerindeki Claude uygulamalarını 1.260709 veya sonraki bir sürüme güncellemesini istiyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "quote": "Anthropic is urging users to make sure their Claude apps on iOS and Android are up to date (version 1.260709 or later)."
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, diğer tedarikçileriyle paylaşılan veriler üzerinde şu anda bir denetim gerçekleştirdiğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "quote": "The company is currently performing an audit on the data it shares will the rest of its vendors, according to the article, and will provide updates as they're available."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "quote": "Patil says Anthropic is going to publish a set of privacy principles, as well as audit its relationship with vendors and its data collection practices."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Anthropic, sohbet, proje ve yapıt başlıklarının dolandırıcılık tespiti için kullanılan Sift adlı tedarikçiye yanlışlıkla gönderildiğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "quote": "In a Claude support article, Anthropic said it \"recently discovered\" that chat, project and artifact titles were \"unintentionally\" sent to Sift, a vendor that it uses for fraud detection."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "quote": "Anthropic said it “unintentionally” sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, Sift'in sohbet başlıklarını kendi modellerini eğitmek için kullanmadığına dair güvence verdiğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "quote": "Anthropic said that Sift assured it that chat titles were not used to train its own models."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "quote": "The company says it’s working with Sift to delete all this information, adding that Sift “assured” Anthropic that it isn’t using the data for training."
+        }
+      ]
+    },
+    {
+      "claim": "Etkilenen alanlar arasında Haziran 2024 ile Aralık 2026 arasındaki tüm planlardaki web ve masaüstü sürümleri yer alıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "quote": "The affected areas are Claude on the web and Claude Desktop (all plans, June 2024-December 2026)"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "quote": "Anthropic admitted to sending chat, project, and artifact titles from Claude’s web and desktop apps shortly after the discovery, saying that this data sharing impacted users on all plans from June 2024 to December 2026."
+        }
+      ]
+    },
+    {
+      "claim": "Önceden doldurulmuş bir istem içeren bağlantılardaki sayfa adreslerinin de hatalı bir şekilde Sift ile paylaşıldığı ifade edildi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "quote": "The company also said that page addresses from links with a pre-filled prompt were also erroneously shared with Sift."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "quote": "Anthropic also shared webpage addresses to pre-filled prompts, which may have revealed information about the chat."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, kullanıcıların Claude mobil uygulamasına konum erişimi vermesi durumunda Eylül 2025 ile Temmuz 2026 arasında cihaz konumunun toplanmış olabileceğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "quote": "In terms of location data, Anthropic explained that Sift may have collected a user's device location, if they had given the Claude mobile app location access, from September 2025 to July 2026."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "quote": "Additionally, Claude’s mobile app may have shared location information with Sift between September 2025 and July 2026 if given location access."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, kullanıcıların iOS ve Android üzerindeki Claude uygulamalarını 1.260709 veya sonraki bir sürüme güncellemesini istiyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "quote": "Anthropic is urging users to make sure their Claude apps on iOS and Android are up to date (version 1.260709 or later)."
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, diğer tedarikçileriyle paylaşılan veriler üzerinde şu anda bir denetim gerçekleştirdiğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "quote": "The company is currently performing an audit on the data it shares will the rest of its vendors, according to the article, and will provide updates as they're available."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "quote": "Patil says Anthropic is going to publish a set of privacy principles, as well as audit its relationship with vendors and its data collection practices."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Anthropic, sohbet, proje ve yapıt başlıklarının dolandırıcılık tespiti için kullanılan Sift adlı tedarikçiye yanlışlıkla gönderildiğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "quote": "In a Claude support article, Anthropic said it \"recently discovered\" that chat, project and artifact titles were \"unintentionally\" sent to Sift, a vendor that it uses for fraud detection."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "quote": "Anthropic said it “unintentionally” sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, Sift'in sohbet başlıklarını kendi modellerini eğitmek için kullanmadığına dair güvence verdiğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "quote": "Anthropic said that Sift assured it that chat titles were not used to train its own models."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "quote": "The company says it’s working with Sift to delete all this information, adding that Sift “assured” Anthropic that it isn’t using the data for training."
+        }
+      ]
+    },
+    {
+      "claim": "Etkilenen alanlar arasında Haziran 2024 ile Aralık 2026 arasındaki tüm planlardaki web ve masaüstü sürümleri yer alıyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "quote": "The affected areas are Claude on the web and Claude Desktop (all plans, June 2024-December 2026)"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "quote": "Anthropic admitted to sending chat, project, and artifact titles from Claude’s web and desktop apps shortly after the discovery, saying that this data sharing impacted users on all plans from June 2024 to December 2026."
+        }
+      ]
+    },
+    {
+      "claim": "Önceden doldurulmuş bir istem içeren bağlantılardaki sayfa adreslerinin de hatalı bir şekilde Sift ile paylaşıldığı ifade edildi.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "quote": "The company also said that page addresses from links with a pre-filled prompt were also erroneously shared with Sift."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "quote": "Anthropic also shared webpage addresses to pre-filled prompts, which may have revealed information about the chat."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, kullanıcıların Claude mobil uygulamasına konum erişimi vermesi durumunda Eylül 2025 ile Temmuz 2026 arasında cihaz konumunun toplanmış olabileceğini açıkladı.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "quote": "In terms of location data, Anthropic explained that Sift may have collected a user's device location, if they had given the Claude mobile app location access, from September 2025 to July 2026."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "quote": "Additionally, Claude’s mobile app may have shared location information with Sift between September 2025 and July 2026 if given location access."
+        }
+      ]
+    },
+    {
+      "claim": "Anthropic, kullanıcıların iOS ve Android üzerindeki Claude uygulamalarını 1.260709 veya sonraki bir sürüme güncellemesini istiyor.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "quote": "Anthropic is urging users to make sure their Claude apps on iOS and Android are up to date (version 1.260709 or later)."
+        }
+      ]
+    },
+    {
+      "claim": "Şirket, diğer tedarikçileriyle paylaşılan veriler üzerinde şu anda bir denetim gerçekleştirdiğini belirtti.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "quote": "The company is currently performing an audit on the data it shares will the rest of its vendors, according to the article, and will provide updates as they're available."
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "quote": "Patil says Anthropic is going to publish a set of privacy principles, as well as audit its relationship with vendors and its data collection practices."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/": 2281,
+    "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift": 2340
+  }
+}

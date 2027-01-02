@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://www.engadget.com/img/gallery/anthropic-says-some-user-data-was-unintentionally-sent-to-a-fraud-detection-vendor/l-intro-1798828277.jpg",
+      "local_path": "/home/runner/work/postapp/postapp/output/2027-01-02/01-0900-anthropic-says-some-claude-user-data-was-uninten/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+      "width": 1600,
+      "height": 899,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2015/08/08/120-135736520_large.mp4",
+      "license": "Pixabay License",
+      "author": "Coverr-Free-Footage",
+      "credit_url": "https://pixabay.com/videos/id-120/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Latin Industries",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Latin%20Industries.mp3"
+    }
+  ]
+}

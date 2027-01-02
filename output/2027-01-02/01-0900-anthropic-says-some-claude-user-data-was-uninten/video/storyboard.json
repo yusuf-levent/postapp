@@ -1,0 +1,44 @@
+{
+  "duration": 14.48,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Anthropic, Claude Kullanıcı Verilerini Sift ile Paylaştı",
+      "body": "Anthropic, bazı kullanıcı verilerinin dolandırıcılık tespiti için yanlışlıkla Sift'e gönderildiğini açıkladı."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Yanlışlıkla Gönderilen Veriler",
+      "body": "Sohbet, proje ve yapıt başlıkları dolandırıcılık tespiti için kullanılan Sift adlı tedarikçiye yanlışlıkla gönderildi."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Web ve Masaüstü Sürümleri",
+      "body": "Haziran 2024 ile Aralık 2026 arasındaki tüm planlardaki web ve masaüstü sürümleri bu durumdan etkilendi."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Mobil Uygulama Güncellemesi",
+      "body": "Anthropic, kullanıcıların iOS ve Android üzerindeki Claude uygulamalarını 1.260709 veya sonraki bir sürüme güncellemesini istiyor."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    7.16,
+    10.82,
+    14.48
+  ],
+  "probe": {
+    "duration": 14.48,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 1172825
+  },
+  "music": true,
+  "orig_audio": false
+}

@@ -1,0 +1,74 @@
+{
+  "cover": {
+    "category_label": "YAPAY ZEKA GÜVENLİK",
+    "title": "Anthropic, Claude Kullanıcı Verilerini Sift ile Paylaştı",
+    "highlight_words": [
+      "Claude",
+      "Sift"
+    ],
+    "highlight_color": "yellow",
+    "subtitle": "Anthropic, bazı kullanıcı verilerinin dolandırıcılık tespiti için yanlışlıkla Sift'e gönderildiğini açıkladı.",
+    "source_tags": [
+      "ENGADGET",
+      "THE VERGE"
+    ]
+  },
+  "context": {
+    "heading": "Veri Paylaşımının Detayları",
+    "cards": [
+      {
+        "card_title": "Yanlışlıkla Gönderilen Veriler",
+        "card_body": "Sohbet, proje ve yapıt başlıkları dolandırıcılık tespiti için kullanılan Sift adlı tedarikçiye yanlışlıkla gönderildi."
+      },
+      {
+        "card_title": "Eğitim Amaçlı Kullanım Yok",
+        "card_body": "Anthropic, Sift'in sohbet başlıklarını kendi modellerini eğitmek için kullanmadığına dair güvence verdiğini belirtti."
+      }
+    ]
+  },
+  "stat": {
+    "big_stat": "2 YIL",
+    "stat_caption": "Veri paylaşımının süresi",
+    "stat_quote": "Anthropic said it unintentionally sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years."
+  },
+  "details": {
+    "heading": "Etkilenen Alanlar ve Süreç",
+    "cards": [
+      {
+        "card_title": "Web ve Masaüstü Sürümleri",
+        "card_body": "Haziran 2024 ile Aralık 2026 arasındaki tüm planlardaki web ve masaüstü sürümleri bu durumdan etkilendi."
+      },
+      {
+        "card_title": "Konum Verileri",
+        "card_body": "Kullanıcıların Claude mobil uygulamasına konum erişimi vermesi durumunda Eylül 2025 ile Temmuz 2026 arasında cihaz konumu toplanmış olabilir."
+      },
+      {
+        "card_title": "Ön Dolgulu Bağlantılar",
+        "card_body": "Önceden doldurulmuş bir istem içeren bağlantılardaki sayfa adreslerinin de hatalı bir şekilde Sift ile paylaşıldığı ifade edildi."
+      }
+    ]
+  },
+  "impact": {
+    "heading": "Alınan Önlemler ve Denetim",
+    "cards": [
+      {
+        "card_title": "Mobil Uygulama Güncellemesi",
+        "card_body": "Anthropic, kullanıcıların iOS ve Android üzerindeki Claude uygulamalarını 1.260709 veya sonraki bir sürüme güncellemesini istiyor."
+      },
+      {
+        "card_title": "Tedarikçi Denetimi",
+        "card_body": "Şirket, diğer tedarikçileriyle paylaşılan veriler üzerinde şu anda bir denetim gerçekleştirdiğini belirtti."
+      }
+    ]
+  },
+  "cta": {
+    "question": "Yapay zeka platformlarının üçüncü taraf tedarikçi veri paylaşımları hakkında ne düşünüyorsunuz?",
+    "reminder_line": "Claude uygulamanızı güncellemeyi unutmayın."
+  },
+  "tag_label_2": "BAĞLAM",
+  "tag_label_3": "ÖNE ÇIKAN RAKAM",
+  "tag_label_4": "DETAYLAR",
+  "tag_label_5": "NEDEN ÖNEMLİ?",
+  "tag_label_6": "ETKİLEŞİM",
+  "logo_svg": "<svg role=\"img\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#FFFFFF\"><title>Anthropic</title><path d=\"M17.3041 3.541h-3.6718l6.696 16.918H24Zm-10.6082 0L0 20.459h3.7442l1.3693-3.5527h7.0052l1.3693 3.5528h3.7442L10.5363 3.5409Zm-.3712 10.2232 2.2914-5.9456 2.2914 5.9456Z\"/></svg>"
+}

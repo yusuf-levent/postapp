@@ -1,0 +1,36 @@
+{
+  "pipeline_version": 2,
+  "slot": "09:00",
+  "type": "news",
+  "model": "gemini-3.5-flash-lite",
+  "duration_seconds": 139.0,
+  "candidates_tried": 1,
+  "gemini_calls": 28,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 28
+  },
+  "canonical_url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+  "entities": [
+    "Anthropic",
+    "Claude",
+    "Sift",
+    "Amazon Bedrock",
+    "Google Vertex AI",
+    "Microsoft Foundry"
+  ],
+  "event_type": "privacy_breach",
+  "topic": "security",
+  "primary_entity": "Anthropic",
+  "event_key": "anthropic_unintentional_user_data_fraud_vendor",
+  "editorial": {
+    "index": 0,
+    "publishable": true,
+    "importance": 7,
+    "education_value": 6,
+    "topic": "security",
+    "primary_entity": "Anthropic",
+    "event_key": "anthropic_unintentional_user_data_fraud_vendor",
+    "reason": "Anthropic'in kullanıcı verilerini sızıntı yoluyla üçüncü taraf dolandırıcılık tespit satıcısına göndermesi önemli bir güvenlik ve gizlilik olayıdır."
+  },
+  "generated_at": "2027-01-02T09:05:43+03:00"
+}
