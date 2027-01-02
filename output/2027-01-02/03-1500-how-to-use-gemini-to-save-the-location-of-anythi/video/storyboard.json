@@ -1,0 +1,44 @@
+{
+  "duration": 15.146667,
+  "scenes": [
+    {
+      "label": "NE OLDU?",
+      "heading": "Google Find Hub ile Eşyalarını Kaydet",
+      "body": "Google'ın bulma servisi yeni özelliklerle güncellendi."
+    },
+    {
+      "label": "BİLMEN GEREKEN",
+      "heading": "Çoklu Platform Desteği",
+      "body": "Google's Find Hub is available on the web, on Android, and on Wear OS."
+    },
+    {
+      "label": "DETAY",
+      "heading": "Android Uygulaması",
+      "body": "At the time of writing, saving new items using Find Hub is a feature available only in the Android app."
+    },
+    {
+      "label": "NEDEN ÖNEMLİ?",
+      "heading": "Gerçek Zamanlı Takip Yok",
+      "body": "Items in the Remembered tab are not tracked in real-time."
+    }
+  ],
+  "bounds": [
+    0.0,
+    3.5,
+    7.382222333333333,
+    11.264444666666666,
+    15.146667
+  ],
+  "probe": {
+    "duration": 15.166667,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30.0,
+    "bit_rate": 2114868
+  },
+  "music": true,
+  "orig_audio": false
+}

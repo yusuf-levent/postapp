@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "source": "ogimage",
+      "url": "https://media.wired.com/photos/6b28caf4604032d8b20cc614/191:100/w_1280,c_limit/GettyImages-1485963354.jpg",
+      "local_path": "/home/runner/work/postapp/postapp/output/2027-01-02/03-1500-how-to-use-gemini-to-save-the-location-of-anythi/images/img-1.png",
+      "license": "Kaynak makale görseli",
+      "author": "",
+      "credit_url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+      "width": 1280,
+      "height": 670,
+      "alt_text": ""
+    }
+  ],
+  "note": "Görsel lisansları ilgili kaynakların kendi şartlarına tabidir.",
+  "video": [
+    {
+      "source": "pexels",
+      "url": "https://videos.pexels.com/video-files/5834558/5834558-hd_1080_1920_24fps.mp4",
+      "license": "Pexels License",
+      "author": "Tim  Samuel",
+      "credit_url": "https://www.pexels.com/video/a-person-using-a-smartphone-5834558/"
+    }
+  ],
+  "music": [
+    {
+      "title": "Aerosol of my Love",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Aerosol%20of%20my%20Love.mp3"
+    }
+  ]
+}

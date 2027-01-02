@@ -1,0 +1,265 @@
+{
+  "title": "How to Use Gemini to Save the Location of Anything in Google Find Hub",
+  "canonical_url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+  "source_names": [
+    "Wired"
+  ],
+  "checked_at": "2027-01-02T15:03:58+03:00",
+  "accepted": true,
+  "reject_reason": "",
+  "claims": [
+    {
+      "claim": "Google's Find Hub is available on the web, on Android, and on Wear OS.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "Google’s Find Hub is available on the web, on Android, and on Wear OS"
+        }
+      ]
+    },
+    {
+      "claim": "Find Hub allows users to remotely lock gadgets if they get separated from them.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "If you should get separated from one of your gadgets, you can use the hub app to lock it remotely"
+        }
+      ]
+    },
+    {
+      "claim": "At the time of writing, saving new items using Find Hub is a feature available only in the Android app.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "At the time of writing, this is a feature available only in the Android app for Find Hub"
+        },
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "At the time of writing, this is a feature available only in the Android app for Find Hub, so you need that first of all."
+        }
+      ]
+    },
+    {
+      "claim": "Users have two options to create an entry for a new item in Find Hub: Ask Gemini or Manual entry.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "you've got two options: Ask Gemini (create an entry using your voice) or Manual entry (create an entry using the old fingers-and-thumbs method)."
+        },
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "From the Find Hub screen on Android, tap Remembered, then the + (plus) button, and you've got two options: Ask Gemini (create an entry using your voice) or Manual entry (create an entry using the old fingers-and-thumbs method)."
+        }
+      ]
+    },
+    {
+      "claim": "Saved items appear in the Remembered tab of Find Hub where map locations, photos, and extra notes can be attached.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "When a new record is saved, it shows up in the Remembered tab of Find Hub, and more details about it can be added. You can attach a map location, a photo, and any extra notes needed"
+        }
+      ]
+    },
+    {
+      "claim": "Items in the Remembered tab are not tracked in real-time.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "Anything you've got in the Remembered tab isn't tracked in real time"
+        }
+      ]
+    },
+    {
+      "claim": "Users can ask Gemini where their possessions are by using voice commands.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "As well as browsing through the list, you're also able to ask Gemini where one of your possessions is."
+        },
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "you're also able to ask Gemini where one of your possessions is. If you say something like, “Hey Google, where's my passport?” it connects to the Find Hub and lets you know."
+        }
+      ]
+    }
+  ],
+  "round1": [
+    {
+      "claim": "Google's Find Hub is available on the web, on Android, and on Wear OS.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "Google’s Find Hub is available on the web, on Android, and on Wear OS"
+        }
+      ]
+    },
+    {
+      "claim": "Find Hub allows users to remotely lock gadgets if they get separated from them.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "If you should get separated from one of your gadgets, you can use the hub app to lock it remotely"
+        }
+      ]
+    },
+    {
+      "claim": "At the time of writing, saving new items using Find Hub is a feature available only in the Android app.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "At the time of writing, this is a feature available only in the Android app for Find Hub"
+        },
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "At the time of writing, this is a feature available only in the Android app for Find Hub, so you need that first of all."
+        }
+      ]
+    },
+    {
+      "claim": "Users have two options to create an entry for a new item in Find Hub: Ask Gemini or Manual entry.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "you've got two options: Ask Gemini (create an entry using your voice) or Manual entry (create an entry using the old fingers-and-thumbs method)."
+        },
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "From the Find Hub screen on Android, tap Remembered, then the + (plus) button, and you've got two options: Ask Gemini (create an entry using your voice) or Manual entry (create an entry using the old fingers-and-thumbs method)."
+        }
+      ]
+    },
+    {
+      "claim": "Saved items appear in the Remembered tab of Find Hub where map locations, photos, and extra notes can be attached.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "When a new record is saved, it shows up in the Remembered tab of Find Hub, and more details about it can be added. You can attach a map location, a photo, and any extra notes needed"
+        }
+      ]
+    },
+    {
+      "claim": "Items in the Remembered tab are not tracked in real-time.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "Anything you've got in the Remembered tab isn't tracked in real time"
+        }
+      ]
+    },
+    {
+      "claim": "Users can ask Gemini where their possessions are by using voice commands.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "As well as browsing through the list, you're also able to ask Gemini where one of your possessions is."
+        },
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "you're also able to ask Gemini where one of your possessions is. If you say something like, “Hey Google, where's my passport?” it connects to the Find Hub and lets you know."
+        }
+      ]
+    }
+  ],
+  "round2": [
+    {
+      "claim": "Google's Find Hub is available on the web, on Android, and on Wear OS.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "Google’s Find Hub is available on the web, on Android, and on Wear OS"
+        }
+      ]
+    },
+    {
+      "claim": "Find Hub allows users to remotely lock gadgets if they get separated from them.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "If you should get separated from one of your gadgets, you can use the hub app to lock it remotely"
+        }
+      ]
+    },
+    {
+      "claim": "At the time of writing, saving new items using Find Hub is a feature available only in the Android app.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "At the time of writing, this is a feature available only in the Android app for Find Hub"
+        },
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "At the time of writing, this is a feature available only in the Android app for Find Hub, so you need that first of all."
+        }
+      ]
+    },
+    {
+      "claim": "Users have two options to create an entry for a new item in Find Hub: Ask Gemini or Manual entry.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "you've got two options: Ask Gemini (create an entry using your voice) or Manual entry (create an entry using the old fingers-and-thumbs method)."
+        },
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "From the Find Hub screen on Android, tap Remembered, then the + (plus) button, and you've got two options: Ask Gemini (create an entry using your voice) or Manual entry (create an entry using the old fingers-and-thumbs method)."
+        }
+      ]
+    },
+    {
+      "claim": "Saved items appear in the Remembered tab of Find Hub where map locations, photos, and extra notes can be attached.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "When a new record is saved, it shows up in the Remembered tab of Find Hub, and more details about it can be added. You can attach a map location, a photo, and any extra notes needed"
+        }
+      ]
+    },
+    {
+      "claim": "Items in the Remembered tab are not tracked in real-time.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "Anything you've got in the Remembered tab isn't tracked in real time"
+        }
+      ]
+    },
+    {
+      "claim": "Users can ask Gemini where their possessions are by using voice commands.",
+      "verdict": "supported",
+      "evidence": [
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "As well as browsing through the list, you're also able to ask Gemini where one of your possessions is."
+        },
+        {
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "quote": "you're also able to ask Gemini where one of your possessions is. If you say something like, “Hey Google, where's my passport?” it connects to the Find Hub and lets you know."
+        }
+      ]
+    }
+  ],
+  "source_texts": {
+    "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/": 3416
+  }
+}

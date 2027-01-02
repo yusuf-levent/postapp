@@ -1,0 +1,36 @@
+{
+  "pipeline_version": 2,
+  "slot": "15:00",
+  "type": "news",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 93.7,
+  "candidates_tried": 2,
+  "gemini_calls": 25,
+  "model_usage": {
+    "gemini-3.5-flash-lite": 16,
+    "gemini-3.1-flash-lite": 8
+  },
+  "canonical_url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+  "entities": [
+    "Google",
+    "Gemini",
+    "Find Hub",
+    "Android",
+    "Wear OS"
+  ],
+  "event_type": "feature_update",
+  "topic": "ai",
+  "primary_entity": "Google",
+  "event_key": "google_gemini_find_hub_location_integration",
+  "editorial": {
+    "index": 13,
+    "publishable": true,
+    "importance": 6,
+    "education_value": 7,
+    "topic": "ai",
+    "primary_entity": "Google",
+    "event_key": "google_gemini_find_hub_location_integration",
+    "reason": "Gemini'nin Google Find Hub ile entegre olarak konum kaydetme yeteneği kazanması."
+  },
+  "generated_at": "2027-01-02T15:05:10+03:00"
+}
